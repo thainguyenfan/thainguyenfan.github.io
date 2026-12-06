@@ -1,0 +1,59 @@
+[
+{
+  "no": 11, "title_vi": "Con Rồng cháu Tiên", "title_en": "Children of the Dragon and the Fairy", "age": "5+",
+  "cover": [["dragon", 0, 30, 76, 76], ["fairy", 66, 26, 52, 86]],
+  "story": [
+    {
+      "text": "Ngày xưa, ở vùng biển có một vị thần nòi [dragon|1] tên là Lạc Long Quân. Thần sức khoẻ vô địch, thường giúp dân diệt yêu quái.",
+      "alt": "Con rồng bay trên mặt biển",
+      "scene": {"bg": "sea", "items": [["dragon", 60, 0, 124, 124]]}
+    },
+    {
+      "text": "Trên núi cao có một nàng [fairy|2] xinh đẹp tên là Âu Cơ. Hai người gặp nhau, đem lòng yêu thương rồi nên vợ nên chồng.",
+      "alt": "Lạc Long Quân gặp nàng tiên Âu Cơ",
+      "scene": {"bg": "land", "items": [["dragon", 0, 34, 88, 88], ["fairy", 88, 44, 56, 96], ["mountain", 146, 26, 94, 104]]}
+    },
+    {
+      "text": "Ít lâu sau, Âu Cơ sinh ra một cái bọc có [hundred|3] quả [eggs|4|eɡz]. Mọi người đều lấy làm lạ.",
+      "alt": "Cái bọc trăm trứng",
+      "scene": {"bg": "land", "items": [["egg", 14, 70, 64, 64], ["hundred", 86, 14, 72, 72], ["egg", 162, 76, 56, 56]]}
+    },
+    {
+      "text": "Trứng nở ra một trăm [children|5] hồng hào, khoẻ mạnh. Không cần bú mớm, các con tự lớn lên như thổi.",
+      "alt": "Một trăm người con khoẻ mạnh",
+      "scene": {"bg": "land", "items": [["children", 10, 30, 104, 104], ["children", 118, 40, 94, 94]]}
+    },
+    {
+      "text": "Lạc Long Quân đưa năm mươi con xuống [sea|6], Âu Cơ đưa năm mươi con lên [mountain|7]. Từ đó, người Việt ta tự hào là con Rồng cháu Tiên.",
+      "alt": "Một nửa xuống biển cùng rồng, một nửa lên núi cùng tiên",
+      "scene": {"bg": "sea", "items": [["dragon", 0, 30, 90, 90], ["children", 62, 64, 52, 52], ["mountain", 132, 4, 108, 112], ["children", 168, 50, 48, 48]]}
+    }
+  ],
+  "vocab": [
+    {"w": "dragon", "ipa": "*ˈdræɡ*.ən", "pos": "n", "icon": "dragon", "mean": "con rồng", "ex": "The **dragon** can fly.", "ex_vi": "Con rồng biết bay.", "tip": "Nhấn âm đầu: ĐRE-gần."},
+    {"w": "fairy", "ipa": "*ˈfer*.i", "pos": "n", "icon": "fairy", "mean": "nàng tiên", "ex": "The **fairy** has wings.", "ex_vi": "Nàng tiên có cánh.", "tip": "Đọc gần như “phe-ri”."},
+    {"w": "hundred", "ipa": "*ˈhʌn*.drəd", "pos": "số từ", "icon": "hundred", "mean": "một trăm", "ex": "I have one **hundred** stars.", "ex_vi": "Tớ có một trăm ngôi sao.", "tip": "100 = **one hundred**."},
+    {"w": "egg", "ipa": "*eɡ*", "pos": "n", "icon": "egg", "mean": "quả trứng", "ex": "I eat an **egg**.", "ex_vi": "Tớ ăn một quả trứng.", "tip": "Dùng **an** trước **egg** vì từ bắt đầu bằng nguyên âm."},
+    {"w": "children", "ipa": "*ˈtʃɪl*.drən", "pos": "n", "icon": "children", "mean": "những đứa trẻ", "ex": "The **children** are playing.", "ex_vi": "Bọn trẻ đang chơi.", "tip": "Một đứa trẻ là **child**, nhiều đứa là **children**."},
+    {"w": "sea", "ipa": "*siː*", "pos": "n", "icon": "sea", "mean": "biển", "ex": "Fish live in the **sea**.", "ex_vi": "Cá sống ở biển.", "tip": "Đọc giống hệt **see** (nhìn)."},
+    {"w": "mountain", "ipa": "*ˈmaʊn*.tən", "pos": "n", "icon": "mountain", "mean": "ngọn núi", "ex": "The **mountain** is very high.", "ex_vi": "Ngọn núi rất cao.", "tip": "Âm “tain” đọc thật nhẹ, gần như {tn}."}
+  ],
+  "retell": [
+    {"en": "Lac Long Quan is a **dragon**.", "vi": "Lạc Long Quân là một con rồng."},
+    {"en": "Au Co is a **fairy**.", "vi": "Âu Cơ là một nàng tiên."},
+    {"en": "They have one **hundred** **eggs**.", "vi": "Họ có một trăm quả trứng."},
+    {"en": "The eggs become one hundred **children**.", "vi": "Những quả trứng nở thành một trăm người con."},
+    {"en": "Fifty children go to the **sea**. Fifty children go to the **mountain**.", "vi": "Năm mươi người con xuống biển. Năm mươi người con lên núi."},
+    {"en": "All Vietnamese people are one family.", "vi": "Tất cả người Việt Nam là một gia đình."}
+  ],
+  "quiz": [
+    {"icon": "dragon", "options": ["dragon", "fairy", "sea"], "answer": "dragon"},
+    {"icon": "fairy", "options": ["egg", "fairy", "mountain"], "answer": "fairy"},
+    {"icon": "egg", "options": ["children", "hundred", "egg"], "answer": "egg"},
+    {"icon": "children", "options": ["children", "dragon", "egg"], "answer": "children"},
+    {"icon": "mountain", "options": ["sea", "mountain", "fairy"], "answer": "mountain"},
+    {"icon": "hundred", "options": ["hundred", "sea", "children"], "answer": "hundred"}
+  ],
+  "moral": {"vi": "Người Việt Nam có chung một nguồn gốc, phải biết thương yêu và đoàn kết.", "en": "We are one family. Love each other."}
+}
+]

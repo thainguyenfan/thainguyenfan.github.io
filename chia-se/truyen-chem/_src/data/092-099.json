@@ -1,0 +1,290 @@
+[
+{
+  "no": 92, "title_vi": "Ký hợp đồng điện tử", "title_en": "Going Paperless with E-Signatures", "topic": "Pháp lý · Chuyển đổi số",
+  "story": [
+    "Trước đây, mỗi hợp đồng với khách nước ngoài phải in ra, ký tay, gửi chuyển phát nhanh qua lại mất cả tuần. Công ty quyết định chuyển sang chữ ký [electronic|2].",
+    "Nhiều người lo: [signature|1] trên máy tính có giá trị như chữ ký tay không? Chị pháp chế giải thích: theo luật, chữ ký số được chứng thực là hoàn toàn [valid|5] và có giá trị [legally|3] [binding|4], tức là hai bên đều bị ràng buộc.",
+    "Tôi được giao tích hợp dịch vụ ký số vào hệ thống. Khách nhận email, bấm link, ký trên điện thoại trong vòng hai phút. Hệ thống ghi lại thời gian, địa chỉ IP, mọi thao tác.",
+    "Mọi hợp đồng đã ký được [archive|6] tự động trên cloud, tìm lại chỉ mất vài giây thay vì lục tủ hồ sơ. Năm đầu, công ty tiết kiệm được ba mươi nghìn tờ giấy, và chị lễ tân không còn phải chạy ra bưu điện nữa."
+  ],
+  "vocab": [
+    {"w": "signature", "ipa": "*ˈsɪɡ*.nə.tʃɚ", "pos": "n", "toeic": true, "mean": "chữ ký", "syn": "≈ autograph · (v) sign · e-signature", "ex": "Please put your **signature** at the bottom of the page.", "hook": "**sign** (ký) + -ature", "trap": "**sign** “g” câm, nhưng **signature** “g” đọc rõ {ɡ}"},
+    {"w": "electronic", "ipa": "ɪˌlek*ˈtrɑː*.nɪk", "pos": "adj", "mean": "điện tử", "syn": "≈ digital (bài 56) · e- (e-mail, e-book)", "ex": "We now accept **electronic** payments.", "hook": "**e**-mail = **electronic** mail", "trap": "nhấn TRON"},
+    {"w": "legally", "ipa": "*ˈliː*.ɡəl.i", "pos": "adv", "mean": "về mặt pháp lý, hợp pháp", "syn": "≈ lawfully · (adj) legal · ≠ illegally", "ex": "You are **legally** required to wear a seatbelt.", "hook": "**legal** (hợp pháp) + -ly", "trap": "“e” đầu đọc {iː}"},
+    {"w": "binding", "ipa": "*ˈbaɪn*.dɪŋ", "pos": "adj", "mean": "có tính ràng buộc", "syn": "≈ obligatory · legally binding · (v) bind", "ex": "The agreement is **binding** on both parties.", "hook": "**bind** (buộc) → ràng buộc hai bên", "trap": "“i” đọc {aɪ}"},
+    {"w": "valid", "ipa": "*ˈvæl*.ɪd", "pos": "adj", "toeic": true, "mean": "hợp lệ, có hiệu lực", "syn": "≈ effective (bài 62) · ≠ invalid · (v) validate", "ex": "This ticket is **valid** for one month.", "hook": "**validation** = kiểm tra dữ liệu hợp lệ trong form", "trap": "TOEIC: **valid until** = có hiệu lực đến"},
+    {"w": "archive", "ipa": "*ˈɑːr*.kaɪv", "pos": "v, n", "mean": "lưu trữ; kho lưu trữ", "syn": "≈ store, file · (n) records", "ex": "Old emails are **archived** automatically.", "hook": "nút **Archive** trong Gmail", "trap": "“ch” đọc {k}; nhấn AR"}
+  ],
+  "stress": [
+    "**SIGN** -> **SIG**·na·ture",
+    "e·lec·**TRON**·ic -> e·lec·**TRI**·cian",
+    "**VAL**·id -> **VAL**·i·date -> va·**LID**·i·ty",
+    "**LE**·gal -> **LE**·gal·ly"
+  ],
+  "rules": [
+    "“g” câm trong **sign**, nhưng đọc rõ trong **signature, signal, significant**."
+  ],
+  "quiz": {
+    "bank": ["signature", "electronic", "binding", "valid", "archive"],
+    "items": [
+      ["The coupon is ___ until December 31.", "valid"],
+      ["The contract is not ___ until both sides sign it.", "binding"],
+      ["The library keeps an ___ of old newspapers.", "archive"],
+      ["The form requires your ___ and the date.", "signature"],
+      ["Customers will receive ___ receipts by email.", "electronic"]
+    ]
+  }
+},
+{
+  "no": 93, "title_vi": "Tiệc tất niên", "title_en": "The Year-End Party", "topic": "Sự kiện · Văn hóa công ty",
+  "story": [
+    "Cuối năm, công ty tổ chức tiệc tất niên để [celebrate|1] một năm thành công. Năm nay là một bữa [banquet|2] lớn ở khách sạn, ba trăm người, ai cũng diện đồ thật đẹp.",
+    "Mở đầu, anh CEO nâng ly [toast|4]: “Cảm ơn mọi người vì một năm [remarkable|6]: doanh thu tăng gấp đôi, ra mắt ba sản phẩm mới.” Ba trăm ly cùng giơ lên, “một, hai, ba, dzô!”",
+    "Sau đó là phần trao quà [appreciation|5] cho những người gắn bó lâu năm. Chú bảo vệ làm việc từ ngày công ty mới thành lập được tặng chiếc đồng hồ, cả hội trường đứng dậy vỗ tay.",
+    "Phần được mong chờ nhất là [raffle|3]: giải nhất một chiếc xe máy. Tên người trúng là… cậu intern mới vào làm được hai tuần. Cả phòng vừa cười vừa “ghen tị”, còn cậu ta đứng hình mất mấy giây."
+  ],
+  "vocab": [
+    {"w": "celebrate", "ipa": "*ˈsel*.ə.breɪt", "pos": "v", "mean": "ăn mừng, kỷ niệm", "syn": "≈ commemorate · (n) celebration", "ex": "We went out to **celebrate** the launch.", "hook": "**celebrity** (người nổi tiếng) cùng gốc “được tôn vinh”", "trap": "nhấn CEL"},
+    {"w": "banquet", "ipa": "*ˈbæŋ*.kwɪt", "pos": "n", "toeic": true, "mean": "tiệc lớn, yến tiệc", "syn": "≈ feast, formal dinner · banquet hall", "ex": "The awards **banquet** will be held at the Grand Hotel.", "hook": "**bank** (băng ghế) → ngồi băng ghế dài ăn tiệc", "trap": "“n” đọc {ŋ}; “qu” đọc {kw}"},
+    {"w": "raffle", "ipa": "*ˈræf*.əl", "pos": "n", "mean": "xổ số, bốc thăm trúng thưởng", "syn": "≈ lottery, lucky draw", "ex": "She won a TV in the office **raffle**.", "hook": "nghe như “rắp-phồ” → bốc thăm", "trap": "nhấn RAF"},
+    {"w": "toast", "ipa": "*toʊst*", "pos": "n, v", "mean": "lời chúc rượu, nâng ly; bánh mì nướng", "syn": "≈ cheers · propose a toast", "ex": "Let’s make a **toast** to the team!", "hook": "ngày xưa thả bánh mì nướng vào ly rượu khi chúc", "trap": "“oa” đọc {oʊ}; **propose a toast** = đề nghị nâng ly"},
+    {"w": "appreciation", "ipa": "əˌpriː.ʃi*ˈeɪ*.ʃən", "pos": "n", "mean": "sự cảm kích, tri ân", "syn": "≈ gratitude (bài 87) · (v) appreciate (bài 75)", "ex": "We gave her flowers as a token of **appreciation**.", "hook": "**appreciate** + -ion", "trap": "nhấn A {ˈeɪ}; “c” đọc {ʃ}"},
+    {"w": "remarkable", "ipa": "rɪ*ˈmɑːr*.kə.bəl", "pos": "adj", "mean": "đáng chú ý, phi thường", "syn": "≈ extraordinary, impressive", "ex": "The team made **remarkable** progress this year.", "hook": "**remark** (nhận xét) + able → đáng được nhắc tới", "trap": "nhấn MAR"}
+  ],
+  "stress": [
+    "**CEL**·e·brate -> cel·e·**BRA**·tion",
+    "ap·**PRE**·ci·ate -> ap·pre·ci·**A**·tion",
+    "re·**MARK** -> re·**MARK**·a·ble",
+    "**BAN**·quet"
+  ],
+  "rules": [
+    "Chúc tiếng Anh: **Cheers!** · **Here’s to…!** (Here’s to a great year!) · **propose a toast**."
+  ],
+  "quiz": {
+    "bank": ["celebrate", "banquet", "raffle", "toast", "remarkable"],
+    "items": [
+      ["Tickets for the charity ___ cost $5 each.", "raffle"],
+      ["The best man proposed a ___ to the bride and groom.", "toast"],
+      ["The company will ___ its 20th anniversary in May.", "celebrate"],
+      ["The ___ hall can seat up to 500 guests.", "banquet"],
+      ["Her recovery after the accident was ___.", "remarkable"]
+    ]
+  }
+},
+{
+  "no": 94, "title_vi": "Cấp nhầm quyền truy cập", "title_en": "The Wrong Permissions", "topic": "Bảo mật · Quản trị",
+  "story": [
+    "Anh Khoa, nhân viên kế toán mới, xin [access|2] vào thư mục báo cáo tài chính. Tôi phụ trách IT nên xử lý, nhưng vì vội, tôi [mistakenly|6] chọn nhóm “Quản trị” thay vì “Chỉ xem”.",
+    "Ba ngày sau, anh Khoa gọi điện, giọng hoảng hốt: anh thấy được cả bảng lương của toàn công ty, kể cả lương ban giám đốc. Anh không hề cố ý, chỉ tình cờ mở nhầm thư mục.",
+    "Tôi lập tức [revoke|4] quyền quản trị, rồi [grant|3] lại đúng quyền chỉ xem thư mục báo cáo. Tôi báo cáo trung thực với sếp và kiểm tra log: may là anh Khoa chưa tải file nào về.",
+    "Sau sự cố, team IT thay đổi quy trình: mọi yêu cầu cấp [permission|1] phải có trưởng phòng duyệt, và mặc định [restrict|5] ở mức thấp nhất. Mỗi quý rà soát lại toàn bộ. Tôi học được bài học nhớ đời: vội vàng trong bảo mật rất đắt."
+  ],
+  "vocab": [
+    {"w": "permission", "ipa": "pɚ*ˈmɪʃ*.ən", "pos": "n", "mean": "sự cho phép, quyền", "syn": "≈ authorization, consent (bài 84) · (v) permit", "ex": "You need **permission** to enter the server room.", "hook": "**permit** (cho phép); lỗi **Permission denied**", "trap": "nhấn MI; không đếm được khi nghĩa “sự cho phép”"},
+    {"w": "access", "ipa": "*ˈæk*.ses", "pos": "n, v", "toeic": true, "mean": "quyền truy cập; truy cập", "syn": "≈ entry · have access **to** · (adj) accessible", "ex": "Only managers have **access** to this file.", "hook": "**access card** = thẻ ra vào", "trap": "danh từ đi với **to**; động từ không có giới từ: access the file"},
+    {"w": "grant", "ipa": "*ɡrænt*", "pos": "v, n", "mean": "cấp, ban cho; khoản trợ cấp", "syn": "≈ give, allow · take sth for granted", "ex": "The bank **granted** us a loan.", "hook": "**GRANT** trong SQL = cấp quyền", "trap": "**take for granted** = coi là đương nhiên"},
+    {"w": "revoke", "ipa": "rɪ*ˈvoʊk*", "pos": "v", "mean": "thu hồi, hủy bỏ", "syn": "≈ cancel, withdraw · ≠ grant", "ex": "His driver’s license was **revoked**.", "hook": "re (lại) + voke (gọi, như **voice**) → gọi quyền về lại", "trap": "nhấn VOKE; SQL: **REVOKE**"},
+    {"w": "restrict", "ipa": "rɪ*ˈstrɪkt*", "pos": "v", "mean": "hạn chế, giới hạn", "syn": "≈ limit · (n) restriction · (adj) restricted", "ex": "Access to this area is **restricted** to staff.", "hook": "**strict** (chặt) → siết chặt lại", "trap": "TOEIC: **restricted area** = khu vực hạn chế"},
+    {"w": "mistakenly", "ipa": "mɪ*ˈsteɪ*.kən.li", "pos": "adv", "mean": "do nhầm lẫn", "syn": "≈ by mistake, wrongly · accidentally (bài 21)", "ex": "I **mistakenly** sent the email to the wrong person.", "hook": "**mistake** + -en + -ly", "trap": "nhấn STAKE"}
+  ],
+  "stress": [
+    "per·**MIT** ((v)) -> per·**MIS**·sion",
+    "**AC**·cess -> ac·**CES**·si·ble",
+    "re·**STRICT** -> re·**STRIC**·tion",
+    "mis·**TAKE** -> mis·**TAK**·en·ly"
+  ],
+  "rules": [
+    "**have access to** sth (danh từ + to) · **access** sth (động từ, không có to)."
+  ],
+  "quiz": {
+    "bank": ["permission", "access", "grant", "revoke", "restrict"],
+    "items": [
+      ["Students can ___ the library database from home.", "access"],
+      ["The city plans to ___ parking in the old town.", "restrict"],
+      ["You must ask for ___ before using the company car.", "permission"],
+      ["The university will ___ scholarships to ten students.", "grant"],
+      ["The company may ___ your membership if you break the rules.", "revoke"]
+    ]
+  }
+},
+{
+  "no": 95, "title_vi": "Khảo sát người dùng", "title_en": "The User Survey", "topic": "Sản phẩm · Nghiên cứu",
+  "story": [
+    "Team muốn biết người dùng nghĩ gì về giao diện mới, nên tôi soạn một [questionnaire|1] mười câu, gửi cho năm nghìn người dùng.",
+    "Tuần đầu chỉ có ba mươi người trả lời. Chị PM gợi ý thêm [incentive|4]: ai hoàn thành khảo sát được tặng một tháng dùng gói Premium miễn phí. Tuần sau, số [respondent|2] tăng lên tám trăm.",
+    "Khảo sát được làm [anonymous|3], không ghi tên, nên mọi người góp ý rất thẳng. [majority|6] khen giao diện đẹp, nhưng gần bốn mươi phần trăm than nút “Thanh toán” quá khó tìm.",
+    "Team chuyển nút lên góc phải, tô màu nổi hơn. Tháng sau, số đơn tăng mười hai phần trăm. Tôi học được rằng [feedback|5] thật của người dùng đáng giá hơn mọi cuộc tranh luận trong phòng họp."
+  ],
+  "vocab": [
+    {"w": "questionnaire", "ipa": "ˌkwes.tʃə*ˈner*", "pos": "n", "toeic": true, "mean": "bảng câu hỏi khảo sát", "syn": "≈ survey (bài 67), form", "ex": "Please fill out this short **questionnaire**.", "hook": "**question** + -naire (từ Pháp)", "trap": "nhấn NAIRE ở cuối; hai chữ “n”"},
+    {"w": "respondent", "ipa": "rɪ*ˈspɑːn*.dənt", "pos": "n", "mean": "người trả lời (khảo sát)", "syn": "≈ participant · (v) respond (bài 20)", "ex": "Most **respondents** were under 30.", "hook": "**respond** (trả lời) + -ent", "trap": "nhấn SPON"},
+    {"w": "anonymous", "ipa": "ə*ˈnɑː*.nə.məs", "pos": "adj", "mean": "ẩn danh", "syn": "≈ unnamed · (adv) anonymously", "ex": "The survey is completely **anonymous**.", "hook": "an (không) + onym (tên, như **synonym**) → không tên", "trap": "nhấn NON"},
+    {"w": "incentive", "ipa": "ɪn*ˈsen*.t̬ɪv", "pos": "n", "toeic": true, "mean": "sự khích lệ, ưu đãi khuyến khích", "syn": "≈ motivation, reward (bài 90)", "ex": "We offer **incentives** to staff who meet their targets.", "hook": "**in** + cent (đồng xu) → thêm tiền để làm", "trap": "nhấn SEN"},
+    {"w": "feedback", "ipa": "*ˈfiːd*.bæk", "pos": "n", "toeic": true, "mean": "phản hồi, góp ý", "syn": "≈ comments, opinions · give feedback **on**", "ex": "Thanks for your **feedback** on the design.", "hook": "**feed** (đưa vào) + **back** (lại)", "trap": "không đếm được: không nói “a feedback” hay “feedbacks”"},
+    {"w": "majority", "ipa": "mə*ˈdʒɔːr*.ə.t̬i", "pos": "n", "mean": "đa số", "syn": "≈ most · ≠ minority · the majority **of**", "ex": "The **majority** of users prefer mobile.", "hook": "**major** (lớn, chính) + -ity", "trap": "trọng âm nhảy: MA·jor -> ma·JOR·i·ty"}
+  ],
+  "stress": [
+    "ques·tion·**NAIRE**",
+    "re·**SPOND** -> re·**SPON**·dent",
+    "**MA**·jor -> ma·**JOR**·i·ty",
+    "a·**NON**·y·mous"
+  ],
+  "rules": [
+    "**feedback** không đếm được: **some feedback / a piece of feedback**."
+  ],
+  "quiz": {
+    "bank": ["questionnaire", "anonymous", "incentive", "feedback", "majority"],
+    "items": [
+      ["The ___ of employees voted for a four-day week.", "majority"],
+      ["Free shipping is a good ___ for online shoppers.", "incentive"],
+      ["The donor wishes to remain ___.", "anonymous"],
+      ["Customers are asked to complete a ___ after their stay.", "questionnaire"],
+      ["We welcome your ___ on our new menu.", "feedback"]
+    ]
+  }
+},
+{
+  "no": 96, "title_vi": "Một lần tuyển sai người", "title_en": "A Hiring Mistake", "topic": "Nhân sự · Quản lý",
+  "story": [
+    "Cậu Duy phỏng vấn rất tốt: trả lời trôi chảy, CV đẹp. Team nhận cậu vào với hai tháng [probation|1].",
+    "Nhưng chỉ sau vài tuần, vấn đề bắt đầu lộ ra. Duy liên tục [underperform|4]: task ba ngày làm hai tuần, code lỗi nhiều. Tệ hơn là [attitude|2]: góp ý gì cũng gạt đi, họp hay đến trễ.",
+    "Tôi là lead nên phải nói chuyện thẳng. Tôi ngồi với Duy nhiều lần, đặt mục tiêu rõ ràng, hỗ trợ thêm. Duy thừa nhận cậu thích làm một mình, không hợp kiểu làm việc nhóm liên tục ở đây. Một sự [mismatch|3] về văn hóa, không ai hoàn toàn sai.",
+    "Cuối kỳ thử việc, công ty quyết định [dismiss|5], nhưng làm thật [fair|6]: nói rõ lý do, trả đủ lương, viết thư giới thiệu ghi nhận điểm mạnh của Duy. Nửa năm sau, Duy nhắn tôi: cậu đang làm freelance, rất hợp, và cảm ơn tôi đã thẳng thắn."
+  ],
+  "vocab": [
+    {"w": "probation", "ipa": "proʊ*ˈbeɪ*.ʃən", "pos": "n", "toeic": true, "mean": "thời gian thử việc; án treo", "syn": "≈ trial period · on probation", "ex": "New employees are on **probation** for two months.", "hook": "**probe** (thăm dò) → thời gian thăm dò năng lực", "trap": "nhấn BA; **probation period** = kỳ thử việc"},
+    {"w": "attitude", "ipa": "*ˈæt̬*.ə.tuːd", "pos": "n", "mean": "thái độ", "syn": "≈ mindset, approach · positive attitude", "ex": "She has a positive **attitude** toward work.", "hook": "“Thái độ quyết định độ cao” — **attitude** ≈ **altitude**", "trap": "nhấn AT; khác **altitude** (độ cao)"},
+    {"w": "mismatch", "ipa": "*ˈmɪs*.mætʃ", "pos": "n, v", "mean": "sự không phù hợp, lệch nhau", "syn": "≈ discrepancy · ≠ match", "ex": "There was a **mismatch** between his skills and the job.", "hook": "mis (sai) + **match** (khớp)", "trap": "danh từ nhấn MIS"},
+    {"w": "underperform", "ipa": "ˌʌn.dɚ.pɚ*ˈfɔːrm*", "pos": "v", "mean": "làm việc kém hơn kỳ vọng", "syn": "≈ fall short · ≠ outperform", "ex": "The new product **underperformed** in the market.", "hook": "**under** (dưới) + **perform** (thực hiện)", "trap": "nhấn FORM; ≠ **outperform** (vượt trội)"},
+    {"w": "dismiss", "ipa": "dɪ*ˈsmɪs*", "pos": "v", "mean": "sa thải; gạt bỏ (ý kiến)", "syn": "≈ fire, let go · (n) dismissal", "ex": "He was **dismissed** for breaking company rules.", "hook": "dis (đi xa) + miss (gửi) → gửi đi khỏi", "trap": "nhấn MISS; nghĩa 2: **dismiss an idea** = gạt đi"},
+    {"w": "fair", "ipa": "*fer*", "pos": "adj, n", "toeic": true, "mean": "công bằng; hội chợ", "syn": "≈ just, reasonable · ≠ unfair · job fair", "ex": "Everyone deserves **fair** treatment.", "hook": "**fair play** = chơi đẹp", "trap": "TOEIC: **job fair** (hội chợ việc làm) · **trade fair** (hội chợ thương mại)"}
+  ],
+  "stress": [
+    "pro·**BA**·tion",
+    "**AT**·ti·tude <-> **AL**·ti·tude",
+    "per·**FORM** -> un·der·per·**FORM**",
+    "dis·**MISS** -> dis·**MISS**·al"
+  ],
+  "rules": [
+    "**underperform** (kém kỳ vọng) ≠ **outperform** (vượt trội hơn)."
+  ],
+  "quiz": {
+    "bank": ["probation", "attitude", "dismiss", "fair", "mismatch"],
+    "items": [
+      ["The company will attend a job ___ next month.", "fair"],
+      ["Her ___ toward customers is always friendly.", "attitude"],
+      ["During ___, new staff receive extra training.", "probation"],
+      ["You shouldn’t ___ his idea without listening first.", "dismiss"],
+      ["There is a ___ between the invoice and the order.", "mismatch"]
+    ]
+  }
+},
+{
+  "no": 97, "title_vi": "Chuyển sang Kanban", "title_en": "Switching to Kanban", "topic": "Agile · Quy trình",
+  "story": [
+    "Team hỗ trợ kỹ thuật của tôi nhận yêu cầu liên tục mỗi ngày, nên làm theo sprint hai tuần không hợp. Chúng tôi quyết định [experiment|5] với Kanban trong một tháng.",
+    "Đầu tiên, chúng tôi [visualize|2] toàn bộ [workflow|1] lên một bảng lớn: “Chờ xử lý”, “Đang làm”, “Đang kiểm tra”, “Xong”. Nhìn vào là biết việc đang tắc ở đâu.",
+    "Quy tắc quan trọng nhất: mỗi cột có [limit|4], ví dụ cột “Đang làm” không quá năm thẻ. Ai cũng phải làm xong việc cũ mới nhận việc mới, không còn cảnh mỗi người ôm mười việc dở dang.",
+    "Việc chảy [continuous|3], không phải đợi tới cuối sprint mới giao. Sau một tháng, thời gian xử lý trung bình giảm từ năm ngày xuống hai ngày, và khối lượng mỗi tuần trở nên [predictable|6], sếp lên kế hoạch dễ hơn hẳn."
+  ],
+  "vocab": [
+    {"w": "workflow", "ipa": "*ˈwɝːk*.floʊ", "pos": "n", "mean": "quy trình làm việc, luồng công việc", "syn": "≈ process, procedure (bài 51)", "ex": "The new tool improved our **workflow**.", "hook": "**work** + **flow** (dòng chảy)", "trap": "nhấn WORK"},
+    {"w": "visualize", "ipa": "*ˈvɪʒ*.u.ə.laɪz", "pos": "v", "mean": "trực quan hóa; hình dung", "syn": "≈ picture, imagine · (n) visualization", "ex": "Charts help us **visualize** the data.", "hook": "**visual** (bài 91) + -ize", "trap": "“s” đọc {ʒ}; nhấn VIS"},
+    {"w": "continuous", "ipa": "kən*ˈtɪn*.ju.əs", "pos": "adj", "mean": "liên tục, không ngừng", "syn": "≈ constant, nonstop · (v) continue", "ex": "We aim for **continuous** improvement.", "hook": "**continue** (tiếp tục) + -ous", "trap": "nhấn TIN; ≠ **continual** (lặp đi lặp lại có ngắt quãng)"},
+    {"w": "limit", "ipa": "*ˈlɪm*.ɪt", "pos": "n, v", "toeic": true, "mean": "giới hạn; hạn chế", "syn": "≈ cap, maximum · speed limit · (n) limitation", "ex": "There is a **limit** of two items per customer.", "hook": "**speed limit** = giới hạn tốc độ", "trap": "nhấn LIM"},
+    {"w": "experiment", "ipa": "ɪk*ˈsper*.ə.mənt", "pos": "v, n", "mean": "thử nghiệm; cuộc thí nghiệm", "syn": "≈ test, try out · experiment **with**", "ex": "We decided to **experiment** with a four-day week.", "hook": "gần **experience** (trải nghiệm) → thử để có kinh nghiệm", "trap": "nhấn PER; động từ đuôi có thể đọc {ment}"},
+    {"w": "predictable", "ipa": "prɪ*ˈdɪk*.tə.bəl", "pos": "adj", "mean": "có thể dự đoán được", "syn": "≈ foreseeable · ≠ unpredictable · (v) predict", "ex": "The weather here is quite **predictable**.", "hook": "**predict** (dự đoán) + -able", "trap": "nhấn DIC"}
+  ],
+  "stress": [
+    "**VIS**·u·al -> **VIS**·u·al·ize",
+    "con·**TIN**·ue -> con·**TIN**·u·ous",
+    "ex·**PER**·i·ment -> ex·per·i·**MEN**·tal",
+    "pre·**DICT** -> pre·**DICT**·a·ble"
+  ],
+  "rules": [
+    "**continuous** (liên tục không ngắt) ≠ **continual** (lặp lại nhiều lần, có ngắt quãng)."
+  ],
+  "quiz": {
+    "bank": ["workflow", "visualize", "continuous", "limit", "predictable"],
+    "items": [
+      ["Try to ___ yourself giving a successful speech.", "visualize"],
+      ["The movie’s ending was too ___.", "predictable"],
+      ["Please stay within the speed ___.", "limit"],
+      ["The factory runs on ___ shifts, 24 hours a day.", "continuous"],
+      ["Automation has made our ___ much faster.", "workflow"]
+    ]
+  }
+},
+{
+  "no": 98, "title_vi": "Đào tạo khách hàng tại chỗ", "title_en": "Training the Client Onsite", "topic": "Khách hàng · Đào tạo",
+  "story": [
+    "Sau khi bàn giao phần mềm quản lý kho, tôi bay ra Hải Phòng để đào tạo [onsite|1] cho nhân viên khách hàng. Phần lớn [trainee|2] là các cô chú lớn tuổi, quen ghi chép bằng sổ tay.",
+    "Buổi đầu khá vất vả. Mọi người nói [interface|4] quá [confusing|3]: quá nhiều nút, quá nhiều menu. Một chú thủ kho thở dài: “Thôi, chắc chú không học nổi đâu.”",
+    "Tôi đổi cách dạy. Thay vì giới thiệu hết mọi chức năng, tôi dạy [progressively|6]: ngày một chỉ học nhập hàng, ngày hai học xuất hàng, ngày ba mới tới báo cáo. Mỗi người tự làm trên máy, sai thì làm lại.",
+    "Tôi luôn giữ giọng [reassuring|5]: “Không sao đâu chú, bấm sai cũng không hỏng gì hết.” Cuối tuần, chú thủ kho tự in được báo cáo tồn kho, giơ tờ giấy lên khoe với cả phòng."
+  ],
+  "vocab": [
+    {"w": "onsite", "ipa": "ˌɑːn*ˈsaɪt*", "pos": "adj, adv", "mean": "tại chỗ, tại địa điểm (của khách)", "syn": "≈ on location · ≠ remote (bài 10) · cũng viết on-site", "ex": "We provide **onsite** support for large clients.", "hook": "**on** + **site** (địa điểm)", "trap": "nhấn SITE"},
+    {"w": "trainee", "ipa": "treɪ*ˈniː*", "pos": "n", "toeic": true, "mean": "học viên, người được đào tạo", "syn": "≈ learner, apprentice · ≠ trainer", "ex": "Each **trainee** gets a manual on the first day.", "hook": "đuôi -**ee** = người được: employ**ee**, train**ee**", "trap": "nhấn EE ở cuối"},
+    {"w": "confusing", "ipa": "kən*ˈfjuː*.zɪŋ", "pos": "adj", "mean": "gây bối rối, khó hiểu", "syn": "≈ unclear, puzzling · ≠ clear", "ex": "The instructions were very **confusing**.", "hook": "**confusing** (thứ gây rối) ≠ **confused** (người bị rối) — bài 64", "trap": "“s” đọc {z}"},
+    {"w": "interface", "ipa": "*ˈɪn*.t̬ɚ.feɪs", "pos": "n", "mean": "giao diện", "syn": "≈ UI (user interface) · API = Application Programming **Interface**", "ex": "The app has a simple, clean **interface**.", "hook": "**inter** (giữa) + **face** (mặt) → bề mặt giữa người và máy", "trap": "nhấn IN"},
+    {"w": "reassuring", "ipa": "ˌriː.ə*ˈʃʊr*.ɪŋ", "pos": "adj", "mean": "làm yên lòng, trấn an", "syn": "≈ comforting · (v) reassure (bài 50)", "ex": "The doctor spoke in a calm, **reassuring** voice.", "hook": "**reassure** + -ing", "trap": "nhấn SUR"},
+    {"w": "progressively", "ipa": "prə*ˈɡres*.ɪv.li", "pos": "adv", "mean": "dần dần, từng bước", "syn": "≈ gradually (bài 57), step by step", "ex": "The course becomes **progressively** harder.", "hook": "**progress** (tiến độ, bài 3) → tiến từng bước", "trap": "nhấn GRES"}
+  ],
+  "stress": [
+    "**TRAIN**·er <-> train·**EE**",
+    "**IN**·ter·face",
+    "**PROG**·ress ((n)) -> pro·**GRES**·sive·ly",
+    "on·**SITE**"
+  ],
+  "rules": [
+    "Đuôi **-ee** = người nhận hành động, được nhấn: train**EE**, employ**EE**, interview**EE**."
+  ],
+  "quiz": {
+    "bank": ["onsite", "trainee", "confusing", "interface", "progressively"],
+    "items": [
+      ["The new website has a user-friendly ___.", "interface"],
+      ["The hotel has an ___ restaurant and gym.", "onsite"],
+      ["Traffic got ___ worse as the evening went on.", "progressively"],
+      ["The map was so ___ that we got lost.", "confusing"],
+      ["Every ___ must complete a safety course.", "trainee"]
+    ]
+  }
+},
+{
+  "no": 99, "title_vi": "Mười năm làm nghề", "title_en": "Ten Years in Tech", "topic": "Sự nghiệp · Nhìn lại",
+  "story": [
+    "Tuần này đánh dấu tròn mười năm tôi theo nghề lập trình. Tối qua, tôi ngồi nhìn lại [career|1] của mình, từ cậu sinh viên viết dòng “Hello World” đầu tiên tới một tech lead dẫn dắt mười hai người.",
+    "Công nghệ [evolve|2] chóng mặt. Năm đầu tôi viết jQuery, rồi Angular, React, giờ là AI viết code cùng mình. Thứ giữ tôi ở lại với nghề không phải công nghệ, mà là [passion|3]: niềm vui khi giải được một bài toán khó lúc hai giờ sáng.",
+    "Mười năm cũng có nhiều [setback|4]: một startup phá sản, một dự án thất bại, một năm burnout phải nghỉ hẳn ba tháng. Mỗi lần ngã, tôi học được cách đứng dậy, và trở nên [resilient|5] hơn.",
+    "Bài học lớn nhất của tôi: nghề này là học [lifelong|6]. Ngày nào thôi học là ngày bắt đầu tụt lại. Và như ở chính trang này, mỗi ngày học thêm vài từ mới, mười năm sau nhìn lại sẽ thấy mình đã đi rất xa."
+  ],
+  "vocab": [
+    {"w": "career", "ipa": "kə*ˈrɪr*", "pos": "n", "toeic": true, "mean": "sự nghiệp", "syn": "≈ profession · career path · career change", "ex": "She started her **career** as a junior developer.", "hook": "nghe như “cơ-ria” → con đường sự nghiệp", "trap": "nhấn REER ở cuối; khác **carrier** (hãng vận chuyển) {ˈker.i.ɚ}"},
+    {"w": "evolve", "ipa": "ɪ*ˈvɑːlv*", "pos": "v", "mean": "tiến hóa, phát triển dần", "syn": "≈ develop, change · (n) evolution", "ex": "The company has **evolved** from a small startup.", "hook": "e (ra) + volve (cuộn, như **revolve**) → cuộn mở ra dần", "trap": "nhấn VOLVE"},
+    {"w": "passion", "ipa": "*ˈpæʃ*.ən", "pos": "n", "mean": "đam mê", "syn": "≈ enthusiasm · (adj) passionate · passion **for**", "ex": "He has a real **passion** for coding.", "hook": "“Follow your **passion**”", "trap": "“ss” đọc {ʃ}; đi với **for**"},
+    {"w": "setback", "ipa": "*ˈset*.bæk", "pos": "n", "mean": "sự thất bại, trở ngại", "syn": "≈ obstacle, failure · suffer a setback", "ex": "The project faced several **setbacks**.", "hook": "**set back** = đẩy lùi lại", "trap": "danh từ viết liền, nhấn SET"},
+    {"w": "resilient", "ipa": "rɪ*ˈzɪl*.jənt", "pos": "adj", "mean": "kiên cường, mau phục hồi", "syn": "≈ tough, adaptable · (n) resilience", "ex": "Children are often more **resilient** than adults.", "hook": "re (lại) + sil (nhảy) → bị đè xuống lại bật lên", "trap": "“s” đọc {z}; nhấn ZIL"},
+    {"w": "lifelong", "ipa": "*ˈlaɪf*.lɑːŋ", "pos": "adj", "mean": "suốt đời", "syn": "≈ lasting · lifelong learning", "ex": "**Lifelong** learning is key in tech.", "hook": "**life** (đời) + **long** (dài)", "trap": "nhấn LIFE"}
+  ],
+  "stress": [
+    "ca·**REER** <-> **CAR**·ri·er",
+    "e·**VOLVE** -> ev·o·**LU**·tion",
+    "re·**SIL**·ient -> re·**SIL**·ience",
+    "**PAS**·sion -> **PAS**·sion·ate"
+  ],
+  "rules": [
+    "**career** {kəˈrɪr} (sự nghiệp) ≠ **carrier** {ˈker.i.ɚ} (hãng vận chuyển, nhà mạng)."
+  ],
+  "quiz": {
+    "bank": ["career", "evolve", "passion", "setback", "resilient"],
+    "items": [
+      ["Losing the contract was a major ___ for the firm.", "setback"],
+      ["Her ___ for cooking led her to open a restaurant.", "passion"],
+      ["Small businesses must be ___ to survive hard times.", "resilient"],
+      ["He decided to change his ___ at the age of 40.", "career"],
+      ["Languages ___ over time.", "evolve"]
+    ]
+  }
+}
+]

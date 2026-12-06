@@ -1,0 +1,258 @@
+[
+{
+  "no": 29, "title_vi": "Chuyến team building", "title_en": "The Team-Building Trip", "topic": "Công ty · Gắn kết",
+  "story": [
+    "Cuối quý, công ty tổ chức team building ở Vũng Tàu. Thú thật, ban đầu tôi không mấy [enthusiastic|5]: hai ngày cuối tuần mà phải chơi trò chơi với [colleague|1] thì mệt lắm.",
+    "Nhưng [atmosphere|2] khác hẳn văn phòng. Không ai nhắc tới deadline hay bug. Ban tổ chức chia mười đội, trộn người từ các phòng ban. Tôi chung đội với chị kế toán, anh sales và hai bạn designer, những người trước giờ chỉ gật đầu chào nhau trong thang máy.",
+    "Mở đầu là trò [icebreaker|4]: mỗi người kể một bí mật nhỏ về mình. Sau đó là thử thách chính: dựng bè từ tre và can nhựa. Muốn thắng thì phải [cooperate|3]: người tính toán, người buộc dây, người chèo. Kể cả anh giám đốc vốn rất nghiêm cũng xắn quần lội nước.",
+    "Đội tôi về nhì, ướt từ đầu tới chân. Tuần sau đi làm, [morale|6] của mọi người lên hẳn. Giờ cần gì bên kế toán, tôi chỉ nhắn chị ấy một câu là xong."
+  ],
+  "vocab": [
+    {"w": "colleague", "ipa": "*ˈkɑː*.liːɡ", "pos": "n", "toeic": true, "mean": "đồng nghiệp", "syn": "≈ co-worker, teammate", "ex": "I often have lunch with my **colleagues**.", "hook": "nghe như col + **league** (giải đấu) → người cùng “giải”", "trap": "nhấn COL; “-gue” chỉ đọc {ɡ}"},
+    {"w": "atmosphere", "ipa": "*ˈæt*.mə.sfɪr", "pos": "n", "mean": "bầu không khí", "syn": "≈ mood, environment · friendly atmosphere", "ex": "The office has a relaxed **atmosphere**.", "hook": "atmo (hơi) + **sphere** (quả cầu) → lớp khí bao quanh", "trap": "nhấn AT; “ph” đọc {f}"},
+    {"w": "cooperate", "ipa": "koʊ*ˈɑː*.pə.reɪt", "pos": "v", "toeic": true, "mean": "hợp tác", "syn": "≈ work together, collaborate · cooperate **with** · (n) cooperation", "ex": "Both departments **cooperated** on the project.", "hook": "co (cùng) + **operate** (vận hành) → cùng vận hành", "trap": "nhấn OP: co·OP·er·ate; 4 âm tiết"},
+    {"w": "icebreaker", "ipa": "*ˈaɪs*.breɪ.kɚ", "pos": "n", "mean": "hoạt động làm quen, “phá băng”", "syn": "≈ warm-up activity · break the ice", "ex": "We started the workshop with a fun **icebreaker**.", "hook": "**ice** (băng) + **breaker** (thứ phá) → phá lớp băng ngại ngùng", "trap": "nhấn ICE; thành ngữ **break the ice** = làm quen, phá băng"},
+    {"w": "enthusiastic", "ipa": "ɪn.θuː.zi*ˈæs*.tɪk", "pos": "adj", "mean": "hăng hái, nhiệt tình", "syn": "≈ eager, keen · enthusiastic **about** · (n) enthusiasm", "ex": "The team is very **enthusiastic** about the new project.", "hook": "**enthusiasm** (sự nhiệt tình) + -tic", "trap": "nhấn AS; “th” đọc {θ}"},
+    {"w": "morale", "ipa": "mə*ˈræl*", "pos": "n", "mean": "tinh thần (của tập thể)", "syn": "≈ team spirit · boost morale", "ex": "The bonus really boosted staff **morale**.", "hook": "**moral** (đạo đức) thêm “e” → tinh thần", "trap": "nhấn RALE; còn **moral** thì nhấn MOR"}
+  ],
+  "stress": [
+    "co·**OP**·er·ate -> co·op·er·**A**·tion",
+    "en·**THU**·si·asm -> en·thu·si·**AS**·tic",
+    "**MOR**·al <-> mo·**RALE**",
+    "**AT**·mo·sphere -> at·mo·**SPHER**·ic"
+  ],
+  "rules": [
+    "**moral** (đạo đức) ≠ **morale** (tinh thần tập thể): thêm “e” thì trọng âm chuyển ra sau."
+  ],
+  "quiz": {
+    "bank": ["colleague", "atmosphere", "cooperate", "enthusiastic", "morale"],
+    "items": [
+      ["The new café has a warm and friendly ___.", "atmosphere"],
+      ["Employee ___ improved after the salary increase.", "morale"],
+      ["The two companies agreed to ___ on the research.", "cooperate"],
+      ["I’d like to introduce my ___, Ms. Tran.", "colleague"],
+      ["Customers have been very ___ about the new product.", "enthusiastic"]
+    ]
+  }
+},
+{
+  "no": 30, "title_vi": "Hệ thống bị tấn công", "title_en": "A Security Breach", "topic": "Bảo mật",
+  "story": [
+    "Ba giờ sáng, điện thoại tôi rung liên tục. Hệ thống cảnh báo có truy cập [unauthorized|2] vào server khách hàng: ai đó đang tải dữ liệu ra ngoài.",
+    "Cả team bảo mật thức dậy họp khẩn. Sau hai tiếng, chúng tôi xác nhận đây là một vụ [breach|1] thật. Kẻ tấn công đã lợi dụng một [vulnerability|3] trong thư viện cũ mà chúng tôi quên cập nhật.",
+    "Việc đầu tiên là chặn truy cập và cài [patch|4] ngay lập tức. May mắn, dữ liệu [sensitive|6] như mật khẩu và số thẻ đều đã được [encrypt|5], nên kẻ tấn công chỉ lấy được những chuỗi ký tự vô nghĩa.",
+    "Theo quy định, công ty phải [notify|7] cho mọi khách hàng bị ảnh hưởng trong vòng bảy mươi hai giờ. Sau vụ đó, cả công ty có lịch kiểm tra và cập nhật thư viện hằng tháng."
+  ],
+  "vocab": [
+    {"w": "breach", "ipa": "*briːtʃ*", "pos": "n, v", "mean": "sự vi phạm; lỗ hổng bị xâm nhập", "syn": "≈ violation · data breach · breach of contract", "ex": "The company reported a data **breach** last week.", "hook": "gần **break** (phá vỡ) → bị phá vỡ", "trap": "“ea” đọc {iː}; TOEIC: **breach of contract** = vi phạm hợp đồng"},
+    {"w": "unauthorized", "ipa": "ʌn*ˈɑː*.θə.raɪzd", "pos": "adj", "mean": "trái phép, không được phép", "syn": "≈ not permitted · ≠ authorized", "ex": "**Unauthorized** access is strictly prohibited.", "hook": "un + **authorize** (cho phép) → không được cho phép", "trap": "nhấn AU; biển báo **No unauthorized personnel**"},
+    {"w": "vulnerability", "ipa": "ˌvʌl.nɚ.ə*ˈbɪl*.ə.ti", "pos": "n", "mean": "lỗ hổng, điểm yếu", "syn": "≈ weakness, flaw · (adj) vulnerable", "ex": "Hackers found a **vulnerability** in the login system.", "hook": "**vulnerable** (dễ tổn thương) + -ity", "trap": "nhấn BIL; 6 âm tiết"},
+    {"w": "patch", "ipa": "*pætʃ*", "pos": "n, v", "mean": "bản vá; vá lỗi", "syn": "≈ fix, update · security patch", "ex": "Install the security **patch** immediately.", "hook": "**patch** = miếng vá quần áo → miếng vá phần mềm", "trap": "“a” đọc {æ}; “tch” đọc {tʃ}"},
+    {"w": "encrypt", "ipa": "ɪn*ˈkrɪpt*", "pos": "v", "mean": "mã hóa", "syn": "≈ encode · ≠ decrypt · (n) encryption", "ex": "All customer data is **encrypted**.", "hook": "en + **crypt** (hầm bí mật, như **crypto**) → giấu vào hầm", "trap": "nhấn CRYPT; cụm {pt} cuối phải bật đủ"},
+    {"w": "sensitive", "ipa": "*ˈsen*.sə.tɪv", "pos": "adj", "toeic": true, "mean": "nhạy cảm, cần bảo mật", "syn": "≈ confidential, private · sensitive data", "ex": "Do not share **sensitive** information by email.", "hook": "**sense** (cảm giác) → dễ cảm nhận, dễ tổn thương", "trap": "khác **sensible** (hợp lý); nhấn SEN"},
+    {"w": "notify", "ipa": "*ˈnoʊ*.tə.faɪ", "pos": "v", "toeic": true, "mean": "thông báo (chính thức)", "syn": "≈ inform, alert · notify sb **of** sth · (n) notification", "ex": "Please **notify** us of any changes to your address.", "hook": "**note** → gửi một mẩu ghi chú cho ai", "trap": "nhấn NO; cấu trúc notify sb **of** sth"}
+  ],
+  "stress": [
+    "**VUL**·ner·a·ble -> vul·ner·a·**BIL**·i·ty",
+    "**AU**·thor·ize -> un·**AU**·thor·ized",
+    "en·**CRYPT** -> en·**CRYP**·tion",
+    "**NO**·ti·fy -> no·ti·fi·**CA**·tion"
+  ],
+  "rules": [
+    "**sensitive** (nhạy cảm) ≠ **sensible** (hợp lý, khôn ngoan)."
+  ],
+  "quiz": {
+    "bank": ["breach", "unauthorized", "encrypt", "sensitive", "notify"],
+    "items": [
+      ["Please ___ the front desk if you will arrive late.", "notify"],
+      ["Failure to pay on time is a ___ of the agreement.", "breach"],
+      ["The files contain ___ financial information.", "sensitive"],
+      ["___ use of company vehicles is not allowed.", "Unauthorized"],
+      ["All messages are ___ for your security.", "encrypted"]
+    ]
+  }
+},
+{
+  "no": 31, "title_vi": "Ra mắt sản phẩm mới", "title_en": "The Big Product Launch", "topic": "Marketing · Ra mắt",
+  "story": [
+    "Sau tám tháng phát triển, app học tiếng Anh của công ty chuẩn bị [launch|1]. Phòng marketing lên kế hoạch [campaign|3] ba tuần, [target|5] là sinh viên và người đi làm trẻ.",
+    "Chúng tôi [advertise|4] trên TikTok và Facebook, mời vài KOL giáo dục dùng thử trước. Ngày ra mắt, anh CEO livestream để [announce|2] tính năng nổi bật: luyện nói với AI, chấm điểm phát âm ngay lập tức.",
+    "Kết quả vượt mong đợi. Hai tờ báo công nghệ lớn đưa tin, [coverage|6] trên mạng xã hội kéo về năm mươi nghìn lượt tải trong ngày đầu. Server phải nâng gấp đôi lúc nửa đêm.",
+    "Họp tổng kết, chị trưởng marketing nhắc: “Ra mắt thành công mới là bước một. Giờ phải giữ [momentum|7], tháng nào cũng phải có tính năng mới.”"
+  ],
+  "vocab": [
+    {"w": "launch", "ipa": "*lɑːntʃ*", "pos": "v, n", "toeic": true, "mean": "ra mắt, tung ra; phóng (tên lửa)", "syn": "≈ release, introduce · product launch", "ex": "The company will **launch** its new phone in May.", "hook": "**launch** tên lửa → bay vút lên thị trường", "trap": "“au” kiểu Mỹ đọc {ɑː}"},
+    {"w": "announce", "ipa": "ə*ˈnaʊns*", "pos": "v", "toeic": true, "mean": "thông báo, công bố", "syn": "≈ declare, reveal · (n) announcement", "ex": "The CEO **announced** record profits.", "hook": "a + nounce (sứ giả) → sứ giả loan tin", "trap": "nhấn NOUNCE; “c” đọc {s}"},
+    {"w": "campaign", "ipa": "kæm*ˈpeɪn*", "pos": "n", "toeic": true, "mean": "chiến dịch", "syn": "≈ drive, promotion · advertising campaign", "ex": "Our new advertising **campaign** starts next week.", "hook": "**camp** (trại quân) → chiến dịch quân sự", "trap": "“g” câm: {kæmˈpeɪn}"},
+    {"w": "advertise", "ipa": "*ˈæd*.vɚ.taɪz", "pos": "v", "toeic": true, "mean": "quảng cáo", "syn": "≈ promote, market · (n) advertisement, ad", "ex": "We **advertise** our products online.", "hook": "**ad** = quảng cáo → advertise", "trap": "động từ nhấn AD; danh từ Mỹ ad·ver·TISE·ment, Anh ad·VER·tise·ment"},
+    {"w": "target", "ipa": "*ˈtɑːr*.ɡɪt", "pos": "n, v", "toeic": true, "mean": "mục tiêu, chỉ tiêu; nhắm tới", "syn": "≈ goal, aim · target audience", "ex": "Our **target** customers are young professionals.", "hook": "**target** = bia bắn → điểm nhắm tới", "trap": "“g” đọc {ɡ}; TOEIC: **sales target** = chỉ tiêu doanh số"},
+    {"w": "coverage", "ipa": "*ˈkʌv*.ɚ.ɪdʒ", "pos": "n", "toeic": true, "mean": "sự đưa tin; phạm vi (phủ sóng, bảo hiểm)", "syn": "≈ reporting · media coverage · insurance coverage", "ex": "The event received a lot of media **coverage**.", "hook": "**cover** (che phủ, đưa tin) + -age", "trap": "“o” đọc {ʌ}; -age đọc {ɪdʒ}"},
+    {"w": "momentum", "ipa": "moʊ*ˈmen*.təm", "pos": "n", "mean": "đà, động lực", "syn": "≈ drive, energy · gain / lose momentum", "ex": "We need to keep the **momentum** going.", "hook": "**moment** (khoảnh khắc) → đà tích lũy qua từng khoảnh khắc", "trap": "nhấn MEN: mo·MEN·tum"}
+  ],
+  "stress": [
+    "**AD**·ver·tise -> ad·ver·**TISE**·ment ((Mỹ))",
+    "an·**NOUNCE** -> an·**NOUNCE**·ment",
+    "**MO**·ment -> mo·**MEN**·tum",
+    "**COV**·er -> **COV**·er·age"
+  ],
+  "rules": [
+    "“g” trước “n” cuối thường câm: campai**g**n, forei**g**n, desi**g**n."
+  ],
+  "quiz": {
+    "bank": ["launch", "announce", "campaign", "target", "coverage"],
+    "items": [
+      ["The company ___ the opening of its new store yesterday.", "announced"],
+      ["The election received wide media ___.", "coverage"],
+      ["We exceeded our sales ___ by 15% this quarter.", "target"],
+      ["The marketing ___ will focus on social media.", "campaign"],
+      ["The new model will be ___ in Europe next month.", "launched"]
+    ]
+  }
+},
+{
+  "no": 32, "title_vi": "Lần đầu ngồi ghế phỏng vấn", "title_en": "On the Other Side of the Interview", "topic": "Tuyển dụng",
+  "story": [
+    "Năm nay tôi được nhờ phỏng vấn tuyển một frontend developer. Phòng nhân sự nhận hơn một trăm hai mươi [applicant|1], lọc qua CV rồi gửi tôi một [shortlist|3] mười người.",
+    "Tôi mở [portfolio|2] của từng người. Có bạn chỉ có vài bài tập trên trường, có bạn đã làm website cho cả chục cửa hàng thật. Ngồi đối diện ứng viên, tôi mới hiểu cảm giác hồi hộp không chỉ thuộc về người được phỏng vấn.",
+    "Người tôi ấn tượng nhất là Hoa: không phải người [experienced|4] nhất, nhưng giải thích code rất rõ ràng và thẳng thắn thừa nhận chỗ nào mình chưa biết.",
+    "Đến phần [salary|5], Hoa hỏi mức lương có [negotiable|6] không. Tôi chuyển câu hỏi cho chị HR. Tuần sau, Hoa nhận offer, và giờ ngồi ngay bàn bên cạnh tôi."
+  ],
+  "vocab": [
+    {"w": "applicant", "ipa": "*ˈæp*.lə.kənt", "pos": "n", "toeic": true, "mean": "người nộp đơn", "syn": "≈ candidate · (v) apply **for** · (n) application", "ex": "We received over 100 **applicants** for the job.", "hook": "**apply** (nộp đơn) → người nộp đơn", "trap": "nhấn AP; khác **appliance** (thiết bị gia dụng)"},
+    {"w": "portfolio", "ipa": "pɔːrt*ˈfoʊ*.li.oʊ", "pos": "n", "mean": "hồ sơ năng lực (tập sản phẩm đã làm); danh mục đầu tư", "syn": "≈ collection of work · investment portfolio", "ex": "Please include a link to your **portfolio**.", "hook": "port (mang) + folio (trang giấy) → cặp mang theo các trang tác phẩm", "trap": "nhấn FO: port·FO·li·o"},
+    {"w": "shortlist", "ipa": "*ˈʃɔːrt*.lɪst", "pos": "n, v", "toeic": true, "mean": "danh sách rút gọn (ứng viên vào vòng sau)", "syn": "≈ final list · be shortlisted for", "ex": "Five candidates were **shortlisted** for the position.", "hook": "**short** (ngắn) + **list** → danh sách đã rút ngắn", "trap": "động từ hay dùng bị động: **be shortlisted**"},
+    {"w": "experienced", "ipa": "ɪk*ˈspɪr*.i.ənst", "pos": "adj", "toeic": true, "mean": "có kinh nghiệm", "syn": "≈ skilled, seasoned · ≠ inexperienced", "ex": "We are looking for an **experienced** engineer.", "hook": "**experience** (kinh nghiệm) + -d", "trap": "-ed sau {s} đọc {t}: …{ənst}"},
+    {"w": "salary", "ipa": "*ˈsæl*.ɚ.i", "pos": "n", "toeic": true, "mean": "lương (tháng, năm)", "syn": "≈ pay, income · ≠ wage (lương theo giờ)", "ex": "The job offers a competitive **salary**.", "hook": "Latin sal = muối → lính La Mã từng được trả bằng muối", "trap": "**salary** (lương cố định) ≠ **wage** (lương theo giờ, ngày)"},
+    {"w": "negotiable", "ipa": "nə*ˈɡoʊ*.ʃi.ə.bəl", "pos": "adj", "toeic": true, "mean": "có thể thương lượng", "syn": "≈ open to discussion · ≠ fixed", "ex": "The price is **negotiable**.", "hook": "**negotiate** (đàm phán) + -able", "trap": "nhấn GO; “ti” đọc {ʃi}"}
+  ],
+  "stress": [
+    "ap·**PLY** -> **AP**·pli·cant -> ap·pli·**CA**·tion",
+    "ex·**PE**·ri·ence -> ex·**PE**·ri·enced",
+    "ne·**GO**·ti·ate -> ne·**GO**·ti·a·ble",
+    "**FO**·li·o -> port·**FO**·li·o"
+  ],
+  "rules": [
+    "**salary** = lương tháng/năm cố định · **wage** = lương theo giờ, ngày · **income** = tổng thu nhập."
+  ],
+  "quiz": {
+    "bank": ["applicant", "portfolio", "shortlist", "experienced", "salary"],
+    "items": [
+      ["Only ___ candidates will be contacted for an interview.", "shortlisted"],
+      ["All ___ must submit their forms by June 1.", "applicants"],
+      ["The designer showed us her ___ of recent projects.", "portfolio"],
+      ["The position requires an ___ accountant.", "experienced"],
+      ["The starting ___ for this position is $50,000 a year.", "salary"]
+    ]
+  }
+},
+{
+  "no": 33, "title_vi": "Cuộc tranh luận kiến trúc", "title_en": "The Architecture Debate", "topic": "Phần mềm · Làm việc nhóm",
+  "story": [
+    "Cuộc họp kiến trúc chiều thứ Năm biến thành một cuộc [debate|1] nảy lửa: nên giữ hệ thống monolith hay tách thành microservices?",
+    "Anh Phong muốn tách ngay, vì “công ty lớn nào cũng làm vậy”. Chị Mai thì [disagree|2]: team chỉ có sáu người, tách ra sẽ thêm cả đống việc vận hành. Mỗi người đứng ở một [perspective|3] khác nhau, và ai cũng có lý.",
+    "Anh CTO ngồi nghe, rồi hỏi: “Ý kiến thì nhiều rồi, ai có [evidence|6] không?” Chị Mai mở số liệu: chín mươi phần trăm thời gian chậm là do database, không phải do kiến trúc. [assumption|7] rằng microservices sẽ làm app nhanh hơn hóa ra không đúng.",
+    "Lập luận của chị rất [compelling|5]. Cuối buổi, cả team đạt được [consensus|4]: giữ monolith, tối ưu database trước, sáu tháng sau đánh giá lại."
+  ],
+  "vocab": [
+    {"w": "debate", "ipa": "dɪ*ˈbeɪt*", "pos": "n, v", "mean": "cuộc tranh luận; tranh luận", "syn": "≈ discussion, argument · heated debate", "ex": "There was a long **debate** about the new policy.", "hook": "de + bate (đánh, như **battle**) → đấu khẩu", "trap": "nhấn BATE {ˈbeɪt}"},
+    {"w": "disagree", "ipa": "ˌdɪs.ə*ˈɡriː*", "pos": "v", "mean": "không đồng ý", "syn": "≈ object · disagree **with** sb · (n) disagreement", "ex": "I respectfully **disagree** with that idea.", "hook": "dis (không) + **agree** (đồng ý)", "trap": "nhấn GREE; câu lịch sự: “I see your point, but I disagree.”"},
+    {"w": "perspective", "ipa": "pɚ*ˈspek*.tɪv", "pos": "n", "mean": "góc nhìn, quan điểm", "syn": "≈ point of view · from my perspective", "ex": "Let’s look at this from the customer’s **perspective**.", "hook": "per (xuyên qua) + spect (nhìn) → nhìn qua một lăng kính", "trap": "nhấn SPEC; “per” đọc nhẹ {pɚ}"},
+    {"w": "consensus", "ipa": "kən*ˈsen*.səs", "pos": "n", "mean": "sự đồng thuận", "syn": "≈ agreement · reach a consensus", "ex": "The team reached a **consensus** after an hour.", "hook": "con (cùng) + sens (cảm nhận, như **sense**) → cùng cảm nhận", "trap": "viết **consensus**, không phải “concensus”; nhấn SEN"},
+    {"w": "compelling", "ipa": "kəm*ˈpel*.ɪŋ", "pos": "adj", "mean": "thuyết phục, hấp dẫn", "syn": "≈ convincing, persuasive · compelling reason", "ex": "She made a **compelling** argument for the change.", "hook": "com + pel (đẩy, như **propeller**) → đẩy người nghe phải tin", "trap": "nhấn PEL"},
+    {"w": "evidence", "ipa": "*ˈev*.ə.dəns", "pos": "n", "mean": "bằng chứng", "syn": "≈ proof, data · (adj) evident", "ex": "Is there any **evidence** that this works?", "hook": "e + vid (thấy, như **video**) → thứ ai cũng thấy được", "trap": "không đếm được: **a piece of evidence**, không nói “evidences”"},
+    {"w": "assumption", "ipa": "ə*ˈsʌmp*.ʃən", "pos": "n", "mean": "giả định, điều mặc định là đúng", "syn": "≈ belief, guess · (v) assume · make assumptions", "ex": "Don’t make **assumptions** without checking the data.", "hook": "**assume** (giả định) + -ption", "trap": "“p” đọc rất nhẹ: {əˈsʌm(p).ʃən}"}
+  ],
+  "stress": [
+    "**EV**·i·dent -> **EV**·i·dence ((giữ nguyên))",
+    "as·**SUME** -> as·**SUMP**·tion",
+    "dis·a·**GREE** -> dis·a·**GREE**·ment",
+    "**SPEC**·ta·cles -> per·**SPEC**·tive"
+  ],
+  "rules": [
+    "Danh từ không đếm được: **evidence, advice, information, equipment**: không thêm -s, không dùng “an”."
+  ],
+  "quiz": {
+    "bank": ["debate", "perspective", "consensus", "compelling", "evidence"],
+    "items": [
+      ["The board members failed to reach a ___ on the budget.", "consensus"],
+      ["The lawyer presented strong ___ to the court.", "evidence"],
+      ["From a financial ___, the plan makes sense.", "perspective"],
+      ["There was a heated ___ about working hours.", "debate"],
+      ["The report gives several ___ reasons to invest in Asia.", "compelling"]
+    ]
+  }
+},
+{
+  "no": 34, "title_vi": "Ba ngày trước release", "title_en": "Three Days Before Release", "topic": "Phần mềm · QA",
+  "story": [
+    "Ba ngày trước [release|5] bản 3.0, team QA bước vào giai đoạn căng thẳng nhất. Chị Lan, trưởng nhóm QA, dán lên tường danh sách [criteria|3] để được phát hành: không còn lỗi nghiêm trọng, tải dưới hai giây, chạy ổn trên cả iOS lẫn Android.",
+    "Mỗi tester nhận năm mươi [scenario|4] để chạy thử, từ đăng ký, thanh toán tới những trường hợp lạ như mất mạng giữa lúc chuyển tiền. Chị Lan nhắc: “Không chỉ test tính năng mới. Phải chạy [regression|1] test cho cả các phần cũ.”",
+    "Quả nhiên có chuyện. Sửa phần thanh toán mới đã vô tình làm hỏng chức năng xuất hóa đơn cũ. Team ghi nhận hai mươi ba [defect|2], trong đó ba lỗi nghiêm trọng.",
+    "Dev sửa thâu đêm, QA [inspect|6] lại từng lỗi. Bản 3.0 ra mắt trễ một ngày. Không [flawless|7], nhưng đủ ổn để khách hàng không phát hiện lỗi nào trong tuần đầu."
+  ],
+  "vocab": [
+    {"w": "regression", "ipa": "rɪ*ˈɡreʃ*.ən", "pos": "n", "mean": "sự thụt lùi; (kiểm thử) lỗi tái phát ở phần cũ", "syn": "≈ step back · regression test = kiểm thử hồi quy", "ex": "We run **regression** tests before every release.", "hook": "re (lùi) + gress (bước, như **progress**) → bước lùi", "trap": "nhấn GRES; ngược nghĩa với **progression**"},
+    {"w": "defect", "ipa": "*ˈdiː*.fekt", "pos": "n", "toeic": true, "mean": "lỗi, khuyết tật (sản phẩm)", "syn": "≈ fault, flaw, bug · (adj) defective", "ex": "Every product is checked for **defects**.", "hook": "de (thiếu) + fect (làm, như **perfect**) → làm thiếu, chưa hoàn hảo", "trap": "danh từ nhấn DE; TOEIC: **defective product** = hàng lỗi"},
+    {"w": "criteria", "ipa": "kraɪ*ˈtɪr*.i.ə", "pos": "n (số nhiều)", "mean": "các tiêu chí", "syn": "≈ standards, requirements · số ít: criterion", "ex": "The project meets all the **criteria**.", "hook": "**critic** (người phê bình) → chấm theo tiêu chí", "trap": "**criteria** là số nhiều; số ít là **criterion**"},
+    {"w": "scenario", "ipa": "sə*ˈner*.i.oʊ", "pos": "n", "mean": "kịch bản, tình huống", "syn": "≈ situation, case · worst-case scenario", "ex": "In the worst-case **scenario**, we lose two days.", "hook": "**scene** (cảnh) → kịch bản gồm nhiều cảnh", "trap": "nhấn NAR {ˈner}; “sc” đọc {s}"},
+    {"w": "release", "ipa": "rɪ*ˈliːs*", "pos": "n, v", "toeic": true, "mean": "bản phát hành; phát hành, công bố", "syn": "≈ launch, publish · press release = thông cáo báo chí", "ex": "The next **release** is scheduled for June.", "hook": "re + **lease** (thả ra) → thả ra ngoài", "trap": "nhấn LEASE; TOEIC: **press release**"},
+    {"w": "inspect", "ipa": "ɪn*ˈspekt*", "pos": "v", "toeic": true, "mean": "kiểm tra kỹ, thanh tra", "syn": "≈ examine, check · (n) inspection, inspector", "ex": "The building is **inspected** every year.", "hook": "in (vào trong) + spect (nhìn) → nhìn vào bên trong", "trap": "nhấn SPECT; cụm {kt} cuối"},
+    {"w": "flawless", "ipa": "*ˈflɑː*.ləs", "pos": "adj", "mean": "hoàn hảo, không tì vết", "syn": "≈ perfect · ≠ flawed · (n) flaw", "ex": "Her presentation was **flawless**.", "hook": "**flaw** (khuyết điểm) + -less (không có)", "trap": "“aw” kiểu Mỹ đọc {ɑː}"}
+  ],
+  "stress": [
+    "re·**GRES**·sion <-> pro·**GRES**·sion",
+    "**DE**·fect ((n)) -> de·**FEC**·tive",
+    "in·**SPECT** -> in·**SPEC**·tion",
+    "**CRIT**·ic -> cri·**TE**·ri·a"
+  ],
+  "rules": [
+    "Số nhiều đặc biệt: criteri**on** → criteri**a**, phenomen**on** → phenomen**a**, dat**um** → dat**a**."
+  ],
+  "quiz": {
+    "bank": ["defect", "criteria", "scenario", "release", "inspect"],
+    "items": [
+      ["Health officials ___ restaurants regularly.", "inspect"],
+      ["The company issued a press ___ about the merger.", "release"],
+      ["Applicants must meet the following ___.", "criteria"],
+      ["Please return any product with a manufacturing ___.", "defect"],
+      ["We have prepared a plan for every possible ___.", "scenario"]
+    ]
+  }
+},
+{
+  "no": 35, "title_vi": "Hóa đơn cloud tăng vọt", "title_en": "The Shocking Cloud Bill", "topic": "Hạ tầng · Chi phí",
+  "story": [
+    "Đầu tháng, chị kế toán gọi tôi lên: hóa đơn cloud tháng trước là hai trăm triệu, gấp ba bình thường. Một khoản [unexpected|1] như vậy khiến cả ban giám đốc lo lắng.",
+    "Tôi mở bảng điều khiển để [monitor|2] chi phí. [usage|3] của máy chủ GPU tăng vọt từ giữa tháng. Hóa ra một bạn data scientist bật mười máy để thử mô hình AI, xong việc thì quên tắt. Suốt hai tuần, chúng nằm [idle|5] nhưng vẫn bị tính tiền từng giờ.",
+    "Tôi tắt máy, cài cảnh báo khi chi phí vượt ngưỡng, và chuyển một số máy sang gói giá rẻ ban đêm. Tháng sau, chúng tôi đạt mức [reduction|4] bốn mươi phần trăm so với bình thường.",
+    "Giờ mỗi quý tôi phải làm bản [forecast|6] chi phí cloud cho kế toán. Còn bạn data scientist thì có thói quen mới: đặt báo thức nhắc tắt máy."
+  ],
+  "vocab": [
+    {"w": "unexpected", "ipa": "ˌʌn.ɪk*ˈspek*.tɪd", "pos": "adj", "toeic": true, "mean": "bất ngờ, không lường trước", "syn": "≈ surprising, sudden · (adv) unexpectedly", "ex": "We had some **unexpected** costs this month.", "hook": "un (không) + **expected** (được mong đợi)", "trap": "nhấn SPEC; -ed đọc {ɪd}"},
+    {"w": "monitor", "ipa": "*ˈmɑː*.nə.tɚ", "pos": "v, n", "toeic": true, "mean": "theo dõi, giám sát; màn hình", "syn": "≈ track, watch · monitor closely", "ex": "We **monitor** the servers 24 hours a day.", "hook": "**monitor** (màn hình) → nhìn màn hình để theo dõi", "trap": "nhấn MON; TOEIC hay dùng nghĩa động từ"},
+    {"w": "usage", "ipa": "*ˈjuː*.sɪdʒ", "pos": "n", "mean": "mức sử dụng; cách dùng (từ ngữ)", "syn": "≈ use, consumption · data usage", "ex": "Our electricity **usage** goes up in summer.", "hook": "**use** + -age", "trap": "đọc {ˈjuː.sɪdʒ}; “s” là {s}"},
+    {"w": "reduction", "ipa": "rɪ*ˈdʌk*.ʃən", "pos": "n", "toeic": true, "mean": "sự cắt giảm", "syn": "≈ decrease, cut · ≠ increase · (v) reduce", "ex": "There was a 20% **reduction** in costs.", "hook": "**reduce** (giảm) → reduc-tion", "trap": "nhấn DUC; “c” đổi thành {k} trước -tion"},
+    {"w": "idle", "ipa": "*ˈaɪ*.dəl", "pos": "adj", "mean": "nhàn rỗi, không hoạt động", "syn": "≈ unused, inactive · ≠ busy", "ex": "The machines were **idle** for two weeks.", "hook": "đọc giống **idol** (thần tượng) → thần tượng ngồi không", "trap": "**idle** và **idol** đọc giống nhau {ˈaɪ.dəl}"},
+    {"w": "forecast", "ipa": "*ˈfɔːr*.kæst", "pos": "n, v", "toeic": true, "mean": "dự báo", "syn": "≈ prediction · weather / sales forecast", "ex": "The sales **forecast** for next year looks good.", "hook": "fore (trước) + **cast** (ném) → “ném” dự đoán ra trước", "trap": "quá khứ vẫn là **forecast** (hoặc forecasted)"}
+  ],
+  "stress": [
+    "re·**DUCE** -> re·**DUC**·tion",
+    "**MON**·i·tor -> **MON**·i·tor·ing ((giữ nguyên))",
+    "ex·**PECT** -> un·ex·**PECT**·ed",
+    "**FORE**·cast ((n, v giống nhau))"
+  ],
+  "rules": [
+    "**idle** (nhàn rỗi) và **idol** (thần tượng) đồng âm {ˈaɪ.dəl}: phân biệt bằng ngữ cảnh."
+  ],
+  "quiz": {
+    "bank": ["unexpected", "monitor", "reduction", "idle", "forecast"],
+    "items": [
+      ["The weather ___ says it will rain tomorrow.", "forecast"],
+      ["Nurses ___ patients’ conditions around the clock.", "monitor"],
+      ["The factory has been ___ since the power outage.", "idle"],
+      ["The new system led to a big ___ in paperwork.", "reduction"],
+      ["The CEO’s ___ resignation surprised everyone.", "unexpected"]
+    ]
+  }
+}
+]

@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRUYỆN CHÊM · 99 bài</title>
+<meta name="description" content="Truyện chêm: 99 truyện tiếng Việt chủ đề công việc IT, chêm từ vựng tiếng Anh B1–B2 / TOEIC 650+, có IPA, nghĩa, ví dụ, mẹo nhớ và bài tập.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<style>
+:root{
+  --ink:#251B3A; --ink-2:#574D72; --line:#E8E2F4;
+  --p800:#3A1F86; --p700:#5232B4; --p300:#BCA8F4; --p100:#EFE9FE; --p50:#F9F7FF;
+  --o500:#F97316; --o300:#FDBA74;
+  --desk:#ECE7F6;
+  --f-ui:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--desk);color:var(--ink);font-family:var(--f-ui);line-height:1.45;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:14px 16px 56px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.hero{position:relative;overflow:hidden;background:var(--p800);color:#fff;border-radius:14px;padding:30px 34px 26px;border-bottom:4px solid var(--o500);box-shadow:0 18px 40px rgba(38,20,88,.18)}
+.hero::after{content:"99";position:absolute;right:20px;top:-30px;font:800 170px/1 var(--f-ui);letter-spacing:-.05em;color:rgba(255,255,255,.07);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--o300)}
+.hero h1{font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:14px 0 12px}
+.lead{font-size:16px;font-weight:500;color:var(--p300);max-width:620px}
+
+.card{margin-top:20px;background:#fff;border-radius:14px;box-shadow:0 1px 2px rgba(38,20,88,.06),0 12px 30px rgba(38,20,88,.10)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;padding:14px 18px;font-size:14px;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.bar b{color:var(--p700)}
+table{width:100%;border-collapse:separate;border-spacing:0}
+thead th{position:sticky;top:0;z-index:2;background:linear-gradient(90deg,var(--p800),var(--p700));color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:12px 16px}
+thead th:first-child{border-top-left-radius:14px}
+thead th:last-child{border-top-right-radius:14px}
+th.c-no,td.c-no{width:84px;text-align:center}
+th.c-lv,td.c-lv{width:260px}
+tbody td{padding:11px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr:nth-child(even) td{background:var(--p50)}
+tbody tr:hover td{background:var(--p100)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:last-child td:first-child{border-bottom-left-radius:14px}
+tbody tr:last-child td:last-child{border-bottom-right-radius:14px}
+td.c-no{font-weight:800;color:var(--p700);font-variant-numeric:tabular-nums}
+.en{display:block;font-weight:600;font-size:15px;color:var(--ink)}
+.vi{display:block;font-size:13px;color:var(--ink-2);margin-top:1px}
+.lvs{display:flex;gap:6px}
+.lv{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:4px 8px;border-radius:999px;border:1.5px solid var(--p300);background:#fff;color:var(--p700);font-size:13px;font-weight:700;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.lv:hover{background:var(--p700);border-color:var(--p700);color:#fff}
+.lv:focus-visible{outline:3px solid var(--o500);outline-offset:2px}
+
+.note{margin-top:22px;background:#fff;border-radius:14px;padding:18px 22px;border-left:5px solid var(--o500);box-shadow:0 1px 2px rgba(38,20,88,.06),0 12px 30px rgba(38,20,88,.08);font-size:14.5px;color:var(--ink-2)}
+.note h2{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--p700);margin-bottom:8px}
+.note ul{padding-left:18px}
+.note li{margin:5px 0}
+.note a{color:var(--p700);font-weight:600}
+
+
+.search{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.search input{flex:1;height:38px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:14px;background:var(--surface,#fff);color:var(--ink)}
+.search input:focus{outline:2px solid var(--p300);border-color:var(--p300)}
+.search .cnt{font-size:13px;color:var(--ink-2);white-space:nowrap}
+.ttl{text-decoration:none;color:inherit;display:block}
+.ttl:hover .vi-t{color:var(--p700);text-decoration:underline;text-decoration-color:var(--o500)}
+.vi-t{display:block;font-weight:700;font-size:15px;color:var(--ink)}
+.ttl .en{font-weight:500;font-size:13px;color:var(--ink-2);margin-top:1px}
+td.c-w{width:42%;font-size:13px;color:var(--ink-2);line-height:1.5}
+@media (max-width:640px){td.c-w{grid-column:2;grid-row:2;width:auto;margin-top:6px}}
+
+/* Màn hình lớn: phóng to giống các trang bài học (b1/b2/...) */
+@media screen and (min-width:1280px){.wrap{zoom:1.18}}
+
+@media (max-width:640px){
+  .wrap{padding:8px 12px 40px}
+  .hero{padding:24px 20px 20px}
+  .hero h1{font-size:36px}
+  .hero::after{font-size:120px;top:-20px}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:13px 16px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:0}
+  tbody tr td,tbody tr:nth-child(even) td,tbody tr:hover td{padding:0;border:0;background:transparent}
+  td.c-no{grid-column:1;grid-row:1;width:auto;text-align:left;font-size:18px;line-height:1.3}
+  td.c-name{grid-column:2;grid-row:1}
+  td.c-lv{grid-column:2;grid-row:2;width:auto;margin-top:10px}
+  .lv{min-height:38px}
+  .note{padding:16px 18px}
+}
+
+/* ---------- Thanh bên phải: đổi giao diện sáng/tối (dính khi cuộn) ---------- */
+:root{--surface:#ffffff;--surface-glass:rgba(255,255,255,.92)}
+@media screen{
+  :root[data-theme="dark"]{
+    --desk:#0F0B1E; --surface:#17122B; --surface-glass:rgba(23,18,43,.92);
+    --ink:#ECE8F7; --ink-2:#B9B1D0; --muted:#8C84A8; --line:#2E2650;
+    --p50:#1E1834; --p100:#2A2250; --p600:#A78BFA; --p700:#C4B5FD; --p900:#F1ECFF;
+    --o100:rgba(249,115,22,.16); --o700:#FDBA74;
+    color-scheme:dark;
+  }
+  [data-theme="dark"] .toolbar{background:var(--surface-glass)}
+  [data-theme="dark"] .tb:not(.primary),[data-theme="dark"] .field select{background:var(--surface);color:#D9CCFF}
+  [data-theme="dark"] .tb.primary:hover{background:#5232B4}
+  [data-theme="dark"] .page,[data-theme="dark"] .card,[data-theme="dark"] .note{background:var(--surface)}
+  [data-theme="dark"] .kw,[data-theme="dark"] .steps b,[data-theme="dark"] .rule b,[data-theme="dark"] .reveal,[data-theme="dark"] .blind-note{color:#D9CCFF}
+  [data-theme="dark"] .reveal,[data-theme="dark"] .lv{background:var(--surface)}
+  [data-theme="dark"] .blind-note span{background:rgba(23,18,43,.94)}
+  [data-theme="dark"] .lv:hover{color:#1E1834}
+  [data-theme="dark"] .review input{background:var(--surface)}
+  [data-theme="dark"] .review input:checked{background:#7C5CE0;border-color:#7C5CE0}
+}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,210mm) minmax(0,1fr);column-gap:14px;align-items:start}
+.row.row-2{grid-template-columns:minmax(0,1fr) 0;column-gap:0}
+.row>.page,.row>.card{grid-column:2;grid-row:1}
+.row.row-2>.card{grid-column:1}
+.rail{grid-column:3;grid-row:1;justify-self:start;position:sticky;top:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.home-btn{text-decoration:none}
+.row.row-2>.rail{grid-column:2;margin-left:14px}
+.theme-btn{width:40px;height:40px;display:inline-grid;place-items:center;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--p700);box-shadow:0 1px 2px rgba(38,20,88,.06),0 12px 30px -12px rgba(38,20,88,.18);cursor:pointer;transition:transform .2s ease,color .2s ease}
+.theme-btn:hover{transform:rotate(-15deg);color:var(--p600)}
+.theme-btn:focus-visible{outline:3px solid var(--o500);outline-offset:2px}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .i-sun{display:none}
+[data-theme="dark"] .theme-btn .i-sun{display:block}
+[data-theme="dark"] .theme-btn .i-moon{display:none}
+@media (max-width:860px){
+  .row,.row.row-2{display:block}
+  .rail{position:fixed;right:12px;bottom:14px;top:auto;z-index:30}
+}
+@media print{.rail{display:none!important}}
+</style>
+<style id="rail-top">
+/* Thanh nút bên phải luôn cách mép trên 24px, giống trang profile */
+@media screen and (min-width:861px){.rail{display:block!important}.rail__in{position:fixed;top:24px;display:flex;flex-direction:column;align-items:center;gap:10px;z-index:30}}
+@media screen and (min-width:1280px){.rail__in{top:20.34px}}
+@media (max-width:860px){.rail__in{display:contents}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="kicker">99 bài · 646 từ · B1–B2 · TOEIC 650+</p>
+    <h1>TRUYỆN CHÊM</h1>
+    <p class="lead">Truyện ngắn tiếng Việt về công việc IT, chêm từ vựng tiếng Anh có IPA, nghĩa, ví dụ, mẹo nhớ và bài điền từ kiểu TOEIC. Mỗi bài in gọn trên hai trang A4.</p>
+  </header>
+
+  <div class="row row-2">
+  <div class="card">
+    <div class="search"><input id="q" type="search" placeholder="Tìm bài hoặc từ vựng, ví dụ: deadline, postpone…" aria-label="Tìm bài hoặc từ vựng"><span class="cnt" id="cnt"></span></div>
+    <table>
+      <caption class="sr-only">Danh sách 99 bài truyện chêm</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="c-no">Bài</th>
+          <th scope="col">Tên bài</th>
+          <th scope="col" class="c-w">Từ vựng</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="c-no">01</td>
+          <td class="c-name"><a class="ttl" href="bai-01-su-co-chieu-thu-sau.html"><span class="vi-t">Sự cố chiều thứ Sáu</span><span class="en" lang="en">A Friday Afternoon Outage</span></a></td>
+          <td class="c-w" lang="en">outage, urgent, troubleshoot, prioritize, workaround, postpone, stakeholder, thorough</td>
+        </tr>
+        <tr>
+          <td class="c-no">02</td>
+          <td class="c-name"><a class="ttl" href="bai-02-ngay-dau-nhan-viec.html"><span class="vi-t">Ngày đầu nhận việc</span><span class="en" lang="en">My First Day at Work</span></a></td>
+          <td class="c-w" lang="en">orientation, supervisor, overwhelmed, familiarize, documentation, eager, equipment</td>
+        </tr>
+        <tr>
+          <td class="c-no">03</td>
+          <td class="c-name"><a class="ttl" href="bai-03-buoi-standup-muoi-lam-phut.html"><span class="vi-t">Buổi standup mười lăm phút</span><span class="en" lang="en">The 15-Minute Stand-up</span></a></td>
+          <td class="c-w" lang="en">brief, progress, blocker, concise, dependency, ongoing, punctual</td>
+        </tr>
+        <tr>
+          <td class="c-no">04</td>
+          <td class="c-name"><a class="ttl" href="bai-04-lan-dau-bi-review-code.html"><span class="vi-t">Lần đầu bị review code</span><span class="en" lang="en">My First Code Review</span></a></td>
+          <td class="c-w" lang="en">constructive, criticism, readable, defensive, suggestion, approve, convention</td>
+        </tr>
+        <tr>
+          <td class="c-no">05</td>
+          <td class="c-name"><a class="ttl" href="bai-05-chay-deadline.html"><span class="vi-t">Chạy deadline</span><span class="en" lang="en">Racing Against the Deadline</span></a></td>
+          <td class="c-w" lang="en">deadline, extension, realistic, underestimate, workload, overtime, accomplish</td>
+        </tr>
+        <tr>
+          <td class="c-no">06</td>
+          <td class="c-name"><a class="ttl" href="bai-06-phong-van-vi-tri-developer.html"><span class="vi-t">Phỏng vấn vị trí developer</span><span class="en" lang="en">The Developer Interview</span></a></td>
+          <td class="c-w" lang="en">recruiter, candidate, position, qualification, assess, impressive, confident</td>
+        </tr>
+        <tr>
+          <td class="c-no">07</td>
+          <td class="c-name"><a class="ttl" href="bai-07-khach-hang-kho-tinh.html"><span class="vi-t">Khách hàng khó tính</span><span class="en" lang="en">A Demanding Client</span></a></td>
+          <td class="c-w" lang="en">demanding, expectation, clarify, compromise, negotiate, satisfied, requirement</td>
+        </tr>
+        <tr>
+          <td class="c-no">08</td>
+          <td class="c-name"><a class="ttl" href="bai-08-bug-chi-xuat-hien-tren-production.html"><span class="vi-t">Bug chỉ xuất hiện trên production</span><span class="en" lang="en">The Bug That Only Lives in Production</span></a></td>
+          <td class="c-w" lang="en">reproduce, intermittent, investigate, environment, eventually, frustrating, configuration</td>
+        </tr>
+        <tr>
+          <td class="c-no">09</td>
+          <td class="c-name"><a class="ttl" href="bai-09-buoi-danh-gia-cuoi-nam.html"><span class="vi-t">Buổi đánh giá cuối năm</span><span class="en" lang="en">The Annual Performance Review</span></a></td>
+          <td class="c-w" lang="en">appraisal, performance, achievement, contribution, justify, deserve, raise</td>
+        </tr>
+        <tr>
+          <td class="c-no">10</td>
+          <td class="c-name"><a class="ttl" href="bai-10-lam-viec-tu-xa.html"><span class="vi-t">Làm việc từ xa</span><span class="en" lang="en">Working Remotely</span></a></td>
+          <td class="c-w" lang="en">remote, flexible, boundary, routine, productivity, distraction, isolated</td>
+        </tr>
+        <tr>
+          <td class="c-no">11</td>
+          <td class="c-name"><a class="ttl" href="bai-11-du-an-tre-tien-do.html"><span class="vi-t">Dự án trễ tiến độ</span><span class="en" lang="en">A Project Falling Behind</span></a></td>
+          <td class="c-w" lang="en">milestone, scope, allocate, resource, escalate, adjust, delay</td>
+        </tr>
+        <tr>
+          <td class="c-no">12</td>
+          <td class="c-name"><a class="ttl" href="bai-12-demo-cho-nha-dau-tu.html"><span class="vi-t">Demo cho nhà đầu tư</span><span class="en" lang="en">The Investor Demo</span></a></td>
+          <td class="c-w" lang="en">investor, demonstrate, feature, highlight, impression, anticipate, nervous</td>
+        </tr>
+        <tr>
+          <td class="c-no">13</td>
+          <td class="c-name"><a class="ttl" href="bai-13-email-lua-dao.html"><span class="vi-t">Email lừa đảo</span><span class="en" lang="en">A Phishing Email</span></a></td>
+          <td class="c-w" lang="en">suspicious, attachment, verify, credential, cautious, legitimate, alert</td>
+        </tr>
+        <tr>
+          <td class="c-no">14</td>
+          <td class="c-name"><a class="ttl" href="bai-14-chuyen-he-thong-len-cloud.html"><span class="vi-t">Chuyển hệ thống lên cloud</span><span class="en" lang="en">Moving to the Cloud</span></a></td>
+          <td class="c-w" lang="en">migrate, infrastructure, scalable, transition, maintenance, reliable, expense</td>
+        </tr>
+        <tr>
+          <td class="c-no">15</td>
+          <td class="c-name"><a class="ttl" href="bai-15-buoi-retro-cuoi-sprint.html"><span class="vi-t">Buổi retro cuối sprint</span><span class="en" lang="en">The Sprint Retrospective</span></a></td>
+          <td class="c-w" lang="en">reflect, improvement, honest, blame, acknowledge, outcome, initiative</td>
+        </tr>
+        <tr>
+          <td class="c-no">16</td>
+          <td class="c-name"><a class="ttl" href="bai-16-kem-cap-thuc-tap-sinh.html"><span class="vi-t">Kèm cặp thực tập sinh</span><span class="en" lang="en">Mentoring an Intern</span></a></td>
+          <td class="c-w" lang="en">intern, guidance, patient, encourage, potential, assignment, curious</td>
+        </tr>
+        <tr>
+          <td class="c-no">17</td>
+          <td class="c-name"><a class="ttl" href="bai-17-chon-doi-tac-outsource.html"><span class="vi-t">Chọn đối tác outsource</span><span class="en" lang="en">Choosing an Outsourcing Vendor</span></a></td>
+          <td class="c-w" lang="en">vendor, proposal, quotation, competitive, contract, evaluate, budget</td>
+        </tr>
+        <tr>
+          <td class="c-no">18</td>
+          <td class="c-name"><a class="ttl" href="bai-18-sep-moi.html"><span class="vi-t">Sếp mới</span><span class="en" lang="en">A New Manager</span></a></td>
+          <td class="c-w" lang="en">approach, micromanage, delegate, transparent, adapt, authority, autonomy</td>
+        </tr>
+        <tr>
+          <td class="c-no">19</td>
+          <td class="c-name"><a class="ttl" href="bai-19-hoc-framework-moi.html"><span class="vi-t">Học framework mới</span><span class="en" lang="en">Learning a New Framework</span></a></td>
+          <td class="c-w" lang="en">tutorial, concept, complicated, persist, grasp, master, outdated</td>
+        </tr>
+        <tr>
+          <td class="c-no">20</td>
+          <td class="c-name"><a class="ttl" href="bai-20-mua-review-mot-sao.html"><span class="vi-t">Mưa review một sao</span><span class="en" lang="en">A Flood of One-Star Reviews</span></a></td>
+          <td class="c-w" lang="en">complaint, rating, crash, respond, apologize, refund, reputation</td>
+        </tr>
+        <tr>
+          <td class="c-no">21</td>
+          <td class="c-name"><a class="ttl" href="bai-21-lo-tay-xoa-database.html"><span class="vi-t">Lỡ tay xóa database</span><span class="en" lang="en">I Deleted the Production Database</span></a></td>
+          <td class="c-w" lang="en">accidentally, permanent, panic, backup, restore, recover, precaution</td>
+        </tr>
+        <tr>
+          <td class="c-no">22</td>
+          <td class="c-name"><a class="ttl" href="bai-22-di-cong-tac-singapore.html"><span class="vi-t">Đi công tác Singapore</span><span class="en" lang="en">A Business Trip to Singapore</span></a></td>
+          <td class="c-w" lang="en">itinerary, accommodation, conference, attend, departure, receipt, reimburse</td>
+        </tr>
+        <tr>
+          <td class="c-no">23</td>
+          <td class="c-name"><a class="ttl" href="bai-23-cuoc-hop-online-giat-lag.html"><span class="vi-t">Cuộc họp online giật lag</span><span class="en" lang="en">The Laggy Video Call</span></a></td>
+          <td class="c-w" lang="en">connection, interrupt, mute, bandwidth, participant, reschedule, inconvenience</td>
+        </tr>
+        <tr>
+          <td class="c-no">24</td>
+          <td class="c-name"><a class="ttl" href="bai-24-len-ke-hoach-sprint.html"><span class="vi-t">Lên kế hoạch sprint</span><span class="en" lang="en">Sprint Planning</span></a></td>
+          <td class="c-w" lang="en">backlog, estimate, capacity, feasible, commit, complexity, trade-off</td>
+        </tr>
+        <tr>
+          <td class="c-no">25</td>
+          <td class="c-name"><a class="ttl" href="bai-25-nop-don-nghi-viec.html"><span class="vi-t">Nộp đơn nghỉ việc</span><span class="en" lang="en">Handing In My Resignation</span></a></td>
+          <td class="c-w" lang="en">resign, opportunity, notice, grateful, handover, regret</td>
+        </tr>
+        <tr>
+          <td class="c-no">26</td>
+          <td class="c-name"><a class="ttl" href="bai-26-khach-doi-yeu-cau-phut-chot.html"><span class="vi-t">Khách đổi yêu cầu phút chót</span><span class="en" lang="en">Last-Minute Changes</span></a></td>
+          <td class="c-w" lang="en">modify, specification, impact, additional, charge, reluctant, confirmation</td>
+        </tr>
+        <tr>
+          <td class="c-no">27</td>
+          <td class="c-name"><a class="ttl" href="bai-27-viet-tai-lieu-huong-dan.html"><span class="vi-t">Viết tài liệu hướng dẫn</span><span class="en" lang="en">Writing a User Guide</span></a></td>
+          <td class="c-w" lang="en">instruction, accurate, outline, straightforward, terminology, illustrate, revise</td>
+        </tr>
+        <tr>
+          <td class="c-no">28</td>
+          <td class="c-name"><a class="ttl" href="bai-28-tang-toc-ung-dung.html"><span class="vi-t">Tăng tốc ứng dụng</span><span class="en" lang="en">Speeding Up the App</span></a></td>
+          <td class="c-w" lang="en">optimize, bottleneck, latency, efficient, measure, significant, benchmark</td>
+        </tr>
+        <tr>
+          <td class="c-no">29</td>
+          <td class="c-name"><a class="ttl" href="bai-29-chuyen-team-building.html"><span class="vi-t">Chuyến team building</span><span class="en" lang="en">The Team-Building Trip</span></a></td>
+          <td class="c-w" lang="en">colleague, atmosphere, cooperate, icebreaker, enthusiastic, morale</td>
+        </tr>
+        <tr>
+          <td class="c-no">30</td>
+          <td class="c-name"><a class="ttl" href="bai-30-he-thong-bi-tan-cong.html"><span class="vi-t">Hệ thống bị tấn công</span><span class="en" lang="en">A Security Breach</span></a></td>
+          <td class="c-w" lang="en">breach, unauthorized, vulnerability, patch, encrypt, sensitive, notify</td>
+        </tr>
+        <tr>
+          <td class="c-no">31</td>
+          <td class="c-name"><a class="ttl" href="bai-31-ra-mat-san-pham-moi.html"><span class="vi-t">Ra mắt sản phẩm mới</span><span class="en" lang="en">The Big Product Launch</span></a></td>
+          <td class="c-w" lang="en">launch, announce, campaign, advertise, target, coverage, momentum</td>
+        </tr>
+        <tr>
+          <td class="c-no">32</td>
+          <td class="c-name"><a class="ttl" href="bai-32-lan-dau-ngoi-ghe-phong-van.html"><span class="vi-t">Lần đầu ngồi ghế phỏng vấn</span><span class="en" lang="en">On the Other Side of the Interview</span></a></td>
+          <td class="c-w" lang="en">applicant, portfolio, shortlist, experienced, salary, negotiable</td>
+        </tr>
+        <tr>
+          <td class="c-no">33</td>
+          <td class="c-name"><a class="ttl" href="bai-33-cuoc-tranh-luan-kien-truc.html"><span class="vi-t">Cuộc tranh luận kiến trúc</span><span class="en" lang="en">The Architecture Debate</span></a></td>
+          <td class="c-w" lang="en">debate, disagree, perspective, consensus, compelling, evidence, assumption</td>
+        </tr>
+        <tr>
+          <td class="c-no">34</td>
+          <td class="c-name"><a class="ttl" href="bai-34-ba-ngay-truoc-release.html"><span class="vi-t">Ba ngày trước release</span><span class="en" lang="en">Three Days Before Release</span></a></td>
+          <td class="c-w" lang="en">regression, defect, criteria, scenario, release, inspect, flawless</td>
+        </tr>
+        <tr>
+          <td class="c-no">35</td>
+          <td class="c-name"><a class="ttl" href="bai-35-hoa-don-cloud-tang-vot.html"><span class="vi-t">Hóa đơn cloud tăng vọt</span><span class="en" lang="en">The Shocking Cloud Bill</span></a></td>
+          <td class="c-w" lang="en">unexpected, monitor, usage, reduction, idle, forecast</td>
+        </tr>
+        <tr>
+          <td class="c-no">36</td>
+          <td class="c-name"><a class="ttl" href="bai-36-xin-nghi-phep-di-nhat.html"><span class="vi-t">Xin nghỉ phép đi Nhật</span><span class="en" lang="en">Taking Time Off</span></a></td>
+          <td class="c-w" lang="en">leave, absence, arrangement, substitute, reachable, recharge</td>
+        </tr>
+        <tr>
+          <td class="c-no">37</td>
+          <td class="c-name"><a class="ttl" href="bai-37-hackathon-cuoi-tuan.html"><span class="vi-t">Hackathon cuối tuần</span><span class="en" lang="en">The Weekend Hackathon</span></a></td>
+          <td class="c-w" lang="en">prototype, brainstorm, collaborate, innovative, judge, pitch, prize</td>
+        </tr>
+        <tr>
+          <td class="c-no">38</td>
+          <td class="c-name"><a class="ttl" href="bai-38-code-cung-tro-ly-ai.html"><span class="vi-t">Code cùng trợ lý AI</span><span class="en" lang="en">Coding with an AI Assistant</span></a></td>
+          <td class="c-w" lang="en">assistant, generate, precise, repetitive, skeptical, replace, oversight</td>
+        </tr>
+        <tr>
+          <td class="c-no">39</td>
+          <td class="c-name"><a class="ttl" href="bai-39-khach-hang-nhat-ban.html"><span class="vi-t">Khách hàng Nhật Bản</span><span class="en" lang="en">Working with a Japanese Client</span></a></td>
+          <td class="c-w" lang="en">formal, etiquette, hierarchy, interpreter, meticulous, courtesy, bow</td>
+        </tr>
+        <tr>
+          <td class="c-no">40</td>
+          <td class="c-name"><a class="ttl" href="bai-40-len-lam-team-lead.html"><span class="vi-t">Lên làm team lead</span><span class="en" lang="en">My Promotion to Team Lead</span></a></td>
+          <td class="c-w" lang="en">promotion, responsibility, leadership, mentor, motivate, conflict, pressure</td>
+        </tr>
+        <tr>
+          <td class="c-no">41</td>
+          <td class="c-name"><a class="ttl" href="bai-41-lam-viec-voi-designer.html"><span class="vi-t">Làm việc với designer</span><span class="en" lang="en">Working with a Designer</span></a></td>
+          <td class="c-w" lang="en">mockup, layout, intuitive, consistent, iteration, aesthetic, responsive</td>
+        </tr>
+        <tr>
+          <td class="c-no">42</td>
+          <td class="c-name"><a class="ttl" href="bai-42-bao-cao-quy-cho-ban-giam-doc.html"><span class="vi-t">Báo cáo quý cho ban giám đốc</span><span class="en" lang="en">The Quarterly Report</span></a></td>
+          <td class="c-w" lang="en">quarterly, revenue, executive, summary, trend, decline, concern</td>
+        </tr>
+        <tr>
+          <td class="c-no">43</td>
+          <td class="c-name"><a class="ttl" href="bai-43-dem-black-friday-qua-tai.html"><span class="vi-t">Đêm Black Friday quá tải</span><span class="en" lang="en">The Black Friday Surge</span></a></td>
+          <td class="c-w" lang="en">surge, overload, peak, simultaneous, threshold, temporarily, contingency</td>
+        </tr>
+        <tr>
+          <td class="c-no">44</td>
+          <td class="c-name"><a class="ttl" href="bai-44-ky-thoa-thuan-bao-mat.html"><span class="vi-t">Ký thỏa thuận bảo mật</span><span class="en" lang="en">Signing an NDA</span></a></td>
+          <td class="c-w" lang="en">confidential, disclose, agreement, violate, consequence, strictly</td>
+        </tr>
+        <tr>
+          <td class="c-no">45</td>
+          <td class="c-name"><a class="ttl" href="bai-45-email-hoi-gia-tu-khach-nuoc-ngoai.html"><span class="vi-t">Email hỏi giá từ khách nước ngoài</span><span class="en" lang="en">An Email Inquiry</span></a></td>
+          <td class="c-w" lang="en">inquiry, regarding, prompt, forward, recipient, correspondence</td>
+        </tr>
+        <tr>
+          <td class="c-no">46</td>
+          <td class="c-name"><a class="ttl" href="bai-46-chuyen-nha-gan-cong-ty.html"><span class="vi-t">Chuyển nhà gần công ty</span><span class="en" lang="en">Moving Closer to the Office</span></a></td>
+          <td class="c-w" lang="en">commute, relocate, rent, convenient, neighborhood, deposit, utilities</td>
+        </tr>
+        <tr>
+          <td class="c-no">47</td>
+          <td class="c-name"><a class="ttl" href="bai-47-khoa-dao-tao-bao-mat.html"><span class="vi-t">Khóa đào tạo bảo mật</span><span class="en" lang="en">The Security Training Course</span></a></td>
+          <td class="c-w" lang="en">workshop, register, certificate, mandatory, facilitator, hands-on, optional</td>
+        </tr>
+        <tr>
+          <td class="c-no">48</td>
+          <td class="c-name"><a class="ttl" href="bai-48-laptop-hong-truoc-gio-demo.html"><span class="vi-t">Laptop hỏng trước giờ demo</span><span class="en" lang="en">My Laptop Died Before the Demo</span></a></td>
+          <td class="c-w" lang="en">malfunction, spare, technician, diagnose, repair, warranty</td>
+        </tr>
+        <tr>
+          <td class="c-no">49</td>
+          <td class="c-name"><a class="ttl" href="bai-49-khi-startup-can-tien.html"><span class="vi-t">Khi startup cạn tiền</span><span class="en" lang="en">When the Startup Ran Out of Money</span></a></td>
+          <td class="c-w" lang="en">funding, layoff, bankrupt, survive, pivot, profitable</td>
+        </tr>
+        <tr>
+          <td class="c-no">50</td>
+          <td class="c-name"><a class="ttl" href="bai-50-tin-cong-ty-bi-mua-lai.html"><span class="vi-t">Tin công ty bị mua lại</span><span class="en" lang="en">The Acquisition Announcement</span></a></td>
+          <td class="c-w" lang="en">merger, acquisition, rumor, reassure, restructure, uncertain, headcount</td>
+        </tr>
+        <tr>
+          <td class="c-no">51</td>
+          <td class="c-name"><a class="ttl" href="bai-51-tinh-gon-quy-trinh-duyet.html"><span class="vi-t">Tinh gọn quy trình duyệt</span><span class="en" lang="en">Streamlining the Approval Process</span></a></td>
+          <td class="c-w" lang="en">streamline, eliminate, redundant, automate, procedure, paperwork</td>
+        </tr>
+        <tr>
+          <td class="c-no">52</td>
+          <td class="c-name"><a class="ttl" href="bai-52-viet-lai-cv.html"><span class="vi-t">Viết lại CV</span><span class="en" lang="en">Rewriting My Resume</span></a></td>
+          <td class="c-w" lang="en">resume, relevant, proficient, reference, keyword, tailor</td>
+        </tr>
+        <tr>
+          <td class="c-no">53</td>
+          <td class="c-name"><a class="ttl" href="bai-53-team-ba-mui-gio.html"><span class="vi-t">Team ba múi giờ</span><span class="en" lang="en">A Team Across Three Time Zones</span></a></td>
+          <td class="c-w" lang="en">overlap, cultural, misunderstanding, accent, diverse, asynchronous, explicit</td>
+        </tr>
+        <tr>
+          <td class="c-no">54</td>
+          <td class="c-name"><a class="ttl" href="bai-54-khi-toi-bi-burnout.html"><span class="vi-t">Khi tôi bị burnout</span><span class="en" lang="en">Burning Out</span></a></td>
+          <td class="c-w" lang="en">burnout, exhausted, symptom, mental, sustainable, unplug</td>
+        </tr>
+        <tr>
+          <td class="c-no">55</td>
+          <td class="c-name"><a class="ttl" href="bai-55-thuong-luong-offer.html"><span class="vi-t">Thương lượng offer</span><span class="en" lang="en">Negotiating a Job Offer</span></a></td>
+          <td class="c-w" lang="en">offer, benefit, package, counteroffer, insurance, bonus, equity</td>
+        </tr>
+        <tr>
+          <td class="c-no">56</td>
+          <td class="c-name"><a class="ttl" href="bai-56-so-hoa-tiem-tap-hoa-cua-me.html"><span class="vi-t">Số hóa tiệm tạp hóa của mẹ</span><span class="en" lang="en">Going Digital at Mom’s Shop</span></a></td>
+          <td class="c-w" lang="en">digital, inventory, transaction, hesitant, adopt, track, loyalty</td>
+        </tr>
+        <tr>
+          <td class="c-no">57</td>
+          <td class="c-name"><a class="ttl" href="bai-57-he-thong-muoi-nam-tuoi.html"><span class="vi-t">Hệ thống mười năm tuổi</span><span class="en" lang="en">The Ten-Year-Old Legacy Code</span></a></td>
+          <td class="c-w" lang="en">legacy, refactor, fragile, rewrite, gradually, undocumented, tempting</td>
+        </tr>
+        <tr>
+          <td class="c-no">58</td>
+          <td class="c-name"><a class="ttl" href="bai-58-hoa-don-qua-han.html"><span class="vi-t">Hóa đơn quá hạn</span><span class="en" lang="en">The Overdue Invoice</span></a></td>
+          <td class="c-w" lang="en">invoice, overdue, outstanding, accounting, balance, settle, reminder</td>
+        </tr>
+        <tr>
+          <td class="c-no">59</td>
+          <td class="c-name"><a class="ttl" href="bai-59-mo-chi-nhanh-da-nang.html"><span class="vi-t">Mở chi nhánh Đà Nẵng</span><span class="en" lang="en">Opening a New Branch</span></a></td>
+          <td class="c-w" lang="en">branch, expand, lease, facility, renovation, headquarters, spacious</td>
+        </tr>
+        <tr>
+          <td class="c-no">60</td>
+          <td class="c-name"><a class="ttl" href="bai-60-mot-ngay-o-hoi-nghi-cong-nghe.html"><span class="vi-t">Một ngày ở hội nghị công nghệ</span><span class="en" lang="en">A Day at the Tech Conference</span></a></td>
+          <td class="c-w" lang="en">keynote, speaker, session, networking, booth, insight, venue</td>
+        </tr>
+        <tr>
+          <td class="c-no">61</td>
+          <td class="c-name"><a class="ttl" href="bai-61-thuyet-trinh-voi-khach-my.html"><span class="vi-t">Thuyết trình với khách Mỹ</span><span class="en" lang="en">Presenting to an American Client</span></a></td>
+          <td class="c-w" lang="en">fluent, pronunciation, comprehension, idiom, rehearse, articulate</td>
+        </tr>
+        <tr>
+          <td class="c-no">62</td>
+          <td class="c-name"><a class="ttl" href="bai-62-chinh-sach-len-van-phong.html"><span class="vi-t">Chính sách lên văn phòng</span><span class="en" lang="en">The New Office Policy</span></a></td>
+          <td class="c-w" lang="en">policy, effective, comply, regulation, exception, enforce, implement</td>
+        </tr>
+        <tr>
+          <td class="c-no">63</td>
+          <td class="c-name"><a class="ttl" href="bai-63-suyt-mat-khach-hang-lon-nhat.html"><span class="vi-t">Suýt mất khách hàng lớn nhất</span><span class="en" lang="en">Almost Losing Our Biggest Client</span></a></td>
+          <td class="c-w" lang="en">terminate, renew, rival, retain, proactive, regain</td>
+        </tr>
+        <tr>
+          <td class="c-no">64</td>
+          <td class="c-name"><a class="ttl" href="bai-64-giai-thich-cho-nguoi-khong-lam-it.html"><span class="vi-t">Giải thích cho người không làm IT</span><span class="en" lang="en">Explaining Tech to Non-Tech People</span></a></td>
+          <td class="c-w" lang="en">jargon, technical, simplify, analogy, confuse, audience</td>
+        </tr>
+        <tr>
+          <td class="c-no">65</td>
+          <td class="c-name"><a class="ttl" href="bai-65-du-lieu-biet-noi.html"><span class="vi-t">Dữ liệu biết nói</span><span class="en" lang="en">When the Data Spoke</span></a></td>
+          <td class="c-w" lang="en">analyze, pattern, dashboard, conclusion, interpret, sample, correlation</td>
+        </tr>
+        <tr>
+          <td class="c-no">66</td>
+          <td class="c-name"><a class="ttl" href="bai-66-ban-quyen-phan-mem-het-han.html"><span class="vi-t">Bản quyền phần mềm hết hạn</span><span class="en" lang="en">The Expired Licenses</span></a></td>
+          <td class="c-w" lang="en">license, subscription, expire, annual, discount, purchase</td>
+        </tr>
+        <tr>
+          <td class="c-no">67</td>
+          <td class="c-name"><a class="ttl" href="bai-67-dat-ten-cho-san-pham-moi.html"><span class="vi-t">Đặt tên cho sản phẩm mới</span><span class="en" lang="en">Naming the New Product</span></a></td>
+          <td class="c-w" lang="en">catchy, memorable, trademark, brand, survey, vote, unanimous</td>
+        </tr>
+        <tr>
+          <td class="c-no">68</td>
+          <td class="c-name"><a class="ttl" href="bai-68-di-lam-ngay-ngap.html"><span class="vi-t">Đi làm ngày ngập</span><span class="en" lang="en">Commuting Through the Flood</span></a></td>
+          <td class="c-w" lang="en">flood, detour, stranded, inform, unavoidable, considerate</td>
+        </tr>
+        <tr>
+          <td class="c-no">69</td>
+          <td class="c-name"><a class="ttl" href="bai-69-bao-ve-y-tuong-truoc-sep.html"><span class="vi-t">Bảo vệ ý tưởng trước sếp</span><span class="en" lang="en">Pitching My Idea to the Boss</span></a></td>
+          <td class="c-w" lang="en">persuade, argument, convince, objection, rationale, approval</td>
+        </tr>
+        <tr>
+          <td class="c-no">70</td>
+          <td class="c-name"><a class="ttl" href="bai-70-dung-ci-cd-lan-dau.html"><span class="vi-t">Dựng CI/CD lần đầu</span><span class="en" lang="en">Setting Up CI/CD</span></a></td>
+          <td class="c-w" lang="en">pipeline, deploy, integrate, trigger, rollback, manual, frequent</td>
+        </tr>
+        <tr>
+          <td class="c-no">71</td>
+          <td class="c-name"><a class="ttl" href="bai-71-dai-hoi-co-dong.html"><span class="vi-t">Đại hội cổ đông</span><span class="en" lang="en">The Shareholders’ Meeting</span></a></td>
+          <td class="c-w" lang="en">profit, shareholder, exceed, dividend, margin, steady</td>
+        </tr>
+        <tr>
+          <td class="c-no">72</td>
+          <td class="c-name"><a class="ttl" href="bai-72-chon-ngon-ngu-cho-du-an-moi.html"><span class="vi-t">Chọn ngôn ngữ cho dự án mới</span><span class="en" lang="en">Choosing a Language for the New Project</span></a></td>
+          <td class="c-w" lang="en">compatible, community, mature, popularity, ecosystem, versatile, drawback</td>
+        </tr>
+        <tr>
+          <td class="c-no">73</td>
+          <td class="c-name"><a class="ttl" href="bai-73-website-cho-nguoi-khiem-thi.html"><span class="vi-t">Website cho người khiếm thị</span><span class="en" lang="en">Building for Accessibility</span></a></td>
+          <td class="c-w" lang="en">accessibility, disability, inclusive, assist, barrier, contrast</td>
+        </tr>
+        <tr>
+          <td class="c-no">74</td>
+          <td class="c-name"><a class="ttl" href="bai-74-bua-trua-o-cang-tin.html"><span class="vi-t">Bữa trưa ở căng tin</span><span class="en" lang="en">Lunch in the Cafeteria</span></a></td>
+          <td class="c-w" lang="en">cafeteria, casual, gossip, acquaintance, socialize, introvert</td>
+        </tr>
+        <tr>
+          <td class="c-no">75</td>
+          <td class="c-name"><a class="ttl" href="bai-75-dong-gop-cho-ma-nguon-mo.html"><span class="vi-t">Đóng góp cho mã nguồn mở</span><span class="en" lang="en">Contributing to Open Source</span></a></td>
+          <td class="c-w" lang="en">volunteer, maintainer, donation, sponsor, appreciate, recognition</td>
+        </tr>
+        <tr>
+          <td class="c-no">76</td>
+          <td class="c-name"><a class="ttl" href="bai-76-toa-nha-mat-dien.html"><span class="vi-t">Tòa nhà mất điện</span><span class="en" lang="en">Power Cut at the Office Building</span></a></td>
+          <td class="c-w" lang="en">generator, emergency, evacuate, protocol, drill, calm</td>
+        </tr>
+        <tr>
+          <td class="c-no">77</td>
+          <td class="c-name"><a class="ttl" href="bai-77-hop-tac-voi-truong-dai-hoc.html"><span class="vi-t">Hợp tác với trường đại học</span><span class="en" lang="en">Partnering with a University</span></a></td>
+          <td class="c-w" lang="en">partnership, research, graduate, scholarship, curriculum, mutual</td>
+        </tr>
+        <tr>
+          <td class="c-no">78</td>
+          <td class="c-name"><a class="ttl" href="bai-78-dot-danh-gia-iso.html"><span class="vi-t">Đợt đánh giá ISO</span><span class="en" lang="en">The ISO Audit</span></a></td>
+          <td class="c-w" lang="en">audit, certification, standard, corrective, checklist</td>
+        </tr>
+        <tr>
+          <td class="c-no">79</td>
+          <td class="c-name"><a class="ttl" href="bai-79-nam-dau-lam-freelance.html"><span class="vi-t">Năm đầu làm freelance</span><span class="en" lang="en">My First Year as a Freelancer</span></a></td>
+          <td class="c-w" lang="en">freelance, income, irregular, independent, discipline, tax</td>
+        </tr>
+        <tr>
+          <td class="c-no">80</td>
+          <td class="c-name"><a class="ttl" href="bai-80-pheu-marketing-bi-thung.html"><span class="vi-t">Phễu marketing bị thủng</span><span class="en" lang="en">The Leaky Funnel</span></a></td>
+          <td class="c-w" lang="en">conversion, engagement, metric, funnel, segment, retention</td>
+        </tr>
+        <tr>
+          <td class="c-no">81</td>
+          <td class="c-name"><a class="ttl" href="bai-81-dang-nhap-ngan-hang-khong-can-otp.html"><span class="vi-t">Đăng nhập ngân hàng không cần OTP</span><span class="en" lang="en">Banking Without OTP</span></a></td>
+          <td class="c-w" lang="en">authentication, fraud, biometric, identity, seamless, secure</td>
+        </tr>
+        <tr>
+          <td class="c-no">82</td>
+          <td class="c-name"><a class="ttl" href="bai-82-lech-mui-gio-lo-cuoc-hop.html"><span class="vi-t">Lệch múi giờ, lỡ cuộc họp</span><span class="en" lang="en">The Time Zone Mix-Up</span></a></td>
+          <td class="c-w" lang="en">confusion, calendar, invitation, convert, overlook, embarrassing</td>
+        </tr>
+        <tr>
+          <td class="c-no">83</td>
+          <td class="c-name"><a class="ttl" href="bai-83-nhan-vien-cua-nam.html"><span class="vi-t">Nhân viên của năm</span><span class="en" lang="en">Employee of the Year</span></a></td>
+          <td class="c-w" lang="en">award, nominate, exceptional, dedication, ceremony, humble</td>
+        </tr>
+        <tr>
+          <td class="c-no">84</td>
+          <td class="c-name"><a class="ttl" href="bai-84-thuat-toan-goi-y-san-pham.html"><span class="vi-t">Thuật toán gợi ý sản phẩm</span><span class="en" lang="en">The Recommendation Engine</span></a></td>
+          <td class="c-w" lang="en">recommendation, personalize, algorithm, privacy, consent, bias</td>
+        </tr>
+        <tr>
+          <td class="c-no">85</td>
+          <td class="c-name"><a class="ttl" href="bai-85-ban-giao-du-an.html"><span class="vi-t">Bàn giao dự án</span><span class="en" lang="en">Handing Off the Project</span></a></td>
+          <td class="c-w" lang="en">overview, transfer, ownership, smoothly, pending, contact</td>
+        </tr>
+        <tr>
+          <td class="c-no">86</td>
+          <td class="c-name"><a class="ttl" href="bai-86-dat-okr-cho-quy-moi.html"><span class="vi-t">Đặt OKR cho quý mới</span><span class="en" lang="en">Setting OKRs</span></a></td>
+          <td class="c-w" lang="en">objective, measurable, ambitious, align, strategy, achievable</td>
+        </tr>
+        <tr>
+          <td class="c-no">87</td>
+          <td class="c-name"><a class="ttl" href="bai-87-ngay-lam-viec-cuoi-cung.html"><span class="vi-t">Ngày làm việc cuối cùng</span><span class="en" lang="en">My Last Day</span></a></td>
+          <td class="c-w" lang="en">farewell, sentimental, belongings, gratitude, alumni, cherish</td>
+        </tr>
+        <tr>
+          <td class="c-no">88</td>
+          <td class="c-name"><a class="ttl" href="bai-88-mua-sam-thiet-bi-cho-van-phong.html"><span class="vi-t">Mua sắm thiết bị cho văn phòng</span><span class="en" lang="en">Buying Equipment in Bulk</span></a></td>
+          <td class="c-w" lang="en">procurement, supplier, bulk, delivery, catalog, durable</td>
+        </tr>
+        <tr>
+          <td class="c-no">89</td>
+          <td class="c-name"><a class="ttl" href="bai-89-van-phong-mo-qua-on.html"><span class="vi-t">Văn phòng mở quá ồn</span><span class="en" lang="en">The Noisy Open Office</span></a></td>
+          <td class="c-w" lang="en">concentrate, cubicle, interruption, partition, tolerate</td>
+        </tr>
+        <tr>
+          <td class="c-no">90</td>
+          <td class="c-name"><a class="ttl" href="bai-90-chuong-trinh-san-loi-co-thuong.html"><span class="vi-t">Chương trình săn lỗi có thưởng</span><span class="en" lang="en">Our Bug Bounty Program</span></a></td>
+          <td class="c-w" lang="en">reward, researcher, responsibly, exploit, severity, credit</td>
+        </tr>
+        <tr>
+          <td class="c-no">91</td>
+          <td class="c-name"><a class="ttl" href="bai-91-thuyet-trinh-bang-tieng-anh-o-hoi-thao.html"><span class="vi-t">Thuyết trình bằng tiếng Anh ở hội thảo</span><span class="en" lang="en">My First English Talk</span></a></td>
+          <td class="c-w" lang="en">presentation, visual, captivate, gesture, pause, summarize</td>
+        </tr>
+        <tr>
+          <td class="c-no">92</td>
+          <td class="c-name"><a class="ttl" href="bai-92-ky-hop-dong-dien-tu.html"><span class="vi-t">Ký hợp đồng điện tử</span><span class="en" lang="en">Going Paperless with E-Signatures</span></a></td>
+          <td class="c-w" lang="en">signature, electronic, legally, binding, valid, archive</td>
+        </tr>
+        <tr>
+          <td class="c-no">93</td>
+          <td class="c-name"><a class="ttl" href="bai-93-tiec-tat-nien.html"><span class="vi-t">Tiệc tất niên</span><span class="en" lang="en">The Year-End Party</span></a></td>
+          <td class="c-w" lang="en">celebrate, banquet, raffle, toast, appreciation, remarkable</td>
+        </tr>
+        <tr>
+          <td class="c-no">94</td>
+          <td class="c-name"><a class="ttl" href="bai-94-cap-nham-quyen-truy-cap.html"><span class="vi-t">Cấp nhầm quyền truy cập</span><span class="en" lang="en">The Wrong Permissions</span></a></td>
+          <td class="c-w" lang="en">permission, access, grant, revoke, restrict, mistakenly</td>
+        </tr>
+        <tr>
+          <td class="c-no">95</td>
+          <td class="c-name"><a class="ttl" href="bai-95-khao-sat-nguoi-dung.html"><span class="vi-t">Khảo sát người dùng</span><span class="en" lang="en">The User Survey</span></a></td>
+          <td class="c-w" lang="en">questionnaire, respondent, anonymous, incentive, feedback, majority</td>
+        </tr>
+        <tr>
+          <td class="c-no">96</td>
+          <td class="c-name"><a class="ttl" href="bai-96-mot-lan-tuyen-sai-nguoi.html"><span class="vi-t">Một lần tuyển sai người</span><span class="en" lang="en">A Hiring Mistake</span></a></td>
+          <td class="c-w" lang="en">probation, attitude, mismatch, underperform, dismiss, fair</td>
+        </tr>
+        <tr>
+          <td class="c-no">97</td>
+          <td class="c-name"><a class="ttl" href="bai-97-chuyen-sang-kanban.html"><span class="vi-t">Chuyển sang Kanban</span><span class="en" lang="en">Switching to Kanban</span></a></td>
+          <td class="c-w" lang="en">workflow, visualize, continuous, limit, experiment, predictable</td>
+        </tr>
+        <tr>
+          <td class="c-no">98</td>
+          <td class="c-name"><a class="ttl" href="bai-98-dao-tao-khach-hang-tai-cho.html"><span class="vi-t">Đào tạo khách hàng tại chỗ</span><span class="en" lang="en">Training the Client Onsite</span></a></td>
+          <td class="c-w" lang="en">onsite, trainee, confusing, interface, reassuring, progressively</td>
+        </tr>
+        <tr>
+          <td class="c-no">99</td>
+          <td class="c-name"><a class="ttl" href="bai-99-muoi-nam-lam-nghe.html"><span class="vi-t">Mười năm làm nghề</span><span class="en" lang="en">Ten Years in Tech</span></a></td>
+          <td class="c-w" lang="en">career, evolve, passion, setback, resilient, lifelong</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <aside class="rail" aria-label="Giao diện"><div class="rail__in">
+    <a class="theme-btn home-btn" href="../../" aria-label="Về trang profile" title="Về trang profile"><svg class="i-home" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7V20a.5.5 0 0 1-.5.5h-5v-6h-6v6H4a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+    <a class="theme-btn share-btn" href="../" aria-label="Về trang Chia sẻ" title="Về trang Chia sẻ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div></aside>
+  </div>
+
+  <aside class="note">
+    <h2>Ghi chú</h2>
+    <ul>
+      <li>Nội dung các bài có sự đóng góp của AI, vì vậy có thể còn sai sót (phiên âm IPA, trọng âm, nghĩa, ví dụ). Khi học, nên đối chiếu với từ điển.</li>
+      <li>Nếu có đóng góp (sửa lỗi, góp ý), xin gửi về <a href="mailto:thainguyenfan@gmail.com">thainguyenfan@gmail.com</a>.</li>
+    </ul>
+  </aside>
+</div>
+<script>
+(() => {
+  'use strict';
+  const root = document.documentElement, btn = document.getElementById('theme-btn');
+  let saved = 'light';
+  try { saved = JSON.parse(localStorage.getItem('ddn:theme')) || 'light'; } catch (e) {}
+  const setTheme = dark => { root.setAttribute('data-theme', dark ? 'dark' : 'light'); btn.setAttribute('aria-pressed', dark ? 'true' : 'false'); };
+  setTheme(saved === 'dark');
+  btn.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    setTheme(dark);
+    try { localStorage.setItem('ddn:theme', JSON.stringify(dark ? 'dark' : 'light')); } catch (e) {}
+  });
+})();
+
+(() => {
+  const q = document.getElementById('q'), cnt = document.getElementById('cnt');
+  const rows = Array.from(document.querySelectorAll('tbody tr'));
+  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
+  const idx = rows.map(r => norm(r.textContent));
+  const run = () => {
+    const k = norm(q.value.trim()); let n = 0;
+    rows.forEach((r, i) => { const on = !k || idx[i].includes(k); r.hidden = !on; if (on) n++; });
+    cnt.textContent = k ? n + ' bài' : '';
+  };
+  q.addEventListener('input', run);
+})();
+</script>
+</body>
+</html>

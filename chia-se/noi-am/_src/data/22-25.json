@@ -1,0 +1,216 @@
+[
+{
+  "no": 22, "part": "Phần 5 · T kiểu Mỹ", "title": "T đọc như D trong từ", "en": "The American flap T inside words",
+  "kind": "T kiểu Mỹ", "level": "A2–B1",
+  "rule": "Giọng Mỹ: khi **t (hoặc tt)** nằm **giữa hai nguyên âm** và âm tiết sau **không nhấn**, nó không còn là /t/ bật hơi mà thành một cú chạm lưỡi rất nhanh {ɾ}, nghe như **“d” lướt** (hay “r” tiếng Việt đọc nhẹ). *water* → “wa-der”, *city* → “ci-dy”.",
+  "formula": [{"l": "nguyên âm · t · nguyên âm", "t": "wa[t]er"}, "→", {"l": "nghe như", "t": "wa·der", "res": 1}],
+  "formula_say": "water",
+  "facts": [
+    {"h": "Điều kiện", "p": "Âm tiết **trước** được nhấn, âm tiết sau nhẹ: *WA-ter, BET-ter, CI-ty*. Nếu t mở đầu âm tiết nhấn (*ho-TEL, a-TTACK, to-DAY*) thì vẫn là /t/ bật rõ."},
+    {"h": "Sau r cũng vậy", "p": "*party* → “par-dy”, *forty* → “for-dy”, *dirty* → “dir-dy”. Còn *nt* thì xem Bài 08 (thường mất hẳn t)."},
+    {"h": "t và d nghe như nhau", "p": "Vì d ở vị trí này cũng thành {ɾ}, nên *writer* ≈ *rider*, *latter* ≈ *ladder*, *metal* ≈ *medal*. Người Mỹ cũng dựa vào ngữ cảnh."}
+  ],
+  "lab": {
+    "pairs": [
+      {"t": "wri[t]er", "vi": "nhà văn"}, {"t": "ri[d]er", "vi": "người cưỡi"},
+      {"t": "me[t]al", "vi": "kim loại"}, {"t": "me[d]al", "vi": "huy chương"}
+    ],
+    "note": "**Thí nghiệm nhỏ:** chọn giọng **en-US** rồi nghe từng cặp. Gần như không phân biệt được. Giọng Anh (en-GB) thì giữ /t/ rõ."
+  },
+  "ex_hint": "chữ cam là t đọc thành “d” lướt",
+  "ex_unit": "từ",
+  "tip": "Mỗi từ có nút **Nối** (nói tự nhiên) và **Chậm**. Chọn giọng **en-US** để nghe rõ T kiểu Mỹ",
+  "step2": "Nghe từng từ bằng giọng en-US",
+  "examples": [
+    {"en": "wa[t]er", "snd": "wa-der", "ipa": "/ˈwɑːɾər/", "vi": "nước"},
+    {"en": "be[tt]er", "snd": "be-der", "ipa": "/ˈbeɾər/", "vi": "tốt hơn"},
+    {"en": "ci[t]y", "snd": "ci-dy", "ipa": "/ˈsɪɾi/", "vi": "thành phố"},
+    {"en": "par[t]y", "snd": "par-dy", "ipa": "/ˈpɑːrɾi/", "vi": "bữa tiệc"},
+    {"en": "le[tt]er", "snd": "le-der", "ipa": "/ˈleɾər/", "vi": "lá thư"},
+    {"en": "compu[t]er", "snd": "cəm-pyu-der", "ipa": "/kəmˈpjuːɾər/", "vi": "máy tính"},
+    {"en": "beau[t]iful", "snd": "byu-də-fəl", "ipa": "/ˈbjuːɾəfəl/", "vi": "đẹp"},
+    {"en": "li[tt]le", "snd": "li-dəl", "ipa": "/ˈlɪɾəl/", "vi": "nhỏ, ít"},
+    {"en": "mee[t]ing", "snd": "mee-ding", "ipa": "/ˈmiːɾɪŋ/", "vi": "cuộc họp"},
+    {"en": "la[t]er", "snd": "lay-der", "ipa": "/ˈleɪɾər/", "vi": "lát nữa"},
+    {"en": "da[t]a", "snd": "day-də", "ipa": "/ˈdeɪɾə/", "vi": "dữ liệu"},
+    {"en": "ma[tt]er", "snd": "ma-der", "ipa": "/ˈmæɾər/", "vi": "vấn đề, quan trọng"}
+  ],
+  "sentences": [
+    {"en": "I need_a glass_of wa[t]er.", "vi": "Tôi cần một ly nước."},
+    {"en": "It's_a beau[t]iful ci[t]y.", "vi": "Đó là một thành phố đẹp."},
+    {"en": "The mee[t]ing_is_at ten.", "vi": "Cuộc họp lúc mười giờ."},
+    {"en": "My compu[t]er_is be[tt]er now.", "vi": "Máy tính của tôi giờ chạy tốt hơn rồi."},
+    {"en": "It doesn't ma[tt]er_a li[tt]le bit.", "vi": "Chẳng quan trọng chút nào."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ có T đọc như D",
+    "intro": "Bấm vào **những từ có T đọc thành “d” lướt** theo giọng Mỹ. Bài này chỉ xét **T bên trong một từ**. Nhớ bẫy: t mở đầu âm tiết nhấn thì vẫn là /t/.",
+    "items": [
+      {"s": "I need a glass of water.", "a": [5], "why": "<<wa[t]er>> → “wa-der”."},
+      {"s": "It is a beautiful city.", "a": [3, 4], "why": "<<beau[t]iful>> và <<ci[t]y>>."},
+      {"s": "The meeting is at ten.", "a": [1], "why": "<<mee[t]ing>> → “mee-ding”. *ten* có t ở đầu từ nên bật rõ."},
+      {"s": "My computer is better now.", "a": [1, 3], "why": "<<compu[t]er>> và <<be[tt]er>>."},
+      {"s": "I will see you later at the hotel.", "a": [4], "why": "<<la[t]er>> → “lay-der”. Bẫy là **hotel** {hoʊˈtel}: t mở đầu âm tiết nhấn *TEL* nên giữ /t/."}
+    ]
+  },
+  "remember": [
+    "**Nguyên âm · t · nguyên âm nhẹ** → “d” lướt {ɾ}: *water, city, better*.",
+    "Sau r cũng vậy: *party, forty, dirty*.",
+    "t mở đầu **âm tiết nhấn** thì giữ: *hotel, today, attack*.",
+    "Khi nói, bạn chọn: theo kiểu Mỹ hoặc giữ /t/ rõ (kiểu Anh). Cả hai đều đúng."
+  ]
+},
+{
+  "no": 23, "part": "Phần 5 · T kiểu Mỹ", "title": "T đọc như D giữa hai từ", "en": "Flap T across word boundaries",
+  "kind": "T kiểu Mỹ", "level": "B1",
+  "rule": "Quy luật Bài 22 còn xảy ra **giữa hai từ**: từ trước kết thúc bằng **t** (sau nguyên âm), từ sau bắt đầu bằng **nguyên âm** → t nối sang và thành “d” lướt. *get up* → “ge-dup”, *a lot of* → “ə lo-də”.",
+  "formula": [{"l": "t cuối", "t": "ge[t]"}, "+", {"l": "nguyên âm", "t": "up"}, "→", {"l": "nghe như", "t": "ge·[d]up", "res": 1}],
+  "formula_say": "get up",
+  "facts": [
+    {"h": "Là Bài 01 cộng Bài 22", "p": "Phụ âm cuối nối sang nguyên âm (Bài 01), và vì t lúc này nằm giữa hai nguyên âm nên thành “d” lướt (Bài 22). Hai quy luật chồng lên nhau."},
+    {"h": "Các từ hay gặp", "p": "*it, at, get, got, what, that, but, not, let, put, lot, about, out*. Đây toàn là từ rất thông dụng, nên hiện tượng này xuất hiện liên tục."},
+    {"h": "Nghe nhầm hay gặp", "p": "*what about* → “wha-də-bout”, *put it on* → “pu-di-don”, *not at all* → “na-də-dall”. Một câu ngắn có thể có 2–3 chỗ như vậy."}
+  ],
+  "ex_hint": "chữ cam là t nối sang và đọc như “d”",
+  "examples": [
+    {"en": "ge[t]_up", "snd": "ge-dup", "ipa": "/ge‿ɾʌp/", "vi": "thức dậy, đứng lên"},
+    {"en": "wha[t]_about", "snd": "wha-də-bout", "ipa": "/wʌ‿ɾəbaʊt/", "vi": "còn… thì sao"},
+    {"en": "a lo[t]_of", "snd": "ə lo-dəv", "ipa": "/ə lɑː‿ɾəv/", "vi": "nhiều"},
+    {"en": "pu[t]_i[t]_on", "snd": "pu-di-don", "ipa": "/pʊ‿ɾɪ‿ɾɑːn/", "vi": "mặc vào, đeo vào"},
+    {"en": "no[t]_a[t]_all", "snd": "na-də-dall", "ipa": "/nɑː‿ɾə‿ɾɔːl/", "vi": "không có gì"},
+    {"en": "bu[t]_I", "snd": "bə-dai", "ipa": "/bə‿ɾaɪ/", "vi": "nhưng tôi"},
+    {"en": "le[t]_it go", "snd": "le-dit go", "ipa": "/le‿ɾɪt goʊ/", "vi": "bỏ qua đi"},
+    {"en": "go[t]_it", "snd": "ga-dit", "ipa": "/gɑː‿ɾɪt/", "vi": "hiểu rồi"},
+    {"en": "wai[t]_a minute", "snd": "way-də minute", "ipa": "/weɪ‿ɾə mɪnɪt/", "vi": "đợi một chút"},
+    {"en": "shu[t]_up", "snd": "shu-dup", "ipa": "/ʃʌ‿ɾʌp/", "vi": "im đi"}
+  ],
+  "sentences": [
+    {"en": "Ge[t]_up_a[t]_eight.", "vi": "Dậy lúc tám giờ nhé."},
+    {"en": "Wha[t]_abou[t]_it?", "vi": "Thế còn chuyện đó thì sao?"},
+    {"en": "Le[t]_it go.", "vi": "Bỏ qua đi."},
+    {"en": "No[t]_a[t]_all.", "vi": "Không có gì đâu."},
+    {"en": "I bough[t]_a lo[t]_of fruit.", "vi": "Tôi mua nhiều trái cây lắm."}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ t nối thành “d”",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ **t cuối** nối sang nguyên âm của từ sau và đọc thành “d” lướt.",
+    "items": [
+      {"s": "Get up at eight.", "a": [0, 2], "why": "<<Ge[t]_up>> và <<a[t]_eight>>. **up at** là p nối sang, không phải t."},
+      {"s": "What about it?", "a": [0, 1], "why": "<<Wha[t]_abou[t]_it>> → “wha-də-bou-dit”."},
+      {"s": "Let it go.", "a": [0], "why": "<<Le[t]_it>> → “le-dit”. **it go**: sau là phụ âm, t bị chặn (Bài 09)."},
+      {"s": "Not at all.", "a": [0, 1], "why": "<<No[t]_a[t]_all>> → “na-də-dall”."},
+      {"s": "I bought a lot of fruit.", "a": [1, 3], "why": "<<bough[t]_a>> và <<lo[t]_of>>: “bough-də lo-də fruit”."}
+    ]
+  },
+  "remember": [
+    "**t cuối + nguyên âm đầu** → nối và thành “d” lướt: *get up* → “ge-dup”.",
+    "Hay gặp với *it, at, get, got, what, that, but, not, lot, about*.",
+    "t cuối + **phụ âm** thì bị chặn (Bài 09), không thành d.",
+    "Nghe thấy chuỗi “də, di, dup” lạ: thử thay d bằng t."
+  ]
+},
+{
+  "no": 24, "part": "Phần 6 · Khẩu ngữ", "title": "gonna, wanna, gotta, hafta", "en": "Going to, want to, got to, have to",
+  "kind": "Khẩu ngữ", "level": "A2–B1",
+  "rule": "Bốn cụm cực kỳ hay gặp, khi nói nhanh bị rút gọn đến mức nghe như một từ mới: *going to* → **gonna**, *want to* → **wanna**, *got to* → **gotta**, *have to* → **hafta**.",
+  "formula": [{"l": "đầy đủ", "t": "going to"}, "→", {"l": "nghe như", "t": "go[nna]", "res": 1}],
+  "formula_say": "I'm gonna call you",
+  "split_label": "Đầy đủ",
+  "split_title": "Đọc dạng đầy đủ",
+  "link_label": "Khẩu ngữ",
+  "tip": "Nút **Đầy đủ** đọc dạng viết, nút **Khẩu ngữ** là cách nói nhanh. Giọng máy có thể không rút gọn hết như người thật",
+  "step2": "Bấm Đầy đủ rồi Khẩu ngữ cho từng ví dụ",
+  "facts": [
+    {"h": "Bẫy lớn nhất: going to + nơi chốn", "p": "*gonna* chỉ dùng khi *going to* + **động từ** (*I’m gonna eat*). Khi là *going to* + **nơi chốn** (*I’m going to the bank*) thì **không** rút thành gonna."},
+    {"h": "*wanna* có hai nghĩa", "p": "*want to* (*I wanna go*) và *want a* (*I wanna coffee*). Cũng vậy, *gotta* = *got to* hoặc *got a* (*I gotta car*)."},
+    {"h": "*have to* → “hafta”", "p": "/v/ gặp /t/ (vô thanh) nên thành /f/: {ˈhæftə}. Tương tự *has to* → “hasta”, *used to* → “yusta”, *supposed to* → “supposta”."}
+  ],
+  "ex_hint": "chữ cam là phần bị rút gọn",
+  "examples": [
+    {"en": "I'm go[nna] eat", "snd": "aim gə-nə eat", "ipa": "/aɪm ˈgʌnə iːt/", "vi": "tôi sắp ăn", "split": "I am going to eat"},
+    {"en": "I wa[nna] go", "snd": "ai wa-nə go", "ipa": "/aɪ ˈwɑːnə goʊ/", "vi": "tôi muốn đi", "split": "I want to go"},
+    {"en": "I go[tta] go", "snd": "ai ga-də go", "ipa": "/aɪ ˈgɑːɾə goʊ/", "vi": "tôi phải đi rồi", "split": "I have got to go"},
+    {"en": "I ha[ve] [to] work", "snd": "ai haf-tə work", "ipa": "/aɪ ˈhæftə wɜːrk/", "vi": "tôi phải làm việc", "split": "I have to work"},
+    {"en": "she ha[s] [to] wait", "snd": "she has-tə wait", "ipa": "/ʃi ˈhæstə weɪt/", "vi": "cô ấy phải đợi", "split": "she has to wait"},
+    {"en": "I use[d] [to] live", "snd": "ai yus-tə live", "ipa": "/aɪ ˈjuːstə lɪv/", "vi": "tôi từng sống", "split": "I used to live"},
+    {"en": "you're suppose[d] [to] know", "snd": "yər sə-pos-tə know", "ipa": "/jər səˈpoʊstə noʊ/", "vi": "lẽ ra bạn phải biết", "split": "you are supposed to know"},
+    {"en": "we ough[t] [to] go", "snd": "we o-də go", "ipa": "/wi ˈɔːɾə goʊ/", "vi": "chúng ta nên đi", "split": "we ought to go"},
+    {"en": "I wa[nna] coffee", "snd": "ai wa-nə coffee", "ipa": "/aɪ ˈwɑːnə kɑːfi/", "vi": "tôi muốn một ly cà phê", "split": "I want a coffee", "note": "Ở đây *wanna* = *want a*, không phải *want to*."},
+    {"en": "are you go[nna] stay", "snd": "ar-yə gə-nə stay", "ipa": "/ɑːr jə ˈgʌnə steɪ/", "vi": "bạn định ở lại à", "split": "are you going to stay"}
+  ],
+  "sentences": [
+    {"en": "I'm go[nna] call you later.", "vi": "Lát nữa tôi sẽ gọi bạn."},
+    {"en": "Do you wa[nna]_eat?", "vi": "Bạn muốn ăn không?"},
+    {"en": "Sorry, I go[tta] go.", "vi": "Xin lỗi, tôi phải đi rồi."},
+    {"en": "She ha[s] [to] work late.", "vi": "Cô ấy phải làm muộn."},
+    {"en": "I'm going [to] the bank.", "vi": "Tôi đang đi ngân hàng."}
+  ],
+  "shadow_tip": "Sau mỗi câu có một khoảng lặng để bạn nói lại. Câu cuối là bẫy: *going to the bank* **không** nói thành gonna.",
+  "quiz": {
+    "type": "word", "label": "bấm vào cụm sẽ bị rút gọn",
+    "intro": "Câu viết ở dạng đầy đủ. Bấm vào **từ đầu tiên của cụm** sẽ bị rút gọn thành *gonna, wanna, gotta, hafta, hasta* (ví dụ bấm *going* trong *going to*). Có câu bẫy.",
+    "items": [
+      {"s": "I am going to call you.", "a": [2], "why": "*going to* + động từ *call* → **gonna**."},
+      {"s": "Do you want to eat?", "a": [2], "why": "*want to* → **wanna**: “d’you wanna eat?”"},
+      {"s": "I have got to go now.", "a": [2], "why": "*got to* → **gotta**. *have* thường rút thành ’ve hoặc bỏ luôn: “I gotta go now.”"},
+      {"s": "She has to work late.", "a": [1], "why": "*has to* → **hasta** {ˈhæstə}."},
+      {"s": "I am going to the bank.", "a": [], "why": "Câu bẫy! *going to* + **nơi chốn** (*the bank*) không rút thành gonna."}
+    ]
+  },
+  "remember": [
+    "*going to* → **gonna** (chỉ khi theo sau là **động từ**).",
+    "*want to / want a* → **wanna** · *got to / got a* → **gotta**.",
+    "*have to* → “hafta”, *has to* → “hasta”, *used to* → “yusta”.",
+    "Khi viết email, bài thi: luôn viết dạng đầy đủ."
+  ]
+},
+{
+  "no": 25, "part": "Phần 6 · Khẩu ngữ", "title": "kinda, sorta, lotta, outta", "en": "Of reduced to /ə/",
+  "kind": "Khẩu ngữ", "level": "B1",
+  "rule": "Ở Bài 14, *of* đọc yếu thành {əv}. Khi từ sau bắt đầu bằng **phụ âm**, người ta còn bỏ luôn /v/, chỉ còn **/ə/**, rồi dính vào từ trước: *kind of* → **kinda**, *a lot of* → **a lotta**, *out of* → **outta**.",
+  "formula": [{"l": "đầy đủ", "t": "kind of"}, "→", {"l": "dạng yếu", "t": "kind_əv"}, "→", {"l": "nghe như", "t": "kin·[da]", "res": 1}],
+  "formula_say": "I'm kind of tired",
+  "facts": [
+    {"h": "Chỉ khi sau là phụ âm", "p": "*a lot of time* → “a lotta time”. Nhưng *a lot of apples* → “a lot-əv apples”: trước nguyên âm thì /v/ **ở lại** để nối (Bài 01)."},
+    {"h": "Danh sách hay gặp", "p": "*kind of → kinda · sort of → sorta · a lot of → a lotta · lots of → lotsa · out of → outta · cup of → cuppa · most of → mosta · a couple of → a coupla*."},
+    {"h": "*kinda / sorta* = “hơi, kiểu như”", "p": "Ngoài nghĩa “loại”, *kinda, sorta* còn được dùng để làm nhẹ câu nói: *I’m kinda busy* (tôi hơi bận)."}
+  ],
+  "ex_hint": "chữ cam là *of* chỉ còn /ə/",
+  "examples": [
+    {"en": "kind_[of] tired", "snd": "kain-də tired", "ipa": "/kaɪndə taɪərd/", "vi": "hơi mệt"},
+    {"en": "sort_[of] like", "snd": "sor-də like", "ipa": "/sɔːrɾə laɪk/", "vi": "kiểu như là"},
+    {"en": "a lot_[of] time", "snd": "ə la-də time", "ipa": "/ə lɑːɾə taɪm/", "vi": "nhiều thời gian"},
+    {"en": "lots_[of] people", "snd": "lot-sə people", "ipa": "/lɑːtsə piːpəl/", "vi": "rất nhiều người"},
+    {"en": "out_[of] money", "snd": "ow-də money", "ipa": "/aʊɾə mʌni/", "vi": "hết tiền"},
+    {"en": "a cup_[of] tea", "snd": "ə cu-pə tea", "ipa": "/ə kʌpə tiː/", "vi": "một tách trà"},
+    {"en": "most_[of] them", "snd": "mos-tə them", "ipa": "/moʊstə ðəm/", "vi": "hầu hết bọn họ"},
+    {"en": "a couple_[of] days", "snd": "ə cup-lə days", "ipa": "/ə kʌplə deɪz/", "vi": "vài ngày"},
+    {"en": "all_[of] my friends", "snd": "all-ə my friends", "ipa": "/ɔːlə maɪ frenz/", "vi": "tất cả bạn tôi"},
+    {"en": "get out_[of] here", "snd": "ge-dow-də here", "ipa": "/geɾ aʊɾə hɪr/", "vi": "ra khỏi đây"}
+  ],
+  "sentences": [
+    {"en": "I'm kind_[of] tired.", "vi": "Tôi hơi mệt."},
+    {"en": "We have_a lot_[of] time.", "vi": "Chúng ta còn nhiều thời gian."},
+    {"en": "Get_out_[of] here!", "vi": "Ra khỏi đây đi! (hoặc: Thật á, không tin nổi!)"},
+    {"en": "Most_[of] them ran_out_of_energy.", "vi": "Hầu hết họ đã cạn sức."},
+    {"en": "A cup_[of] coffee (a)n(d) a lot_[of] love.", "vi": "Một tách cà phê và thật nhiều yêu thương."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào chữ of chỉ còn /ə/",
+    "intro": "Bấm vào **những chữ *of* bị rút còn /ə/** (kinda, lotta, outta…). Nhớ: nếu sau *of* là **nguyên âm** thì /v/ vẫn ở lại.",
+    "items": [
+      {"s": "I am kind of tired.", "a": [3], "why": "*kind of tired* → “kinda tired”."},
+      {"s": "We have a lot of time.", "a": [4], "why": "*a lot of time* → “a lotta time”."},
+      {"s": "Get out of here!", "a": [2], "why": "*out of here* → “outta here”."},
+      {"s": "Most of them ran out of energy.", "a": [1], "why": "*Most of them* → “mosta them”. Bẫy là **of energy**: sau là nguyên âm nên đọc {əv} và nối: “ou-də-ven-ergy”."},
+      {"s": "A cup of coffee and a lot of love.", "a": [2, 7], "why": "“a cuppa coffee” và “a lotta love”."}
+    ]
+  },
+  "remember": [
+    "*of* + **phụ âm** → chỉ còn /ə/: *kinda, sorta, lotta, outta, cuppa*.",
+    "*of* + **nguyên âm** → {əv} nối sang: *a lot of apples*.",
+    "*kinda / sorta* còn để làm nhẹ câu nói: *I’m kinda busy*.",
+    "Viết trang trọng thì luôn viết *kind of, a lot of*."
+  ]
+}
+]

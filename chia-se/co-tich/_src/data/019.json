@@ -1,0 +1,58 @@
+[
+{
+  "no": 19, "title_vi": "Thầy bói xem voi", "title_en": "The Blind Men and the Elephant", "age": "6+",
+  "cover": [["elephant", 20, 20, 100, 100], ["man", 0, 50, 40, 66]],
+  "story": [
+    {
+      "text": "Ngày xưa, có năm ông thầy bói mù ngồi nói chuyện với nhau. Nghe có [elephant|1] đi qua, các ông rủ nhau đến xem con voi trông như thế nào.",
+      "alt": "Ba ông thầy bói và con voi",
+      "scene": {"bg": "land", "items": [["man", 6, 56, 42, 72], ["man", 44, 58, 40, 70], ["man", 82, 56, 42, 72], ["elephant", 126, 30, 112, 112]]}
+    },
+    {
+      "text": "Mỗi ông đưa [hand|2] sờ vào một chỗ. Ông sờ vòi nói: “Voi giống con đỉa.” Ông sờ ngà cãi: “Không phải, voi giống cái đòn càn.”",
+      "alt": "Ông thầy bói đưa tay sờ con voi",
+      "scene": {"bg": "land", "items": [["man", 16, 54, 48, 82], ["hand", 60, 46, 44, 44, "rot:20"], ["elephant", 96, 18, 140, 128]]}
+    },
+    {
+      "text": "Ông sờ [ear|3] bảo: “Sai cả! Voi bè bè như cái [fan|4] lớn.”",
+      "alt": "Tai voi to như cái quạt",
+      "scene": {"bg": "land", "items": [["ear", 24, 30, 86, 86], ["fan", 128, 36, 86, 86]]}
+    },
+    {
+      "text": "Ông sờ [leg|5] cãi: “Voi sừng sững như cái cột đình.” Ông sờ [tail|6] lại bảo: “Voi tun tủn như cái chổi.”",
+      "alt": "Chân voi như cái cột, đuôi voi như cái chổi",
+      "scene": {"bg": "land", "items": [["leg", 20, 28, 86, 110], ["tail", 138, 18, 76, 116]]}
+    },
+    {
+      "text": "Năm ông cãi nhau mãi, ai cũng cho mình đúng, chẳng ai chịu ai. Thật ra, mỗi ông chỉ biết được một phần nhỏ của con voi mà thôi.",
+      "alt": "Các ông thầy bói cãi nhau, con voi đứng nhìn",
+      "scene": {"bg": "land", "items": [["man", 8, 56, 46, 78], ["man", 64, 56, 46, 78, "flip"], ["man", 120, 56, 46, 78], ["elephant", 176, 76, 62, 62]]}
+    }
+  ],
+  "vocab": [
+    {"w": "elephant", "ipa": "*ˈel*.ə.fənt", "pos": "n", "icon": "elephant", "mean": "con voi", "ex": "The **elephant** is very big.", "ex_vi": "Con voi rất to.", "tip": "“ph” đọc là {f}."},
+    {"w": "hand", "ipa": "*hænd*", "pos": "n", "icon": "hand", "mean": "bàn tay", "ex": "Wash your **hands**.", "ex_vi": "Con rửa tay đi.", "tip": "Hai bàn tay: **two hands**."},
+    {"w": "ear", "ipa": "*ɪr*", "pos": "n", "icon": "ear", "mean": "cái tai", "ex": "The elephant has big **ears**.", "ex_vi": "Con voi có đôi tai to.", "tip": "Đọc “ia” rồi cong lưỡi."},
+    {"w": "fan", "ipa": "*fæn*", "pos": "n", "icon": "fan", "mean": "cái quạt", "ex": "Grandma has a paper **fan**.", "ex_vi": "Bà có một cái quạt giấy.", "tip": "{æ}: mở miệng rộng, “phen”."},
+    {"w": "leg", "ipa": "*leɡ*", "pos": "n", "icon": "leg", "mean": "cái chân", "ex": "A dog has four **legs**.", "ex_vi": "Con chó có bốn chân.", "tip": "Bàn chân là **foot**, cả cái chân là **leg**."},
+    {"w": "tail", "ipa": "*teɪl*", "pos": "n", "icon": "tail", "mean": "cái đuôi", "ex": "The cat has a long **tail**.", "ex_vi": "Con mèo có cái đuôi dài.", "tip": "Đọc giống **tale** (truyện kể)."}
+  ],
+  "retell": [
+    {"en": "Five blind men want to know about the **elephant**.", "vi": "Năm ông thầy bói mù muốn biết con voi."},
+    {"en": "They touch it with their **hands**.", "vi": "Họ dùng tay sờ con voi."},
+    {"en": "One man touches the **ear**. “It is like a **fan**!”", "vi": "Một ông sờ tai. “Nó giống cái quạt!”"},
+    {"en": "One man touches the **leg**. “It is like a big pole!”", "vi": "Một ông sờ chân. “Nó giống cái cột to!”"},
+    {"en": "One man touches the **tail**. “It is like a broom!”", "vi": "Một ông sờ đuôi. “Nó giống cái chổi!”"},
+    {"en": "They are all a little right and a little wrong.", "vi": "Ai cũng đúng một chút và sai một chút."}
+  ],
+  "quiz": [
+    {"icon": "elephant", "options": ["elephant", "tail", "ear"], "answer": "elephant"},
+    {"icon": "hand", "options": ["leg", "hand", "fan"], "answer": "hand"},
+    {"icon": "ear", "options": ["ear", "elephant", "hand"], "answer": "ear"},
+    {"icon": "fan", "options": ["tail", "fan", "leg"], "answer": "fan"},
+    {"icon": "leg", "options": ["leg", "ear", "elephant"], "answer": "leg"},
+    {"icon": "tail", "options": ["hand", "fan", "tail"], "answer": "tail"}
+  ],
+  "moral": {"vi": "Muốn hiểu đúng một điều gì, phải xem xét toàn bộ, đừng chỉ nhìn một phần.", "en": "Look at the whole thing, not just one part."}
+}
+]

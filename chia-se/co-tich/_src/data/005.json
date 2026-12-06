@@ -1,0 +1,59 @@
+[
+{
+  "no": 5, "title_vi": "Sự tích dưa hấu", "title_en": "The Watermelon Story", "age": "5+",
+  "cover": [["watermelon", 6, 30, 108, 90]],
+  "story": [
+    {
+      "text": "Mai An Tiêm là con nuôi của [King|1] Hùng. Một lần, An Tiêm nói: “Của cải là do mình làm ra.” Vua nghe vậy, cho là An Tiêm vô ơn nên giận lắm.",
+      "alt": "Vua Hùng nổi giận với An Tiêm",
+      "scene": {"bg": "land", "items": [["king", 36, 38, 58, 98], ["man", 132, 48, 54, 90]]}
+    },
+    {
+      "text": "Vua đày cả nhà An Tiêm ra một hòn [island|2] hoang giữa biển. Họ đi trên một chiếc [boat|3] nhỏ, chỉ mang theo ít lương thực.",
+      "alt": "Nhà An Tiêm đi thuyền ra hòn đảo hoang",
+      "scene": {"bg": "sea", "items": [["island", 130, 72, 108, 54], ["man", 46, 34, 32, 54], ["boat", 10, 36, 106, 100]]}
+    },
+    {
+      "text": "Trên đảo, An Tiêm chăm chỉ làm lụng. Một hôm, anh thấy một đàn [bird|4] ăn một loại quả lạ. Anh nhặt những [seeds|5|siːdz] đen của quả ấy đem gieo.",
+      "alt": "Con chim ăn quả, An Tiêm gieo hạt",
+      "scene": {"bg": "land", "items": [["bird", 10, 14, 86, 86], ["seed", 110, 72, 66, 66], ["man", 180, 50, 50, 86]]}
+    },
+    {
+      "text": "Hạt nảy mầm, mọc thành dây, ra những quả [watermelon|6] to tròn, vỏ xanh, ruột đỏ, ăn vừa ngọt vừa mát. Cả nhà An Tiêm vui lắm.",
+      "alt": "Những quả dưa hấu to bên cạnh An Tiêm",
+      "scene": {"bg": "land", "items": [["watermelon", 8, 66, 80, 80], ["watermelon", 80, 82, 60, 60], ["man", 148, 50, 50, 86], ["woman", 192, 54, 44, 80]]}
+    },
+    {
+      "text": "An Tiêm khắc tên mình lên quả dưa rồi thả xuống [sea|7]. Thuyền buôn vớt được, tìm ra đảo để đổi hàng. Vua biết chuyện, hối hận, cho đón cả nhà An Tiêm về.",
+      "alt": "Quả dưa trôi trên biển, thuyền buôn tìm đến",
+      "scene": {"bg": "sea", "items": [["island", 0, 74, 92, 46], ["watermelon", 92, 96, 40, 40], ["watermelon", 126, 102, 30, 30], ["boat", 150, 44, 90, 90]]}
+    }
+  ],
+  "vocab": [
+    {"w": "king", "ipa": "*kɪŋ*", "pos": "n", "icon": "king", "mean": "nhà vua", "ex": "The **king** lives in a big house.", "ex_vi": "Nhà vua sống trong một ngôi nhà to.", "tip": "Âm cuối {ŋ} giống “ng” trong tiếng Việt."},
+    {"w": "island", "ipa": "*ˈaɪ*.lənd", "pos": "n", "icon": "island", "mean": "hòn đảo", "ex": "There is a tree on the **island**.", "ex_vi": "Có một cái cây trên đảo.", "tip": "Chữ **s** câm: đọc “AI-lần-đ”."},
+    {"w": "boat", "ipa": "*boʊt*", "pos": "n", "icon": "boat", "mean": "con thuyền", "ex": "We go by **boat**.", "ex_vi": "Chúng tớ đi bằng thuyền.", "tip": "{oʊ}: tròn môi dần, giống “âu”."},
+    {"w": "bird", "ipa": "*bɝːd*", "pos": "n", "icon": "bird", "mean": "con chim", "ex": "The **bird** can fly.", "ex_vi": "Con chim biết bay.", "tip": "Cong lưỡi khi đọc {ɝː}, nhớ đọc âm {d} ở cuối."},
+    {"w": "seed", "ipa": "*siːd*", "pos": "n", "icon": "seed", "mean": "hạt giống", "ex": "I plant a **seed**.", "ex_vi": "Tớ gieo một hạt giống.", "tip": "Kéo dài {iː} và nhớ đọc {d} ở cuối."},
+    {"w": "watermelon", "ipa": "*ˈwɑː*.tɚ.mel.ən", "pos": "n", "icon": "watermelon", "mean": "quả dưa hấu", "ex": "This **watermelon** is sweet.", "ex_vi": "Quả dưa hấu này ngọt.", "tip": "Ghép từ **water** (nước) + **melon** (dưa)."},
+    {"w": "sea", "ipa": "*siː*", "pos": "n", "icon": "sea", "mean": "biển", "ex": "Fish live in the **sea**.", "ex_vi": "Cá sống ở biển.", "tip": "Đọc giống hệt **see** (nhìn)."}
+  ],
+  "retell": [
+    {"en": "An Tiem lives with the **king**.", "vi": "An Tiêm sống cùng nhà vua."},
+    {"en": "The king is angry. He sends An Tiem to an **island**.", "vi": "Nhà vua giận. Vua đày An Tiêm ra một hòn đảo."},
+    {"en": "They go there in a small **boat**.", "vi": "Họ đến đó bằng một chiếc thuyền nhỏ."},
+    {"en": "A **bird** eats a fruit. An Tiem plants the black **seeds**.", "vi": "Một con chim ăn quả. An Tiêm gieo những hạt đen."},
+    {"en": "Big green **watermelons** grow.", "vi": "Những quả dưa hấu xanh to lớn lên."},
+    {"en": "He puts a watermelon in the **sea**. The king finds him and brings him home.", "vi": "Anh thả một quả dưa xuống biển. Nhà vua tìm thấy và đón anh về."}
+  ],
+  "quiz": [
+    {"icon": "watermelon", "options": ["watermelon", "boat", "seed"], "answer": "watermelon"},
+    {"icon": "boat", "options": ["island", "boat", "king"], "answer": "boat"},
+    {"icon": "seed", "options": ["bird", "sea", "seed"], "answer": "seed"},
+    {"icon": "island", "options": ["island", "watermelon", "bird"], "answer": "island"},
+    {"icon": "bird", "options": ["king", "bird", "island"], "answer": "bird"},
+    {"icon": "sea", "options": ["sea", "seed", "boat"], "answer": "sea"}
+  ],
+  "moral": {"vi": "Chăm chỉ lao động thì sẽ có cuộc sống tốt đẹp.", "en": "Work hard, and you will do well."}
+}
+]

@@ -1,0 +1,59 @@
+[
+{
+  "no": 17, "title_vi": "Sự tích hoa cúc trắng", "title_en": "The Legend of the White Daisy", "age": "5+",
+  "cover": [["flower", 20, 8, 80, 104]],
+  "story": [
+    {
+      "text": "Ngày xưa, có một [girl|1] nhỏ sống cùng [mother|2] trong một túp lều. Hai mẹ con nghèo nhưng rất thương nhau.",
+      "alt": "Cô bé và mẹ trước túp lều",
+      "scene": {"bg": "land", "items": [["hut", 6, 34, 88, 88], ["woman", 104, 50, 50, 86], ["girl", 166, 58, 46, 78]]}
+    },
+    {
+      "text": "Một hôm, mẹ bị [sick|3] nặng. Cô bé lo lắng, chạy đi tìm thầy thuốc giỏi nhất vùng.",
+      "alt": "Mẹ bị ốm, cô bé lo lắng",
+      "scene": {"bg": "land", "items": [["woman", 30, 50, 50, 86], ["sick", 96, 34, 64, 64], ["girl", 172, 58, 46, 78]]}
+    },
+    {
+      "text": "Trên đường, cô gặp một cụ già rất [old|4], râu tóc bạc phơ. Cụ nói: “Hãy vào rừng hái một bông [flower|5] trắng. Hoa có bao nhiêu cánh, mẹ con sống được bấy nhiêu năm.”",
+      "alt": "Cụ già chỉ đường cho cô bé",
+      "scene": {"bg": "land", "items": [["girl", 36, 58, 46, 78], ["oldman", 104, 36, 60, 100], ["flower", 176, 50, 56, 80]]}
+    },
+    {
+      "text": "Cô bé tìm thấy bông hoa, nhưng nó chỉ có bốn [petals|6|ˈpetəlz]. Thương mẹ, cô khéo léo xé mỗi cánh hoa thành thật nhiều sợi nhỏ.",
+      "alt": "Cô bé xé cánh hoa thành nhiều sợi nhỏ",
+      "scene": {"bg": "land", "items": [["petal", 18, 66, 50, 50, "rot:20"], ["flower", 84, 36, 78, 100], ["girl", 172, 58, 46, 78]]}
+    },
+    {
+      "text": "Bông hoa bây giờ có vô số cánh. Mẹ khỏi bệnh, hai mẹ con sống [happy|7] bên nhau. Người ta gọi loài hoa ấy là hoa cúc trắng.",
+      "alt": "Hai mẹ con vui vẻ bên bông cúc trắng",
+      "scene": {"bg": "land", "items": [["woman", 36, 50, 50, 86], ["girl", 96, 58, 46, 78], ["flower", 166, 44, 64, 92]]}
+    }
+  ],
+  "vocab": [
+    {"w": "girl", "ipa": "*ɡɝːl*", "pos": "n", "icon": "girl", "mean": "cô bé, cô gái", "ex": "The **girl** is kind.", "ex_vi": "Cô bé hiền lành.", "tip": "Bé trai là **boy**, bé gái là **girl**."},
+    {"w": "mother", "ipa": "*ˈmʌð*.ɚ", "pos": "n", "icon": "woman", "mean": "mẹ", "ex": "I love my **mother**.", "ex_vi": "Tớ yêu mẹ.", "tip": "Gọi thân mật là **mom**."},
+    {"w": "sick", "ipa": "*sɪk*", "pos": "adj", "icon": "sick", "mean": "ốm, bệnh", "ex": "I am **sick** today.", "ex_vi": "Hôm nay tớ bị ốm.", "tip": "{ɪ} ngắn và gọn: “xích”."},
+    {"w": "old", "ipa": "*oʊld*", "pos": "adj", "icon": "oldman", "mean": "già, cũ", "ex": "My grandpa is **old**.", "ex_vi": "Ông tớ đã già.", "tip": "Ngược nghĩa: **young** (trẻ) hoặc **new** (mới)."},
+    {"w": "flower", "ipa": "*ˈflaʊ*.ɚ", "pos": "n", "icon": "flower", "mean": "bông hoa", "ex": "This **flower** is white.", "ex_vi": "Bông hoa này màu trắng.", "tip": "Đọc giống **flour** (bột mì)."},
+    {"w": "petal", "ipa": "*ˈpet*.əl", "pos": "n", "icon": "petal", "mean": "cánh hoa", "ex": "The flower has five **petals**.", "ex_vi": "Bông hoa có năm cánh.", "tip": "Giọng Mỹ: “t” đọc nhẹ như “đ”: “PE-đồ”."},
+    {"w": "happy", "ipa": "*ˈhæp*.i", "pos": "adj", "icon": "happy", "mean": "vui, hạnh phúc", "ex": "I am **happy** today.", "ex_vi": "Hôm nay tớ rất vui.", "tip": "{æ}: mở miệng rộng, đọc giữa “a” và “e”."}
+  ],
+  "retell": [
+    {"en": "A little **girl** lives with her **mother**.", "vi": "Một cô bé sống cùng mẹ."},
+    {"en": "Her mother is very **sick**.", "vi": "Mẹ cô bị ốm nặng."},
+    {"en": "An **old** man says, “Find a white **flower**.”", "vi": "Một cụ già nói: “Hãy tìm một bông hoa trắng.”"},
+    {"en": "The flower has only four **petals**.", "vi": "Bông hoa chỉ có bốn cánh."},
+    {"en": "The girl cuts the petals into many small petals.", "vi": "Cô bé xé các cánh hoa thành thật nhiều cánh nhỏ."},
+    {"en": "Her mother is well again. They are **happy**.", "vi": "Mẹ cô khỏi bệnh. Hai mẹ con sống hạnh phúc."}
+  ],
+  "quiz": [
+    {"icon": "flower", "options": ["flower", "petal", "sick"], "answer": "flower"},
+    {"icon": "petal", "options": ["old", "petal", "girl"], "answer": "petal"},
+    {"icon": "sick", "options": ["sick", "happy", "mother"], "answer": "sick"},
+    {"icon": "oldman", "options": ["mother", "flower", "old"], "answer": "old"},
+    {"icon": "happy", "options": ["happy", "girl", "petal"], "answer": "happy"},
+    {"icon": "woman", "options": ["girl", "mother", "sick"], "answer": "mother"}
+  ],
+  "moral": {"vi": "Lòng hiếu thảo có thể làm nên điều kì diệu.", "en": "Love can make wonderful things happen."}
+}
+]

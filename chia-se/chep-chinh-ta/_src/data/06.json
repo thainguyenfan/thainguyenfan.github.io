@@ -1,0 +1,122 @@
+[
+{"t":"Asking for Directions","vi":"Hỏi đường","lv":"A1","s":[
+["Excuse me, where is the post office?","Xin lỗi, bưu điện ở đâu ạ?","Ngữ điệu","Câu hỏi có **where**: giọng **xuống** ở cuối. **where is the** → “wair-iz-thə”."],
+["Go straight and turn left at the bank.","Đi thẳng rồi rẽ trái ở ngân hàng.","Nuốt âm","**straight and** → “strai-dən”. **left at the** → “lef-tə-thə”."],
+["Is it far from here?","Có xa đây không ạ?","Nối âm","**Is it** → “i-zit”. **from here** → “frəm-meer”: h nhẹ."],
+["No, it is about five minutes on foot.","Không, đi bộ khoảng năm phút.","Nối âm","**about five minutes on foot** → “ə-bau five mi-nit-son foot”."],
+["You will see it on your right.","Bạn sẽ thấy nó bên tay phải.","Nối âm","**see it on your** → “see-yi-don-yər”."],
+["It is next to a big supermarket.","Nó ở cạnh một siêu thị lớn.","Nuốt âm","**next to a** → “nex-tə-wə”: t của next mất."],
+["Thank you so much for your help.","Cảm ơn bạn đã giúp nhiều.","Âm yếu","**for your help** → “fər-yər help”: hai từ đầu rất nhẹ."],
+["You are welcome.","Không có gì.","Âm yếu","**You are** → “yoo-wər” hoặc **you’re** {jər}, rất nhẹ."],
+["I walked there and found it easily.","Mình đi bộ đến đó và tìm thấy dễ dàng.","Đuôi -ed","**walked** → “wawkt” (t); **found it** → “foun-dit”."],
+["People here are very friendly.","Người ở đây rất thân thiện.","Nuốt âm","**friendly** → “fren-lee”: d gần như mất."]
+]},
+{"t":"Ordering Food","vi":"Gọi món","lv":"A1","s":[
+["Good evening, a table for two, please.","Chào buổi tối, cho bàn hai người ạ.","Dễ nhầm","**for two** nghe như “four two”. **table for** → “tay-bəl-fər”."],
+["The waiter gave us the menu.","Anh phục vụ đưa thực đơn cho tụi mình.","Âm yếu","**gave us the** → “gay-vəs-thə”: us rất nhẹ."],
+["What would you like to drink?","Anh chị muốn uống gì?","Nối âm","**would you** → “wu-jə”: d + y thành âm “j”."],
+["I would like a glass of orange juice.","Cho mình một ly nước cam.","Âm yếu","**glass of orange** → “glas-sə-vor-inj”."],
+["My wife ordered a bowl of soup.","Vợ mình gọi một tô súp.","Đuôi -ed","**ordered a** → “or-dər-də”: -ed đọc d, dính sang a."],
+["I had grilled fish with rice.","Mình ăn cá nướng với cơm.","Đuôi -ed","**grilled fish** → “grild fish”: d rất nhẹ."],
+["The food came very quickly.","Đồ ăn ra rất nhanh.","Âm cuối","**quickly**: k trong quick không bật hơi trước l."],
+["Everything was hot and delicious.","Món nào cũng nóng và ngon.","Âm yếu","**was hot and** → “wəz-ha-dən”."],
+["Can we have the bill, please?","Cho tụi mình tính tiền nhé?","Âm yếu","**Can we** → “kən-wi”: can đọc nhẹ {kən}."],
+["We left a small tip for the waiter.","Tụi mình để lại ít tiền boa cho anh phục vụ.","Nuốt âm","**left a** → “lef-tə”. **tip for the** → “tip-fər-thə”."]
+]},
+{"t":"At the Hotel","vi":"Ở khách sạn","lv":"A1","s":[
+["We arrived at the hotel at three.","Tụi mình đến khách sạn lúc ba giờ.","Đuôi -ed","**arrived at the** → “ə-rai-və-də-thə”: -ed đọc d, dính sang at."],
+["I have a reservation for two nights.","Tôi đã đặt phòng hai đêm.","Trọng âm","**reservation** nhấn âm 3: re-zər-**VAY**-shən."],
+["The woman asked for my passport.","Cô lễ tân hỏi hộ chiếu của mình.","Đuôi -ed","**asked** → “askt”: -ed đọc t, rất khó nghe."],
+["Our room is on the fifth floor.","Phòng tụi mình ở tầng năm.","Âm cuối","**fifth** {fɪfθ}: cụm fθ cuối rất khó, dễ nghe thành “fif”."],
+["It has a big bed and a nice view.","Phòng có giường lớn và cảnh đẹp.","Nối âm","**bed and a** → “be-də-nə”."],
+["Breakfast is from six to ten.","Bữa sáng từ sáu đến mười giờ.","Âm yếu","**from six to ten** → “frəm six-tə ten”."],
+["The air conditioner does not work.","Máy lạnh không chạy.","Rút gọn","**does not** ngoài đời là **doesn’t**. **air conditioner** → “air-kən-di-shə-nər”."],
+["I called the front desk.","Mình gọi lễ tân.","Đuôi -ed","**called** → “cawld”: d nhẹ. **front desk**: t mất."],
+["A man came and fixed it.","Một anh đến sửa.","Đuôi -ed","**fixed it** → “fik-stit”: -ed đọc t, dính sang it."],
+["We slept very well that night.","Đêm đó tụi mình ngủ rất ngon.","Âm cuối","**slept** có pt cuối. **that night**: t của that mất."]
+]},
+{"t":"Buying a Train Ticket","vi":"Mua vé tàu","lv":"A1","s":[
+["I want to go to Hue by train.","Mình muốn đi Huế bằng tàu.","Rút gọn","**want to go to** → “wanna go-də”: hai chữ to đều rất nhẹ."],
+["I went to the station early.","Mình ra ga sớm.","Nuốt âm","**went to the**: t của went nhập vào t của to."],
+["The line at the ticket office was long.","Hàng ở quầy vé rất dài.","T kiểu Mỹ","**at the ticket office** → “ət-thə ti-ki-daw-fis”."],
+["One ticket to Hue, please.","Cho một vé đi Huế ạ.","Nuốt âm","**ticket to**: t cuối của ticket nhập với to."],
+["Do you want a sleeper or a seat?","Anh muốn giường nằm hay ghế ngồi?","Ngữ điệu","Câu hỏi lựa chọn: giọng **lên** ở sleeper, **xuống** ở seat."],
+["I want a sleeper, please.","Cho mình giường nằm.","Nối âm","**want a** → “wan-nə”."],
+["It costs five hundred thousand dong.","Giá năm trăm nghìn đồng.","Âm cuối","**costs** có sts cuối. **hundred** → “hun-drəd”."],
+["The train leaves at eight tonight.","Tàu chạy lúc tám giờ tối nay.","Nối âm","**leaves at eight** → “leev-zə-deight”."],
+["I bought some water and snacks.","Mình mua ít nước và đồ ăn vặt.","Âm câm","**bought** {bɑːt}: gh câm. **water and** → “wa-də-rən”."],
+["I could not wait for the trip.","Mình nóng lòng chờ chuyến đi.","Rút gọn","**could not** → **couldn’t** {ˈkʊdənt}: l câm, t nhẹ."]
+]},
+{"t":"A Busy Monday","vi":"Thứ Hai bận rộn","lv":"A1","s":[
+["Monday is always my busiest day.","Thứ Hai luôn là ngày bận nhất của mình.","Âm câm","**busiest** → “bi-zee-yəst”: u đọc như i."],
+["I woke up late this morning.","Sáng nay mình dậy trễ.","Âm cuối","**woke up** → “wo-kup”: k dính sang up."],
+["I did not have time for breakfast.","Mình không kịp ăn sáng.","Rút gọn","**did not** → **didn’t** {ˈdɪdənt}. **time for** → “time-fər”."],
+["The traffic was terrible.","Kẹt xe kinh khủng.","Trọng âm","**terrible** nhấn âm 1: **TER**-ə-bəl."],
+["I got to the office at nine thirty.","Chín giờ rưỡi mình mới tới công ty.","T kiểu Mỹ","**got to** → “ga-də”. **thirty** → “thur-dy”."],
+["My boss wanted a report by noon.","Sếp muốn có báo cáo trước trưa.","Đuôi -ed","**wanted a** → “wan-ni-də”: -ed sau t đọc {ɪd}."],
+["I worked without a break.","Mình làm việc không nghỉ.","Đuôi -ed","**worked** → “workt”. **without a** → “wi-thau-də”."],
+["I finished it just in time.","Mình xong vừa kịp giờ.","Nối âm","**finished it** → “fi-nish-tit”. **just in time** → “jəs-tin time”."],
+["In the afternoon, I had three meetings.","Buổi chiều mình có ba cuộc họp.","T kiểu Mỹ","**meetings** → “mee-dingz”."],
+["I went home very tired.","Mình về nhà rất mệt.","Nuốt âm","**went home**: t của went gần như mất."]
+]},
+{"t":"Going to the Gym","vi":"Đi tập gym","lv":"A1","s":[
+["I started going to the gym last month.","Mình bắt đầu đi tập gym từ tháng trước.","Đuôi -ed","**started** → “star-did”: -ed sau t đọc {ɪd}. **last month**: t mất."],
+["I go three times a week.","Mình đi ba lần một tuần.","Nối âm","**times a week** → “taim-zə week”."],
+["I usually go after work.","Mình thường đi sau giờ làm.","Trọng âm","**usually** → “yoo-zhə-lee”, nhấn **YOO**."],
+["First, I run for twenty minutes.","Đầu tiên, mình chạy hai mươi phút.","Âm yếu","**run for** → “run-fər”. **twenty** → “twen-ny”."],
+["Then I lift some weights.","Sau đó mình nâng tạ.","Âm câm","**weights** {weɪts}: gh câm. **lift some**: t nhẹ."],
+["A trainer showed me what to do.","Một huấn luyện viên chỉ mình cách tập.","Nối âm","**what to do** → “wa-də do”: t thành d."],
+["It was hard at the beginning.","Lúc đầu rất vất vả.","T kiểu Mỹ","**hard at the** → “har-də-thə”."],
+["My legs hurt for three days.","Chân mình đau ba ngày liền.","Âm yếu","**hurt for** → “hurt-fər”: t không bật hơi."],
+["Now I feel stronger and healthier.","Giờ mình thấy khỏe mạnh hơn.","Âm yếu","**stronger and** → “strong-gə-rən”."],
+["I want to keep going.","Mình muốn tiếp tục.","Rút gọn","**want to** → “wanna”. **keep going**: p không bật hơi."]
+]},
+{"t":"Online Shopping","vi":"Mua hàng online","lv":"A1","s":[
+["I like shopping online.","Mình thích mua sắm online.","Nối âm","**shopping online** → “sha-ping-on-line”."],
+["It is easy and fast.","Vừa dễ vừa nhanh.","Âm yếu","**easy and fast** → “ee-zee-yən fast”."],
+["Last week, I ordered a pair of shoes.","Tuần trước mình đặt một đôi giày.","Âm yếu","**pair of** → “pair-ə”: of chỉ còn {ə}."],
+["I paid with my credit card.","Mình trả bằng thẻ tín dụng.","T kiểu Mỹ","**credit card** → “cre-dit card”: t cuối không bật hơi."],
+["The shoes arrived two days later.","Hai ngày sau giày tới.","Đuôi -ed","**arrived** → “ə-raivd”: d rất nhẹ."],
+["But they were too small.","Nhưng giày bị chật.","Dễ nhầm","**too** giống **two**. **they were** → “they-wər”."],
+["I sent them back.","Mình gửi trả lại.","Âm yếu","**sent them back** → “sen-əm back”: th mất."],
+["The shop gave me a bigger size.","Tiệm đổi cho mình cỡ lớn hơn.","Nối âm","**gave me a** → “gave-mee-yə”."],
+["Now they fit perfectly.","Giờ thì vừa khít.","Âm cuối","**fit perfectly**: t không bật hơi. **perfectly** → “per-fik-lee”, t mất."],
+["I will shop there again.","Mình sẽ mua ở đó nữa.","Nối âm","**there again** → “there-rə-gen”: r nối sang again."]
+]},
+{"t":"A Movie Night","vi":"Tối xem phim","lv":"A1","s":[
+["On Friday night, we went to the cinema.","Tối thứ Sáu, tụi mình đi xem phim.","Nuốt âm","**went to the** → “wen-tə-thə”: t của went nhập vào to."],
+["We bought tickets online.","Tụi mình mua vé online.","Âm câm","**bought** {bɑːt}: gh câm. **tickets** → “ti-kits”."],
+["The movie started at eight.","Phim bắt đầu lúc tám giờ.","Đuôi -ed","**started at eight** → “star-di-də-deight”."],
+["We got some popcorn and drinks.","Tụi mình mua bắp rang và nước.","Âm yếu","**popcorn and drinks** → “pop-cor-nən drinks”."],
+["It was a funny movie.","Đó là một bộ phim hài.","Âm yếu","**It was a** → “it-wə-zə”."],
+["Everyone laughed a lot.","Ai cũng cười rất nhiều.","Âm câm","**laughed** {læft}: gh đọc f, -ed đọc t."],
+["My friend cried at the end.","Bạn mình khóc ở đoạn cuối.","Đuôi -ed","**cried at the end** → “crai-də-thee-yend”."],
+["The movie was about two hours long.","Phim dài khoảng hai tiếng.","Âm câm","**hours** {aʊrz}: h câm."],
+["After that, we had dinner together.","Sau đó tụi mình ăn tối cùng nhau.","T kiểu Mỹ","**After that** → “af-tər that”. **had dinner**: d nhẹ."],
+["It was a great night.","Đó là một buổi tối tuyệt vời.","Nối âm","**great night**: t của great gần như mất."]
+]},
+{"t":"Rainy Season","vi":"Mùa mưa","lv":"A1","s":[
+["The rainy season starts in May.","Mùa mưa bắt đầu từ tháng Năm.","Nối âm","**starts in May** → “star-tsin May”."],
+["It rains almost every afternoon.","Chiều nào cũng mưa.","Nối âm","**rains almost** → “rain-zawl-most”."],
+["The rain is short but very heavy.","Mưa ngắn nhưng rất to.","Âm yếu","**but** rất nhẹ {bət}. **heavy** → “he-vee”."],
+["Some streets get flooded.","Vài con đường bị ngập.","Đuôi -ed","**flooded** → “flə-did”: -ed sau d đọc {ɪd}."],
+["I always carry a raincoat in my bag.","Mình luôn mang áo mưa trong túi.","Nối âm","**carry a** → “ca-ree-yə”. **raincoat in** → “rain-co-din”."],
+["Yesterday, I forgot it at home.","Hôm qua mình để quên ở nhà.","Nối âm","**forgot it at home** → “fər-ga-di-də home”: một chuỗi t thành d."],
+["I got wet on the way to work.","Mình bị ướt trên đường đi làm.","T kiểu Mỹ","**got wet on** → “ga(t) we-don”."],
+["My shoes were full of water.","Giày mình đầy nước.","Âm yếu","**full of water** → “ful-lə wa-dər”."],
+["My coworker lent me a towel.","Đồng nghiệp cho mình mượn khăn.","Nối âm","**lent me a** → “len-mee-yə”: t mất."],
+["I will never forget my raincoat again.","Mình sẽ không bao giờ quên áo mưa nữa.","Trọng âm","**forget** nhấn âm 2: fər-**GET**. **again**: ə-**GEN**."]
+]},
+{"t":"At the Bank","vi":"Ở ngân hàng","lv":"A1","s":[
+["I went to the bank this morning.","Sáng nay mình đi ngân hàng.","Nuốt âm","**went to the** → “wen-tə-thə”."],
+["I wanted to open a new account.","Mình muốn mở tài khoản mới.","Nối âm","**open a new account** → “o-pə-nə new ə-count”."],
+["I took a number and waited.","Mình lấy số rồi chờ.","Đuôi -ed","**took a** → “too-kə”. **waited** → “way-did”."],
+["There were many people in line.","Có rất nhiều người xếp hàng.","Âm yếu","**There were** → “there-wər”: were rất nhẹ."],
+["After twenty minutes, it was my turn.","Sau hai mươi phút thì đến lượt mình.","Âm yếu","**it was my** → “it-wəz my”."],
+["The young man asked for my ID card.","Anh nhân viên hỏi căn cước của mình.","Đuôi -ed","**asked for** → “ask-fər”: -ed (t) gần như mất trước f."],
+["I filled in a form.","Mình điền vào một tờ đơn.","Đuôi -ed","**filled in a** → “fil-di-nə”: d dính sang in."],
+["He gave me a bank card.","Anh ấy đưa mình thẻ ngân hàng.","Nối âm","**gave me a** → “gave-mee-yə”."],
+["The whole thing took forty minutes.","Mọi thứ mất bốn mươi phút.","Âm câm","**whole** {hoʊl}: w câm. **took forty**: k không bật hơi."],
+["Now I can pay with my phone.","Giờ mình trả tiền bằng điện thoại được rồi.","Âm yếu","**can** đọc nhẹ {kən} khi không nhấn."]
+]}
+]

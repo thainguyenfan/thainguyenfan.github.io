@@ -1,0 +1,59 @@
+[
+{
+  "no": 14, "title_vi": "Ba lưỡi rìu", "title_en": "The Three Axes", "age": "5+",
+  "cover": [["goldaxe", 4, 20, 60, 60], ["silver", 56, 26, 60, 60], ["axe", 30, 60, 56, 56]],
+  "story": [
+    {
+      "text": "Ngày xưa, có một chàng tiều phu nghèo. Tài sản của anh chỉ có một chiếc [axe|1] sắt cũ. Ngày ngày, anh vào rừng chặt [wood|2] đem về bán.",
+      "alt": "Chàng tiều phu với chiếc rìu và bó củi",
+      "scene": {"bg": "land", "items": [["man", 28, 50, 52, 88], ["axe", 88, 70, 54, 60], ["wood", 150, 76, 84, 64]]}
+    },
+    {
+      "text": "Một hôm, anh chặt cây bên bờ [river|3]. Chiếc rìu trượt khỏi tay, rơi tõm xuống dòng nước sâu.",
+      "alt": "Chiếc rìu rơi xuống sông",
+      "scene": {"bg": "river", "items": [["man", 36, 50, 52, 88], ["axe", 154, 98, 38, 38, "rot:60"]]}
+    },
+    {
+      "text": "Chàng ngồi khóc, rất [sad|4]. Bỗng một ông cụ rất [old|5], râu tóc bạc phơ hiện lên hỏi: “Vì sao con khóc?” Chàng kể lại mọi chuyện.",
+      "alt": "Ông cụ râu tóc bạc phơ hiện lên",
+      "scene": {"bg": "river", "items": [["man", 30, 50, 52, 88], ["oldman", 136, 36, 60, 100]]}
+    },
+    {
+      "text": "Ông cụ lặn xuống sông, mang lên một chiếc rìu bằng [gold|6]. Chàng nói: “Không phải của con.” Lần hai, ông mang lên rìu bằng [silver|7]. Chàng vẫn lắc đầu.",
+      "alt": "Ông cụ đưa ra rìu vàng và rìu bạc",
+      "scene": {"bg": "river", "items": [["oldman", 16, 38, 58, 96], ["goldaxe", 88, 44, 64, 64], ["silver", 160, 50, 64, 64]]}
+    },
+    {
+      "text": "Lần thứ ba, ông mang lên chiếc rìu sắt cũ. Chàng mừng rỡ: “Đây đúng là rìu của con!” Ông cụ khen chàng thật thà, tặng luôn cả ba lưỡi rìu.",
+      "alt": "Chàng tiều phu vui mừng nhận ba lưỡi rìu",
+      "scene": {"bg": "land", "items": [["man", 16, 50, 52, 88], ["axe", 76, 84, 44, 44], ["goldaxe", 114, 84, 44, 44], ["silver", 152, 84, 44, 44], ["oldman", 196, 50, 40, 70]]}
+    }
+  ],
+  "vocab": [
+    {"w": "axe", "ipa": "*æks*", "pos": "n", "icon": "axe", "mean": "cái rìu", "ex": "He cuts wood with an **axe**.", "ex_vi": "Anh ấy chặt củi bằng rìu.", "tip": "Người Mỹ thường viết **ax**."},
+    {"w": "wood", "ipa": "*wʊd*", "pos": "n", "icon": "wood", "mean": "gỗ, củi", "ex": "We need **wood** for the fire.", "ex_vi": "Chúng ta cần củi để nhóm lửa.", "tip": "Đọc giống hệt **would**."},
+    {"w": "river", "ipa": "*ˈrɪv*.ɚ", "pos": "n", "icon": "river", "mean": "con sông", "ex": "The **river** is long.", "ex_vi": "Con sông rất dài.", "tip": "Âm {v}: răng trên chạm môi dưới."},
+    {"w": "sad", "ipa": "*sæd*", "pos": "adj", "icon": "sad", "mean": "buồn", "ex": "Why are you **sad**?", "ex_vi": "Sao bạn buồn thế?", "tip": "Ngược nghĩa: **happy** (vui)."},
+    {"w": "old", "ipa": "*oʊld*", "pos": "adj", "icon": "oldman", "mean": "già, cũ", "ex": "My grandpa is **old**.", "ex_vi": "Ông tớ đã già.", "tip": "Ngược nghĩa: **young** (trẻ) hoặc **new** (mới)."},
+    {"w": "gold", "ipa": "*ɡoʊld*", "pos": "n", "icon": "goldaxe", "mean": "vàng (kim loại)", "ex": "I see a lot of **gold**.", "ex_vi": "Tớ thấy rất nhiều vàng.", "tip": "Màu vàng là **yellow**, còn **gold** là vàng bạc."},
+    {"w": "silver", "ipa": "*ˈsɪl*.vɚ", "pos": "n", "icon": "silver", "mean": "bạc", "ex": "This spoon is **silver**.", "ex_vi": "Chiếc thìa này bằng bạc.", "tip": "Huy chương bạc: **silver medal**."}
+  ],
+  "retell": [
+    {"en": "A poor man cuts **wood** with his **axe**.", "vi": "Một người nghèo chặt củi bằng chiếc rìu."},
+    {"en": "His axe falls into the **river**.", "vi": "Chiếc rìu rơi xuống sông."},
+    {"en": "He is very **sad**.", "vi": "Anh ấy rất buồn."},
+    {"en": "An **old** man shows him a **gold** axe and a **silver** axe.", "vi": "Một ông cụ đưa anh xem một chiếc rìu vàng và một chiếc rìu bạc."},
+    {"en": "He says, “No, they are not mine.”", "vi": "Anh nói: “Không, chúng không phải của tôi.”"},
+    {"en": "The old man gives him all three axes.", "vi": "Ông cụ tặng anh cả ba chiếc rìu."}
+  ],
+  "quiz": [
+    {"icon": "axe", "options": ["axe", "wood", "gold"], "answer": "axe"},
+    {"icon": "wood", "options": ["river", "wood", "sad"], "answer": "wood"},
+    {"icon": "river", "options": ["river", "silver", "old"], "answer": "river"},
+    {"icon": "sad", "options": ["gold", "sad", "axe"], "answer": "sad"},
+    {"icon": "goldaxe", "options": ["silver", "old", "gold"], "answer": "gold"},
+    {"icon": "silver", "options": ["silver", "river", "wood"], "answer": "silver"}
+  ],
+  "moral": {"vi": "Thật thà là đức tính quý nhất, người thật thà sẽ được đền đáp.", "en": "Always tell the truth."}
+}
+]

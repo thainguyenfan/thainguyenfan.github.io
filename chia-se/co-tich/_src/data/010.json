@@ -1,0 +1,58 @@
+[
+{
+  "no": 10, "title_vi": "Sự tích Hồ Gươm", "title_en": "The Legend of Sword Lake", "age": "6+",
+  "cover": [["turtle", 6, 50, 108, 70], ["sword", 54, 0, 56, 56]],
+  "story": [
+    {
+      "text": "Ngày xưa, có anh đánh cá tên là Lê Thận. Một đêm, anh quăng [net|1] xuống sông. Ba lần kéo lên, lần nào cũng chỉ thấy một thanh sắt. Nhìn kĩ, đó là một lưỡi [sword|2].",
+      "alt": "Anh đánh cá kéo lưới bên sông",
+      "scene": {"bg": "river", "items": [["man", 30, 48, 52, 88], ["net", 108, 44, 84, 84]]}
+    },
+    {
+      "text": "Chủ tướng Lê Lợi tìm thấy một chuôi gươm nạm ngọc trên ngọn cây đa. Đem tra vào lưỡi gươm thì vừa như in. Từ đó, nghĩa quân đánh đâu thắng đó.",
+      "alt": "Lê Lợi cầm gươm thần dưới gốc đa",
+      "scene": {"bg": "land", "items": [["banyan", 0, 10, 124, 134], ["hero", 128, 46, 52, 90], ["sword", 182, 56, 52, 60]]}
+    },
+    {
+      "text": "Đuổi được giặc Minh, Lê Lợi lên làm [king|3]. Đất nước thanh bình, nhân dân vui vẻ làm ăn.",
+      "alt": "Lê Lợi lên ngôi vua, mọi người vui mừng",
+      "scene": {"bg": "land", "items": [["king", 70, 36, 60, 100], ["children", 150, 54, 84, 84]]}
+    },
+    {
+      "text": "Một hôm, vua cưỡi chiếc [boat|4] rồng dạo chơi trên [lake|5] Tả Vọng, mặt nước xanh trong, gió thổi mát rượi.",
+      "alt": "Nhà vua đi thuyền trên hồ",
+      "scene": {"bg": "river", "items": [["king", 100, 26, 34, 58], ["boat", 60, 40, 124, 112]]}
+    },
+    {
+      "text": "Bỗng một con [turtle|6] vàng nổi lên: “Xin bệ hạ hoàn gươm lại cho Long Quân!” Vua trao gươm, rùa ngậm lấy rồi lặn xuống. Từ đó, hồ có tên là Hồ Gươm.",
+      "alt": "Rùa vàng nổi lên nhận lại thanh gươm",
+      "scene": {"bg": "sea", "items": [["king", 34, 32, 30, 52], ["boat", 8, 44, 100, 92], ["turtle", 126, 74, 96, 64], ["sword", 186, 34, 44, 50, "rot:-20"]]}
+    }
+  ],
+  "vocab": [
+    {"w": "net", "ipa": "*net*", "pos": "n", "icon": "net", "mean": "cái lưới", "ex": "He catches fish with a **net**.", "ex_vi": "Anh ấy bắt cá bằng lưới.", "tip": "Ngắn gọn “nét”, bật nhẹ {t}."},
+    {"w": "sword", "ipa": "*sɔːrd*", "pos": "n", "icon": "sword", "mean": "thanh gươm", "ex": "The **sword** is long.", "ex_vi": "Thanh gươm rất dài.", "tip": "Chữ **w** câm: đọc “so-rd”."},
+    {"w": "king", "ipa": "*kɪŋ*", "pos": "n", "icon": "king", "mean": "nhà vua", "ex": "The **king** lives in a big house.", "ex_vi": "Nhà vua sống trong một ngôi nhà to.", "tip": "Âm cuối {ŋ} giống “ng” trong tiếng Việt."},
+    {"w": "boat", "ipa": "*boʊt*", "pos": "n", "icon": "boat", "mean": "con thuyền", "ex": "We go by **boat**.", "ex_vi": "Chúng tớ đi bằng thuyền.", "tip": "{oʊ}: tròn môi dần, giống “âu”."},
+    {"w": "lake", "ipa": "*leɪk*", "pos": "n", "icon": "lake", "mean": "cái hồ", "ex": "There are fish in the **lake**.", "ex_vi": "Có cá trong hồ.", "tip": "{eɪ} giống “ây”: “lêik”."},
+    {"w": "turtle", "ipa": "*ˈtɝː*.təl", "pos": "n", "icon": "turtle", "mean": "con rùa", "ex": "The **turtle** is slow.", "ex_vi": "Con rùa chậm chạp.", "tip": "Cong lưỡi ở {ɝː}."}
+  ],
+  "retell": [
+    {"en": "A fisherman finds a **sword** in his **net**.", "vi": "Một anh đánh cá tìm thấy lưỡi gươm trong lưới."},
+    {"en": "Le Loi uses the sword. He wins the war.", "vi": "Lê Lợi dùng thanh gươm. Ông thắng trận."},
+    {"en": "He becomes the **king**.", "vi": "Ông lên làm vua."},
+    {"en": "One day, the king goes out in a **boat** on the **lake**.", "vi": "Một hôm, vua đi thuyền trên hồ."},
+    {"en": "A golden **turtle** comes up.", "vi": "Một con rùa vàng nổi lên."},
+    {"en": "The king gives the sword back to the turtle.", "vi": "Nhà vua trả thanh gươm cho rùa."}
+  ],
+  "quiz": [
+    {"icon": "turtle", "options": ["turtle", "net", "lake"], "answer": "turtle"},
+    {"icon": "sword", "options": ["boat", "sword", "king"], "answer": "sword"},
+    {"icon": "net", "options": ["net", "turtle", "sword"], "answer": "net"},
+    {"icon": "boat", "options": ["lake", "king", "boat"], "answer": "boat"},
+    {"icon": "lake", "options": ["lake", "boat", "net"], "answer": "lake"},
+    {"icon": "king", "options": ["sword", "king", "turtle"], "answer": "king"}
+  ],
+  "moral": {"vi": "Truyện giải thích tên gọi Hồ Gươm và ca ngợi cuộc kháng chiến chính nghĩa của dân tộc.", "en": "This story tells how Sword Lake got its name."}
+}
+]

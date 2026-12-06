@@ -1,0 +1,259 @@
+[
+{
+  "no": 57, "title_vi": "Hệ thống mười năm tuổi", "title_en": "The Ten-Year-Old Legacy Code", "topic": "Phần mềm · Bảo trì",
+  "story": [
+    "Tôi được giao bảo trì một hệ thống [legacy|1] mười năm tuổi, viết bằng PHP đời cũ. Không có test, không có tài liệu, người viết đã nghỉ việc từ lâu.",
+    "Hệ thống [fragile|3] tới mức sửa một dòng ở trang thanh toán thì trang báo cáo bỗng lỗi. Phần lớn logic là [undocumented|6], muốn hiểu thì phải đọc từng dòng, đoán xem người viết đã nghĩ gì.",
+    "Ý tưởng đập đi [rewrite|4] lại từ đầu bằng công nghệ mới nghe rất [tempting|7]. Nhưng anh tech lead cảnh báo: viết lại toàn bộ sẽ mất cả năm, trong khi khách vẫn cần hệ thống chạy mỗi ngày.",
+    "Thay vào đó, team chọn [refactor|2] [gradually|5]: mỗi lần sửa bug thì viết thêm test cho phần đó, tách dần từng module nhỏ. Một năm sau, nửa hệ thống đã sạch sẽ, mà khách chưa từng thấy nó ngừng chạy."
+  ],
+  "vocab": [
+    {"w": "legacy", "ipa": "*ˈleɡ*.ə.si", "pos": "n, adj", "mean": "di sản; (phần mềm) cũ, kế thừa lại", "syn": "≈ inheritance · legacy system / code", "ex": "We still use a **legacy** system for payroll.", "hook": "di sản để lại cho đời sau → code “để lại” cho người sau", "trap": "nhấn LEG; “g” đọc {ɡ}"},
+    {"w": "refactor", "ipa": "ˌriː*ˈfæk*.tɚ", "pos": "v", "mean": "tái cấu trúc code (không đổi chức năng)", "syn": "≈ restructure, clean up code", "ex": "We spent a week **refactoring** the payment module.", "hook": "re (lại) + **factor** (thành phần) → sắp xếp lại các phần", "trap": "nhấn FAC"},
+    {"w": "fragile", "ipa": "*ˈfrædʒ*.əl", "pos": "adj", "mean": "dễ vỡ, mong manh", "syn": "≈ delicate, unstable · ≠ robust", "ex": "The old code is very **fragile**.", "hook": "chữ **FRAGILE** in trên thùng hàng dễ vỡ", "trap": "Mỹ đọc {ˈfrædʒ.əl}; Anh đọc {ˈfrædʒ.aɪl}"},
+    {"w": "rewrite", "ipa": "ˌriː*ˈraɪt*", "pos": "v, n", "mean": "viết lại", "syn": "≈ redo, rebuild · rewrite from scratch", "ex": "Should we **rewrite** the app from scratch?", "hook": "re (lại) + **write** (viết)", "trap": "động từ nhấn WRITE; danh từ nhấn RE"},
+    {"w": "gradually", "ipa": "*ˈɡrædʒ*.u.ə.li", "pos": "adv", "toeic": true, "mean": "dần dần", "syn": "≈ step by step · ≠ suddenly · (adj) gradual", "ex": "Sales are **gradually** increasing.", "hook": "**grade** (bậc) → đi từng bậc một", "trap": "“d” đọc {dʒ}"},
+    {"w": "undocumented", "ipa": "ʌn*ˈdɑː*.kjə.men.tɪd", "pos": "adj", "mean": "không có tài liệu ghi lại", "syn": "≈ unrecorded · ≠ documented", "ex": "Much of the old code is **undocumented**.", "hook": "un (không) + **documented** (có tài liệu)", "trap": "nhấn DOC"},
+    {"w": "tempting", "ipa": "*ˈtemp*.tɪŋ", "pos": "adj", "mean": "hấp dẫn, đầy cám dỗ", "syn": "≈ attractive, appealing · (v) tempt", "ex": "It’s **tempting** to skip testing, but don’t.", "hook": "**tempt** (cám dỗ) → như món ăn hấp dẫn", "trap": "“p” đọc nhẹ; nhấn TEMP"}
+  ],
+  "stress": [
+    "**LEG**·a·cy",
+    "**FAC**·tor -> re·**FAC**·tor",
+    "**GRAD**·u·al -> **GRAD**·u·al·ly",
+    "**DOC**·u·ment -> un·**DOC**·u·ment·ed"
+  ],
+  "rules": [
+    "Hai hướng: **rewrite from scratch** (viết lại từ đầu) vs **refactor gradually** (cải tạo dần)."
+  ],
+  "quiz": {
+    "bank": ["legacy", "fragile", "rewrite", "gradually", "tempting"],
+    "items": [
+      ["Handle the package with care; it’s ___.", "fragile"],
+      ["The founder left a great ___ at the company.", "legacy"],
+      ["The weather will ___ improve over the weekend.", "gradually"],
+      ["The discount offer is very ___.", "tempting"],
+      ["The editor asked me to ___ the introduction.", "rewrite"]
+    ]
+  }
+},
+{
+  "no": 58, "title_vi": "Hóa đơn quá hạn", "title_en": "The Overdue Invoice", "topic": "Tài chính · Kế toán",
+  "story": [
+    "Công ty tôi làm xong dự án cho một khách hàng từ ba tháng trước, gửi [invoice|1] đúng hạn, nhưng tới giờ vẫn chưa nhận được tiền. Khoản thanh toán đã [overdue|2] sáu mươi ngày.",
+    "Phòng [accounting|4] gửi email [reminder|7] lần thứ ba, lời lẽ vẫn lịch sự nhưng rõ ràng hơn: số tiền [outstanding|3] là bốn trăm triệu đồng, vui lòng thanh toán trong vòng mười ngày.",
+    "Khách gọi lại xin lỗi, giải thích công ty họ đang khó khăn về dòng tiền. Họ đề nghị trả trước một nửa, phần [balance|5] còn lại sẽ trả vào cuối tháng sau.",
+    "Sau khi bàn bạc, sếp tôi đồng ý, với điều kiện có cam kết bằng văn bản. Hai tháng sau, khách [settle|6] toàn bộ khoản nợ. Từ đó, mọi hợp đồng mới đều yêu cầu đặt cọc trước ba mươi phần trăm."
+  ],
+  "vocab": [
+    {"w": "invoice", "ipa": "*ˈɪn*.vɔɪs", "pos": "n, v", "toeic": true, "mean": "hóa đơn (đòi thanh toán)", "syn": "≈ bill · send / issue an invoice", "ex": "Please pay the **invoice** within 30 days.", "hook": "in + **voice** → “lên tiếng” đòi tiền", "trap": "nhấn IN; khác **receipt** (biên lai sau khi đã trả)"},
+    {"w": "overdue", "ipa": "ˌoʊ.vɚ*ˈduː*", "pos": "adj", "toeic": true, "mean": "quá hạn", "syn": "≈ late, past due", "ex": "Your payment is two weeks **overdue**.", "hook": "**over** (quá) + **due** (đến hạn)", "trap": "nhấn DUE"},
+    {"w": "outstanding", "ipa": "ˌaʊt*ˈstæn*.dɪŋ", "pos": "adj", "toeic": true, "mean": "(tiền) chưa thanh toán; xuất sắc", "syn": "≈ unpaid · (nghĩa 2) excellent", "ex": "There is still an **outstanding** balance of $500.", "hook": "**stand out** → nổi bật vì giỏi, hoặc nổi bật vì… chưa trả", "trap": "TOEIC: **outstanding balance** = số dư chưa trả; **outstanding employee** = nhân viên xuất sắc"},
+    {"w": "accounting", "ipa": "ə*ˈkaʊn*.tɪŋ", "pos": "n", "toeic": true, "mean": "kế toán", "syn": "≈ finance · (n) accountant", "ex": "Please send the receipts to the **accounting** department.", "hook": "**account** (tài khoản) → làm sổ sách tài khoản", "trap": "Mỹ: “nt” giữa có thể nghe như {n}"},
+    {"w": "balance", "ipa": "*ˈbæl*.əns", "pos": "n", "toeic": true, "mean": "số dư, số còn lại; sự cân bằng", "syn": "≈ remainder · account balance · work-life balance", "ex": "You can check your **balance** online.", "hook": "cái cân → cân bằng hai bên", "trap": "nhấn BAL; TOEIC: **remaining balance** = số tiền còn lại"},
+    {"w": "settle", "ipa": "*ˈset*.əl", "pos": "v", "toeic": true, "mean": "thanh toán (nợ); giải quyết; ổn định", "syn": "≈ pay, resolve · settle a bill / dispute", "ex": "Please **settle** your account before leaving.", "hook": "**settle down** = ổn định → trả nợ xong là ổn", "trap": "TOEIC: **settle the bill** = thanh toán hóa đơn"},
+    {"w": "reminder", "ipa": "rɪ*ˈmaɪn*.dɚ", "pos": "n", "toeic": true, "mean": "lời nhắc nhở", "syn": "≈ notice · (v) remind", "ex": "This is a friendly **reminder** about tomorrow’s meeting.", "hook": "re + **mind** → nhắc lại cho tâm trí", "trap": "câu email quen thuộc: **This is a friendly reminder…**"}
+  ],
+  "stress": [
+    "**IN**·voice ((n và v giống nhau))",
+    "**DUE** -> o·ver·**DUE**",
+    "stand **OUT** -> out·**STAND**·ing",
+    "re·**MIND** -> re·**MIND**·er"
+  ],
+  "rules": [
+    "**invoice** (hóa đơn đòi tiền, trước khi trả) ≠ **receipt** (biên lai, sau khi đã trả)."
+  ],
+  "quiz": {
+    "bank": ["invoice", "overdue", "outstanding", "settle", "reminder"],
+    "items": [
+      ["The library book is three days ___.", "overdue"],
+      ["Please ___ the bill at the front desk.", "settle"],
+      ["We will send you an ___ after the work is complete.", "invoice"],
+      ["This is a ___ that the office will close early on Friday.", "reminder"],
+      ["Ms. Park received an award for her ___ performance.", "outstanding"]
+    ]
+  }
+},
+{
+  "no": 59, "title_vi": "Mở chi nhánh Đà Nẵng", "title_en": "Opening a New Branch", "topic": "Doanh nghiệp · Mở rộng",
+  "story": [
+    "Năm nay công ty quyết định [expand|2] ra Đà Nẵng. [headquarters|6] vẫn ở TP.HCM, nhưng một [branch|1] mới sẽ giúp tuyển kỹ sư miền Trung và ở gần khách hàng hơn.",
+    "Tôi được cử ra tìm văn phòng. Sau hai tuần đi xem, chúng tôi chọn một tầng ở tòa nhà gần biển, [spacious|7], view đẹp. Hợp đồng [lease|3] năm năm, giá thuê chỉ bằng một nửa ở Sài Gòn.",
+    "Văn phòng cần [renovation|5] khá nhiều: dựng thêm phòng họp, thay hệ thống điện, lắp máy lạnh mới. Thi công mất hai tháng, tôi bay ra bay vào liên tục.",
+    "Ngày khai trương, chi nhánh có hai mươi kỹ sư và đầy đủ [facility|4]: phòng gym nhỏ, khu ăn uống, cả góc chơi game. Có người ở Sài Gòn còn đùa là muốn xin chuyển ra Đà Nẵng làm luôn."
+  ],
+  "vocab": [
+    {"w": "branch", "ipa": "*bræntʃ*", "pos": "n", "toeic": true, "mean": "chi nhánh; cành cây; (git) nhánh", "syn": "≈ office, division · branch office", "ex": "The bank has a **branch** near my office.", "hook": "**branch** = cành cây → mọc ra từ thân chính", "trap": "“a” đọc {æ}; “ch” đọc {tʃ}"},
+    {"w": "expand", "ipa": "ɪk*ˈspænd*", "pos": "v", "toeic": true, "mean": "mở rộng", "syn": "≈ grow, extend · (n) expansion · expand **into**", "ex": "The company plans to **expand** into Asia.", "hook": "ex (ra) + pand (trải ra, như **panorama**)", "trap": "nhấn PAND"},
+    {"w": "lease", "ipa": "*liːs*", "pos": "n, v", "toeic": true, "mean": "hợp đồng thuê; thuê dài hạn", "syn": "≈ rental agreement · sign a lease", "ex": "We signed a five-year **lease** on the office.", "hook": "**release** bỏ “re” → cho thuê", "trap": "“s” đọc {s}: {liːs}, không phải {liːz}"},
+    {"w": "facility", "ipa": "fə*ˈsɪl*.ə.ti", "pos": "n", "toeic": true, "mean": "cơ sở vật chất, tiện nghi", "syn": "≈ amenities, building · sports facilities", "ex": "The hotel has excellent **facilities**.", "hook": "**facilitate** (tạo điều kiện) → thứ giúp mọi việc thuận tiện", "trap": "nhấn SIL; hay dùng số nhiều"},
+    {"w": "renovation", "ipa": "ˌren.ə*ˈveɪ*.ʃən", "pos": "n", "toeic": true, "mean": "sự cải tạo, sửa sang", "syn": "≈ refurbishment · (v) renovate", "ex": "The lobby is closed for **renovation**.", "hook": "re + nov (mới, như **novel**) → làm mới lại", "trap": "TOEIC: **closed for renovation**; nhấn VA"},
+    {"w": "headquarters", "ipa": "*ˈhed*.kwɔːr.tɚz", "pos": "n", "toeic": true, "mean": "trụ sở chính", "syn": "≈ head office, HQ", "ex": "Our **headquarters** is in Ho Chi Minh City.", "hook": "**head** (đầu) + **quarters** (khu ở) → nơi đặt “đầu não”", "trap": "luôn có -s dù chỉ một trụ sở"},
+    {"w": "spacious", "ipa": "*ˈspeɪ*.ʃəs", "pos": "adj", "toeic": true, "mean": "rộng rãi", "syn": "≈ roomy, large · ≠ cramped", "ex": "The new office is bright and **spacious**.", "hook": "**space** (không gian) + -ious", "trap": "“c” đọc {ʃ}; nhấn SPA"}
+  ],
+  "stress": [
+    "ex·**PAND** -> ex·**PAN**·sion",
+    "fa·**CIL**·i·tate -> fa·**CIL**·i·ty",
+    "**REN**·o·vate -> ren·o·**VA**·tion",
+    "**SPACE** -> **SPA**·cious"
+  ],
+  "rules": [
+    "**headquarters** luôn có -s, kể cả khi chỉ có một trụ sở."
+  ],
+  "quiz": {
+    "bank": ["branch", "expand", "lease", "renovation", "spacious"],
+    "items": [
+      ["The museum is closed for ___ until May.", "renovation"],
+      ["The apartment is bright and ___.", "spacious"],
+      ["The company opened a new ___ in Hanoi.", "branch"],
+      ["We plan to ___ our product line next year.", "expand"],
+      ["The ___ on our office expires in December.", "lease"]
+    ]
+  }
+},
+{
+  "no": 60, "title_vi": "Một ngày ở hội nghị công nghệ", "title_en": "A Day at the Tech Conference", "topic": "Sự kiện · Kết nối",
+  "story": [
+    "Năm nay tôi được công ty cho đi một hội nghị công nghệ lớn ở Hà Nội. [venue|7] là trung tâm hội nghị quốc gia, hơn ba nghìn người tham dự.",
+    "Buổi sáng mở đầu bằng bài [keynote|1] của một kỹ sư Google. [speaker|2] nói về tương lai của AI trong phát triển phần mềm, đưa ra nhiều [insight|6] mà tôi ghi kín ba trang sổ.",
+    "Buổi chiều có hàng chục [session|3] song song, tôi phải chọn: bảo mật, cloud hay frontend. Giữa giờ, tôi dạo qua các [booth|5] của nhà tài trợ, nhận về một túi đầy áo thun, sticker và bình nước.",
+    "Phần tôi thích nhất lại là [networking|4] buổi tối. Tôi làm quen với một anh CTO startup ở Đà Nẵng, trao đổi danh thiếp. Ba tháng sau, chính anh ấy trở thành khách hàng của công ty tôi."
+  ],
+  "vocab": [
+    {"w": "keynote", "ipa": "*ˈkiː*.noʊt", "pos": "n", "mean": "bài phát biểu chính (mở đầu sự kiện)", "syn": "≈ main speech · keynote speaker", "ex": "The CEO gave the **keynote** at the conference.", "hook": "**key** (chính) + **note** (nốt nhạc) → nốt chủ đạo", "trap": "nhấn KEY"},
+    {"w": "speaker", "ipa": "*ˈspiː*.kɚ", "pos": "n", "toeic": true, "mean": "diễn giả; cái loa", "syn": "≈ presenter · guest speaker", "ex": "Our guest **speaker** today is Dr. Nguyen.", "hook": "**speak** (nói) + -er", "trap": "TOEIC: **guest speaker** = diễn giả khách mời"},
+    {"w": "session", "ipa": "*ˈseʃ*.ən", "pos": "n", "toeic": true, "mean": "phiên, buổi", "syn": "≈ meeting, period · training / Q&A session", "ex": "The afternoon **session** starts at 2 p.m.", "hook": "gốc “sit” → buổi ngồi lại với nhau", "trap": "“ss” đọc {ʃ}"},
+    {"w": "networking", "ipa": "*ˈnet*.wɝː.kɪŋ", "pos": "n", "mean": "kết nối, mở rộng quan hệ", "syn": "≈ making contacts · networking event", "ex": "Conferences are great for **networking**.", "hook": "**network** (mạng lưới) → dệt mạng lưới quan hệ", "trap": "nhấn NET"},
+    {"w": "booth", "ipa": "*buːθ*", "pos": "n", "toeic": true, "mean": "gian hàng (hội chợ); buồng nhỏ", "syn": "≈ stand, stall · exhibition booth", "ex": "Please visit our **booth** at the trade fair.", "hook": "**photo booth** = buồng chụp ảnh", "trap": "“th” cuối đọc {θ}; “oo” đọc {uː}"},
+    {"w": "insight", "ipa": "*ˈɪn*.saɪt", "pos": "n", "mean": "sự hiểu biết sâu sắc, góc nhìn sâu", "syn": "≈ understanding · insight **into** sth", "ex": "The report gives useful **insights** into customer behavior.", "hook": "**in** + **sight** (nhìn) → nhìn vào bên trong", "trap": "nhấn IN"},
+    {"w": "venue", "ipa": "*ˈven*.juː", "pos": "n", "toeic": true, "mean": "địa điểm tổ chức", "syn": "≈ location, place · event venue", "ex": "The **venue** for the concert has changed.", "hook": "Latin venire = đến → nơi mọi người đến", "trap": "nhấn VEN; rất hay gặp trong TOEIC"}
+  ],
+  "stress": [
+    "**KEY**·note",
+    "**NET**·work -> **NET**·work·ing",
+    "**IN**·sight -> in·**SIGHT**·ful",
+    "**VEN**·ue"
+  ],
+  "rules": [
+    "TOEIC sự kiện: **venue** (địa điểm) · **booth** (gian hàng) · **keynote** (bài phát biểu chính) · **attendee** (người dự)."
+  ],
+  "quiz": {
+    "bank": ["keynote", "session", "booth", "insight", "venue"],
+    "items": [
+      ["The ___ for this year’s trade show is the city convention center.", "venue"],
+      ["Visitors can try our new products at ___ 12.", "booth"],
+      ["The training ___ will last two hours.", "session"],
+      ["Dr. Kim will deliver the ___ speech.", "keynote"],
+      ["The survey provided valuable ___ into customer needs.", "insight"]
+    ]
+  }
+},
+{
+  "no": 61, "title_vi": "Thuyết trình với khách Mỹ", "title_en": "Presenting to an American Client", "topic": "Giao tiếp · Tiếng Anh",
+  "story": [
+    "Lần đầu tiên tôi phải tự trình bày giải pháp cho khách hàng Mỹ, không có ai phiên dịch. Đọc tài liệu tiếng Anh thì ổn, nhưng nói thì tôi chưa [fluent|1] chút nào.",
+    "Cả tuần trước đó, tối nào tôi cũng [rehearse|5] bài nói trước gương, ghi âm lại để nghe. Tôi phát hiện [pronunciation|2] của mình có nhiều lỗi: hay bỏ âm cuối, đọc sai trọng âm những từ như “develop”, “component”.",
+    "Trong buổi họp, khách nói rất nhanh. Khả năng [comprehension|3] của tôi giảm hẳn mỗi khi họ dùng [idiom|4]. Lúc đầu tôi ngại, không dám hỏi lại. Rồi tôi nhớ lời anh lead: “Hỏi lại không xấu, hiểu sai mới xấu.”",
+    "Tôi lịch sự nói: “Sorry, could you say that again more slowly?” Khách vui vẻ nhắc lại. Cuối buổi, khách khen tôi trình bày rất [articulate|6], rõ ràng và có logic. Tôi về nhà, tự thưởng một ly trà sữa size lớn."
+  ],
+  "vocab": [
+    {"w": "fluent", "ipa": "*ˈfluː*.ənt", "pos": "adj", "mean": "lưu loát, trôi chảy", "syn": "≈ proficient · fluent **in** · (n) fluency", "ex": "She is **fluent** in English and Japanese.", "hook": "flu (chảy, như **fluid**) → lời nói chảy trôi", "trap": "nhấn FLU; đi với **in**"},
+    {"w": "pronunciation", "ipa": "prəˌnʌn.si*ˈeɪ*.ʃən", "pos": "n", "mean": "cách phát âm", "syn": "≈ accent, articulation · (v) pronounce", "ex": "Your **pronunciation** has improved a lot.", "hook": "**pronounce** (phát âm) nhưng danh từ viết pro-**nun**-ciation", "trap": "KHÔNG viết “pronounciation”; âm thứ hai đọc {nʌn}"},
+    {"w": "comprehension", "ipa": "ˌkɑːm.prɪ*ˈhen*.ʃən", "pos": "n", "mean": "khả năng hiểu", "syn": "≈ understanding · listening / reading comprehension", "ex": "The test checks your reading **comprehension**.", "hook": "**comprehend** (hiểu) → hiểu thấu", "trap": "nhấn HEN"},
+    {"w": "idiom", "ipa": "*ˈɪd*.i.əm", "pos": "n", "mean": "thành ngữ", "syn": "≈ expression, saying · (adj) idiomatic", "ex": "“Break a leg” is an English **idiom** meaning “good luck”.", "hook": "nghĩa đen nghe ngớ ngẩn, nghĩa bóng mới đúng", "trap": "nhấn ID; 3 âm tiết"},
+    {"w": "rehearse", "ipa": "rɪ*ˈhɝːs*", "pos": "v", "mean": "diễn tập, tập dượt", "syn": "≈ practice, run through · (n) rehearsal", "ex": "We **rehearsed** the presentation twice.", "hook": "re (lại) + hear (nghe) → nghe đi nghe lại", "trap": "“ear” đọc {ɝː}; nhấn HEARSE"},
+    {"w": "articulate", "ipa": "ɑːr*ˈtɪk*.jə.lət", "pos": "adj, v", "mean": "diễn đạt rõ ràng, mạch lạc", "syn": "≈ clear, eloquent", "ex": "She is an **articulate** speaker.", "hook": "**article** → nói rõ từng “khớp”, từng đoạn", "trap": "tính từ đuôi {lət}, động từ đuôi {leɪt}; nhấn TIC"}
+  ],
+  "stress": [
+    "pro·**NOUNCE** -> pro·nun·ci·**A**·tion",
+    "com·pre·**HEND** -> com·pre·**HEN**·sion",
+    "re·**HEARSE** -> re·**HEAR**·sal",
+    "**FLU**·ent -> **FLU**·en·cy"
+  ],
+  "rules": [
+    "Lỗi chính tả kinh điển: pro**nounce** nhưng pro**nun**ciation."
+  ],
+  "quiz": {
+    "bank": ["fluent", "pronunciation", "comprehension", "rehearse", "articulate"],
+    "items": [
+      ["The actors will ___ the play every evening this week.", "rehearse"],
+      ["Candidates must be ___ in French.", "fluent"],
+      ["The listening test measures your ___ of spoken English.", "comprehension"],
+      ["Use a dictionary to check the ___ of new words.", "pronunciation"],
+      ["She is intelligent and very ___.", "articulate"]
+    ]
+  }
+},
+{
+  "no": 62, "title_vi": "Chính sách lên văn phòng", "title_en": "The New Office Policy", "topic": "Nhân sự · Chính sách",
+  "story": [
+    "Thứ Hai, cả công ty nhận email từ phòng nhân sự về [policy|1] mới: mọi nhân viên phải lên văn phòng ít nhất ba ngày mỗi tuần, [effective|2] từ ngày một tháng sau.",
+    "Nhiều người phản đối, vì đã quen làm từ xa. Chị HR giải thích công ty phải [comply|3] với [regulation|4] mới của khách hàng ngân hàng: dữ liệu nhạy cảm chỉ được truy cập trong văn phòng.",
+    "Chị cũng nói sẽ có [exception|5] cho những trường hợp đặc biệt, như nhân viên có con nhỏ hoặc sống ở tỉnh khác, nhưng phải được quản lý duyệt.",
+    "Tháng đầu, công ty [implement|7] chính sách khá mềm. Từ tháng thứ hai, họ bắt đầu [enforce|6] nghiêm hơn: hệ thống quẹt thẻ ghi lại số ngày lên văn phòng. Pantry đông vui trở lại, và máy pha cà phê phải bảo trì hai lần một tháng."
+  ],
+  "vocab": [
+    {"w": "policy", "ipa": "*ˈpɑː*.lə.si", "pos": "n", "toeic": true, "mean": "chính sách, quy định", "syn": "≈ rule, guideline · company policy · return policy", "ex": "Please read our refund **policy** before buying.", "hook": "gần **police** → giữ trật tự bằng quy định", "trap": "nhấn PO; TOEIC: **return policy** = chính sách đổi trả"},
+    {"w": "effective", "ipa": "ɪ*ˈfek*.tɪv", "pos": "adj", "toeic": true, "mean": "có hiệu lực (từ ngày); hiệu quả", "syn": "≈ in effect, valid · (nghĩa 2) successful", "ex": "The new rules are **effective** from January 1.", "hook": "**effect** (tác dụng) + -ive", "trap": "TOEIC: **effective immediately** = có hiệu lực ngay"},
+    {"w": "comply", "ipa": "kəm*ˈplaɪ*", "pos": "v", "toeic": true, "mean": "tuân thủ", "syn": "≈ obey, follow · comply **with** · (n) compliance", "ex": "All products must **comply** with safety standards.", "hook": "com + ply (gập) → cúi mình tuân theo", "trap": "luôn đi với **with**; nhấn PLY"},
+    {"w": "regulation", "ipa": "ˌreɡ.jə*ˈleɪ*.ʃən", "pos": "n", "toeic": true, "mean": "quy định (pháp lý)", "syn": "≈ rule, law · (v) regulate", "ex": "New safety **regulations** were introduced this year.", "hook": "**regular** (đều đặn) → làm cho theo khuôn phép", "trap": "nhấn LA"},
+    {"w": "exception", "ipa": "ɪk*ˈsep*.ʃən", "pos": "n", "mean": "ngoại lệ", "syn": "≈ special case · with the exception of · (prep) except", "ex": "Everyone must attend, with no **exceptions**.", "hook": "**except** (ngoại trừ) + -ion", "trap": "trong lập trình: **exception** = lỗi ngoại lệ khi chạy"},
+    {"w": "enforce", "ipa": "ɪn*ˈfɔːrs*", "pos": "v", "mean": "thi hành, buộc tuân theo", "syn": "≈ apply, impose · (n) enforcement", "ex": "The rules are strictly **enforced**.", "hook": "en + **force** (sức mạnh) → dùng sức buộc tuân theo", "trap": "nhấn FORCE"},
+    {"w": "implement", "ipa": "*ˈɪm*.plə.ment", "pos": "v", "toeic": true, "mean": "triển khai, thực hiện", "syn": "≈ carry out, put into effect · (n) implementation", "ex": "We will **implement** the new system next month.", "hook": "im + ple (lấp đầy, như **complete**) → lấp kế hoạch bằng hành động", "trap": "động từ đuôi đọc rõ {ment}; danh từ (dụng cụ) đuôi {mənt}"}
+  ],
+  "stress": [
+    "**REG**·u·late -> reg·u·**LA**·tion",
+    "com·**PLY** -> com·**PLI**·ance",
+    "**IM**·ple·ment -> im·ple·men·**TA**·tion",
+    "ex·**CEPT** -> ex·**CEP**·tion"
+  ],
+  "rules": [
+    "TOEIC: **effective + ngày** = có hiệu lực từ ngày đó: The policy is **effective** March 1."
+  ],
+  "quiz": {
+    "bank": ["policy", "effective", "comply", "regulation", "implement"],
+    "items": [
+      ["All factories must ___ with environmental laws.", "comply"],
+      ["The new prices will be ___ from next Monday.", "effective"],
+      ["The store’s return ___ allows exchanges within 30 days.", "policy"],
+      ["The government plans to ___ the new tax system next year.", "implement"],
+      ["Airline ___ limit the size of carry-on bags.", "regulations"]
+    ]
+  }
+},
+{
+  "no": 63, "title_vi": "Suýt mất khách hàng lớn nhất", "title_en": "Almost Losing Our Biggest Client", "topic": "Kinh doanh · Khách hàng",
+  "story": [
+    "Sáng thứ Ba, khách hàng lớn nhất của công ty gửi email thông báo sẽ không [renew|2] hợp đồng năm tới. Họ còn muốn [terminate|1] sớm ba tháng.",
+    "Lý do rất rõ: hệ thống hay chậm, yêu cầu hỗ trợ phải chờ cả tuần. Trong khi đó, một [rival|3] đưa ra giá thấp hơn hai mươi phần trăm, kèm cam kết hỗ trợ trong bốn giờ.",
+    "Ban giám đốc họp khẩn. Anh CEO nói: “Giữ một khách cũ dễ hơn tìm năm khách mới. Phải làm mọi cách để [retain|4] họ.” Chúng tôi gặp trực tiếp khách, xin lỗi và trình bày kế hoạch cải thiện cụ thể.",
+    "Khách đồng ý cho thêm sáu tháng thử thách. Từ đó, team hỗ trợ làm việc theo kiểu [proactive|5]: phát hiện lỗi và báo khách trước khi khách tự phát hiện. Cuối năm, chúng tôi [regain|6] được niềm tin, và khách ký tiếp hợp đồng ba năm."
+  ],
+  "vocab": [
+    {"w": "terminate", "ipa": "*ˈtɝː*.mə.neɪt", "pos": "v", "toeic": true, "mean": "chấm dứt", "syn": "≈ end, cancel · (n) termination", "ex": "Either party can **terminate** the contract with 30 days’ notice.", "hook": "**Terminator** = kẻ hủy diệt → chấm dứt", "trap": "nhấn TER"},
+    {"w": "renew", "ipa": "rɪ*ˈnuː*", "pos": "v", "toeic": true, "mean": "gia hạn", "syn": "≈ extend · (n) renewal · renew a contract", "ex": "Don’t forget to **renew** your passport.", "hook": "re (lại) + **new** (mới) → làm mới lại", "trap": "nhấn NEW; Mỹ đọc {nuː}"},
+    {"w": "rival", "ipa": "*ˈraɪ*.vəl", "pos": "n, adj", "mean": "đối thủ", "syn": "≈ competitor, opponent · (n) rivalry", "ex": "Our main **rival** just lowered its prices.", "hook": "gốc **river** → hai làng hai bên bờ sông tranh nước", "trap": "“i” đọc {aɪ}; nhấn RI"},
+    {"w": "retain", "ipa": "rɪ*ˈteɪn*", "pos": "v", "toeic": true, "mean": "giữ lại, duy trì", "syn": "≈ keep · (n) retention", "ex": "We must **retain** our best employees.", "hook": "re (lại) + tain (giữ, như **contain**)", "trap": "TOEIC: **retain customers** = giữ chân khách; nhấn TAIN"},
+    {"w": "proactive", "ipa": "ˌproʊ*ˈæk*.tɪv", "pos": "adj", "mean": "chủ động (đi trước một bước)", "syn": "≈ forward-looking · ≠ reactive", "ex": "Be **proactive** and report problems early.", "hook": "pro (trước) + **active** → hành động trước", "trap": "nhấn AC; ≠ **reactive** (phản ứng sau)"},
+    {"w": "regain", "ipa": "rɪ*ˈɡeɪn*", "pos": "v", "mean": "lấy lại, giành lại", "syn": "≈ recover, get back · regain trust", "ex": "It takes time to **regain** customers’ trust.", "hook": "re (lại) + **gain** (đạt được)", "trap": "nhấn GAIN"}
+  ],
+  "stress": [
+    "**TER**·mi·nate -> ter·mi·**NA**·tion",
+    "re·**NEW** -> re·**NEW**·al",
+    "re·**TAIN** -> re·**TEN**·tion",
+    "**AC**·tive -> pro·**AC**·tive"
+  ],
+  "rules": [
+    "**proactive** (chủ động phòng trước) ≠ **reactive** (phản ứng sau khi chuyện đã xảy ra)."
+  ],
+  "quiz": {
+    "bank": ["terminate", "renew", "retain", "proactive", "regain"],
+    "items": [
+      ["You can ___ your subscription online.", "renew"],
+      ["The company decided to ___ the agreement early.", "terminate"],
+      ["Good benefits help companies ___ talented staff.", "retain"],
+      ["Managers should take a ___ approach to safety.", "proactive"],
+      ["After the scandal, the brand worked hard to ___ public trust.", "regain"]
+    ]
+  }
+}
+]

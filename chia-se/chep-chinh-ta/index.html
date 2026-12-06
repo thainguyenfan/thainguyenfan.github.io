@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHÉP CHÍNH TẢ · 99 bài</title>
+<meta name="description" content="Chép chính tả tiếng Anh: nghe từng câu ngắn, gõ lại, trang tự chấm từng từ và giải thích vì sao khó nghe. Trình độ thấp, chủ đề đời thường.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<style>
+:root{
+  --ink:#251B3A; --ink-2:#574D72; --muted:#8A83A2; --line:#E8E2F4;
+  --p800:#3A1F86; --p700:#5232B4; --p300:#BCA8F4; --p100:#EFE9FE; --p50:#F9F7FF;
+  --o700:#C2410C; --o500:#F97316; --o300:#FDBA74; --o100:#FFF0E3;
+  --g700:#15803D; --g100:#DCFCE7; --r700:#B91C1C; --r100:#FEE2E2; --y800:#854D0E; --y100:#FEF3C7;
+  --desk:#ECE7F6; --surface:#fff;
+  --f-ui:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --f-read:"Literata",Georgia,serif;
+}
+:root[data-theme="dark"]{
+  --desk:#0F0B1E; --surface:#17122B; --ink:#ECE8F7; --ink-2:#B9B1D0; --muted:#8C84A8; --line:#2E2650;
+  --p50:#1E1834; --p100:#2A2250; --p300:#6E5BB0; --p700:#C4B5FD; --p800:#D9CCFF;
+  --o100:rgba(249,115,22,.16); --o700:#FDBA74;
+  --g700:#86EFAC; --g100:rgba(34,197,94,.16); --r700:#FCA5A5; --r100:rgba(239,68,68,.16); --y800:#FDE68A; --y100:rgba(234,179,8,.16);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--desk);color:var(--ink);font-family:var(--f-ui);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{width:210mm;max-width:calc(100% - 24px);margin:0 auto;padding:28px 0 60px}
+@media screen and (min-width:1280px){.wrap{zoom:1.18}}
+.hero{position:relative;background:#3A1F86;color:#fff;border-radius:14px;padding:28px 32px 24px;border-bottom:4px solid var(--o500);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-30px;top:-30px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.06)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#FDBA74}
+.hero h1{font-size:36px;font-weight:800;letter-spacing:-.01em;margin:6px 0 8px}
+.lead{max-width:600px;color:#DDD3FF;font-size:15px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 0;margin-top:14px}
+.card{background:var(--surface);border-radius:14px;padding:18px 20px 10px;box-shadow:0 20px 50px rgba(38,20,88,.12)}
+.rail{grid-column:2;grid-row:1;margin-left:14px;position:sticky;top:20px;align-self:start;display:flex;flex-direction:column;gap:10px}
+.theme-btn{width:40px;height:40px;display:inline-grid;place-items:center;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--p700);box-shadow:0 12px 30px -12px rgba(38,20,88,.18);cursor:pointer;transition:transform .2s ease}
+.theme-btn:hover{transform:rotate(-15deg)}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .i-sun{display:none}
+[data-theme="dark"] .theme-btn .i-sun{display:block}
+[data-theme="dark"] .theme-btn .i-moon{display:none}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px;font-size:13px}
+.how div{background:var(--p50);border:1px solid var(--p100);border-radius:9px;padding:8px 10px}
+.how b{display:block;color:var(--p800)}
+.how span{color:var(--ink-2);font-size:12px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}
+.search{flex:1;min-width:220px;position:relative}
+.search input{width:100%;height:42px;padding:0 14px;border:1.5px solid var(--line);border-radius:11px;background:var(--surface);font:inherit;color:var(--ink);outline:none}
+.search input:focus{border-color:var(--p700);box-shadow:0 0 0 4px var(--p100)}
+.stat{font-size:13px;color:var(--ink-2)}
+.stat b{color:var(--p800)}
+.cont{display:inline-flex;align-items:center;height:42px;padding:0 16px;border-radius:11px;background:#EA580C;color:#fff;font-weight:700;text-decoration:none;font-size:14px}
+.cont:hover{background:#C2410C}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--p700);background:var(--p100);padding:8px 10px}
+th:first-child{border-radius:8px 0 0 8px}th:last-child{border-radius:0 8px 8px 0}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:var(--p50)}
+.c-no{width:52px;font-weight:800;color:#EA580C;text-align:center}
+.c-lv{width:78px;white-space:nowrap;color:var(--ink-2);font-size:13px}
+.c-res{width:130px;text-align:right}
+.ttl{text-decoration:none;color:inherit;display:block}
+.ttl .en{display:block;font-family:var(--f-read);font-weight:600;font-size:16px;color:var(--p800)}
+.ttl .vi-t{display:block;font-size:13px;color:var(--ink-2)}
+.ttl:hover .en{text-decoration:underline;text-decoration-color:var(--o500);text-underline-offset:3px}
+.res{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;color:var(--muted);background:var(--p50);white-space:nowrap}
+.res.s-ok{background:var(--g100);color:var(--g700)}
+.res.s-mid{background:var(--y100);color:var(--y800)}
+.res.s-low{background:var(--r100);color:var(--r700)}
+.res.doing{background:var(--o100);color:var(--o700)}
+.lvh td{background:var(--p50);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--p700);padding:7px 10px}
+.empty{padding:20px;text-align:center;color:var(--muted)}
+.note{margin-top:16px;font-size:12.5px;color:var(--muted)}
+.note h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.note li{margin-left:18px}
+.note a{color:var(--p700)}
+@media (max-width:860px){
+  .wrap{width:auto;max-width:none;padding:0 0 80px}
+  .hero{border-radius:0;padding:24px 16px 20px}
+  .hero h1{font-size:30px}
+  .row{display:block}
+  .card{border-radius:0;padding:14px 12px}
+  .rail{position:fixed;right:12px;bottom:14px;top:auto;z-index:30;margin:0}
+  .how{grid-template-columns:1fr 1fr}
+  .c-lv{display:none}
+  .c-res{width:auto}
+  .note{padding:0 16px}
+}
+</style>
+<style id="rail-top">
+/* Thanh nút bên phải luôn cách mép trên 24px, giống trang profile */
+@media screen and (min-width:861px){.rail{display:block!important}.rail__in{position:fixed;top:24px;display:flex;flex-direction:column;align-items:center;gap:10px;z-index:30}}
+@media screen and (min-width:1280px){.rail__in{top:20.34px}}
+@media (max-width:860px){.rail__in{display:contents}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="kicker">99 bài · A1 dễ: 50 bài · A1: 49 bài</p>
+    <h1>CHÉP CHÍNH TẢ</h1>
+    <p class="lead">Nghe từng câu tiếng Anh ngắn về chuyện đời thường, gõ lại những gì nghe được. Trang tự chấm từng từ, chỉ ra chỗ nghe nhầm và giải thích vì sao câu đó khó nghe (nối âm, nuốt âm, âm cuối…).</p>
+  </header>
+  <div class="row">
+  <div class="card">
+    <div class="how">
+      <div><b>1 · Nghe</b><span>Nghe lại thoải mái, có nút nghe chậm</span></div>
+      <div><b>2 · Gõ lại</b><span>Tắt bộ gõ tiếng Việt trước khi gõ</span></div>
+      <div><b>3 · Kiểm tra</b><span>Xem từ nào sai và vì sao</span></div>
+      <div><b>4 · Nói theo</b><span>Nghe lại, nói theo 2–3 lần</span></div>
+    </div>
+    <div class="bar">
+      <div class="search"><input id="q" type="search" placeholder="Tìm bài, ví dụ: coffee, đi chợ, sân bay…" aria-label="Tìm bài"></div>
+      <span class="stat" id="stat"></span>
+      <a class="cont" id="cont" href="#" hidden>Làm tiếp</a>
+    </div>
+    <table>
+      <caption class="sr-only" style="position:absolute;left:-9999px">Danh sách 99 bài chép chính tả</caption>
+      <thead><tr><th scope="col" class="c-no">Bài</th><th scope="col">Tên bài</th><th scope="col" class="c-lv">Trình độ</th><th scope="col" class="c-res">Kết quả</th></tr></thead>
+      <tbody id="list">
+        <tr data-id="cct-01" data-q="a sunday coffee cà phê sáng chủ nhật ca-phe-sang-chu-nhat">
+          <td class="c-no">01</td>
+          <td class="c-name"><a class="ttl" href="bai-01-a-sunday-coffee.html"><span class="en" lang="en">A Sunday Coffee</span><span class="vi-t">Cà phê sáng Chủ nhật</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-02" data-q="my family gia đình mình gia-dinh-minh">
+          <td class="c-no">02</td>
+          <td class="c-name"><a class="ttl" href="bai-02-my-family.html"><span class="en" lang="en">My Family</span><span class="vi-t">Gia đình mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-03" data-q="at the market đi chợ di-cho">
+          <td class="c-no">03</td>
+          <td class="c-name"><a class="ttl" href="bai-03-at-the-market.html"><span class="en" lang="en">At the Market</span><span class="vi-t">Đi chợ</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-04" data-q="my cat con mèo của mình con-meo-cua-minh">
+          <td class="c-no">04</td>
+          <td class="c-name"><a class="ttl" href="bai-04-my-cat.html"><span class="en" lang="en">My Cat</span><span class="vi-t">Con mèo của mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-05" data-q="a rainy day một ngày mưa mot-ngay-mua">
+          <td class="c-no">05</td>
+          <td class="c-name"><a class="ttl" href="bai-05-a-rainy-day.html"><span class="en" lang="en">A Rainy Day</span><span class="vi-t">Một ngày mưa</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-06" data-q="breakfast time giờ ăn sáng gio-an-sang">
+          <td class="c-no">06</td>
+          <td class="c-name"><a class="ttl" href="bai-06-breakfast-time.html"><span class="en" lang="en">Breakfast Time</span><span class="vi-t">Giờ ăn sáng</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-07" data-q="my bedroom phòng ngủ của mình phong-ngu-cua-minh">
+          <td class="c-no">07</td>
+          <td class="c-name"><a class="ttl" href="bai-07-my-bedroom.html"><span class="en" lang="en">My Bedroom</span><span class="vi-t">Phòng ngủ của mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-08" data-q="going to school đi học di-hoc">
+          <td class="c-no">08</td>
+          <td class="c-name"><a class="ttl" href="bai-08-going-to-school.html"><span class="en" lang="en">Going to School</span><span class="vi-t">Đi học</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-09" data-q="a bowl of pho một tô phở mot-to-pho">
+          <td class="c-no">09</td>
+          <td class="c-name"><a class="ttl" href="bai-09-a-bowl-of-pho.html"><span class="en" lang="en">A Bowl of Pho</span><span class="vi-t">Một tô phở</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-10" data-q="my best friend bạn thân của mình ban-than-cua-minh">
+          <td class="c-no">10</td>
+          <td class="c-name"><a class="ttl" href="bai-10-my-best-friend.html"><span class="en" lang="en">My Best Friend</span><span class="vi-t">Bạn thân của mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-11" data-q="at the park ở công viên o-cong-vien">
+          <td class="c-no">11</td>
+          <td class="c-name"><a class="ttl" href="bai-11-at-the-park.html"><span class="en" lang="en">At the Park</span><span class="vi-t">Ở công viên</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-12" data-q="taking the bus đi xe buýt di-xe-buyt">
+          <td class="c-no">12</td>
+          <td class="c-name"><a class="ttl" href="bai-12-taking-the-bus.html"><span class="en" lang="en">Taking the Bus</span><span class="vi-t">Đi xe buýt</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-13" data-q="my birthday sinh nhật mình sinh-nhat-minh">
+          <td class="c-no">13</td>
+          <td class="c-name"><a class="ttl" href="bai-13-my-birthday.html"><span class="en" lang="en">My Birthday</span><span class="vi-t">Sinh nhật mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-14" data-q="cooking dinner nấu bữa tối nau-bua-toi">
+          <td class="c-no">14</td>
+          <td class="c-name"><a class="ttl" href="bai-14-cooking-dinner.html"><span class="en" lang="en">Cooking Dinner</span><span class="vi-t">Nấu bữa tối</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-15" data-q="the weekend cuối tuần cuoi-tuan">
+          <td class="c-no">15</td>
+          <td class="c-name"><a class="ttl" href="bai-15-the-weekend.html"><span class="en" lang="en">The Weekend</span><span class="vi-t">Cuối tuần</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-16" data-q="buying fruit mua trái cây mua-trai-cay">
+          <td class="c-no">16</td>
+          <td class="c-name"><a class="ttl" href="bai-16-buying-fruit.html"><span class="en" lang="en">Buying Fruit</span><span class="vi-t">Mua trái cây</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-17" data-q="my dog lucky chú chó lucky chu-cho-lucky">
+          <td class="c-no">17</td>
+          <td class="c-name"><a class="ttl" href="bai-17-my-dog-lucky.html"><span class="en" lang="en">My Dog Lucky</span><span class="vi-t">Chú chó Lucky</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-18" data-q="hot weather trời nóng troi-nong">
+          <td class="c-no">18</td>
+          <td class="c-name"><a class="ttl" href="bai-18-hot-weather.html"><span class="en" lang="en">Hot Weather</span><span class="vi-t">Trời nóng</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-19" data-q="my morning routine thói quen buổi sáng thoi-quen-buoi-sang">
+          <td class="c-no">19</td>
+          <td class="c-name"><a class="ttl" href="bai-19-my-morning-routine.html"><span class="en" lang="en">My Morning Routine</span><span class="vi-t">Thói quen buổi sáng</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-20" data-q="a new phone điện thoại mới dien-thoai-moi">
+          <td class="c-no">20</td>
+          <td class="c-name"><a class="ttl" href="bai-20-a-new-phone.html"><span class="en" lang="en">A New Phone</span><span class="vi-t">Điện thoại mới</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-21" data-q="at the beach đi biển di-bien">
+          <td class="c-no">21</td>
+          <td class="c-name"><a class="ttl" href="bai-21-at-the-beach.html"><span class="en" lang="en">At the Beach</span><span class="vi-t">Đi biển</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-22" data-q="watching tv xem tv xem-tv">
+          <td class="c-no">22</td>
+          <td class="c-name"><a class="ttl" href="bai-22-watching-tv.html"><span class="en" lang="en">Watching TV</span><span class="vi-t">Xem TV</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-23" data-q="going to bed đi ngủ di-ngu">
+          <td class="c-no">23</td>
+          <td class="c-name"><a class="ttl" href="bai-23-going-to-bed.html"><span class="en" lang="en">Going to Bed</span><span class="vi-t">Đi ngủ</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-24" data-q="my grandmother bà của mình ba-cua-minh">
+          <td class="c-no">24</td>
+          <td class="c-name"><a class="ttl" href="bai-24-my-grandmother.html"><span class="en" lang="en">My Grandmother</span><span class="vi-t">Bà của mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-25" data-q="tet holiday ngày tết ngay-tet">
+          <td class="c-no">25</td>
+          <td class="c-name"><a class="ttl" href="bai-25-tet-holiday.html"><span class="en" lang="en">Tet Holiday</span><span class="vi-t">Ngày Tết</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-26" data-q="a trip to da lat đi đà lạt di-da-lat">
+          <td class="c-no">26</td>
+          <td class="c-name"><a class="ttl" href="bai-26-a-trip-to-da-lat.html"><span class="en" lang="en">A Trip to Da Lat</span><span class="vi-t">Đi Đà Lạt</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-27" data-q="learning to swim học bơi hoc-boi">
+          <td class="c-no">27</td>
+          <td class="c-name"><a class="ttl" href="bai-27-learning-to-swim.html"><span class="en" lang="en">Learning to Swim</span><span class="vi-t">Học bơi</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-28" data-q="at the doctor đi khám bệnh di-kham-benh">
+          <td class="c-no">28</td>
+          <td class="c-name"><a class="ttl" href="bai-28-at-the-doctor.html"><span class="en" lang="en">At the Doctor</span><span class="vi-t">Đi khám bệnh</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-29" data-q="riding a bike đạp xe dap-xe">
+          <td class="c-no">29</td>
+          <td class="c-name"><a class="ttl" href="bai-29-riding-a-bike.html"><span class="en" lang="en">Riding a Bike</span><span class="vi-t">Đạp xe</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-30" data-q="my favorite food món ăn mình thích mon-an-minh-thich">
+          <td class="c-no">30</td>
+          <td class="c-name"><a class="ttl" href="bai-30-my-favorite-food.html"><span class="en" lang="en">My Favorite Food</span><span class="vi-t">Món ăn mình thích</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-31" data-q="cleaning the house dọn nhà don-nha">
+          <td class="c-no">31</td>
+          <td class="c-name"><a class="ttl" href="bai-31-cleaning-the-house.html"><span class="en" lang="en">Cleaning the House</span><span class="vi-t">Dọn nhà</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-32" data-q="a cold day một ngày lạnh mot-ngay-lanh">
+          <td class="c-no">32</td>
+          <td class="c-name"><a class="ttl" href="bai-32-a-cold-day.html"><span class="en" lang="en">A Cold Day</span><span class="vi-t">Một ngày lạnh</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-33" data-q="shopping for clothes mua quần áo mua-quan-ao">
+          <td class="c-no">33</td>
+          <td class="c-name"><a class="ttl" href="bai-33-shopping-for-clothes.html"><span class="en" lang="en">Shopping for Clothes</span><span class="vi-t">Mua quần áo</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-34" data-q="my teacher cô giáo của mình co-giao-cua-minh">
+          <td class="c-no">34</td>
+          <td class="c-name"><a class="ttl" href="bai-34-my-teacher.html"><span class="en" lang="en">My Teacher</span><span class="vi-t">Cô giáo của mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-35" data-q="at the library ở thư viện o-thu-vien">
+          <td class="c-no">35</td>
+          <td class="c-name"><a class="ttl" href="bai-35-at-the-library.html"><span class="en" lang="en">At the Library</span><span class="vi-t">Ở thư viện</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-36" data-q="playing football đá bóng da-bong">
+          <td class="c-no">36</td>
+          <td class="c-name"><a class="ttl" href="bai-36-playing-football.html"><span class="en" lang="en">Playing Football</span><span class="vi-t">Đá bóng</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-37" data-q="making tea pha trà pha-tra">
+          <td class="c-no">37</td>
+          <td class="c-name"><a class="ttl" href="bai-37-making-tea.html"><span class="en" lang="en">Making Tea</span><span class="vi-t">Pha trà</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-38" data-q="a lost key mất chìa khóa mat-chia-khoa">
+          <td class="c-no">38</td>
+          <td class="c-name"><a class="ttl" href="bai-38-a-lost-key.html"><span class="en" lang="en">A Lost Key</span><span class="vi-t">Mất chìa khóa</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-39" data-q="my neighbor hàng xóm của mình hang-xom-cua-minh">
+          <td class="c-no">39</td>
+          <td class="c-name"><a class="ttl" href="bai-39-my-neighbor.html"><span class="en" lang="en">My Neighbor</span><span class="vi-t">Hàng xóm của mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-40" data-q="at the airport ở sân bay o-san-bay">
+          <td class="c-no">40</td>
+          <td class="c-name"><a class="ttl" href="bai-40-at-the-airport.html"><span class="en" lang="en">At the Airport</span><span class="vi-t">Ở sân bay</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-41" data-q="a picnic đi dã ngoại di-da-ngoai">
+          <td class="c-no">41</td>
+          <td class="c-name"><a class="ttl" href="bai-41-a-picnic.html"><span class="en" lang="en">A Picnic</span><span class="vi-t">Đi dã ngoại</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-42" data-q="my job công việc của mình cong-viec-cua-minh">
+          <td class="c-no">42</td>
+          <td class="c-name"><a class="ttl" href="bai-42-my-job.html"><span class="en" lang="en">My Job</span><span class="vi-t">Công việc của mình</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-43" data-q="calling mom gọi điện cho mẹ goi-dien-cho-me">
+          <td class="c-no">43</td>
+          <td class="c-name"><a class="ttl" href="bai-43-calling-mom.html"><span class="en" lang="en">Calling Mom</span><span class="vi-t">Gọi điện cho mẹ</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-44" data-q="the night market chợ đêm cho-dem">
+          <td class="c-no">44</td>
+          <td class="c-name"><a class="ttl" href="bai-44-the-night-market.html"><span class="en" lang="en">The Night Market</span><span class="vi-t">Chợ đêm</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-45" data-q="a new friend bạn mới ban-moi">
+          <td class="c-no">45</td>
+          <td class="c-name"><a class="ttl" href="bai-45-a-new-friend.html"><span class="en" lang="en">A New Friend</span><span class="vi-t">Bạn mới</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-46" data-q="at the hair salon đi cắt tóc di-cat-toc">
+          <td class="c-no">46</td>
+          <td class="c-name"><a class="ttl" href="bai-46-at-the-hair-salon.html"><span class="en" lang="en">At the Hair Salon</span><span class="vi-t">Đi cắt tóc</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-47" data-q="lunch at the office ăn trưa ở công ty an-trua-o-cong-ty">
+          <td class="c-no">47</td>
+          <td class="c-name"><a class="ttl" href="bai-47-lunch-at-the-office.html"><span class="en" lang="en">Lunch at the Office</span><span class="vi-t">Ăn trưa ở công ty</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-48" data-q="the garden khu vườn khu-vuon">
+          <td class="c-no">48</td>
+          <td class="c-name"><a class="ttl" href="bai-48-the-garden.html"><span class="en" lang="en">The Garden</span><span class="vi-t">Khu vườn</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-49" data-q="taking photos chụp ảnh chup-anh">
+          <td class="c-no">49</td>
+          <td class="c-name"><a class="ttl" href="bai-49-taking-photos.html"><span class="en" lang="en">Taking Photos</span><span class="vi-t">Chụp ảnh</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-50" data-q="feeling sick bị ốm bi-om">
+          <td class="c-no">50</td>
+          <td class="c-name"><a class="ttl" href="bai-50-feeling-sick.html"><span class="en" lang="en">Feeling Sick</span><span class="vi-t">Bị ốm</span></a></td>
+          <td class="c-lv">A1 dễ</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-51" data-q="asking for directions hỏi đường hoi-duong">
+          <td class="c-no">51</td>
+          <td class="c-name"><a class="ttl" href="bai-51-asking-for-directions.html"><span class="en" lang="en">Asking for Directions</span><span class="vi-t">Hỏi đường</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-52" data-q="ordering food gọi món goi-mon">
+          <td class="c-no">52</td>
+          <td class="c-name"><a class="ttl" href="bai-52-ordering-food.html"><span class="en" lang="en">Ordering Food</span><span class="vi-t">Gọi món</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-53" data-q="at the hotel ở khách sạn o-khach-san">
+          <td class="c-no">53</td>
+          <td class="c-name"><a class="ttl" href="bai-53-at-the-hotel.html"><span class="en" lang="en">At the Hotel</span><span class="vi-t">Ở khách sạn</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-54" data-q="buying a train ticket mua vé tàu mua-ve-tau">
+          <td class="c-no">54</td>
+          <td class="c-name"><a class="ttl" href="bai-54-buying-a-train-ticket.html"><span class="en" lang="en">Buying a Train Ticket</span><span class="vi-t">Mua vé tàu</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-55" data-q="a busy monday thứ hai bận rộn thu-hai-ban-ron">
+          <td class="c-no">55</td>
+          <td class="c-name"><a class="ttl" href="bai-55-a-busy-monday.html"><span class="en" lang="en">A Busy Monday</span><span class="vi-t">Thứ Hai bận rộn</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-56" data-q="going to the gym đi tập gym di-tap-gym">
+          <td class="c-no">56</td>
+          <td class="c-name"><a class="ttl" href="bai-56-going-to-the-gym.html"><span class="en" lang="en">Going to the Gym</span><span class="vi-t">Đi tập gym</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-57" data-q="online shopping mua hàng online mua-hang-online">
+          <td class="c-no">57</td>
+          <td class="c-name"><a class="ttl" href="bai-57-online-shopping.html"><span class="en" lang="en">Online Shopping</span><span class="vi-t">Mua hàng online</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-58" data-q="a movie night tối xem phim toi-xem-phim">
+          <td class="c-no">58</td>
+          <td class="c-name"><a class="ttl" href="bai-58-a-movie-night.html"><span class="en" lang="en">A Movie Night</span><span class="vi-t">Tối xem phim</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-59" data-q="rainy season mùa mưa mua-mua">
+          <td class="c-no">59</td>
+          <td class="c-name"><a class="ttl" href="bai-59-rainy-season.html"><span class="en" lang="en">Rainy Season</span><span class="vi-t">Mùa mưa</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-60" data-q="at the bank ở ngân hàng o-ngan-hang">
+          <td class="c-no">60</td>
+          <td class="c-name"><a class="ttl" href="bai-60-at-the-bank.html"><span class="en" lang="en">At the Bank</span><span class="vi-t">Ở ngân hàng</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-61" data-q="my hometown quê mình que-minh">
+          <td class="c-no">61</td>
+          <td class="c-name"><a class="ttl" href="bai-61-my-hometown.html"><span class="en" lang="en">My Hometown</span><span class="vi-t">Quê mình</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-62" data-q="moving house chuyển nhà chuyen-nha">
+          <td class="c-no">62</td>
+          <td class="c-name"><a class="ttl" href="bai-62-moving-house.html"><span class="en" lang="en">Moving House</span><span class="vi-t">Chuyển nhà</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-63" data-q="a traffic jam kẹt xe ket-xe">
+          <td class="c-no">63</td>
+          <td class="c-name"><a class="ttl" href="bai-63-a-traffic-jam.html"><span class="en" lang="en">A Traffic Jam</span><span class="vi-t">Kẹt xe</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-64" data-q="learning english học tiếng anh hoc-tieng-anh">
+          <td class="c-no">64</td>
+          <td class="c-name"><a class="ttl" href="bai-64-learning-english.html"><span class="en" lang="en">Learning English</span><span class="vi-t">Học tiếng Anh</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-65" data-q="at the pharmacy ở hiệu thuốc o-hieu-thuoc">
+          <td class="c-no">65</td>
+          <td class="c-name"><a class="ttl" href="bai-65-at-the-pharmacy.html"><span class="en" lang="en">At the Pharmacy</span><span class="vi-t">Ở hiệu thuốc</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-66" data-q="a birthday party tiệc sinh nhật tiec-sinh-nhat">
+          <td class="c-no">66</td>
+          <td class="c-name"><a class="ttl" href="bai-66-a-birthday-party.html"><span class="en" lang="en">A Birthday Party</span><span class="vi-t">Tiệc sinh nhật</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-67" data-q="a video call cuộc gọi video cuoc-goi-video">
+          <td class="c-no">67</td>
+          <td class="c-name"><a class="ttl" href="bai-67-a-video-call.html"><span class="en" lang="en">A Video Call</span><span class="vi-t">Cuộc gọi video</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-68" data-q="a broken laptop laptop bị hỏng laptop-bi-hong">
+          <td class="c-no">68</td>
+          <td class="c-name"><a class="ttl" href="bai-68-a-broken-laptop.html"><span class="en" lang="en">A Broken Laptop</span><span class="vi-t">Laptop bị hỏng</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-69" data-q="at the post office ở bưu điện o-buu-dien">
+          <td class="c-no">69</td>
+          <td class="c-name"><a class="ttl" href="bai-69-at-the-post-office.html"><span class="en" lang="en">At the Post Office</span><span class="vi-t">Ở bưu điện</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-70" data-q="the moon festival tết trung thu tet-trung-thu">
+          <td class="c-no">70</td>
+          <td class="c-name"><a class="ttl" href="bai-70-the-moon-festival.html"><span class="en" lang="en">The Moon Festival</span><span class="vi-t">Tết Trung thu</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-71" data-q="new year goals mục tiêu năm mới muc-tieu-nam-moi">
+          <td class="c-no">71</td>
+          <td class="c-name"><a class="ttl" href="bai-71-new-year-goals.html"><span class="en" lang="en">New Year Goals</span><span class="vi-t">Mục tiêu năm mới</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-72" data-q="a day at the zoo một ngày ở sở thú mot-ngay-o-so-thu">
+          <td class="c-no">72</td>
+          <td class="c-name"><a class="ttl" href="bai-72-a-day-at-the-zoo.html"><span class="en" lang="en">A Day at the Zoo</span><span class="vi-t">Một ngày ở sở thú</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-73" data-q="calling a taxi gọi taxi goi-taxi">
+          <td class="c-no">73</td>
+          <td class="c-name"><a class="ttl" href="bai-73-calling-a-taxi.html"><span class="en" lang="en">Calling a Taxi</span><span class="vi-t">Gọi taxi</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-74" data-q="at the supermarket ở siêu thị o-sieu-thi">
+          <td class="c-no">74</td>
+          <td class="c-name"><a class="ttl" href="bai-74-at-the-supermarket.html"><span class="en" lang="en">At the Supermarket</span><span class="vi-t">Ở siêu thị</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-75" data-q="family dinner bữa tối gia đình bua-toi-gia-dinh">
+          <td class="c-no">75</td>
+          <td class="c-name"><a class="ttl" href="bai-75-family-dinner.html"><span class="en" lang="en">Family Dinner</span><span class="vi-t">Bữa tối gia đình</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-76" data-q="my weekend plans kế hoạch cuối tuần ke-hoach-cuoi-tuan">
+          <td class="c-no">76</td>
+          <td class="c-name"><a class="ttl" href="bai-76-my-weekend-plans.html"><span class="en" lang="en">My Weekend Plans</span><span class="vi-t">Kế hoạch cuối tuần</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-77" data-q="a coffee date hẹn cà phê hen-ca-phe">
+          <td class="c-no">77</td>
+          <td class="c-name"><a class="ttl" href="bai-77-a-coffee-date.html"><span class="en" lang="en">A Coffee Date</span><span class="vi-t">Hẹn cà phê</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-78" data-q="a camping trip chuyến cắm trại chuyen-cam-trai">
+          <td class="c-no">78</td>
+          <td class="c-name"><a class="ttl" href="bai-78-a-camping-trip.html"><span class="en" lang="en">A Camping Trip</span><span class="vi-t">Chuyến cắm trại</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-79" data-q="making spring rolls làm chả giò lam-cha-gio">
+          <td class="c-no">79</td>
+          <td class="c-name"><a class="ttl" href="bai-79-making-spring-rolls.html"><span class="en" lang="en">Making Spring Rolls</span><span class="vi-t">Làm chả giò</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-80" data-q="at the dentist đi nha sĩ di-nha-si">
+          <td class="c-no">80</td>
+          <td class="c-name"><a class="ttl" href="bai-80-at-the-dentist.html"><span class="en" lang="en">At the Dentist</span><span class="vi-t">Đi nha sĩ</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-81" data-q="a power cut cúp điện cup-dien">
+          <td class="c-no">81</td>
+          <td class="c-name"><a class="ttl" href="bai-81-a-power-cut.html"><span class="en" lang="en">A Power Cut</span><span class="vi-t">Cúp điện</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-82" data-q="caught in the rain mắc mưa mac-mua">
+          <td class="c-no">82</td>
+          <td class="c-name"><a class="ttl" href="bai-82-caught-in-the-rain.html"><span class="en" lang="en">Caught in the Rain</span><span class="vi-t">Mắc mưa</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-83" data-q="visiting grandparents thăm ông bà tham-ong-ba">
+          <td class="c-no">83</td>
+          <td class="c-name"><a class="ttl" href="bai-83-visiting-grandparents.html"><span class="en" lang="en">Visiting Grandparents</span><span class="vi-t">Thăm ông bà</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-84" data-q="my first day at work ngày đầu đi làm ngay-dau-di-lam">
+          <td class="c-no">84</td>
+          <td class="c-name"><a class="ttl" href="bai-84-my-first-day-at-work.html"><span class="en" lang="en">My First Day at Work</span><span class="vi-t">Ngày đầu đi làm</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-85" data-q="a lost wallet mất ví mat-vi">
+          <td class="c-no">85</td>
+          <td class="c-name"><a class="ttl" href="bai-85-a-lost-wallet.html"><span class="en" lang="en">A Lost Wallet</span><span class="vi-t">Mất ví</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-86" data-q="buying a gift mua quà mua-qua">
+          <td class="c-no">86</td>
+          <td class="c-name"><a class="ttl" href="bai-86-buying-a-gift.html"><span class="en" lang="en">Buying a Gift</span><span class="vi-t">Mua quà</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-87" data-q="morning jog chạy bộ buổi sáng chay-bo-buoi-sang">
+          <td class="c-no">87</td>
+          <td class="c-name"><a class="ttl" href="bai-87-morning-jog.html"><span class="en" lang="en">Morning Jog</span><span class="vi-t">Chạy bộ buổi sáng</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-88" data-q="a long weekend kỳ nghỉ dài ky-nghi-dai">
+          <td class="c-no">88</td>
+          <td class="c-name"><a class="ttl" href="bai-88-a-long-weekend.html"><span class="en" lang="en">A Long Weekend</span><span class="vi-t">Kỳ nghỉ dài</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-89" data-q="a noisy street con phố ồn ào con-pho-on-ao">
+          <td class="c-no">89</td>
+          <td class="c-name"><a class="ttl" href="bai-89-a-noisy-street.html"><span class="en" lang="en">A Noisy Street</span><span class="vi-t">Con phố ồn ào</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-90" data-q="paying the bill thanh toán thanh-toan">
+          <td class="c-no">90</td>
+          <td class="c-name"><a class="ttl" href="bai-90-paying-the-bill.html"><span class="en" lang="en">Paying the Bill</span><span class="vi-t">Thanh toán</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-91" data-q="my little plant chậu cây nhỏ chau-cay-nho">
+          <td class="c-no">91</td>
+          <td class="c-name"><a class="ttl" href="bai-91-my-little-plant.html"><span class="en" lang="en">My Little Plant</span><span class="vi-t">Chậu cây nhỏ</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-92" data-q="fixing my bike sửa xe đạp sua-xe-dap">
+          <td class="c-no">92</td>
+          <td class="c-name"><a class="ttl" href="bai-92-fixing-my-bike.html"><span class="en" lang="en">Fixing My Bike</span><span class="vi-t">Sửa xe đạp</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-93" data-q="late for work đi làm trễ di-lam-tre">
+          <td class="c-no">93</td>
+          <td class="c-name"><a class="ttl" href="bai-93-late-for-work.html"><span class="en" lang="en">Late for Work</span><span class="vi-t">Đi làm trễ</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-94" data-q="a day off một ngày nghỉ mot-ngay-nghi">
+          <td class="c-no">94</td>
+          <td class="c-name"><a class="ttl" href="bai-94-a-day-off.html"><span class="en" lang="en">A Day Off</span><span class="vi-t">Một ngày nghỉ</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-95" data-q="checking the weather xem dự báo thời tiết xem-du-bao-thoi-tiet">
+          <td class="c-no">95</td>
+          <td class="c-name"><a class="ttl" href="bai-95-checking-the-weather.html"><span class="en" lang="en">Checking the Weather</span><span class="vi-t">Xem dự báo thời tiết</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-96" data-q="a concert đi xem ca nhạc di-xem-ca-nhac">
+          <td class="c-no">96</td>
+          <td class="c-name"><a class="ttl" href="bai-96-a-concert.html"><span class="en" lang="en">A Concert</span><span class="vi-t">Đi xem ca nhạc</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-97" data-q="saving money tiết kiệm tiền tiet-kiem-tien">
+          <td class="c-no">97</td>
+          <td class="c-name"><a class="ttl" href="bai-97-saving-money.html"><span class="en" lang="en">Saving Money</span><span class="vi-t">Tiết kiệm tiền</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-98" data-q="meeting an old friend gặp lại bạn cũ gap-lai-ban-cu">
+          <td class="c-no">98</td>
+          <td class="c-name"><a class="ttl" href="bai-98-meeting-an-old-friend.html"><span class="en" lang="en">Meeting an Old Friend</span><span class="vi-t">Gặp lại bạn cũ</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+        <tr data-id="cct-99" data-q="looking back at the year nhìn lại một năm nhin-lai-mot-nam">
+          <td class="c-no">99</td>
+          <td class="c-name"><a class="ttl" href="bai-99-looking-back-at-the-year.html"><span class="en" lang="en">Looking Back at the Year</span><span class="vi-t">Nhìn lại một năm</span></a></td>
+          <td class="c-lv">A1</td>
+          <td class="c-res"><span class="res">Chưa làm</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="empty" id="empty" hidden>Không có bài nào khớp.</p>
+  </div>
+  <aside class="rail" aria-label="Giao diện"><div class="rail__in">
+    <a class="theme-btn" href="../../" aria-label="Về trang profile" title="Về trang profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7V20a.5.5 0 0 1-.5.5h-5v-6h-6v6H4a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+    <a class="theme-btn share-btn" href="../" aria-label="Về trang Chia sẻ" title="Về trang Chia sẻ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div></aside>
+  </div>
+  <aside class="note">
+    <h2>Ghi chú</h2>
+    <ul>
+      <li>Kết quả được lưu ngay trong trình duyệt của bạn, không gửi đi đâu cả.</li>
+      <li>Nội dung các bài có sự đóng góp của AI nên có thể còn sai sót. Nếu có góp ý, xin gửi về <a href="mailto:thainguyenfan@gmail.com">thainguyenfan@gmail.com</a>.</li>
+    </ul>
+  </aside>
+</div>
+<script>
+(() => {
+  'use strict';
+  const root = document.documentElement, btn = document.getElementById('theme-btn');
+  const get = (k, def) => { try { const v = localStorage.getItem('ddn:' + k); return v === null ? def : JSON.parse(v); } catch (e) { return def; } };
+  const setTheme = dark => { root.setAttribute('data-theme', dark ? 'dark' : 'light'); btn.setAttribute('aria-pressed', dark ? 'true' : 'false'); };
+  setTheme(get('theme', 'light') === 'dark');
+  btn.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    setTheme(dark);
+    try { localStorage.setItem('ddn:theme', JSON.stringify(dark ? 'dark' : 'light')); } catch (e) {}
+  });
+
+  // Kết quả từng bài: điểm trung bình lần đầu
+  const rows = Array.from(document.querySelectorAll('#list tr'));
+  let done = 0, firstTodo = null, doing = null;
+  rows.forEach(tr => {
+    const st = get(tr.dataset.id + ':state', null), res = tr.querySelector('.res');
+    const items = Array.isArray(st) ? st : [];
+    const checked = items.filter(s => s && s.first != null);
+    if (items.length && checked.length === items.length) {
+      const avg = Math.round(checked.reduce((a, s) => a + s.first, 0) / items.length);
+      res.textContent = avg + '%';
+      res.className = 'res ' + (avg >= 100 ? 's-ok' : avg >= 60 ? 's-mid' : 's-low');
+      done++;
+    } else if (checked.length) {
+      res.textContent = 'Đang làm ' + checked.length + '/' + items.length;
+      res.className = 'res doing';
+      if (!doing) doing = tr;
+    } else if (!firstTodo) firstTodo = tr;
+  });
+  document.getElementById('stat').innerHTML = 'Đã xong <b>' + done + '</b>/' + rows.length + ' bài';
+  const next = doing || firstTodo;
+  if (next && (done || doing)) {
+    const a = document.getElementById('cont');
+    a.href = next.querySelector('a').getAttribute('href');
+    a.textContent = 'Làm tiếp bài ' + next.querySelector('.c-no').textContent;
+    a.hidden = false;
+  }
+
+  // Tìm bài (không phân biệt dấu)
+  const fold = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
+  const q = document.getElementById('q'), empty = document.getElementById('empty');
+  q.addEventListener('input', () => {
+    const v = fold(q.value.trim());
+    let n = 0;
+    rows.forEach(tr => { const hit = !v || fold(tr.dataset.q).includes(v); tr.hidden = !hit; if (hit) n++; });
+    empty.hidden = n > 0;
+  });
+})();
+</script>
+</body>
+</html>

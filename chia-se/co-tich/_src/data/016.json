@@ -1,0 +1,59 @@
+[
+{
+  "no": 16, "title_vi": "Trí khôn của ta đây", "title_en": "Here Is My Wisdom", "age": "5+",
+  "cover": [["buffalo", 50, 34, 70, 70], ["tiger", 0, 40, 66, 66]],
+  "story": [
+    {
+      "text": "Một [man|1] nông dân đang cày ruộng cùng con [buffalo|2]. Bác quát gì, trâu cũng răm rắp nghe theo.",
+      "alt": "Bác nông dân cày ruộng cùng con trâu",
+      "scene": {"bg": "land", "items": [["man", 30, 50, 52, 88], ["buffalo", 100, 36, 124, 118]]}
+    },
+    {
+      "text": "Một con [tiger|3] đi qua, lấy làm lạ hỏi trâu: “Sao anh to khoẻ thế mà lại sợ người?” Trâu đáp: “Người tuy nhỏ nhưng rất [smart|4].”",
+      "alt": "Con hổ hỏi chuyện con trâu",
+      "scene": {"bg": "land", "items": [["tiger", 8, 40, 108, 104], ["buffalo", 120, 38, 114, 112, "flip"]]}
+    },
+    {
+      "text": "Hổ đòi xem trí khôn. Bác nông dân nói: “Trí khôn ta để ở nhà. Để ta lấy [rope|5] trói ngươi vào [tree|6], kẻo ngươi ăn mất trâu của ta.”",
+      "alt": "Bác nông dân cầm dây thừng đứng cạnh gốc cây",
+      "scene": {"bg": "land", "items": [["man", 22, 50, 52, 88], ["rope", 84, 82, 54, 54], ["banyan", 130, 10, 110, 134]]}
+    },
+    {
+      "text": "Hổ đồng ý. Bác trói hổ thật chặt, rồi lấy rơm chất xung quanh, châm [fire|7] đốt và nói: “Trí khôn của ta đây!”",
+      "alt": "Con hổ bị trói vào cây, đống lửa cháy bùng",
+      "scene": {"bg": "land", "items": [["banyan", 40, 6, 118, 136], ["tiger", 64, 62, 72, 72], ["fire", 150, 78, 60, 60], ["man", 196, 56, 40, 72]]}
+    },
+    {
+      "text": "Hổ vùng vẫy, đứt dây, chạy biến vào rừng, trên mình còn những vằn đen cháy xém. Trâu cười quá, ngã vập vào đá, gãy hết hàm răng trên. Vì thế, đến nay trâu không có răng hàm trên, còn hổ có vằn đen.",
+      "alt": "Con hổ chạy vào rừng, con trâu cười ngặt nghẽo",
+      "scene": {"bg": "land", "items": [["buffalo", 4, 38, 112, 112], ["tiger", 118, 60, 72, 72, "rot:-6"], ["forest", 160, 26, 80, 104]]}
+    }
+  ],
+  "vocab": [
+    {"w": "man", "ipa": "*mæn*", "pos": "n", "icon": "man", "mean": "người đàn ông", "ex": "The **man** works hard.", "ex_vi": "Người đàn ông làm việc chăm chỉ.", "tip": "Số nhiều: **men** {men}."},
+    {"w": "buffalo", "ipa": "*ˈbʌf*.ə.loʊ", "pos": "n", "icon": "buffalo", "mean": "con trâu", "ex": "The **buffalo** helps the farmer.", "ex_vi": "Con trâu giúp bác nông dân.", "tip": "Ba âm tiết, nhấn âm đầu: BẮP-phơ-lâu."},
+    {"w": "tiger", "ipa": "*ˈtaɪ*.ɡɚ", "pos": "n", "icon": "tiger", "mean": "con hổ", "ex": "The **tiger** has black stripes.", "ex_vi": "Con hổ có vằn đen.", "tip": "{aɪ} giống “ai”: TAI-gơ."},
+    {"w": "smart", "ipa": "*smɑːrt*", "pos": "adj", "icon": "idea", "mean": "thông minh", "ex": "You are so **smart**!", "ex_vi": "Bạn thông minh quá!", "tip": "{sm} đọc liền, không chèn “ơ”."},
+    {"w": "rope", "ipa": "*roʊp*", "pos": "n", "icon": "rope", "mean": "sợi dây thừng", "ex": "The **rope** is long.", "ex_vi": "Sợi dây thừng rất dài.", "tip": "{oʊ} giống “âu”: “râu-p”."},
+    {"w": "tree", "ipa": "*triː*", "pos": "n", "icon": "banyan", "mean": "cái cây", "ex": "This **tree** is very big.", "ex_vi": "Cái cây này rất to.", "tip": "Kéo dài âm {iː}: “tri-i”."},
+    {"w": "fire", "ipa": "*faɪɚ*", "pos": "n", "icon": "fire", "mean": "lửa", "ex": "The **fire** is hot.", "ex_vi": "Lửa rất nóng.", "tip": "Kêu cứu khi có cháy: **Fire!**"}
+  ],
+  "retell": [
+    {"en": "A **man** works with his **buffalo**.", "vi": "Một người đàn ông làm việc cùng con trâu."},
+    {"en": "A **tiger** asks, “Why are you afraid of the man?”", "vi": "Một con hổ hỏi: “Sao anh lại sợ người?”"},
+    {"en": "The buffalo says, “Men are **smart**.”", "vi": "Con trâu nói: “Con người rất thông minh.”"},
+    {"en": "The man ties the tiger to a **tree** with a **rope**.", "vi": "Người đàn ông trói con hổ vào cây bằng dây thừng."},
+    {"en": "He makes a **fire**.", "vi": "Ông ấy đốt lửa."},
+    {"en": "The tiger runs away. Now he has black stripes.", "vi": "Con hổ chạy mất. Từ đó, hổ có vằn đen."}
+  ],
+  "quiz": [
+    {"icon": "buffalo", "options": ["buffalo", "rope", "fire"], "answer": "buffalo"},
+    {"icon": "tiger", "options": ["smart", "tiger", "tree"], "answer": "tiger"},
+    {"icon": "idea", "options": ["smart", "man", "buffalo"], "answer": "smart"},
+    {"icon": "rope", "options": ["fire", "rope", "tiger"], "answer": "rope"},
+    {"icon": "fire", "options": ["fire", "tree", "smart"], "answer": "fire"},
+    {"icon": "man", "options": ["rope", "buffalo", "man"], "answer": "man"}
+  ],
+  "moral": {"vi": "Trí khôn giúp con người mạnh hơn cả những con vật to khoẻ nhất.", "en": "Being smart is better than being big."}
+}
+]

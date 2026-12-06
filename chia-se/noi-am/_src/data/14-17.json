@@ -1,0 +1,214 @@
+[
+{
+  "no": 14, "part": "Phần 3 · Dạng yếu", "title": "Âm schwa: a, the, to, for, of, from", "en": "Schwa and weak function words",
+  "kind": "Dạng yếu", "level": "A2–B1",
+  "rule": "Các từ nhỏ như **a, the, to, for, of, from** gần như không bao giờ được đọc như trong từ điển. Nguyên âm của chúng co lại thành **/ə/** (schwa), một âm “ơ” rất ngắn, nhẹ và nhanh: *to* {tuː} → {tə}, *for* {fɔːr} → {fər}.",
+  "formula": [{"l": "dạng mạnh /tuː/", "t": "to"}, "→", {"l": "dạng yếu", "t": "tə", "res": 1}, "·", {"l": "dạng mạnh /fɔːr/", "t": "for"}, "→", {"l": "dạng yếu", "t": "fər", "res": 1}],
+  "formula_say": "go to work for a day",
+  "facts": [
+    {"h": "Schwa là âm phổ biến nhất", "p": "Đọc như chữ **“ơ” thật ngắn, miệng thả lỏng**. Trong tiếng Anh, /ə/ xuất hiện nhiều hơn bất kỳ nguyên âm nào khác."},
+    {"h": "Khi nào dùng dạng mạnh?", "p": "Khi **đứng cuối câu** (*Who is it for?* → {fɔːr}), khi **nhấn mạnh** (*It's FOR you, not from you*), hoặc khi đọc từ riêng lẻ. Còn lại: dạng yếu."},
+    {"h": "Vì sao bạn nghe sót?", "p": "Người Việt đợi nghe “tu”, “pho”, “phrom”. Nhưng thật ra chỉ có {tə}, {fər}, {frəm} lướt qua trong chưa tới 0,1 giây. Biết trước thì tai sẽ bắt được."}
+  ],
+  "ex_hint": "chữ cam là từ đọc yếu",
+  "tip": "Nút **Rời** đọc từng từ riêng nên từ nhỏ ở **dạng mạnh**. Nút **Nối** là cách nói thật, từ nhỏ ở **dạng yếu**. Nghe liền nhau để thấy khác biệt",
+  "examples": [
+    {"en": "a cup_[of] tea", "snd": "ə cup-əv tea", "ipa": "/ə kʌp əv tiː/", "vi": "một tách trà"},
+    {"en": "go [to] work", "snd": "go-tə work", "ipa": "/goʊ tə wɜːrk/", "vi": "đi làm"},
+    {"en": "[for] you", "snd": "fər you", "ipa": "/fər juː/", "vi": "cho bạn"},
+    {"en": "[from] Hanoi", "snd": "frəm Hanoi", "ipa": "/frəm hæˈnɔɪ/", "vi": "từ Hà Nội"},
+    {"en": "[the] book", "snd": "thə book", "ipa": "/ðə bʊk/", "vi": "quyển sách"},
+    {"en": "[a] lot", "snd": "ə lot", "ipa": "/ə lɑːt/", "vi": "nhiều"},
+    {"en": "wait [for] me", "snd": "wait-fər me", "ipa": "/weɪt fər mi/", "vi": "đợi tôi"},
+    {"en": "back [to] school", "snd": "back-tə school", "ipa": "/bæk tə skuːl/", "vi": "quay lại trường"},
+    {"en": "one_[of] them", "snd": "wuh-nəv them", "ipa": "/wʌn‿əv ðəm/", "vi": "một trong số đó"},
+    {"en": "[from] nine [to] five", "snd": "frəm nine-tə five", "ipa": "/frəm naɪn tə faɪv/", "vi": "từ chín giờ đến năm giờ"}
+  ],
+  "sentences": [
+    {"en": "I want [a] cup_[of] tea.", "vi": "Tôi muốn một tách trà."},
+    {"en": "She goes [to] work_at eight.", "vi": "Cô ấy đi làm lúc tám giờ."},
+    {"en": "This_is [for] you.", "vi": "Cái này cho bạn."},
+    {"en": "He_{y}is [from] [the] north.", "vi": "Anh ấy đến từ miền Bắc."},
+    {"en": "I work [from] nine [to] five.", "vi": "Tôi làm từ chín giờ đến năm giờ."}
+  ],
+  "shadow_tip": "Sau mỗi câu có một khoảng lặng để bạn nói lại. Nói lướt qua các chữ cam, dồn sức vào những từ còn lại.",
+  "quiz": {
+    "type": "word", "label": "bấm vào từ đọc yếu",
+    "intro": "Bấm vào **những từ được đọc ở dạng yếu**. Bài này chỉ xét 6 từ: **a, the, to, for, of, from**. Nhớ: cuối câu thì đọc dạng mạnh.",
+    "items": [
+      {"s": "I want a cup of tea.", "a": [2, 4], "why": "*a* → {ə}, *of* → {əv}: “ə cup-əv tea”."},
+      {"s": "She goes to work at eight.", "a": [2], "why": "*to* → {tə}. (*at* cũng đọc yếu, nhưng thuộc Bài 15.)"},
+      {"s": "Who is this for?", "a": [], "why": "Không có từ nào đọc yếu! *for* đứng **cuối câu** nên đọc dạng mạnh {fɔːr}."},
+      {"s": "He is from the north.", "a": [2, 3], "why": "*from* → {frəm}, *the* → {ðə}."},
+      {"s": "Wait for me at the end of the road.", "a": [1, 4, 6, 7], "why": "*for* {fər}, *of* {əv}, *the road* {ðə}. *the end*: trước nguyên âm *the* đọc {ði}, vẫn là dạng yếu (Bài 03)."}
+    ]
+  },
+  "remember": [
+    "**a, the, to, for, of, from** → nguyên âm co lại thành **/ə/**.",
+    "Dạng mạnh chỉ dùng khi **cuối câu**, **nhấn mạnh** hoặc đọc riêng.",
+    "Khi nói: lướt nhanh từ nhỏ, dồn sức vào từ chính (danh từ, động từ…).",
+    "Nghe không ra *to, of, for* là bình thường. Hãy đoán từ ngữ pháp và ngữ cảnh."
+  ]
+},
+{
+  "no": 15, "part": "Phần 3 · Dạng yếu", "title": "Dạng yếu: and, or, but, than, as, at, that", "en": "Weak forms of conjunctions and prepositions",
+  "kind": "Dạng yếu", "level": "B1",
+  "rule": "Các từ nối và giới từ ngắn cũng có dạng yếu với **/ə/**: *and* → {ən}, *or* → {ər}, *but* → {bət}, *than* → {ðən}, *as* → {əz}, *at* → {ət}, *that* (khi là liên từ) → {ðət}.",
+  "formula": [{"l": "dạng mạnh /ðæn/", "t": "than"}, "→", {"l": "dạng yếu", "t": "thən", "res": 1}, "·", {"l": "dạng mạnh /æt/", "t": "at"}, "→", {"l": "dạng yếu", "t": "ət", "res": 1}],
+  "formula_say": "better than at home",
+  "facts": [
+    {"h": "Bẫy: hai chữ *that*", "p": "*that* **chỉ định** (*That car is mine*, *I like that*) luôn đọc mạnh {ðæt}. *that* **liên từ / quan hệ** (*I think that…*, *the car that I bought*) đọc yếu {ðət}."},
+    {"h": "*or* nghe như “ơ”", "p": "*tea or coffee* → “tea-ər coffee”. Giọng Anh còn ngắn hơn: chỉ một âm {ə}. Rất dễ nghe sót."},
+    {"h": "*as … as*", "p": "*as soon as* → {əz suːn əz}: hai chữ *as* đều rất nhẹ, chỉ có *soon* nổi lên. Tương tự *as good as, as much as*."}
+  ],
+  "ex_hint": "chữ cam là từ đọc yếu",
+  "tip": "Nút **Rời** đọc từng từ riêng (dạng mạnh), nút **Nối** là cách nói thật (dạng yếu). Nghe liền nhau để thấy khác biệt",
+  "examples": [
+    {"en": "tea_[or] coffee", "snd": "tea-ər coffee", "ipa": "/tiː ər kɑːfi/", "vi": "trà hay cà phê"},
+    {"en": "slow [but] sure", "snd": "slow-bət sure", "ipa": "/sloʊ bət ʃʊr/", "vi": "chậm mà chắc"},
+    {"en": "better [than] ever", "snd": "better-thən ever", "ipa": "/betər ðən evər/", "vi": "tốt hơn bao giờ hết"},
+    {"en": "[as] soon_[as]", "snd": "əz soo-nəz", "ipa": "/əz suːn‿əz/", "vi": "ngay khi"},
+    {"en": "look_[at] me", "snd": "loo-kət me", "ipa": "/lʊk‿ət mi/", "vi": "nhìn tôi"},
+    {"en": "[at] home", "snd": "ət home", "ipa": "/ət hoʊm/", "vi": "ở nhà"},
+    {"en": "I think [that]", "snd": "I think-thət", "ipa": "/aɪ θɪŋk ðət/", "vi": "tôi nghĩ rằng"},
+    {"en": "more_[or] less", "snd": "mor-rər less", "ipa": "/mɔːr‿ər les/", "vi": "ít nhiều, khoảng chừng"},
+    {"en": "small [but] nice", "snd": "small-bət nice", "ipa": "/smɔːl bət naɪs/", "vi": "nhỏ nhưng đẹp"},
+    {"en": "you_[and] I", "snd": "you-wən I", "ipa": "/juː‿ən aɪ/", "vi": "bạn và tôi"}
+  ],
+  "sentences": [
+    {"en": "Tea_[or] coffee?", "vi": "Trà hay cà phê?"},
+    {"en": "She_{y}is taller [than] me.", "vi": "Cô ấy cao hơn tôi."},
+    {"en": "I think [that] he_{y}is_[at] home.", "vi": "Tôi nghĩ là anh ấy đang ở nhà."},
+    {"en": "That_is small [but] nice.", "vi": "Cái đó nhỏ nhưng đẹp."},
+    {"en": "Call me_{y}[as] soon_[as] you can.", "vi": "Gọi cho tôi ngay khi bạn có thể."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ đọc yếu",
+    "intro": "Bấm vào **những từ đọc ở dạng yếu**. Bài này chỉ xét: **and, or, but, than, as, at, that**. Cẩn thận với hai chữ *that*.",
+    "items": [
+      {"s": "Tea or coffee?", "a": [1], "why": "*or* → {ər}: “tea-ər coffee”."},
+      {"s": "She is taller than me.", "a": [3], "why": "*than* → {ðən}."},
+      {"s": "I think that he is at home.", "a": [2, 5], "why": "*that* liên từ → {ðət}, *at* → {ət}."},
+      {"s": "That is small but nice.", "a": [3], "why": "*but* → {bət}. Bẫy là **That** ở đầu câu: *that* chỉ định, đọc mạnh {ðæt}."},
+      {"s": "Call me as soon as you can.", "a": [2, 4], "why": "Hai chữ *as* đều đọc {əz}."}
+    ]
+  },
+  "remember": [
+    "*and* {ən} · *or* {ər} · *but* {bət} · *than* {ðən} · *as* {əz} · *at* {ət}.",
+    "*that* **liên từ** đọc yếu {ðət}, *that* **chỉ định** đọc mạnh {ðæt}.",
+    "Cuối câu thì dạng mạnh: *What are you looking at?* → {æt}.",
+    "Nghe so sánh *taller than* → “taller-thən”: chỉ *tall* là nổi lên."
+  ]
+},
+{
+  "no": 16, "part": "Phần 3 · Dạng yếu", "title": "Dạng yếu của trợ động từ", "en": "Weak auxiliaries: can, do, have, was",
+  "kind": "Dạng yếu", "level": "B1",
+  "rule": "Trợ động từ **can, do, does, have, has, was, were** khi đứng trước động từ chính thường đọc yếu: *can* → {kən}, *do* → {də}, *does* → {dəz}, *have* → {əv}, *has* → {əz}, *was* → {wəz}, *were* → {wər}.",
+  "formula": [{"l": "can (yếu)", "t": "I [can] go"}, "↔", {"l": "can't (mạnh)", "t": "I [can't] go", "res": 1}],
+  "formula_say": "I can go. I can't go.",
+  "facts": [
+    {"h": "can và can't: nghe nguyên âm", "p": "Âm /t/ của *can't* thường bị chặn (Bài 09), nên đừng đợi nghe t. Hãy nghe nguyên âm: *can* rất nhẹ {kən}, *can't* mạnh và dài {kænt}, và **động từ phía sau** của *can* mới là chỗ được nhấn."},
+    {"h": "Cuối câu đọc mạnh", "p": "*Yes, I can.* {kæn} · *Yes, I have.* {hæv} · *Yes, she was.* {wʌz}. Trợ động từ trong câu trả lời ngắn luôn đọc mạnh."},
+    {"h": "Câu hỏi bắt đầu bằng trợ động từ", "p": "*Do you…?* → {də jə}, *Have you…?* → {həv jə}, *Was it…?* → {wəz ɪt}. Đầu câu hỏi thường lướt rất nhanh."}
+  ],
+  "lab": {
+    "pairs": [
+      {"t": "I [can] swim.", "vi": "Tôi biết bơi."}, {"t": "I [can't] swim.", "vi": "Tôi không biết bơi."},
+      {"t": "She [can] come.", "vi": "Cô ấy đến được."}, {"t": "She [can't] come.", "vi": "Cô ấy không đến được."}
+    ],
+    "note": "**Thí nghiệm nhỏ:** *can* nhẹ và nhấn vào động từ phía sau (I can **SWIM**). *can't* thì chính nó được nhấn (I **CAN'T** swim). Đây là cách nghe chắc nhất."
+  },
+  "ex_hint": "chữ cam là trợ động từ đọc yếu",
+  "tip": "Nút **Rời** đọc từng từ riêng (dạng mạnh), nút **Nối** là cách nói thật (dạng yếu). Nghe liền nhau để thấy khác biệt",
+  "examples": [
+    {"en": "you [can] go", "snd": "you-kən go", "ipa": "/juː kən goʊ/", "vi": "bạn có thể đi"},
+    {"en": "what [do] you think", "snd": "what-də-yə think", "ipa": "/wʌt də jə θɪŋk/", "vi": "bạn nghĩ sao"},
+    {"en": "where [does] she live", "snd": "where-dəz she live", "ipa": "/wer dəz ʃi lɪv/", "vi": "cô ấy sống ở đâu"},
+    {"en": "[have] you seen", "snd": "həv-yə seen", "ipa": "/həv jə siːn/", "vi": "bạn đã thấy chưa"},
+    {"en": "she_[has] gone", "snd": "shi-yəz gone", "ipa": "/ʃi‿əz gɔːn/", "vi": "cô ấy đã đi rồi"},
+    {"en": "what_[have] you done", "snd": "wha-dəv-yə done", "ipa": "/wʌt‿əv jə dʌn/", "vi": "bạn đã làm gì vậy"},
+    {"en": "I [was] there", "snd": "I-wəz there", "ipa": "/aɪ wəz ðer/", "vi": "tôi đã ở đó"},
+    {"en": "they [were] late", "snd": "they-wər late", "ipa": "/ðeɪ wər leɪt/", "vi": "họ đã đến muộn"},
+    {"en": "how [was] it", "snd": "how-wə-zit", "ipa": "/haʊ wəz‿ɪt/", "vi": "thế nào rồi"},
+    {"en": "I [can't] go", "snd": "I KANT go", "ipa": "/aɪ kænt goʊ/", "vi": "tôi không đi được", "note": "Để so sánh: *can't* **không** đọc yếu, nó là từ được nhấn."}
+  ],
+  "sentences": [
+    {"en": "I [can] swim, but I [can't] dive.", "vi": "Tôi biết bơi nhưng không biết lặn."},
+    {"en": "Where [does] she live?", "vi": "Cô ấy sống ở đâu?"},
+    {"en": "What [do] you want?", "vi": "Bạn muốn gì?"},
+    {"en": "They [were] late_again.", "vi": "Họ lại đến muộn."},
+    {"en": "[Have] you seen_it? Yes, I have.", "vi": "Bạn xem chưa? Rồi."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào trợ động từ đọc yếu",
+    "intro": "Bấm vào **những trợ động từ đọc ở dạng yếu**. Nhớ: cuối câu và dạng phủ định (*can't, wasn't*) thì đọc mạnh.",
+    "items": [
+      {"s": "I can swim.", "a": [1], "why": "*can* → {kən}, trọng âm rơi vào *swim*."},
+      {"s": "Where does she live?", "a": [1], "why": "*does* → {dəz}."},
+      {"s": "They were late and I was angry.", "a": [1, 5], "why": "*were* → {wər}, *was* → {wəz}."},
+      {"s": "Have you seen it? Yes, I have.", "a": [0], "why": "*Have* đầu câu hỏi → {həv}. Chữ *have* **cuối câu** đọc mạnh {hæv}."},
+      {"s": "I can't go, but you can.", "a": [], "why": "Không có! *can't* là phủ định nên đọc mạnh, còn *can* cuối câu cũng đọc mạnh {kæn}."}
+    ]
+  },
+  "remember": [
+    "*can* {kən} · *do* {də} · *does* {dəz} · *have* {əv} · *has* {əz} · *was* {wəz} · *were* {wər}.",
+    "*can* nhẹ, nhấn vào động từ sau · *can't* tự nó được nhấn.",
+    "**Cuối câu** và **phủ định** luôn đọc mạnh.",
+    "Đầu câu hỏi (*Do you, Have you, Was it*) lướt rất nhanh."
+  ]
+},
+{
+  "no": 17, "part": "Phần 3 · Dạng yếu", "title": "Dạng rút gọn: I’m, you’re, we’ll, should’ve", "en": "Contractions in speech",
+  "kind": "Dạng yếu", "level": "A2–B1",
+  "rule": "Khi nói, trợ động từ thường **dính vào từ đứng trước** và chỉ còn một phụ âm: *I am* → *I’m*, *we will* → *we’ll*, *I would* → *I’d*, *should have* → *should’ve*. Người bản xứ nói dạng rút gọn gần như mọi lúc.",
+  "formula": [{"l": "đầy đủ", "t": "I am late"}, "→", {"l": "rút gọn", "t": "I['m] late", "res": 1}],
+  "formula_say": "I'm late",
+  "split_label": "Đầy đủ",
+  "split_title": "Đọc dạng đầy đủ",
+  "link_label": "Rút gọn",
+  "tip": "Nút **Đầy đủ** đọc dạng không rút gọn, nút **Rút gọn** là cách người bản xứ nói. Nghe liền nhau để thấy khác biệt",
+  "step2": "Bấm Đầy đủ rồi Rút gọn cho từng ví dụ",
+  "facts": [
+    {"h": "Cùng một âm, nhiều nghĩa", "p": "*’s* có thể là *is* hoặc *has*: *He’s gone* = *has gone*, *He’s here* = *is here*. *’d* có thể là *would* hoặc *had*. Dựa vào động từ phía sau để biết."},
+    {"h": "*should’ve* không phải *should of*", "p": "*should’ve* {ʃʊdəv} nghe giống “should of”, nên nhiều người bản xứ viết sai. Đúng là *should have*. Tương tự *could’ve, would’ve, must’ve*."},
+    {"h": "Không rút gọn ở cuối câu", "p": "Nói *Yes, I am.*, không nói *Yes, I’m.* · Nói *I know where it is.*, không nói *where it’s.*"}
+  ],
+  "ex_hint": "chữ cam là phần rút gọn dính vào từ trước",
+  "examples": [
+    {"en": "I['m] late", "snd": "aim late", "ipa": "/aɪm leɪt/", "vi": "tôi muộn rồi", "split": "I am late"},
+    {"en": "you['re] right", "snd": "yər right", "ipa": "/jʊr raɪt/", "vi": "bạn nói đúng", "split": "you are right"},
+    {"en": "he['s] gone", "snd": "heez gone", "ipa": "/hiːz gɔːn/", "vi": "anh ấy đi rồi", "split": "he has gone", "note": "Ở đây *’s* = *has* (vì sau là *gone*)."},
+    {"en": "we['ll] see", "snd": "wil see", "ipa": "/wɪl siː/", "vi": "để xem đã", "split": "we will see"},
+    {"en": "I['d] like", "snd": "aid like", "ipa": "/aɪd laɪk/", "vi": "tôi muốn", "split": "I would like"},
+    {"en": "they['ve] left", "snd": "thayv left", "ipa": "/ðeɪv left/", "vi": "họ đi rồi", "split": "they have left"},
+    {"en": "it is[n't]", "snd": "it-tiz-ənt", "ipa": "/ɪt ˈɪzənt/", "vi": "nó không phải", "split": "it is not"},
+    {"en": "should['ve] told", "snd": "shoul-dəv told", "ipa": "/ʃʊdəv toʊld/", "vi": "lẽ ra nên nói", "split": "should have told"},
+    {"en": "it['ll] rain", "snd": "it-təl rain", "ipa": "/ɪtəl reɪn/", "vi": "trời sẽ mưa", "split": "it will rain"},
+    {"en": "that['s] fine", "snd": "thats fine", "ipa": "/ðæts faɪn/", "vi": "được thôi", "split": "that is fine"}
+  ],
+  "sentences": [
+    {"en": "I['m] sure_it['ll] be fine.", "vi": "Tôi chắc là sẽ ổn thôi."},
+    {"en": "She['s]_already left.", "vi": "Cô ấy đã đi rồi."},
+    {"en": "We['d] like two coffees.", "vi": "Chúng tôi muốn hai ly cà phê."},
+    {"en": "You should['ve] told me.", "vi": "Lẽ ra bạn nên nói với tôi."},
+    {"en": "They['re] not here, are they?", "vi": "Họ không ở đây phải không?"}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ sẽ bị rút gọn",
+    "intro": "Câu dưới đây viết ở dạng đầy đủ. Bấm vào **những từ mà khi nói tự nhiên sẽ bị rút gọn** và dính vào từ trước (ví dụ *am* trong *I am* → *I’m*).",
+    "items": [
+      {"s": "I am sure it will be fine.", "a": [1, 4], "why": "*I am* → *I’m*, *it will* → *it’ll*."},
+      {"s": "She has already left.", "a": [1], "why": "*She has* → *She’s*: “sheez already left”."},
+      {"s": "We would like two coffees.", "a": [1], "why": "*We would* → *We’d*."},
+      {"s": "I am not sure, but yes, I am.", "a": [1], "why": "*I am not* → *I’m not*. Chữ *am* **cuối câu** không rút gọn được."},
+      {"s": "You should have told me that it is late.", "a": [2, 7], "why": "*should have* → *should’ve*, *it is* → *it’s*."}
+    ]
+  },
+  "remember": [
+    "Trợ động từ dính vào từ trước: *I’m, you’re, we’ll, I’d, they’ve, it’s*.",
+    "*’s* = *is* hoặc *has* · *’d* = *would* hoặc *had*: xem động từ phía sau.",
+    "*should’ve / could’ve / would’ve* = *should have*…, không phải “should of”.",
+    "**Cuối câu** không rút gọn: *Yes, I am.*"
+  ]
+}
+]

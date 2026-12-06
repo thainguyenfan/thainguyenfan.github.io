@@ -1,0 +1,261 @@
+[
+{
+  "no": 26, "part": "Phần 6 · Khẩu ngữ", "title": "lemme, gimme, dunno, gotcha", "en": "Everyday casual blends",
+  "kind": "Khẩu ngữ", "level": "B1",
+  "rule": "Một số cụm hai, ba từ xuất hiện nhiều đến mức người bản xứ nói **dính thành một từ**: *let me* → **lemme**, *give me* → **gimme**, *don’t know* → **dunno**, *got you* → **gotcha**. Chúng là kết quả của các quy luật đã học (nuốt âm, đồng hoá) chồng lên nhau.",
+  "formula": [{"l": "đầy đủ", "t": "go[t]_[y]ou"}, "→", {"l": "t + y = ch", "t": "go·chu"}, "→", {"l": "nghe như", "t": "go·cha", "res": 1}],
+  "formula_say": "got you",
+  "facts": [
+    {"h": "Đều có lý do", "p": "*gotcha, betcha, whatcha* = t + you → “ch” (Bài 18) rồi *you* yếu thành {jə}. *lemme* = t bị nuốt trước m (Bài 07, 21). *gimme* = v bị nuốt."},
+    {"h": "“Did you eat?” → “Jeet?”", "p": "Ví dụ cực đoan: *did you* → “ju” (Bài 18), rồi dính với *eat* → “jeet”. Câu trả lời “No, d’you?” → “No, joo?”. Phim Mỹ rất hay gặp."},
+    {"h": "Chỉ dùng khi nói thân mật", "p": "Bạn **nghe** được là đủ. Khi nói với khách hàng, sếp, hoặc viết, hãy dùng dạng đầy đủ."}
+  ],
+  "ex_hint": "chữ gạch là âm bị nuốt · chữ cam là âm bị biến đổi",
+  "tip": "Mỗi ví dụ có nút **Rời** (đọc từng từ) và **Nối** (nói tự nhiên). Giọng máy thường không rút gọn mạnh như người thật, hãy dựa vào phần “nghe như”",
+  "examples": [
+    {"en": "le(t)_me", "snd": "lem-mee", "ipa": "/ˈlemi/", "vi": "để tôi"},
+    {"en": "gi(ve)_me", "snd": "gim-mee", "ipa": "/ˈgɪmi/", "vi": "đưa tôi"},
+    {"en": "don'(t)_know", "snd": "də-no", "ipa": "/dəˈnoʊ/", "vi": "không biết"},
+    {"en": "go[t]_[y]ou", "snd": "ga-chə", "ipa": "/ˈgɑːtʃə/", "vi": "hiểu rồi; bắt được rồi"},
+    {"en": "be[t]_[y]ou", "snd": "be-chə", "ipa": "/ˈbetʃə/", "vi": "cá là bạn"},
+    {"en": "wha[t]_(are)_[y]ou", "snd": "wa-chə", "ipa": "/ˈwʌtʃə/", "vi": "bạn đang… gì"},
+    {"en": "wha[t]_do_you", "snd": "wa-də-yə", "ipa": "/ˈwʌɾəjə/", "vi": "bạn… gì", "note": "Còn được viết là *whaddaya*: t thành d lướt (Bài 23), *do* và *you* đều đọc yếu."},
+    {"en": "c(o)me_on", "snd": "c'mon", "ipa": "/kəˈmɑːn/", "vi": "thôi nào"},
+    {"en": "(di)[d]_[y](ou)_eat", "snd": "jeet", "ipa": "/dʒiːt/", "vi": "bạn ăn chưa"},
+    {"en": "y(ou) know", "snd": "yə-know", "ipa": "/jə noʊ/", "vi": "bạn biết đấy"}
+  ],
+  "sentences": [
+    {"en": "Le(t)_me see.", "vi": "Để tôi xem."},
+    {"en": "Gi(ve)_me_a minute.", "vi": "Cho tôi một phút."},
+    {"en": "I don'(t)_know wha[t]_[y]ou mean.", "vi": "Tôi không hiểu bạn nói gì."},
+    {"en": "C(o)me_on, I be[t]_[y]ou can do_{w}it.", "vi": "Thôi nào, tôi cá là bạn làm được."},
+    {"en": "(Di)[d]_[y](ou)_eat yet?", "vi": "Ăn gì chưa?"}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ dính thành từ khẩu ngữ",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ hai từ sẽ **dính thành một từ khẩu ngữ** (lemme, gimme, dunno, gotcha, whatcha, c’mon, jeet…).",
+    "items": [
+      {"s": "Let me see.", "a": [0], "why": "*Let me* → **lemme**."},
+      {"s": "Give me a minute.", "a": [0], "why": "*Give me* → **gimme**: “gimme ə minute”."},
+      {"s": "I don't know what you mean.", "a": [1, 3], "why": "*don’t know* → **dunno**, *what you* → **whatcha**."},
+      {"s": "Come on, I bet you can do it.", "a": [0, 3], "why": "*Come on* → **c’mon**, *bet you* → **betcha**."},
+      {"s": "Did you eat yet?", "a": [0, 1], "why": "*Did you eat* → **jeet**: cả ba từ dính lại."}
+    ]
+  },
+  "remember": [
+    "*let me* → lemme · *give me* → gimme · *don’t know* → dunno.",
+    "*got you* → gotcha · *bet you* → betcha · *what are you* → whatcha.",
+    "*come on* → c’mon · *did you eat* → jeet.",
+    "Nghe được là đủ. Nói và viết trang trọng thì dùng dạng đầy đủ."
+  ]
+},
+{
+  "no": 27, "part": "Phần 6 · Khẩu ngữ", "title": "shoulda, ’cause, ’bout, goin’", "en": "Have → a, dropped syllables and -in’",
+  "kind": "Khẩu ngữ", "level": "B1",
+  "rule": "Ba kiểu rút gọn hay gặp khi nói nhanh: *have* sau *should, could, would, must* chỉ còn **/ə/** (*shoulda*), âm tiết đầu nhẹ bị bỏ (*because* → **’cause**, *about* → **’bout**), và đuôi **-ing** đọc thành **-in’** {ɪn} (*going* → **goin’**).",
+  "formula": [{"l": "đầy đủ", "t": "should have"}, "→", {"l": "Bài 17", "t": "should've"}, "→", {"l": "nghe như", "t": "shoul·[da]", "res": 1}],
+  "formula_say": "I should have known",
+  "facts": [
+    {"h": "shoulda, coulda, woulda, musta", "p": "*should have* → *should’ve* {ʃʊdəv} (Bài 17) → bỏ luôn /v/ trước phụ âm → **shoulda** {ʃʊdə}. Câu quen thuộc: “Shoulda, coulda, woulda” (giá mà…)."},
+    {"h": "Âm tiết đầu nhẹ bị bỏ", "p": "*because* → ’cause {kəz}, *about* → ’bout, *around* → ’round, *until* → ’til. Âm tiết đầu không nhấn nên biến mất."},
+    {"h": "-ing → -in’", "p": "Đuôi *-ing* {ɪŋ} đọc thành {ɪn}: *nothing* → nothin’, *something* → somethin’. Đây là giọng thân mật, rất phổ biến, không phải sai."}
+  ],
+  "ex_hint": "chữ cam là phần bị rút · chữ gạch là phần bị bỏ",
+  "examples": [
+    {"en": "should [have]", "snd": "shoul-də", "ipa": "/ˈʃʊdə/", "vi": "lẽ ra nên"},
+    {"en": "could [have]", "snd": "coul-də", "ipa": "/ˈkʊdə/", "vi": "lẽ ra có thể"},
+    {"en": "would [have]", "snd": "woul-də", "ipa": "/ˈwʊdə/", "vi": "lẽ ra sẽ"},
+    {"en": "must [have]", "snd": "mus-tə", "ipa": "/ˈmʌstə/", "vi": "chắc hẳn đã"},
+    {"en": "(be)cause", "snd": "kəz", "ipa": "/kəz/", "vi": "bởi vì"},
+    {"en": "(a)bout", "snd": "bout", "ipa": "/baʊt/", "vi": "về, khoảng"},
+    {"en": "(a)round", "snd": "round", "ipa": "/raʊnd/", "vi": "quanh, khoảng"},
+    {"en": "go[ing]", "snd": "go-in", "ipa": "/ˈgoʊɪn/", "vi": "đang đi"},
+    {"en": "noth[ing]", "snd": "nuth-in", "ipa": "/ˈnʌθɪn/", "vi": "không có gì"},
+    {"en": "someth[ing]", "snd": "sum-thin", "ipa": "/ˈsʌmθɪn/", "vi": "cái gì đó"}
+  ],
+  "sentences": [
+    {"en": "I should [have] called_[y]ou.", "vi": "Lẽ ra tôi nên gọi cho bạn."},
+    {"en": "We lef(t) (be)cause_it was late.", "vi": "Chúng tôi về vì đã muộn."},
+    {"en": "Tell me_{y}(a)bout_it, I'm go[ing] home.", "vi": "Kể tôi nghe đi, tôi đang về nhà đây."},
+    {"en": "It must [have] been noth[ing].", "vi": "Chắc là không có gì đâu."},
+    {"en": "Someth[ing]_is wrong (be)cause nobody came.", "vi": "Có gì đó không ổn vì chẳng ai đến."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ bị rút gọn kiểu khẩu ngữ",
+    "intro": "Bấm vào **những từ bị rút gọn** khi nói thân mật: *have* → /ə/, *because* → ’cause, *about* → ’bout, *-ing* → *-in’*.",
+    "items": [
+      {"s": "I should have called you.", "a": [2], "why": "*should have* → “shoulda”."},
+      {"s": "We left because it was late.", "a": [2], "why": "*because* → ’cause {kəz}."},
+      {"s": "Tell me about it, I am going home.", "a": [2, 6], "why": "*about* → ’bout và *going* → goin’."},
+      {"s": "It must have been nothing.", "a": [2, 4], "why": "*must have* → “musta”, *nothing* → nothin’."},
+      {"s": "Something is wrong because nobody came.", "a": [0, 3], "why": "*Something* → somethin’, *because* → ’cause."}
+    ]
+  },
+  "remember": [
+    "*should/could/would/must have* → shoulda, coulda, woulda, musta.",
+    "*because* → ’cause · *about* → ’bout · *around* → ’round.",
+    "*-ing* → *-in’*: goin’, nothin’, somethin’.",
+    "Viết thì luôn viết đầy đủ, kể cả *should have* (không viết “should of”)."
+  ]
+},
+{
+  "no": 28, "part": "Phần 7 · Nhịp và trọng âm", "title": "Từ nội dung, từ chức năng và nhịp câu", "en": "Sentence stress and rhythm",
+  "kind": "Nhịp câu", "level": "A2–B1",
+  "rule": "Đây là “gốc rễ” của mọi quy luật đã học. Tiếng Anh **nhấn vào từ nội dung** (danh từ, động từ chính, tính từ, trạng từ, từ để hỏi, *not*) và **lướt qua từ chức năng** (mạo từ, giới từ, đại từ, trợ động từ). Các từ lướt qua chính là chỗ xảy ra nối âm, nuốt âm, dạng yếu.",
+  "formula": [{"l": "3 từ", "t": "[CATS] [CHASE] [MICE]"}, "≈", {"l": "7 từ, cùng nhịp", "t": "the [CATS] will [CHASE] the [MICE]", "res": 1}],
+  "formula_say": "Cats chase mice. The cats will chase the mice.",
+  "facts": [
+    {"h": "Tiếng Anh “đếm nhịp” theo trọng âm", "p": "Thời gian giữa hai trọng âm gần như bằng nhau. Câu 7 từ ở trên nói gần bằng thời gian câu 3 từ, vì 4 từ nhỏ bị “ép” vào giữa. Tiếng Việt thì ngược lại: mỗi tiếng một nhịp."},
+    {"h": "Từ nội dung", "p": "**Nhấn**: danh từ (*cat, work*), động từ chính (*go, eat*), tính từ (*nice*), trạng từ (*fast*), từ để hỏi (*what, where*), số, *not, never*."},
+    {"h": "Từ chức năng", "p": "**Lướt**: *a, the, to, of, for, and, but, can, do, have, is, was, I, you, he, it, them*… Đây là danh sách của Phần 3."}
+  ],
+  "ex_hint": "chữ cam là từ được nhấn",
+  "tip": "Nút **Rời** đọc từng từ như robot, nút **Nối** là nhịp tự nhiên. Vỗ tay theo các chữ cam khi nghe",
+  "step2": "Vỗ tay theo các từ được nhấn",
+  "examples": [
+    {"en": "a [cup]_of [tea]", "snd": "ə CUP-əv TEA", "ipa": "/ə ˈkʌp əv ˈtiː/", "vi": "một tách trà"},
+    {"en": "I [want] to [go] [home]", "snd": "ai WANT-tə GO HOME", "ipa": "/aɪ ˈwɑːnt tə ˈgoʊ ˈhoʊm/", "vi": "tôi muốn về nhà"},
+    {"en": "[What] do you [want]?", "snd": "WHAT-də-yə WANT", "ipa": "/ˈwʌt də jə ˈwɑːnt/", "vi": "bạn muốn gì"},
+    {"en": "it's_a [nice] [day]", "snd": "it-sə NICE DAY", "ipa": "/ɪts ə ˈnaɪs ˈdeɪ/", "vi": "hôm nay đẹp trời"},
+    {"en": "[Where]_are you [from]?", "snd": "WHERE-ər-yə FROM", "ipa": "/ˈwer ər jə ˈfrʌm/", "vi": "bạn từ đâu đến", "note": "*from* ở cuối câu nên được nhấn (dạng mạnh)."},
+    {"en": "I'll [call] you [back]", "snd": "ail CALL-yə BACK", "ipa": "/aɪl ˈkɔːl jə ˈbæk/", "vi": "tôi sẽ gọi lại"},
+    {"en": "[See] you [later]", "snd": "SEE-yə LAY-der", "ipa": "/ˈsiː jə ˈleɪɾər/", "vi": "hẹn gặp lại"},
+    {"en": "[Thanks] for [coming]", "snd": "THANKS-fər COM-ing", "ipa": "/ˈθæŋks fər ˈkʌmɪŋ/", "vi": "cảm ơn đã đến"},
+    {"en": "can I [have] the [bill]?", "snd": "kə-nai HAVE thə BILL", "ipa": "/kən aɪ ˈhæv ðə ˈbɪl/", "vi": "cho tôi tính tiền"},
+    {"en": "I'm [not] [sure]", "snd": "aim NOT SURE", "ipa": "/aɪm ˈnɑːt ˈʃʊr/", "vi": "tôi không chắc", "note": "*not* là từ phủ định nên luôn được nhấn."}
+  ],
+  "sentences": [
+    {"en": "I [want] to [go] [home].", "vi": "Tôi muốn về nhà."},
+    {"en": "[Where]_are you [from]?", "vi": "Bạn từ đâu đến?"},
+    {"en": "She's_a [good] [teacher].", "vi": "Cô ấy là một giáo viên giỏi."},
+    {"en": "Can_I [have] the [bill]?", "vi": "Cho tôi tính tiền."},
+    {"en": "We [went] to the [park]_on [Sunday].", "vi": "Chúng tôi đi công viên vào Chủ nhật."}
+  ],
+  "shadow_tip": "Sau mỗi câu có một khoảng lặng để bạn nói lại. Vỗ tay đều theo các chữ cam, nhét các từ còn lại vào giữa các nhịp vỗ.",
+  "quiz": {
+    "type": "word", "label": "bấm vào từ được nhấn",
+    "intro": "Bấm vào **những từ được nhấn** trong câu (từ nội dung). Nhớ: giới từ, đại từ, trợ động từ thường lướt qua, trừ khi đứng cuối câu.",
+    "items": [
+      {"s": "I want to go home.", "a": [1, 3, 4], "why": "**want, go, home**: động từ chính và danh từ. *I, to* lướt qua."},
+      {"s": "Where are you from?", "a": [0, 3], "why": "**Where** (từ để hỏi) và **from** (giới từ cuối câu, dạng mạnh)."},
+      {"s": "She is a good teacher.", "a": [3, 4], "why": "**good, teacher**: tính từ và danh từ. *She is a* lướt: “shi-zə”."},
+      {"s": "Can I have the bill?", "a": [2, 4], "why": "**have, bill**. *Can I* lướt: “kə-nai”."},
+      {"s": "We went to the park on Sunday.", "a": [1, 4, 6], "why": "**went, park, Sunday**. Ba nhịp đều nhau, các từ nhỏ ép vào giữa."}
+    ]
+  },
+  "remember": [
+    "**Nhấn từ nội dung**: danh từ, động từ chính, tính từ, trạng từ, từ hỏi, *not*.",
+    "**Lướt từ chức năng**: mạo từ, giới từ, đại từ, trợ động từ.",
+    "Khoảng cách giữa các trọng âm gần đều nhau: từ nhỏ bị ép lại.",
+    "Khi nghe, bám vào các từ được nhấn là đủ hiểu ý chính."
+  ]
+},
+{
+  "no": 29, "part": "Phần 7 · Nhịp và trọng âm", "title": "Trọng âm cụm từ và số đếm", "en": "Stress in compounds, phrasal verbs and numbers",
+  "kind": "Trọng âm", "level": "B1",
+  "rule": "Cùng là hai từ ghép lại, nhưng chỗ nhấn khác nhau sẽ cho nghĩa khác nhau: **danh từ ghép** nhấn từ **đầu** (*PHONE number, CREDIT card*), **cụm động từ** nhấn từ **sau** (*log IN, set UP*), **tính từ + danh từ** nhấn **danh từ** (*black BOARD*: tấm bảng màu đen).",
+  "formula": [{"l": "danh từ", "t": "a [log]in"}, "↔", {"l": "động từ", "t": "log [in]", "res": 1}],
+  "formula_say": "Your login. Please log in.",
+  "facts": [
+    {"h": "Danh từ ↔ động từ", "p": "*a SETup* (sự cài đặt) ↔ *set UP* (cài đặt) · *a BACKup* ↔ *back UP* · *a LOGin* ↔ *log IN* · *a WORKout* ↔ *work OUT*."},
+    {"h": "*-teen* và *-ty*", "p": "*thirTEEN* nhấn sau, t rõ · *THIRty* nhấn trước, t thành “d” lướt (Bài 22): “thir-dy”. Hai đặc điểm này cùng giúp bạn phân biệt 13 và 30."},
+    {"h": "Khi đếm thì khác", "p": "Khi đếm liên tiếp (*THIRteen, FOURteen*) hoặc đứng trước danh từ (*THIRteen people*), *-teen* có thể nhấn trước. Lúc đó hãy nghe t: rõ ràng = *-teen*, lướt = *-ty*."}
+  ],
+  "lab": {
+    "pairs": [
+      {"t": "thir[teen]", "vi": "13"}, {"t": "[thir]ty", "vi": "30"},
+      {"t": "fif[teen]", "vi": "15"}, {"t": "[fif]ty", "vi": "50"},
+      {"t": "a green [house]", "vi": "ngôi nhà màu xanh"}, {"t": "a [green]house", "vi": "nhà kính"}
+    ],
+    "note": "**Thí nghiệm nhỏ:** nghe từng cặp. Chữ cam là phần được nhấn. Với số, nghe thêm âm t: *thirteen* t rõ, *thirty* t lướt như d."
+  },
+  "ex_hint": "chữ cam là phần được nhấn",
+  "examples": [
+    {"en": "[phone] number", "snd": "PHONE number", "ipa": "/ˈfoʊn nʌmbər/", "vi": "số điện thoại"},
+    {"en": "[credit] card", "snd": "CRE-dit card", "ipa": "/ˈkredɪt kɑːrd/", "vi": "thẻ tín dụng"},
+    {"en": "[bus] stop", "snd": "BUS stop", "ipa": "/ˈbʌs stɑːp/", "vi": "trạm xe buýt"},
+    {"en": "log [in]", "snd": "log IN", "ipa": "/lɑːg ˈɪn/", "vi": "đăng nhập (động từ)"},
+    {"en": "a [log]in", "snd": "ə LOG-in", "ipa": "/ə ˈlɑːgɪn/", "vi": "thông tin đăng nhập (danh từ)"},
+    {"en": "set [up]", "snd": "set UP", "ipa": "/set ˈʌp/", "vi": "cài đặt, thiết lập"},
+    {"en": "a [black]board", "snd": "ə BLACK-board", "ipa": "/ə ˈblækbɔːrd/", "vi": "cái bảng đen (trong lớp)"},
+    {"en": "a black [board]", "snd": "ə black BOARD", "ipa": "/ə blæk ˈbɔːrd/", "vi": "một tấm ván màu đen"},
+    {"en": "thir[teen]", "snd": "thir-TEEN", "ipa": "/θɜːrˈtiːn/", "vi": "mười ba"},
+    {"en": "[thir]ty", "snd": "THIR-dy", "ipa": "/ˈθɜːrɾi/", "vi": "ba mươi"}
+  ],
+  "sentences": [
+    {"en": "What's your [phone] number?", "vi": "Số điện thoại của bạn là gì?"},
+    {"en": "Please log [in] with your [log]in.", "vi": "Hãy đăng nhập bằng tài khoản của bạn."},
+    {"en": "Can you set [up] the meeting?", "vi": "Bạn sắp xếp cuộc họp được không?"},
+    {"en": "It costs thir[teen] dollars, not [thir]ty.", "vi": "Nó giá mười ba đô, không phải ba mươi."},
+    {"en": "I paid by [credit] card.", "vi": "Tôi trả bằng thẻ tín dụng."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ mang trọng âm chính",
+    "intro": "Mỗi dòng là **một cụm từ**. Bấm vào **từ mang trọng âm chính** của cụm đó. Nghĩa: (1) số điện thoại · (2) đăng nhập · (3) một tấm ván màu đen · (4) thẻ tín dụng · (5) cài đặt.",
+    "items": [
+      {"s": "phone number", "a": [0], "why": "Danh từ ghép → nhấn từ đầu: **PHONE** number."},
+      {"s": "log in", "a": [1], "why": "Cụm động từ → nhấn từ sau: log **IN**. (Danh từ *login* thì nhấn LOG.)"},
+      {"s": "a black board", "a": [2], "why": "Tính từ + danh từ (ván màu đen) → nhấn danh từ: black **BOARD**. Khác với *BLACKboard* (bảng đen trong lớp)."},
+      {"s": "credit card", "a": [0], "why": "Danh từ ghép → **CREDIT** card."},
+      {"s": "set up", "a": [1], "why": "Cụm động từ → set **UP**. (Danh từ *setup* thì nhấn SET.)"}
+    ]
+  },
+  "remember": [
+    "**Danh từ ghép** nhấn từ đầu: *PHONE number, BUS stop*.",
+    "**Cụm động từ** nhấn từ sau: *log IN, set UP* · danh từ cùng gốc nhấn trước: *LOGin, SETup*.",
+    "**Tính từ + danh từ** nhấn danh từ: *a black BOARD*.",
+    "*-teen*: nhấn sau, t rõ · *-ty*: nhấn trước, t lướt như d."
+  ]
+},
+{
+  "no": 30, "part": "Phần 8 · Tổng ôn", "title": "Tổng ôn: câu nói nơi công sở", "en": "Review: putting it all together",
+  "kind": "Tổng ôn", "level": "B1",
+  "rule": "Trong một câu nói thật, các quy luật **chồng lên nhau**. *Can I ask you a question?* có nối âm (Bài 01), chèn /j/ (Bài 03), chèn /w/ (Bài 02) và dạng yếu (Phần 3) chỉ trong 6 từ. Bài này luyện các câu hay gặp khi đi làm, mỗi ví dụ ghi rõ quy luật đã học.",
+  "formula": [{"l": "viết", "t": "Can I ask you a question?"}, "→", {"l": "nghe như", "t": "kə·nai·{y}ask·yu·{w}ə question", "res": 1}],
+  "formula_say": "Can I ask you a question?",
+  "facts": [
+    {"h": "Bám vào từ được nhấn", "p": "Đừng cố nghe từng từ. Bắt các từ được nhấn (*ASK, QUESTION*) trước, phần còn lại đoán theo ngữ pháp (Bài 28)."},
+    {"h": "Đoán ngược từ âm lạ", "p": "Nghe thấy “ch, j” → có thể là t, d + you. Nghe thấy “d” lướt → có thể là t. Nghe thấy từ bắt đầu bằng phụ âm lạ → có thể là phụ âm cuối của từ trước."},
+    {"h": "Ôn theo vòng", "p": "Làm lại bài này sau 1, 3, 7 ngày. Câu nào nghe chưa ra, quay lại bài số ghi trong ví dụ để ôn quy luật đó."}
+  ],
+  "ex_hint": "mỗi ví dụ ghi số bài của quy luật",
+  "examples": [
+    {"en": "chec[k]_i[t]_out", "snd": "che-ki-dout", "ipa": "/tʃe‿kɪ‿ɾaʊt/", "vi": "xem thử", "note": "Bài 01 (k nối sang it) + Bài 23 (t thành d lướt)."},
+    {"en": "ge[t] back to you", "snd": "gep-back-tə-yə", "ipa": "/gep bæk tə jə/", "vi": "phản hồi lại bạn", "note": "Bài 21 (t → p trước b) + Bài 14 (*to* đọc yếu)."},
+    {"en": "le(t)_me know", "snd": "lemme know", "ipa": "/ˈlemi noʊ/", "vi": "cho tôi biết", "note": "Bài 26 (*let me* → lemme)."},
+    {"en": "di[d]_[y]ou get", "snd": "di-jə get", "ipa": "/dɪdʒə get/", "vi": "bạn đã nhận được chưa", "note": "Bài 18 (d + you → j)."},
+    {"en": "follow_{w}up", "snd": "fol-lo-wup", "ipa": "/fɑːloʊ‿wʌp/", "vi": "theo dõi tiếp", "note": "Bài 02 (chèn /w/)."},
+    {"en": "the_{y}agenda", "snd": "thi-yə-gen-də", "ipa": "/ði‿jədʒendə/", "vi": "chương trình họp", "note": "Bài 03 (*the* đọc {ði}, chèn /j/)."},
+    {"en": "las(t) week", "snd": "las-week", "ipa": "/læs wiːk/", "vi": "tuần trước", "note": "Bài 07 (t kẹp giữa hai phụ âm)."},
+    {"en": "twen(t)y minutes", "snd": "twen-ny minutes", "ipa": "/ˈtweni mɪnɪts/", "vi": "hai mươi phút", "note": "Bài 08 (nt → n)."},
+    {"en": "go[nna] be late", "snd": "gə-nə be late", "ipa": "/ˈgʌnə bi leɪt/", "vi": "sẽ bị muộn", "split": "going to be late", "note": "Bài 24 (*going to* → gonna)."},
+    {"en": "a lot_[of] work", "snd": "ə la-də work", "ipa": "/ə lɑːɾə wɜːrk/", "vi": "nhiều việc", "note": "Bài 25 (*of* → /ə/) + Bài 22 (t lướt)."},
+    {"en": "sen[d]_[y]ou", "snd": "sen-ju", "ipa": "/sen‿dʒuː/", "vi": "gửi cho bạn", "note": "Bài 18 (d + you → j)."},
+    {"en": "i[n] case", "snd": "ing-case", "ipa": "/ɪŋ keɪs/", "vi": "phòng khi", "note": "Bài 20 (n → ng trước k)."}
+  ],
+  "sentences": [
+    {"en": "Ca[n]_I_{y}ask you_{w}a question?", "vi": "Tôi hỏi bạn một câu được không?"},
+    {"en": "Le(t)_me chec[k]_i[t]_out.", "vi": "Để tôi xem thử."},
+    {"en": "Di[d]_[y]ou sen[d]_i[t]_on time?", "vi": "Bạn gửi đúng hạn chưa?"},
+    {"en": "I'll ge[t] back to you_{w}i[n]_a[n]_(h)our.", "vi": "Một tiếng nữa tôi sẽ phản hồi bạn."},
+    {"en": "Wha[t]_are you working_on?", "vi": "Bạn đang làm gì vậy?"}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu mọi chỗ hai từ dính vào nhau",
+    "intro": "Bấm vào **khe giữa hai từ** ở **mọi chỗ hai từ dính vào nhau** khi nói tự nhiên: nối âm, chèn /w/, /j/, đồng hoá, T thành D, từ khẩu ngữ. Đây là bài khó nhất, làm xong hãy đọc kỹ phần giải thích.",
+    "items": [
+      {"s": "Can I ask you a question?", "a": [0, 1, 3], "why": "<<Ca[n]_I>> (Bài 01), <<I_{y}ask>> (Bài 03), <<you_{w}a>> (Bài 02). **ask you**: k + y không đổi."},
+      {"s": "Let me check it out.", "a": [0, 2, 3], "why": "<<Le(t)_me>> → lemme (Bài 26), <<chec[k]_it>> (Bài 01), <<i[t]_out>> → “i-dout” (Bài 23)."},
+      {"s": "Did you send it on time?", "a": [0, 2, 3], "why": "<<Di[d]_[y]ou>> (Bài 18), <<sen[d]_it>> (Bài 01), <<i[t]_on>> (Bài 23)."},
+      {"s": "I'll get back to you in an hour.", "a": [1, 4, 5, 6], "why": "<<ge[t] back>> → “gep-back” (Bài 21), <<you_{w}in>> (Bài 02), <<i[n]_an>> và <<a[n]_(h)our>> (Bài 01)."},
+      {"s": "What are you working on?", "a": [0, 3], "why": "<<Wha[t]_are>> → “wha-dar” (Bài 23), <<working_on>> (Bài 01). Nói nhanh *What are you* còn thành “whatcha” (Bài 26)."}
+    ]
+  },
+  "remember": [
+    "Trong câu thật, nhiều quy luật **chồng lên nhau**.",
+    "Bám vào **từ được nhấn** trước, đoán phần còn lại sau.",
+    "Âm lạ là manh mối: “ch/j” → t, d + you · “d” lướt → t · phụ âm đầu lạ → từ trước.",
+    "Câu nào nghe chưa ra: quay lại đúng bài ghi trong ví dụ."
+  ]
+}
+]

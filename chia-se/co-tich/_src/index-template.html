@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CỔ TÍCH CHÊM · {{COUNT}} bài</title>
+<meta name="description" content="Cổ tích chêm: {{COUNT}} truyện cổ tích Việt Nam chêm từ vựng tiếng Anh A1, có tranh, IPA, thẻ từ, truyện tiếng Anh và đố vui cho trẻ em.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<style>
+:root{
+  --ink:#251B3A; --ink-2:#574D72; --line:#E8E2F4;
+  --p800:#3A1F86; --p700:#5232B4; --p300:#BCA8F4; --p100:#EFE9FE; --p50:#F9F7FF;
+  --o500:#F97316; --o300:#FDBA74;
+  --desk:#ECE7F6;
+  --f-ui:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--desk);color:var(--ink);font-family:var(--f-ui);line-height:1.45;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:14px 16px 56px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.hero{position:relative;overflow:hidden;background:var(--p800);color:#fff;border-radius:14px;padding:30px 34px 26px;border-bottom:4px solid var(--o500);box-shadow:0 18px 40px rgba(38,20,88,.18)}
+.hero::after{content:"{{COUNT}}";position:absolute;right:20px;top:-30px;font:800 170px/1 var(--f-ui);letter-spacing:-.05em;color:rgba(255,255,255,.07);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--o300)}
+.hero h1{font-size:46px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:14px 0 12px}
+.lead{font-size:16px;font-weight:500;color:var(--p300);max-width:620px}
+
+.card{margin-top:20px;background:#fff;border-radius:14px;box-shadow:0 1px 2px rgba(38,20,88,.06),0 12px 30px rgba(38,20,88,.10)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;padding:14px 18px;font-size:14px;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.bar b{color:var(--p700)}
+table{width:100%;border-collapse:separate;border-spacing:0}
+thead th{position:sticky;top:0;z-index:2;background:linear-gradient(90deg,var(--p800),var(--p700));color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:12px 16px}
+thead th:first-child{border-top-left-radius:14px}
+thead th:last-child{border-top-right-radius:14px}
+th.c-no,td.c-no{width:84px;text-align:center}
+th.c-lv,td.c-lv{width:260px}
+tbody td{padding:11px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr:nth-child(even) td{background:var(--p50)}
+tbody tr:hover td{background:var(--p100)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:last-child td:first-child{border-bottom-left-radius:14px}
+tbody tr:last-child td:last-child{border-bottom-right-radius:14px}
+td.c-no{font-weight:800;color:var(--p700);font-variant-numeric:tabular-nums}
+.en{display:block;font-weight:600;font-size:15px;color:var(--ink)}
+.vi{display:block;font-size:13px;color:var(--ink-2);margin-top:1px}
+.lvs{display:flex;gap:6px}
+.lv{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:4px 8px;border-radius:999px;border:1.5px solid var(--p300);background:#fff;color:var(--p700);font-size:13px;font-weight:700;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.lv:hover{background:var(--p700);border-color:var(--p700);color:#fff}
+.lv:focus-visible{outline:3px solid var(--o500);outline-offset:2px}
+
+.note{margin-top:22px;background:#fff;border-radius:14px;padding:18px 22px;border-left:5px solid var(--o500);box-shadow:0 1px 2px rgba(38,20,88,.06),0 12px 30px rgba(38,20,88,.08);font-size:14.5px;color:var(--ink-2)}
+.note h2{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--p700);margin-bottom:8px}
+.note ul{padding-left:18px}
+.note li{margin:5px 0}
+.note a{color:var(--p700);font-weight:600}
+
+
+.search{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.search input{flex:1;height:38px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:14px;background:var(--surface,#fff);color:var(--ink)}
+.search input:focus{outline:2px solid var(--p300);border-color:var(--p300)}
+.search .cnt{font-size:13px;color:var(--ink-2);white-space:nowrap}
+.ttl{text-decoration:none;color:inherit;display:block}
+.ttl:hover .vi-t{color:var(--p700);text-decoration:underline;text-decoration-color:var(--o500)}
+.vi-t{display:block;font-weight:700;font-size:15px;color:var(--ink)}
+.ttl .en{font-weight:500;font-size:13px;color:var(--ink-2);margin-top:1px}
+td.c-w{width:42%;font-size:13px;color:var(--ink-2);line-height:1.5}
+@media (max-width:640px){td.c-w{grid-column:2;grid-row:2;width:auto;margin-top:6px}}
+
+/* Màn hình lớn: phóng to giống các trang bài học (b1/b2/...) */
+@media screen and (min-width:1280px){.wrap{zoom:1.18}}
+
+@media (max-width:640px){
+  .wrap{padding:8px 12px 40px}
+  .hero{padding:24px 20px 20px}
+  .hero h1{font-size:36px}
+  .hero::after{font-size:120px;top:-20px}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:13px 16px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:0}
+  tbody tr td,tbody tr:nth-child(even) td,tbody tr:hover td{padding:0;border:0;background:transparent}
+  td.c-no{grid-column:1;grid-row:1;width:auto;text-align:left;font-size:18px;line-height:1.3}
+  td.c-name{grid-column:2;grid-row:1}
+  td.c-lv{grid-column:2;grid-row:2;width:auto;margin-top:10px}
+  .lv{min-height:38px}
+  .note{padding:16px 18px}
+}
+
+/* ---------- Thanh bên phải: đổi giao diện sáng/tối (dính khi cuộn) ---------- */
+:root{--surface:#ffffff;--surface-glass:rgba(255,255,255,.92)}
+@media screen{
+  :root[data-theme="dark"]{
+    --desk:#0F0B1E; --surface:#17122B; --surface-glass:rgba(23,18,43,.92);
+    --ink:#ECE8F7; --ink-2:#B9B1D0; --muted:#8C84A8; --line:#2E2650;
+    --p50:#1E1834; --p100:#2A2250; --p600:#A78BFA; --p700:#C4B5FD; --p900:#F1ECFF;
+    --o100:rgba(249,115,22,.16); --o700:#FDBA74;
+    color-scheme:dark;
+  }
+  [data-theme="dark"] .toolbar{background:var(--surface-glass)}
+  [data-theme="dark"] .tb:not(.primary),[data-theme="dark"] .field select{background:var(--surface);color:#D9CCFF}
+  [data-theme="dark"] .tb.primary:hover{background:#5232B4}
+  [data-theme="dark"] .page,[data-theme="dark"] .card,[data-theme="dark"] .note{background:var(--surface)}
+  [data-theme="dark"] .kw,[data-theme="dark"] .steps b,[data-theme="dark"] .rule b,[data-theme="dark"] .reveal,[data-theme="dark"] .blind-note{color:#D9CCFF}
+  [data-theme="dark"] .reveal,[data-theme="dark"] .lv{background:var(--surface)}
+  [data-theme="dark"] .blind-note span{background:rgba(23,18,43,.94)}
+  [data-theme="dark"] .lv:hover{color:#1E1834}
+  [data-theme="dark"] .review input{background:var(--surface)}
+  [data-theme="dark"] .review input:checked{background:#7C5CE0;border-color:#7C5CE0}
+}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,210mm) minmax(0,1fr);column-gap:14px;align-items:start}
+.row.row-2{grid-template-columns:minmax(0,1fr) 0;column-gap:0}
+.row>.page,.row>.card{grid-column:2;grid-row:1}
+.row.row-2>.card{grid-column:1}
+.rail{grid-column:3;grid-row:1;justify-self:start;position:sticky;top:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.home-btn{text-decoration:none}
+.row.row-2>.rail{grid-column:2;margin-left:14px}
+.theme-btn{width:40px;height:40px;display:inline-grid;place-items:center;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--p700);box-shadow:0 1px 2px rgba(38,20,88,.06),0 12px 30px -12px rgba(38,20,88,.18);cursor:pointer;transition:transform .2s ease,color .2s ease}
+.theme-btn:hover{transform:rotate(-15deg);color:var(--p600)}
+.theme-btn:focus-visible{outline:3px solid var(--o500);outline-offset:2px}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .i-sun{display:none}
+[data-theme="dark"] .theme-btn .i-sun{display:block}
+[data-theme="dark"] .theme-btn .i-moon{display:none}
+@media (max-width:860px){
+  .row,.row.row-2{display:block}
+  .rail{position:fixed;right:12px;bottom:14px;top:auto;z-index:30}
+}
+@media print{.rail{display:none!important}}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;padding:14px}
+.story{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:inherit;background:var(--surface);transition:transform .15s,border-color .15s}
+.story:hover{transform:translateY(-2px);border-color:var(--p300)}
+.story[hidden]{display:none}
+.cov{flex:none;width:72px;height:72px;border-radius:50%;overflow:hidden;background:#E0F2FE}
+.cov svg{width:100%;height:100%;display:block}
+.story .txt{display:flex;flex-direction:column;min-width:0}
+.story .no{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--o500)}
+.story .vi-t{font-size:16px}
+.story .w{font-size:12px;color:var(--ink-2);margin-top:3px;line-height:1.4}
+</style>
+<style id="rail-top">
+/* Thanh nút bên phải luôn cách mép trên 24px, giống trang profile */
+@media screen and (min-width:861px){.rail{display:block!important}.rail__in{position:fixed;top:24px;display:flex;flex-direction:column;align-items:center;gap:10px;z-index:30}}
+@media screen and (min-width:1280px){.rail__in{top:20.34px}}
+@media (max-width:860px){.rail__in{display:contents}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+{{ART}}
+</svg>
+<div class="wrap">
+  <header class="hero">
+    <p class="kicker">{{COUNT}} bài · {{WORDS}} từ · A1 · cho bé</p>
+    <h1>CỔ TÍCH CHÊM</h1>
+    <p class="lead">Truyện cổ tích Việt Nam quen thuộc, chêm từ tiếng Anh dễ nhớ, có tranh minh hoạ, IPA, thẻ từ, truyện tiếng Anh ngắn và đố vui nhìn hình.</p>
+  </header>
+
+  <div class="row row-2">
+  <div class="card">
+    <div class="search"><input id="q" type="search" placeholder="Tìm truyện hoặc từ vựng, ví dụ: Tấm Cám, tiger…" aria-label="Tìm truyện hoặc từ vựng"><span class="cnt" id="cnt"></span></div>
+    <div class="stories">
+{{CARDS}}
+    </div>
+  </div>
+
+  <aside class="rail" aria-label="Giao diện"><div class="rail__in">
+    <a class="theme-btn home-btn" href="../../" aria-label="Về trang profile" title="Về trang profile"><svg class="i-home" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7V20a.5.5 0 0 1-.5.5h-5v-6h-6v6H4a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+    <a class="theme-btn share-btn" href="../" aria-label="Về trang Chia sẻ" title="Về trang Chia sẻ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div></aside>
+  </div>
+
+  <aside class="note">
+    <h2>Ghi chú</h2>
+    <ul>
+      <li>Nội dung các bài có sự đóng góp của AI, vì vậy có thể còn sai sót (phiên âm IPA, trọng âm, nghĩa, ví dụ). Khi học, nên đối chiếu với từ điển.</li>
+      <li>Nếu có đóng góp (sửa lỗi, góp ý), xin gửi về <a href="mailto:thainguyenfan@gmail.com">thainguyenfan@gmail.com</a>.</li>
+    </ul>
+  </aside>
+</div>
+<script>
+(() => {
+  'use strict';
+  const root = document.documentElement, btn = document.getElementById('theme-btn');
+  let saved = 'light';
+  try { saved = JSON.parse(localStorage.getItem('ddn:theme')) || 'light'; } catch (e) {}
+  const setTheme = dark => { root.setAttribute('data-theme', dark ? 'dark' : 'light'); btn.setAttribute('aria-pressed', dark ? 'true' : 'false'); };
+  setTheme(saved === 'dark');
+  btn.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    setTheme(dark);
+    try { localStorage.setItem('ddn:theme', JSON.stringify(dark ? 'dark' : 'light')); } catch (e) {}
+  });
+})();
+
+(() => {
+  const q = document.getElementById('q'), cnt = document.getElementById('cnt');
+  const rows = Array.from(document.querySelectorAll('.story'));
+  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
+  const idx = rows.map(r => norm(r.textContent));
+  const run = () => {
+    const k = norm(q.value.trim()); let n = 0;
+    rows.forEach((r, i) => { const on = !k || idx[i].includes(k); r.hidden = !on; if (on) n++; });
+    cnt.textContent = k ? n + ' truyện' : '';
+  };
+  q.addEventListener('input', run);
+})();
+</script>
+</body>
+</html>

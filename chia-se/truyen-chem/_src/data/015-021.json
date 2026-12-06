@@ -1,0 +1,261 @@
+[
+{
+  "no": 15, "title_vi": "Buổi retro cuối sprint", "title_en": "The Sprint Retrospective", "topic": "Agile · Scrum",
+  "story": [
+    "Cuối mỗi sprint, team tôi có buổi retro một tiếng. Chị Scrum Master mở đầu: “Hôm nay mình cùng [reflect|1] lại hai tuần qua: cái gì tốt, cái gì chưa, và cần [improvement|2] ở đâu.”",
+    "Sprint này không vui lắm: tính năng thông báo lỗi liên tục, khách phàn nàn. Không khí hơi căng, tôi sợ mọi người sẽ đổ [blame|4] cho nhau.",
+    "Nhưng anh Long, người viết phần đó, lên tiếng trước: “Mình [acknowledge|5] là đã bỏ qua bước test trên điện thoại cũ.” Câu nói [honest|3] ấy khiến cả phòng nhẹ hẳn. Chị Scrum Master nhắc: retro là để tìm cách làm tốt hơn, không phải để tìm người có lỗi.",
+    "[outcome|6] của buổi họp là ba hành động cụ thể. Bạn tester còn tự đề xuất một [initiative|7]: viết checklist test cho mọi loại thiết bị. Sprint sau, số bug giảm một nửa."
+  ],
+  "vocab": [
+    {"w": "reflect", "ipa": "rɪ*ˈflekt*", "pos": "v", "mean": "suy ngẫm, nhìn lại; phản chiếu", "syn": "≈ think back · reflect **on** sth · (n) reflection", "ex": "Let’s **reflect** on what went well this sprint.", "hook": "gương **reflect** (phản chiếu) → soi lại chính mình", "trap": "cụm “ct” cuối phải bật cả {k} lẫn {t}"},
+    {"w": "improvement", "ipa": "ɪm*ˈpruːv*.mənt", "pos": "n", "toeic": true, "mean": "sự cải thiện, cải tiến", "syn": "≈ enhancement · (v) improve · room for improvement", "ex": "There’s still room for **improvement**.", "hook": "**improve** (cải thiện) + -ment", "trap": "“o” đọc {uː} như **move**"},
+    {"w": "honest", "ipa": "*ˈɑː*.nɪst", "pos": "adj", "mean": "thành thật, trung thực", "syn": "≈ truthful, sincere · (n) honesty", "ex": "Thank you for your **honest** feedback.", "hook": "“h” câm như **hour** → nói thẳng, không giấu", "trap": "“h” câm nên dùng **an**: an honest answer"},
+    {"w": "blame", "ipa": "*bleɪm*", "pos": "n, v", "mean": "(sự) đổ lỗi", "syn": "≈ fault · blame sb **for** sth · take the blame", "ex": "Don’t **blame** the tester for the bug.", "hook": "nghe như “bờ-lêm” → bị “lèm bèm” đổ lỗi", "trap": "“a” đọc {eɪ}"},
+    {"w": "acknowledge", "ipa": "ək*ˈnɑː*.lɪdʒ", "pos": "v", "toeic": true, "mean": "thừa nhận; xác nhận đã nhận", "syn": "≈ admit, accept · (n) acknowledgment", "ex": "Please **acknowledge** receipt of this email.", "hook": "ac + **knowledge** (hiểu biết) → công nhận là có biết", "trap": "“k” câm như **know**; TOEIC: **acknowledge receipt** = xác nhận đã nhận"},
+    {"w": "outcome", "ipa": "*ˈaʊt*.kʌm", "pos": "n", "toeic": true, "mean": "kết quả, kết cục", "syn": "≈ result, consequence", "ex": "We are happy with the **outcome** of the meeting.", "hook": "**come out** đảo ngược → thứ “đi ra” cuối cùng", "trap": "danh từ ghép, nhấn OUT"},
+    {"w": "initiative", "ipa": "ɪ*ˈnɪʃ*.ə.tɪv", "pos": "n", "toeic": true, "mean": "sáng kiến; sự chủ động", "syn": "≈ plan, project · take the initiative = chủ động", "ex": "She took the **initiative** to fix the process.", "hook": "**initial** (ban đầu) → người bắt đầu trước", "trap": "“ti” đọc {ʃ}; nhấn NI: i·NI·tia·tive"}
+  ],
+  "stress": [
+    "i·**NI**·tial -> i·**NI**·ti·a·tive",
+    "ac·**KNOWL**·edge -> ac·**KNOWL**·edg·ment",
+    "re·**FLECT** -> re·**FLEC**·tion",
+    "im·**PROVE** -> im·**PROVE**·ment"
+  ],
+  "rules": [
+    "Chữ câm: **h**onest, ac**k**nowledge, **h**our. Từ bắt đầu bằng **h** câm dùng **an**: an honest mistake."
+  ],
+  "quiz": {
+    "bank": ["improvement", "honest", "acknowledge", "outcome", "initiative"],
+    "items": [
+      ["The new manager has made several ___ to the office layout.", "improvements"],
+      ["Please ___ receipt of the documents by email.", "acknowledge"],
+      ["The ___ of the negotiations will be announced tomorrow.", "outcome"],
+      ["Mr. Park took the ___ to organize the charity event.", "initiative"],
+      ["We appreciate your ___ opinion about our service.", "honest"]
+    ]
+  }
+},
+{
+  "no": 16, "title_vi": "Kèm cặp thực tập sinh", "title_en": "Mentoring an Intern", "topic": "Nhân sự · Đào tạo",
+  "story": [
+    "Năm nay lần đầu tôi được giao kèm một bạn [intern|1] tên Vy, sinh viên năm ba. Vy rất [curious|7], ngày nào cũng hỏi “tại sao” khoảng hai mươi lần.",
+    "Lúc đầu tôi hơi mệt, vì vừa làm task của mình vừa trả lời câu hỏi. Anh lead nhắc: “Em cần [patient|3] một chút. Ngày xưa em cũng hỏi anh y như vậy.”",
+    "Tôi đổi cách làm. Mỗi tuần giao cho Vy một [assignment|6] nhỏ có thật trong dự án, kèm [guidance|2] rõ ràng: cần đọc file nào, nên test ra sao. Khi Vy làm sai, tôi không sửa hộ mà gợi ý để bạn tự tìm ra. Khi Vy làm tốt, tôi khen ngay trước team để [encourage|4] bạn.",
+    "Ba tháng sau, Vy tự sửa được một bug mà cả team bỏ sót. Anh lead nói: “Bạn này có [potential|5], giữ lại nhé.” Vy được nhận làm nhân viên chính thức, còn tôi thấy tự hào hơn cả khi được tăng lương."
+  ],
+  "vocab": [
+    {"w": "intern", "ipa": "*ˈɪn*.tɝːn", "pos": "n", "toeic": true, "mean": "thực tập sinh", "syn": "≈ trainee · (n) internship = kỳ thực tập", "ex": "We are hiring two summer **interns**.", "hook": "**internal** (bên trong) → người được vào bên trong học việc", "trap": "danh từ nhấn IN; {ɝː} uốn lưỡi"},
+    {"w": "guidance", "ipa": "*ˈɡaɪ*.dəns", "pos": "n", "toeic": true, "mean": "sự hướng dẫn, chỉ dẫn", "syn": "≈ advice, direction · under the guidance of", "ex": "Thank you for your **guidance** during my first month.", "hook": "**guide** (hướng dẫn) + -ance", "trap": "“u” câm: {ˈɡaɪ}; không đếm được"},
+    {"w": "patient", "ipa": "*ˈpeɪ*.ʃənt", "pos": "adj", "mean": "kiên nhẫn; (n) bệnh nhân", "syn": "≈ tolerant, calm · (n) patience · ≠ impatient", "ex": "Please be **patient** while we fix the issue.", "hook": "bệnh nhân (**patient**) phải kiên nhẫn chờ bác sĩ", "trap": "“ti” đọc {ʃ}: {ˈpeɪ.ʃənt}"},
+    {"w": "encourage", "ipa": "ɪn*ˈkɝː*.ɪdʒ", "pos": "v", "toeic": true, "mean": "khuyến khích, động viên", "syn": "≈ motivate, support · encourage sb **to** do sth · ≠ discourage", "ex": "Managers should **encourage** staff to share ideas.", "hook": "en + **courage** (can đảm) → cho thêm can đảm", "trap": "“cou” đọc {kɝː}; nhấn COUR"},
+    {"w": "potential", "ipa": "pə*ˈten*.ʃəl", "pos": "n, adj", "toeic": true, "mean": "tiềm năng; tiềm ẩn", "syn": "≈ promise, capability · potential customers", "ex": "This market has huge **potential**.", "hook": "**potent** (mạnh) → sức mạnh chưa bộc lộ", "trap": "nhấn TEN; “-tial” đọc {ʃəl}"},
+    {"w": "assignment", "ipa": "ə*ˈsaɪn*.mənt", "pos": "n", "toeic": true, "mean": "nhiệm vụ được giao, bài tập", "syn": "≈ task, project · (v) assign", "ex": "Her first **assignment** was to update the user guide.", "hook": "**assign** (giao việc) + -ment", "trap": "“g” câm: {əˈsaɪn}"},
+    {"w": "curious", "ipa": "*ˈkjʊr*.i.əs", "pos": "adj", "mean": "tò mò, ham hiểu biết", "syn": "≈ inquisitive · (n) curiosity", "ex": "Good developers are **curious** about how things work.", "hook": "“Curiosity killed the cat” → tò mò hại thân", "trap": "“cu” đọc {kjʊ}; danh từ nhấn OS: cu·ri·OS·i·ty"}
+  ],
+  "stress": [
+    "**CU**·ri·ous -> cu·ri·**OS**·i·ty",
+    "**PA**·tient -> **PA**·tience ((giữ nguyên))",
+    "**PO**·tent -> po·**TEN**·tial",
+    "en·**COUR**·age -> en·**COUR**·age·ment"
+  ],
+  "rules": [
+    "“g” câm trong assi**g**n, si**g**n, desi**g**n; nhưng đọc lại trong si**g**nature, desi**g**nation."
+  ],
+  "quiz": {
+    "bank": ["guidance", "patient", "encourage", "potential", "assignment"],
+    "items": [
+      ["The company ___ employees to take online courses.", "encourages"],
+      ["Thank you for being so ___ while we processed your order.", "patient"],
+      ["New staff will work under the ___ of a senior manager.", "guidance"],
+      ["We are meeting with several ___ clients next week.", "potential"],
+      ["Each team member will receive a different ___.", "assignment"]
+    ]
+  }
+},
+{
+  "no": 17, "title_vi": "Chọn đối tác outsource", "title_en": "Choosing an Outsourcing Vendor", "topic": "Mua sắm · Hợp đồng",
+  "story": [
+    "Công ty cần làm một app nội bộ nhưng team không đủ người, nên sếp giao tôi tìm [vendor|1] bên ngoài. Tôi gửi yêu cầu cho năm công ty và nhận về năm bản [proposal|2] dày cộp.",
+    "Mỗi bản đều có [quotation|3] kèm theo. Có bên báo giá rẻ bất ngờ, có bên đắt gấp ba. [budget|7] của chúng tôi chỉ có năm trăm triệu, nên con số rất quan trọng.",
+    "Tôi lập bảng để [evaluate|6] từng bên theo năm tiêu chí: giá, kinh nghiệm, thời gian, đội ngũ và hỗ trợ sau bàn giao. Bên rẻ nhất trông hấp dẫn, nhưng hồ sơ dự án cũ gần như trống trơn.",
+    "Cuối cùng chúng tôi chọn một công ty có giá [competitive|4], không rẻ nhất nhưng đã làm ba dự án tương tự. Trước khi ký [contract|5], bộ phận pháp chế đọc kỹ từng điều khoản về bảo hành và phạt trễ hạn."
+  ],
+  "vocab": [
+    {"w": "vendor", "ipa": "*ˈven*.dɚ", "pos": "n", "toeic": true, "mean": "nhà cung cấp, bên bán", "syn": "≈ supplier, provider", "ex": "We are looking for a new software **vendor**.", "hook": "**vending machine** = máy bán hàng tự động", "trap": "nhấn VEN; đuôi -or đọc {dɚ}"},
+    {"w": "proposal", "ipa": "prə*ˈpoʊ*.zəl", "pos": "n", "toeic": true, "mean": "bản đề xuất; lời cầu hôn", "syn": "≈ plan, offer · (v) propose", "ex": "Please send us your **proposal** by Friday.", "hook": "**propose** (đề xuất) + -al", "trap": "“s” đọc {z}; nhấn PO"},
+    {"w": "quotation", "ipa": "kwoʊ*ˈteɪ*.ʃən", "pos": "n", "toeic": true, "mean": "bảng báo giá; câu trích dẫn", "syn": "≈ quote, estimate · (v) quote", "ex": "We received three **quotations** for the project.", "hook": "**quote** (trích dẫn, báo giá) + -ation", "trap": "TOEIC: “a **quote**” cũng là báo giá; nhấn TA"},
+    {"w": "competitive", "ipa": "kəm*ˈpet*.ə.tɪv", "pos": "adj", "toeic": true, "mean": "cạnh tranh (giá, thị trường)", "syn": "≈ reasonable, affordable · competitive price", "ex": "They offer **competitive** prices and fast delivery.", "hook": "**compete** (thi đấu) → giá đủ sức thi đấu", "trap": "nhấn PET: com·PET·i·tive (khác com·PETE)"},
+    {"w": "contract", "ipa": "*ˈkɑːn*.trækt", "pos": "n", "toeic": true, "mean": "hợp đồng", "syn": "≈ agreement, deal · sign a contract", "ex": "Both sides signed the **contract** yesterday.", "hook": "con (cùng) + tract (kéo) → hai bên cùng bị ràng buộc", "trap": "danh từ nhấn CON; động từ (co lại; mắc bệnh) nhấn TRACT"},
+    {"w": "evaluate", "ipa": "ɪ*ˈvæl*.ju.eɪt", "pos": "v", "toeic": true, "mean": "đánh giá, thẩm định", "syn": "≈ assess, judge · (n) evaluation", "ex": "We will **evaluate** each vendor carefully.", "hook": "e + **value** (giá trị) → xác định giá trị", "trap": "nhấn VAL; 4 âm tiết"},
+    {"w": "budget", "ipa": "*ˈbʌdʒ*.ɪt", "pos": "n", "toeic": true, "mean": "ngân sách", "syn": "≈ funds · on / over / under budget", "ex": "The project is already over **budget**.", "hook": "đọc như “bất-jít” → ngân sách bất ngờ cạn", "trap": "“u” đọc {ʌ}; “dg” đọc {dʒ}"}
+  ],
+  "stress": [
+    "**CON**·tract ((n)) <-> con·**TRACT** ((v))",
+    "com·**PETE** -> com·**PET**·i·tive -> com·pe·**TI**·tion",
+    "e·**VAL**·u·ate -> e·val·u·**A**·tion",
+    "pro·**POSE** -> pro·**PO**·sal"
+  ],
+  "rules": [
+    "**over budget** = vượt ngân sách · **on budget** = đúng ngân sách · **under budget** = dưới ngân sách."
+  ],
+  "quiz": {
+    "bank": ["vendor", "proposal", "quotation", "competitive", "budget"],
+    "items": [
+      ["Please request a ___ from at least three suppliers.", "quotation"],
+      ["The marketing team submitted a ___ for a new advertising campaign.", "proposal"],
+      ["Our company offers ___ salaries and benefits.", "competitive"],
+      ["The renovation was completed under ___.", "budget"],
+      ["The ___ agreed to deliver the computers by May 1.", "vendor"]
+    ]
+  }
+},
+{
+  "no": 18, "title_vi": "Sếp mới", "title_en": "A New Manager", "topic": "Quản lý · Lãnh đạo",
+  "story": [
+    "Team có quản lý mới, anh Khoa, chuyển từ ngân hàng sang. Tuần đầu, anh [micromanage|2] mọi thứ: hỏi từng dòng code, bắt báo cáo hai lần mỗi ngày. Cả team bắt đầu thấy ngột ngạt.",
+    "Trong buổi họp một kèm một, tôi nói thật với anh: developer cần [autonomy|7] để làm tốt việc của mình. Anh im lặng một lúc, rồi cảm ơn tôi vì đã thẳng thắn.",
+    "Tuần sau, anh đổi hẳn [approach|1]. Anh [delegate|3] việc chọn công nghệ cho tech lead, chỉ giữ [authority|6] với các quyết định về ngân sách và nhân sự. Anh cũng làm việc rất [transparent|4]: mọi kế hoạch và số liệu đều chia sẻ cho cả team.",
+    "Anh Khoa bảo: “Ở ngân hàng, sai một con số là mất tiền thật, nên anh quen kiểm tra mọi thứ. Ở đây anh phải [adapt|5].” Ba tháng sau, team tôi là team giao sản phẩm đúng hạn nhất công ty."
+  ],
+  "vocab": [
+    {"w": "approach", "ipa": "ə*ˈproʊtʃ*", "pos": "n, v", "toeic": true, "mean": "cách tiếp cận; (v) tiếp cận, đến gần", "syn": "≈ method, way · (n) an approach **to** sth", "ex": "We need a new **approach** to customer support.", "hook": "a + proach (gần) → tiến lại gần vấn đề", "trap": "động từ không có **to**: approach the problem"},
+    {"w": "micromanage", "ipa": "ˌmaɪ.kroʊ*ˈmæn*.ɪdʒ", "pos": "v", "mean": "quản lý vi mô, can thiệp từng chi tiết", "syn": "≈ control every detail · (n) micromanagement", "ex": "Good leaders don’t **micromanage** their teams.", "hook": "**micro** (rất nhỏ) + **manage** → quản tới từng li từng tí", "trap": "nhấn MAN; “micro” đọc {ˌmaɪ.kroʊ}"},
+    {"w": "delegate", "ipa": "*ˈdel*.ə.ɡeɪt", "pos": "v, n", "toeic": true, "mean": "giao (quyền, việc) cho người khác; (n) đại biểu", "syn": "≈ assign, hand over · (n) delegation", "ex": "A good manager knows how to **delegate** tasks.", "hook": "de + leg (cử đi) → cử người khác làm thay", "trap": "động từ đuôi {ɡeɪt}; danh từ (đại biểu) đuôi {ɡət}"},
+    {"w": "transparent", "ipa": "træns*ˈper*.ənt", "pos": "adj", "mean": "minh bạch; trong suốt", "syn": "≈ open, clear · (n) transparency", "ex": "The company is **transparent** about its finances.", "hook": "trans (xuyên qua) + par (hiện ra) → nhìn xuyên qua được", "trap": "nhấn PAR {ˈper}"},
+    {"w": "adapt", "ipa": "ə*ˈdæpt*", "pos": "v", "toeic": true, "mean": "thích nghi; điều chỉnh cho phù hợp", "syn": "≈ adjust · adapt **to** sth · (adj) adaptable", "ex": "Employees must **adapt** to new technology quickly.", "hook": "**adapter** (bộ chuyển đổi) → chuyển cho phù hợp", "trap": "đừng nhầm **adopt** (áp dụng, nhận nuôi) {əˈdɑːpt}"},
+    {"w": "authority", "ipa": "ə*ˈθɔːr*.ə.ti", "pos": "n", "toeic": true, "mean": "quyền hạn; cơ quan chức năng", "syn": "≈ power, control · the authorities = nhà chức trách", "ex": "Only the director has the **authority** to approve this.", "hook": "**author** (tác giả) → người “viết ra” luật", "trap": "nhấn THOR; “th” đọc {θ}"},
+    {"w": "autonomy", "ipa": "ɑː*ˈtɑː*.nə.mi", "pos": "n", "mean": "quyền tự chủ", "syn": "≈ independence, freedom · (adj) autonomous", "ex": "Our engineers have a lot of **autonomy**.", "hook": "auto (tự) + nomy (luật) → tự đặt luật cho mình", "trap": "nhấn TON: au·TON·o·my"}
+  ],
+  "stress": [
+    "**DEL**·e·gate -> del·e·**GA**·tion",
+    "**AU**·thor -> au·**THOR**·i·ty",
+    "au·**TON**·o·my -> au·**TON**·o·mous",
+    "trans·**PAR**·ent -> trans·**PAR**·en·cy"
+  ],
+  "rules": [
+    "**adapt** (thích nghi) ≠ **adopt** (áp dụng): **adapt to** change, **adopt** a new policy."
+  ],
+  "quiz": {
+    "bank": ["approach", "delegate", "transparent", "adapt", "authority"],
+    "items": [
+      ["The new CEO wants a more ___ hiring process.", "transparent"],
+      ["Managers should ___ routine tasks to junior staff.", "delegate"],
+      ["The company had to ___ to changes in the market.", "adapt"],
+      ["Only department heads have the ___ to sign contracts.", "authority"],
+      ["We are trying a different ___ to reduce costs.", "approach"]
+    ]
+  }
+},
+{
+  "no": 19, "title_vi": "Học framework mới", "title_en": "Learning a New Framework", "topic": "Phần mềm · Học tập",
+  "story": [
+    "Dự án mới yêu cầu dùng một framework tôi chưa từng đụng tới. Kiến thức cũ của tôi bỗng thành [outdated|7] chỉ sau một cuộc họp.",
+    "Tối đầu tiên, tôi xem một [tutorial|1] dài hai tiếng trên YouTube. Video nói nhanh, đầy [concept|2] mới như state, hook, server component. Mọi thứ trông quá [complicated|3], tôi ngủ quên lúc nào không biết.",
+    "Hôm sau tôi đổi cách: mỗi tối chỉ học một khái niệm, rồi tự viết một app nhỏ để dùng nó. Có hôm vướng lỗi cả tiếng không hiểu vì sao, nhưng tôi vẫn [persist|4].",
+    "Đến tuần thứ ba, tôi bắt đầu [grasp|5] được cách framework “suy nghĩ”. Chưa dám nói là đã [master|6] nó, nhưng tôi đủ tự tin nhận task đầu tiên trong dự án."
+  ],
+  "vocab": [
+    {"w": "tutorial", "ipa": "tuː*ˈtɔːr*.i.əl", "pos": "n", "mean": "bài hướng dẫn (từng bước)", "syn": "≈ guide, lesson, walkthrough", "ex": "This **tutorial** shows you how to build a simple app.", "hook": "**tutor** (gia sư) + -ial", "trap": "nhấn TOR: tu·TOR·i·al (khác TU·tor)"},
+    {"w": "concept", "ipa": "*ˈkɑːn*.sept", "pos": "n", "toeic": true, "mean": "khái niệm, ý tưởng", "syn": "≈ idea, notion · (adj) conceptual", "ex": "The **concept** of recursion is hard for beginners.", "hook": "con + cept (nắm, như **accept**) → ý nắm được trong đầu", "trap": "nhấn CON; “c” thứ hai đọc {s}"},
+    {"w": "complicated", "ipa": "*ˈkɑːm*.plə.keɪ.tɪd", "pos": "adj", "mean": "phức tạp, rắc rối", "syn": "≈ complex, difficult · ≠ simple", "ex": "The setup process is too **complicated**.", "hook": "com + plic (gấp nếp) → bị gấp nhiều lớp", "trap": "nhấn COM; -ed đọc {ɪd}"},
+    {"w": "persist", "ipa": "pɚ*ˈsɪst*", "pos": "v", "toeic": true, "mean": "kiên trì; vẫn tiếp diễn, dai dẳng", "syn": "≈ keep going, continue · (adj) persistent", "ex": "If the problem **persists**, contact support.", "hook": "per (suốt) + sist (đứng) → đứng vững suốt", "trap": "TOEIC: “If the problem **persists**” = nếu vẫn còn lỗi"},
+    {"w": "grasp", "ipa": "*ɡræsp*", "pos": "v, n", "mean": "nắm bắt, hiểu; nắm chặt", "syn": "≈ understand, get · have a good grasp of sth", "ex": "It took me a week to **grasp** the basics.", "hook": "gần **grab** (chộp lấy) → chộp lấy ý", "trap": "Mỹ đọc {æ}; Anh đọc {ɑː}"},
+    {"w": "master", "ipa": "*ˈmæs*.tɚ", "pos": "v, n", "mean": "thành thạo, làm chủ; (n) bậc thầy", "syn": "≈ become expert in · (n) mastery", "ex": "It takes years to **master** a programming language.", "hook": "bằng **Master** = thạc sĩ → thành thạo", "trap": "“t” sau “s” vẫn đọc rõ {t}, không thành “đ”"},
+    {"w": "outdated", "ipa": "ˌaʊt*ˈdeɪ*.tɪd", "pos": "adj", "toeic": true, "mean": "lỗi thời, cũ", "syn": "≈ old-fashioned, obsolete · ≠ up to date", "ex": "Our software is **outdated** and needs an upgrade.", "hook": "**out** + **date** → quá “date”, hết hạn", "trap": "nhấn DA; -ed đọc {ɪd}"}
+  ],
+  "stress": [
+    "**TU**·tor -> tu·**TOR**·i·al",
+    "**CON**·cept -> con·**CEP**·tu·al",
+    "**COM**·pli·cate -> com·pli·**CA**·tion",
+    "per·**SIST** -> per·**SIS**·tent"
+  ],
+  "rules": [
+    "Đuôi **-ial, -ual**: nhấn âm tiết **ngay trước** đuôi (tu·**TOR**·i·al, con·**CEP**·tu·al)."
+  ],
+  "quiz": {
+    "bank": ["tutorial", "concept", "complicated", "persist", "outdated"],
+    "items": [
+      ["If the problem ___, please call our help desk.", "persists"],
+      ["The online ___ explains how to set up your account.", "tutorial"],
+      ["The tax form is too ___ for most people.", "complicated"],
+      ["Many of the computers in the office are ___.", "outdated"],
+      ["The ___ of working from home is popular among young people.", "concept"]
+    ]
+  }
+},
+{
+  "no": 20, "title_vi": "Mưa review một sao", "title_en": "A Flood of One-Star Reviews", "topic": "Sản phẩm · Khách hàng",
+  "story": [
+    "Sáng thứ Bảy, tôi mở App Store và tim đập thình thịch: [rating|2] của app tụt từ 4,6 xuống 3,1 chỉ sau một đêm. Hàng trăm review một sao đổ về.",
+    "Đọc qua các [complaint|1], tôi thấy chung một điểm: bản cập nhật mới làm app [crash|3] ngay khi mở trên iPhone đời cũ. Có người đã trả tiền gói Premium mà không dùng được, đòi [refund|6].",
+    "Team họp khẩn. Dev sửa lỗi và gửi bản vá trong sáu tiếng. Trong lúc đó, chị phụ trách cộng đồng [respond|4] từng review một, [apologize|5] chân thành và hướng dẫn cách khắc phục tạm thời.",
+    "Một tuần sau, điểm quay lại 4,4. Nhiều người còn sửa review thành năm sao, khen team xử lý nhanh. Sếp nói: “[reputation|7] xây mấy năm, mất chỉ một đêm. Nhưng cách mình sửa sai cũng có thể làm nó tốt hơn.”"
+  ],
+  "vocab": [
+    {"w": "complaint", "ipa": "kəm*ˈpleɪnt*", "pos": "n", "toeic": true, "mean": "lời phàn nàn, khiếu nại", "syn": "≈ grievance · (v) complain **about** · file a complaint", "ex": "We received many **complaints** about the new update.", "hook": "**complain** (phàn nàn) + t", "trap": "danh từ có “t”, động từ **complain** thì không"},
+    {"w": "rating", "ipa": "*ˈreɪ*.tɪŋ", "pos": "n", "toeic": true, "mean": "điểm đánh giá, xếp hạng", "syn": "≈ score · (v) rate", "ex": "The app has a **rating** of 4.5 stars.", "hook": "**rate** (đánh giá) + -ing", "trap": "Mỹ: “t” đọc gần như “đ” lướt {ˈreɪ.ɾɪŋ}"},
+    {"w": "crash", "ipa": "*kræʃ*", "pos": "v, n", "mean": "sập, treo (phần mềm); đâm (xe)", "syn": "≈ fail, freeze · system crash", "ex": "The app **crashes** every time I open it.", "hook": "tiếng “cờ-rát” khi đổ vỡ → sập", "trap": "“a” đọc {æ}, mở miệng rộng"},
+    {"w": "respond", "ipa": "rɪ*ˈspɑːnd*", "pos": "v", "toeic": true, "mean": "phản hồi, trả lời", "syn": "≈ reply, answer · respond **to** sth · (n) response", "ex": "We **respond** to all emails within 24 hours.", "hook": "cùng họ với **response** (sự phản hồi)", "trap": "luôn đi với **to**: respond to a message"},
+    {"w": "apologize", "ipa": "ə*ˈpɑː*.lə.dʒaɪz", "pos": "v", "toeic": true, "mean": "xin lỗi", "syn": "≈ say sorry · apologize **to** sb **for** sth · (n) apology", "ex": "We **apologize** for any inconvenience.", "hook": "câu kinh điển TOEIC: “We apologize for the inconvenience”", "trap": "nhấn POL; sau **for** dùng danh từ hoặc V-ing"},
+    {"w": "refund", "ipa": "*ˈriː*.fʌnd", "pos": "n, v", "toeic": true, "mean": "(sự) hoàn tiền", "syn": "≈ money back · full refund", "ex": "You can request a full **refund** within 30 days.", "hook": "re (trả lại) + **fund** (tiền quỹ)", "trap": "danh từ nhấn RE; động từ thường nhấn FUND"},
+    {"w": "reputation", "ipa": "ˌrep.jə*ˈteɪ*.ʃən", "pos": "n", "toeic": true, "mean": "danh tiếng, uy tín", "syn": "≈ image, name · a reputation **for** sth", "ex": "The company has a strong **reputation** for quality.", "hook": "**repute** (tiếng tăm) + -ation", "trap": "nhấn TA; “pu” đọc {pjə}"}
+  ],
+  "stress": [
+    "com·**PLAIN** -> com·**PLAINT** ((giữ nguyên))",
+    "a·**POL**·o·gize -> a·**POL**·o·gy",
+    "re·**SPOND** -> re·**SPONSE** -> re·**SPON**·si·ble",
+    "**RE**·fund ((n)) <-> re·**FUND** ((v))"
+  ],
+  "rules": [
+    "Câu chuẩn TOEIC: **We apologize for the inconvenience.** = Chúng tôi xin lỗi vì sự bất tiện."
+  ],
+  "quiz": {
+    "bank": ["complaint", "respond", "apologize", "refund", "reputation"],
+    "items": [
+      ["We ___ for the delay in shipping your order.", "apologize"],
+      ["Customers who are not satisfied may ask for a full ___.", "refund"],
+      ["Please ___ to this invitation by Friday.", "respond"],
+      ["The hotel has an excellent ___ for customer service.", "reputation"],
+      ["The manager is handling a ___ from a customer.", "complaint"]
+    ]
+  }
+},
+{
+  "no": 21, "title_vi": "Lỡ tay xóa database", "title_en": "I Deleted the Production Database", "topic": "Vận hành · Dữ liệu",
+  "story": [
+    "Năm giờ chiều, tôi định xóa database test để làm lại từ đầu. Gõ lệnh, nhấn Enter, rồi tôi đứng hình: cửa sổ terminal đang kết nối vào production. Tôi vừa [accidentally|1] xóa dữ liệu thật của mười nghìn khách hàng.",
+    "Tay tôi lạnh toát, đầu óc chỉ còn một chữ: [panic|3]. Nếu dữ liệu mất [permanently|2|ˈpɝːmənəntli], chắc chắn tôi mất việc.",
+    "Tôi chạy sang báo anh lead. Anh không mắng, chỉ hỏi: “[backup|4] gần nhất lúc mấy giờ?” May mắn, hệ thống tự sao lưu mỗi giờ. Mất bốn mươi phút để [restore|5], và chúng tôi [recover|6] gần như toàn bộ dữ liệu, chỉ mất mười lăm phút đơn hàng.",
+    "Tuần sau, cả team thêm vài [precaution|7]: terminal production có nền màu đỏ, lệnh xóa phải có hai người duyệt. Tôi vẫn làm ở công ty, và giờ là người nhắc người mới cẩn thận nhiều nhất."
+  ],
+  "vocab": [
+    {"w": "accidentally", "ipa": "ˌæk.sə*ˈden*.təl.i", "pos": "adv", "mean": "vô tình, lỡ tay", "syn": "≈ by accident, by mistake · ≠ on purpose", "ex": "I **accidentally** deleted the file.", "hook": "**accident** (tai nạn) → như một tai nạn", "trap": "nhấn DEN; viết “-ally” chứ không phải “-ly”"},
+    {"w": "permanent", "ipa": "*ˈpɝː*.mə.nənt", "pos": "adj", "toeic": true, "mean": "vĩnh viễn, lâu dài", "syn": "≈ lasting · ≠ temporary · (adv) permanently", "ex": "She got a **permanent** position after her internship.", "hook": "per (suốt) + man (ở lại) → ở lại mãi", "trap": "TOEIC: **permanent position** = vị trí chính thức; nhấn PER"},
+    {"w": "panic", "ipa": "*ˈpæn*.ɪk", "pos": "n, v", "mean": "(sự) hoảng loạn", "syn": "≈ fear, alarm · don’t panic", "ex": "Don’t **panic**, we have a backup.", "hook": "thần **Pan** trong thần thoại Hy Lạp làm người ta hoảng sợ", "trap": "thêm “k” khi chia: **panicked**, **panicking**"},
+    {"w": "backup", "ipa": "*ˈbæk*.ʌp", "pos": "n", "mean": "bản sao lưu; phương án dự phòng", "syn": "≈ copy · (v) back up (viết rời)", "ex": "We make a **backup** of the database every hour.", "hook": "**back** (phía sau) + **up** → để sẵn phía sau phòng khi cần", "trap": "danh từ viết liền, nhấn BACK; động từ **back UP** viết rời"},
+    {"w": "restore", "ipa": "rɪ*ˈstɔːr*", "pos": "v", "mean": "khôi phục, phục hồi", "syn": "≈ bring back · (n) restoration", "ex": "We **restored** the system from last night’s backup.", "hook": "re (lại) + **store** (cất giữ) → lấy lại thứ đã cất", "trap": "nhấn STORE; Mỹ uốn {r} cuối"},
+    {"w": "recover", "ipa": "rɪ*ˈkʌv*.ɚ", "pos": "v", "toeic": true, "mean": "lấy lại; hồi phục (sức khỏe, kinh tế)", "syn": "≈ regain, get back · (n) recovery", "ex": "Sales **recovered** quickly after the crisis.", "hook": "re + **cover** → phủ lại chỗ đã mất", "trap": "“o” đọc {ʌ} như **cover**; nhấn CO"},
+    {"w": "precaution", "ipa": "prɪ*ˈkɑː*.ʃən", "pos": "n", "toeic": true, "mean": "biện pháp phòng ngừa", "syn": "≈ safety measure · take precautions", "ex": "As a **precaution**, please change your password.", "hook": "pre (trước) + **caution** (cẩn thận) → cẩn thận từ trước", "trap": "TOEIC: **as a precaution** = để phòng ngừa; nhấn CAU"}
+  ],
+  "stress": [
+    "**AC**·ci·dent -> ac·ci·**DEN**·tal·ly",
+    "re·**COV**·er -> re·**COV**·er·y",
+    "re·**STORE** -> res·to·**RA**·tion",
+    "**CAU**·tion -> pre·**CAU**·tion"
+  ],
+  "rules": [
+    "Tính từ đuôi **-ic, -al** thêm **-ally** thành trạng từ: accident**ally**, basic**ally**, automatic**ally**."
+  ],
+  "quiz": {
+    "bank": ["accidentally", "permanent", "backup", "recover", "precaution"],
+    "items": [
+      ["As a ___, all visitors must wear a safety helmet.", "precaution"],
+      ["The company offered her a ___ contract after six months.", "permanent"],
+      ["The economy is expected to ___ next year.", "recover"],
+      ["He ___ sent the email to the wrong client.", "accidentally"],
+      ["Always keep a ___ copy of important files.", "backup"]
+    ]
+  }
+}
+]

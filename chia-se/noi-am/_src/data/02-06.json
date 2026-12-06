@@ -1,0 +1,261 @@
+[
+{
+  "no": 2, "part": "Phần 1 · Nối âm", "title": "Nguyên âm nối nguyên âm: chèn /w/", "en": "Vowel + vowel linking with /w/",
+  "kind": "Nối âm", "level": "A2–B1",
+  "rule": "Khi từ trước kết thúc bằng nguyên âm **tròn môi** {uː}, {oʊ}, {aʊ} (như *do, go, how*) và từ sau bắt đầu bằng nguyên âm, môi đang tròn sẽ tự tạo ra một âm **/w/** rất nhẹ để nối hai từ.",
+  "formula": [{"l": "tròn môi", "t": "go"}, "+", {"l": "nguyên âm", "t": "on"}, "→", {"l": "nghe như", "t": "go·{w}on", "res": 1}],
+  "formula_say": "go on",
+  "facts": [
+    {"h": "Không ai cố ý chèn /w/", "p": "Bạn nói *go* xong môi vẫn đang tròn, rồi mở ra để nói *on*: lúc chuyển đó tự nhiên phát ra /w/. Chỉ cần **đừng ngắt hơi** giữa hai từ là được."},
+    {"h": "Nhận biết theo âm cuối", "p": "Âm cuối là {uː} (*do, who, two, you*), {oʊ} (*go, so, know*), {aʊ} (*how, now*) thì chèn /w/. Viết bằng chữ gì không quan trọng: *through, though* cũng vậy."},
+    {"h": "Lỗi hay gặp", "p": "Người Việt hay chèn một tiếng ngắt (như “đu. ít”) giữa hai nguyên âm. Nghe rất cứng. Hãy nối bằng /w/: <<do_{w}it>> → “du-wit”."}
+  ],
+  "lab": {
+    "pairs": [
+      {"t": "go_{w}out", "vi": "đi ra ngoài"}, {"t": "go wout", "vi": "(viết như nghe)", "say": "go wout"},
+      {"t": "two_{w}eyes", "vi": "hai con mắt"}, {"t": "two wise", "vi": "hai người khôn ngoan"}
+    ],
+    "note": "**Thí nghiệm nhỏ:** nghe *two eyes* và *two wise*, gần như không phân biệt được. Âm /w/ chèn vào là có thật, tai bạn sẽ nghe thấy nó."
+  },
+  "ex_hint": "chữ nhỏ màu cam là âm được chèn thêm khi nói",
+  "examples": [
+    {"en": "go_{w}on", "snd": "go-won", "ipa": "/goʊ‿wɑːn/", "vi": "tiếp tục đi"},
+    {"en": "do_{w}it", "snd": "du-wit", "ipa": "/duː‿wɪt/", "vi": "làm đi"},
+    {"en": "who_{w}is", "snd": "hu-wiz", "ipa": "/huː‿wɪz/", "vi": "ai là"},
+    {"en": "two_{w}of us", "snd": "tu-wəv us", "ipa": "/tuː‿wəv ʌs/", "vi": "hai chúng ta"},
+    {"en": "so_{w}I", "snd": "so-wai", "ipa": "/soʊ‿waɪ/", "vi": "nên tôi"},
+    {"en": "how_{w}are you", "snd": "hau-war you", "ipa": "/haʊ‿wɑːr juː/", "vi": "bạn khoẻ không"},
+    {"en": "you_{w}are", "snd": "yu-war", "ipa": "/juː‿wɑːr/", "vi": "bạn là", "note": "Nói nhanh thường rút thành *you're* {jʊr}, nhưng khi nói chậm rõ thì có /w/."},
+    {"en": "now_{w}and then", "snd": "nau-wən then", "ipa": "/naʊ‿wən ðen/", "vi": "thỉnh thoảng"},
+    {"en": "know_{w}it", "snd": "no-wit", "ipa": "/noʊ‿wɪt/", "vi": "biết điều đó"},
+    {"en": "go_{w}away", "snd": "go-wə-way", "ipa": "/goʊ‿wəweɪ/", "vi": "đi chỗ khác"}
+  ],
+  "sentences": [
+    {"en": "Go_{w}on, I am listening.", "vi": "Nói tiếp đi, tôi đang nghe."},
+    {"en": "Who_{w}is_on the phone?", "vi": "Ai đang nghe máy vậy?"},
+    {"en": "I do_{w}it every day.", "vi": "Ngày nào tôi cũng làm việc đó."},
+    {"en": "So_{w}I said no_{w}again.", "vi": "Vậy là tôi lại nói không."},
+    {"en": "How_{w}about two_{w}apples?", "vi": "Hai quả táo thì sao?"}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ chèn /w/",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ có chèn âm **/w/** (bấm lần nữa để bỏ). Cẩn thận: có những chỗ cũng nối nhưng theo kiểu khác, không phải /w/.",
+    "items": [
+      {"s": "Go on, I am listening.", "a": [0], "why": "Chỉ có <<Go_{w}on>>. **on, I** là phụ âm n nối sang nguyên âm (Bài 01). **I am** kết thúc bằng {aɪ}, không tròn môi, nên chèn /j/ chứ không phải /w/ (Bài 03)."},
+      {"s": "Who is it?", "a": [0], "why": "<<Who_{w}is>> → “hu-wiz”. **is it** là phụ âm z nối sang nguyên âm, không có /w/."},
+      {"s": "Do you know a good place?", "a": [2], "why": "<<know_{w}a>> → “no-wə”. **Do you**: *you* bắt đầu bằng âm /j/ (giống phụ âm) nên không chèn gì."},
+      {"s": "How about two apples?", "a": [0, 2], "why": "<<How_{w}about>> và <<two_{w}apples>>. **about two** là phụ âm gặp phụ âm."},
+      {"s": "So I go out at noon.", "a": [0, 2], "why": "<<So_{w}I>> và <<go_{w}out>>. **out at** cũng nối, nhưng là t nối sang nguyên âm, không có /w/."}
+    ]
+  },
+  "remember": [
+    "Âm cuối **{uː}, {oʊ}, {aʊ}** + nguyên âm → chèn **/w/** nhẹ.",
+    "Không phải cố thêm: chỉ cần **không ngắt hơi**, môi tròn tự tạo ra /w/.",
+    "Tránh kiểu ngắt “du. ít”: nói liền “du-wit”.",
+    "Khi nghe thấy một âm /w/ lạ giữa câu, hãy nghĩ đến từ trước kết thúc bằng *o, u, ow*."
+  ]
+},
+{
+  "no": 3, "part": "Phần 1 · Nối âm", "title": "Nguyên âm nối nguyên âm: chèn /j/", "en": "Vowel + vowel linking with /j/",
+  "kind": "Nối âm", "level": "A2–B1",
+  "rule": "Khi từ trước kết thúc bằng nguyên âm **dẹt môi** có âm “i” ở cuối: {iː}, {eɪ}, {aɪ}, {ɔɪ} (như *she, say, I, boy*) và từ sau bắt đầu bằng nguyên âm, một âm **/j/** (đọc như chữ y trong *yes*) tự chen vào giữa.",
+  "formula": [{"l": "kết thúc bằng i", "t": "I"}, "+", {"l": "nguyên âm", "t": "am"}, "→", {"l": "nghe như", "t": "ai·{y}am", "res": 1}],
+  "formula_say": "I am",
+  "facts": [
+    {"h": "Cặp với Bài 02", "p": "Môi **tròn** (o, u) → chèn /w/. Lưỡi đang ở vị trí **“i”** (e, i, ay, y) → chèn /j/. Hai quy luật này gần như bao hết mọi trường hợp nguyên âm gặp nguyên âm."},
+    {"h": "*the* trước nguyên âm", "p": "*the* trước nguyên âm thường đọc {ði}, nên cũng chèn /j/: <<the_{y}end>> → “thi-yend”, <<the_{y}answer>>."},
+    {"h": "Ký hiệu", "p": "Âm này trong IPA viết là **/j/**, nhưng đọc như chữ **y** trong *yes*. Trong bài mình ghi chữ nhỏ là *y* cho dễ nhìn."}
+  ],
+  "ex_hint": "chữ nhỏ màu cam là âm được chèn thêm khi nói",
+  "examples": [
+    {"en": "I_{y}am", "snd": "ai-yam", "ipa": "/aɪ‿jæm/", "vi": "tôi là"},
+    {"en": "she_{y}is", "snd": "shi-yiz", "ipa": "/ʃiː‿jɪz/", "vi": "cô ấy là"},
+    {"en": "the_{y}end", "snd": "thi-yend", "ipa": "/ði‿jend/", "vi": "kết thúc, hết"},
+    {"en": "my_{y}own", "snd": "mai-yown", "ipa": "/maɪ‿joʊn/", "vi": "của riêng tôi"},
+    {"en": "say_{y}it", "snd": "say-yit", "ipa": "/seɪ‿jɪt/", "vi": "nói ra đi"},
+    {"en": "be_{y}able to", "snd": "bi-yay-bəl tə", "ipa": "/bi‿jeɪbəl tə/", "vi": "có thể"},
+    {"en": "stay_{y}out", "snd": "stay-yout", "ipa": "/steɪ‿jaʊt/", "vi": "ở ngoài, đừng xen vào"},
+    {"en": "why_{y}is", "snd": "wai-yiz", "ipa": "/waɪ‿jɪz/", "vi": "tại sao lại"},
+    {"en": "three_{y}of them", "snd": "three-yəv them", "ipa": "/θriː‿jəv ðem/", "vi": "ba người/cái trong số đó"},
+    {"en": "the boy_{y}is", "snd": "thə boy-yiz", "ipa": "/ðə bɔɪ‿jɪz/", "vi": "cậu bé thì"}
+  ],
+  "sentences": [
+    {"en": "I_{y}am the_{y}only one here.", "vi": "Tôi là người duy nhất ở đây."},
+    {"en": "She_{y}is very_{y}angry.", "vi": "Cô ấy đang rất giận."},
+    {"en": "Say_{y}it_again, please.", "vi": "Nói lại lần nữa đi."},
+    {"en": "Why_{y}are you late?", "vi": "Sao bạn đến muộn?"},
+    {"en": "We_{y}always stay_{y}up late.", "vi": "Bọn mình lúc nào cũng thức khuya."}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ chèn /j/",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ có chèn âm **/j/** (như chữ y). Có bẫy: vài chỗ chèn /w/ hoặc nối kiểu phụ âm + nguyên âm.",
+    "items": [
+      {"s": "I am the only one.", "a": [0, 2], "why": "<<I_{y}am>> và <<the_{y}only>> (the đọc {ði}). **only one**: *one* bắt đầu bằng âm /w/, không chèn gì."},
+      {"s": "She is very angry.", "a": [0, 2], "why": "<<She_{y}is>> và <<very_{y}angry>>: *very* kết thúc bằng âm {i}."},
+      {"s": "Why are you so upset?", "a": [0], "why": "<<Why_{y}are>>. Bẫy là **so upset**: *so* kết thúc bằng {oʊ} tròn môi, nên chèn /w/ chứ không phải /j/."},
+      {"s": "Say it again, please.", "a": [0], "why": "<<Say_{y}it>>. **it again** cũng nối nhưng là t nối sang nguyên âm (Bài 01)."},
+      {"s": "My uncle stays at the airport.", "a": [0, 4], "why": "<<My_{y}uncle>> và <<the_{y}airport>>. **stays at** là phụ âm z nối sang nguyên âm."}
+    ]
+  },
+  "remember": [
+    "Âm cuối **{iː}, {eɪ}, {aɪ}, {ɔɪ}** + nguyên âm → chèn **/j/** (như y).",
+    "*the* trước nguyên âm đọc {ði} và cũng chèn /j/: *the end, the apple*.",
+    "Tròn môi → /w/ (Bài 02) · âm “i” → /j/ (bài này).",
+    "Đừng ngắt hơi giữa hai nguyên âm: “ai-yam”, không phải “ai. am”."
+  ]
+},
+{
+  "no": 4, "part": "Phần 1 · Nối âm", "title": "Hai phụ âm giống nhau gặp nhau", "en": "Same consonant linking",
+  "kind": "Nối âm", "level": "A2–B1",
+  "rule": "Khi từ trước kết thúc bằng một phụ âm và từ sau bắt đầu bằng **đúng phụ âm đó**, người bản xứ chỉ đọc **một lần**, nhưng giữ âm lâu hơn một chút. Không đọc hai lần, không ngắt.",
+  "formula": [{"l": "kết thúc bằng k", "t": "bla(ck)"}, "+", {"l": "bắt đầu bằng k", "t": "[c]offee"}, "→", {"l": "nghe như", "t": "bla·[k]offee", "res": 1}],
+  "formula_say": "black coffee",
+  "facts": [
+    {"h": "Giữ, không bật hai lần", "p": "Với *black coffee*: lưỡi chặn ở vị trí /k/, giữ một nhịp ngắn, rồi bật ra một lần cho *coffee*. Nghe như “bla-coffee” với âm k hơi dài."},
+    {"h": "Cặp “anh em” cũng vậy", "p": "/t/ với /d/, /p/ với /b/, /k/ với /g/ được đặt lưỡi cùng chỗ, nên cũng chỉ bật một lần: <<ho(t)_[d]og>>, <<to(p)_[b]ox>>, <<bla(ck)_[g]old>>."},
+    {"h": "Tin vui cho người Việt", "p": "Tiếng Việt cũng “chặn” âm cuối mà không bật, như “các, cáp, cát”. Bạn chỉ cần chặn âm cuối như tiếng Việt rồi nói tiếp từ sau."}
+  ],
+  "ex_hint": "chữ gạch là âm không bật riêng · chữ cam là âm được giữ rồi bật một lần",
+  "examples": [
+    {"en": "bla(ck)_[c]offee", "snd": "bla-kkoffee", "ipa": "/blæ‿kɑːfi/", "vi": "cà phê đen"},
+    {"en": "bu(s)_[s]top", "snd": "bu-sstop", "ipa": "/bʌ‿stɑːp/", "vi": "trạm xe buýt"},
+    {"en": "goo(d)_[d]ay", "snd": "goo-dday", "ipa": "/gʊ‿deɪ/", "vi": "ngày tốt lành"},
+    {"en": "fee(l)_[l]ike", "snd": "fee-llike", "ipa": "/fiː‿laɪk/", "vi": "cảm thấy như, muốn"},
+    {"en": "so(me)_[m]ore", "snd": "suh-mmore", "ipa": "/sʌ‿mɔːr/", "vi": "thêm chút nữa"},
+    {"en": "ta(ke)_[c]are", "snd": "tay-kcare", "ipa": "/teɪ‿ker/", "vi": "bảo trọng"},
+    {"en": "ho(t)_[t]ea", "snd": "ha-ttea", "ipa": "/hɑː‿tiː/", "vi": "trà nóng"},
+    {"en": "bi(g)_[g]ame", "snd": "bi-ggame", "ipa": "/bɪ‿geɪm/", "vi": "trận đấu lớn"},
+    {"en": "ho(t)_[d]og", "snd": "ha-ddog", "ipa": "/hɑː‿dɔːg/", "vi": "bánh mì xúc xích", "note": "/t/ và /d/ đặt lưỡi cùng một chỗ, nên chỉ bật /d/ một lần."},
+    {"en": "wi(th)_[th]em", "snd": "wi-them", "ipa": "/wɪ‿ðem/", "vi": "với họ"}
+  ],
+  "sentences": [
+    {"en": "I need a bla(ck)_[c]offee.", "vi": "Tôi cần một ly cà phê đen."},
+    {"en": "Wait_at the bu(s)_[s]top.", "vi": "Đợi ở trạm xe buýt nhé."},
+    {"en": "Have_a goo(d)_[d]ay.", "vi": "Chúc một ngày tốt lành."},
+    {"en": "I fee(l)_[l]ike so(me)_[m]ilk.", "vi": "Tôi thấy thèm chút sữa."},
+    {"en": "Ta(ke)_[c]are_of yourself.", "vi": "Giữ gìn sức khoẻ nhé."}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ hai phụ âm gộp làm một",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ phụ âm cuối và phụ âm đầu **giống nhau (hoặc cùng chỗ đặt lưỡi như t/d)**, nên chỉ đọc một lần.",
+    "items": [
+      {"s": "I need a black coffee.", "a": [3], "why": "<<bla(ck)_[c]offee>>: k gặp k. **need a** là nối phụ âm + nguyên âm, kiểu Bài 01."},
+      {"s": "Wait at the bus stop.", "a": [3], "why": "<<bu(s)_[s]top>>: s gặp s. **Wait at** là t nối sang nguyên âm."},
+      {"s": "Have a good day.", "a": [2], "why": "<<goo(d)_[d]ay>>: d gặp d, chỉ bật một lần."},
+      {"s": "I feel like some milk.", "a": [1, 3], "why": "<<fee(l)_[l]ike>> (l gặp l) và <<so(me)_[m]ilk>> (m gặp m)."},
+      {"s": "We had dinner at a hot dog stand.", "a": [1, 5], "why": "<<ha(d)_[d]inner>> và <<ho(t)_[d]og>> (t và d cùng chỗ đặt lưỡi). **dog stand**: g và s khác chỗ, không gộp."}
+    ]
+  },
+  "remember": [
+    "Hai phụ âm **giống nhau** gặp nhau → đọc **một lần**, giữ lâu hơn chút.",
+    "Cặp cùng chỗ đặt lưỡi cũng vậy: **t/d, p/b, k/g**.",
+    "Chặn âm cuối như tiếng Việt (các, cáp, cát), rồi bật một lần cho từ sau.",
+    "Khi nghe *bus stop* thấy như “bu-stop”: đó là hai từ, không phải một."
+  ]
+},
+{
+  "no": 5, "part": "Phần 1 · Nối âm", "title": "Âm R nối sang nguyên âm", "en": "Linking R",
+  "kind": "Nối âm", "level": "A2–B1",
+  "rule": "Từ kết thúc bằng âm **/r/** (*far, there, your, after*) mà từ sau bắt đầu bằng nguyên âm thì /r/ nối thẳng sang: <<fa[r]_away>> → “fa-raway”. Đây là trường hợp đặc biệt rất hay gặp của Bài 01.",
+  "formula": [{"l": "âm cuối r", "t": "fa[r]"}, "+", {"l": "nguyên âm", "t": "away"}, "→", {"l": "nghe như", "t": "fa·[r]away", "res": 1}],
+  "formula_say": "far away",
+  "facts": [
+    {"h": "Giọng Mỹ và giọng Anh", "p": "Giọng Mỹ luôn đọc /r/ cuối. Giọng Anh thì **bỏ** /r/ cuối (*car* {kɑː}), nhưng khi có nguyên âm theo sau thì /r/ **hiện lại**: *car is* → “ca-riz”."},
+    {"h": "Các đuôi hay gặp", "p": "*-er, -or, -ure, -ere, -ar, -our*: <<afte[r]_all>>, <<fo[r]_a while>>, <<you[r]_order>>, <<whe[re]_is>>."},
+    {"h": "Vì sao dễ nghe nhầm", "p": "/r/ chuyển sang từ sau nên nghe như từ sau bắt đầu bằng r: <<fo[r]_ever>> nghe như “for-rever”, <<mo[re]_and more>> như “mo-rən more”."}
+  ],
+  "lab": {
+    "pairs": [
+      {"t": "fo[r]_eight", "vi": "cho tám (người)"}, {"t": "four rate", "vi": "(viết như nghe)", "say": "four rate"},
+      {"t": "you[r]_ears", "vi": "tai của bạn"}, {"t": "your rears", "vi": "(viết như nghe)", "say": "your rears"}
+    ],
+    "note": "**Thí nghiệm nhỏ:** nghe từng cặp để thấy /r/ “chạy” sang từ sau như thế nào."
+  },
+  "ex_hint": "chữ cam là âm /r/ chuyển sang từ sau",
+  "examples": [
+    {"en": "fa[r]_away", "snd": "fa-rə-way", "ipa": "/fɑː‿rəweɪ/", "vi": "xa xôi"},
+    {"en": "fo[r]_a while", "snd": "fə-rə while", "ipa": "/fə‿rə waɪl/", "vi": "một lúc"},
+    {"en": "the[re]_is", "snd": "the-riz", "ipa": "/ðe‿rɪz/", "vi": "có (một cái gì)"},
+    {"en": "mo[re]_and more", "snd": "mo-rən more", "ipa": "/mɔː‿rən mɔːr/", "vi": "ngày càng nhiều"},
+    {"en": "afte[r]_all", "snd": "af-tə-rall", "ipa": "/æftə‿rɔːl/", "vi": "rốt cuộc, dù sao"},
+    {"en": "you[r]_order", "snd": "yə-ror-dər", "ipa": "/jə‿rɔːrdər/", "vi": "món bạn gọi"},
+    {"en": "whe[re]_are", "snd": "whe-rar", "ipa": "/we‿rɑːr/", "vi": "ở đâu (là)"},
+    {"en": "fou[r]_eggs", "snd": "fo-reggs", "ipa": "/fɔː‿regz/", "vi": "bốn quả trứng"},
+    {"en": "a bette[r]_idea", "snd": "ə bet-tə-rai-dee-ə", "ipa": "/ə betə‿raɪdiːə/", "vi": "một ý hay hơn"},
+    {"en": "he[re]_it is", "snd": "hee-rit is", "ipa": "/hɪ‿rɪt ɪz/", "vi": "nó đây"}
+  ],
+  "sentences": [
+    {"en": "Whe[re]_are you from?", "vi": "Bạn đến từ đâu?"},
+    {"en": "The[re]_is_a problem.", "vi": "Có một vấn đề."},
+    {"en": "You[r]_orde[r]_is ready.", "vi": "Món của bạn xong rồi."},
+    {"en": "Afte[r]_all, it is_ou[r]_idea.", "vi": "Dù sao thì đó cũng là ý của chúng ta."},
+    {"en": "I waited fo[r]_an hour.", "vi": "Tôi đã đợi một tiếng."}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ âm r nối sang",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ âm **/r/ cuối** nối sang nguyên âm của từ sau. Chỉ chọn chỗ có /r/ thôi nhé.",
+    "items": [
+      {"s": "Where are you from?", "a": [0], "why": "<<Whe[re]_are>> → “whe-rar”. **are you**: *you* bắt đầu bằng âm /j/ nên không nối."},
+      {"s": "I will be there in an hour.", "a": [3], "why": "<<the[re]_in>> → “the-rin”. **in an hour** cũng nối nhưng là n nối sang nguyên âm."},
+      {"s": "Your order is ready.", "a": [0, 1], "why": "<<You[r]_orde[r]_is>>: hai chỗ /r/ liên tiếp → “yə-ror-də-riz”."},
+      {"s": "After all, it is our idea.", "a": [0, 4], "why": "<<Afte[r]_all>> và <<ou[r]_idea>>. **it is** là t nối sang nguyên âm, không có r."},
+      {"s": "Here is the car I want.", "a": [0, 3], "why": "<<He[re]_is>> và <<ca[r]_I>> → “ca-rai”."}
+    ]
+  },
+  "remember": [
+    "Âm cuối **/r/** + nguyên âm → r chuyển sang từ sau: *far away* → “fa-raway”.",
+    "Giọng Anh: r cuối bình thường câm, nhưng **hiện lại** khi có nguyên âm theo sau.",
+    "Hay gặp với *for, there, here, where, your, our, after, more*.",
+    "Nghe thấy từ “lạ” bắt đầu bằng r, thử ghép r về từ trước."
+  ]
+},
+{
+  "no": 6, "part": "Phần 1 · Nối âm", "title": "Đuôi -s và -ed nối sang nguyên âm", "en": "Linking word endings -s and -ed",
+  "kind": "Nối âm", "level": "A2–B1",
+  "rule": "Đuôi **-s** (số nhiều, ngôi ba, *it's*) và đuôi **-ed** (quá khứ) là phụ âm, nên khi từ sau bắt đầu bằng nguyên âm, chúng **chuyển sang từ sau**. Kết quả: đuôi nghe như đầu của từ sau, rất dễ tưởng là bị thiếu.",
+  "formula": [{"l": "đuôi -ed = /t/", "t": "picke[d]"}, "+", {"l": "nguyên âm", "t": "up"}, "→", {"l": "nghe như", "t": "pick·[t]up", "res": 1}],
+  "formula_say": "picked up",
+  "facts": [
+    {"h": "-ed có 3 cách đọc", "p": "/t/ sau âm vô thanh (*looked* {lʊkt}), /d/ sau âm hữu thanh (*called* {kɔːld}), /ɪd/ sau t, d (*wanted*). Âm nào thì âm đó nối sang: <<looke[d]_at>> → “look-tat”."},
+    {"h": "-s có 3 cách đọc", "p": "/s/ (*works*), /z/ (*cars*), /ɪz/ (*boxes*). <<car[s]_are>> → “car-zar”, <<lot[s]_of>> → “lot-səv”."},
+    {"h": "Vì sao quan trọng", "p": "Người Việt hay bỏ đuôi -s, -ed khi nói. Nối sang từ sau là cách dễ nhất để giữ đuôi: <<picke[d]_up>> nói thành “pick-tup” thì đuôi -ed tự nhiên có mặt."}
+  ],
+  "ex_hint": "chữ cam là đuôi -s / -ed chuyển sang từ sau",
+  "examples": [
+    {"en": "it'[s]_on", "snd": "it-son", "ipa": "/ɪt‿sɑːn/", "vi": "nó đang bật"},
+    {"en": "look[s]_at", "snd": "look-sat", "ipa": "/lʊk‿sæt/", "vi": "nhìn vào (ngôi ba)"},
+    {"en": "car[s]_are", "snd": "car-zar", "ipa": "/kɑːr‿zɑːr/", "vi": "những chiếc xe thì"},
+    {"en": "lot[s]_of", "snd": "lot-səv", "ipa": "/lɑːt‿səv/", "vi": "nhiều"},
+    {"en": "work[s]_in", "snd": "work-sin", "ipa": "/wɜːrk‿sɪn/", "vi": "làm việc ở"},
+    {"en": "picke[d]_up", "snd": "pick-tup", "ipa": "/pɪk‿tʌp/", "vi": "đã nhặt lên, đã đón"},
+    {"en": "looke[d]_at", "snd": "look-tat", "ipa": "/lʊk‿tæt/", "vi": "đã nhìn vào"},
+    {"en": "calle[d]_us", "snd": "call-dus", "ipa": "/kɔːl‿dʌs/", "vi": "đã gọi chúng tôi"},
+    {"en": "stoppe[d]_it", "snd": "stop-tit", "ipa": "/stɑːp‿tɪt/", "vi": "đã dừng nó lại"},
+    {"en": "turne[d]_off", "snd": "turn-doff", "ipa": "/tɜːrn‿dɔːf/", "vi": "đã tắt"}
+  ],
+  "sentences": [
+    {"en": "He work[s]_at_a bank.", "vi": "Anh ấy làm ở ngân hàng."},
+    {"en": "She looke[d]_at me_and laughed.", "vi": "Cô ấy nhìn tôi và cười."},
+    {"en": "Lot[s]_of people calle[d]_us.", "vi": "Rất nhiều người đã gọi cho chúng tôi."},
+    {"en": "The car[s]_are parke[d]_outside.", "vi": "Xe đậu ở bên ngoài."},
+    {"en": "I picke[d]_it_up_at noon.", "vi": "Tôi đã lấy nó lúc trưa."}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ đuôi -s / -ed nối sang",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ **đuôi -s hoặc -ed** nối sang nguyên âm của từ sau. Chỉ tính đuôi -s, -ed, không tính phụ âm khác.",
+    "items": [
+      {"s": "He works at a bank.", "a": [1], "why": "<<work[s]_at>> → “work-sat”. **at a** cũng nối nhưng là t của *at*, không phải đuôi."},
+      {"s": "She looked at me and laughed.", "a": [1], "why": "<<looke[d]_at>> → “look-tat”: -ed đọc /t/ rồi nối sang *at*."},
+      {"s": "Lots of people called us.", "a": [0, 3], "why": "<<Lot[s]_of>> và <<calle[d]_us>> (-ed đọc /d/ vì sau âm l)."},
+      {"s": "The cars are parked outside.", "a": [1, 3], "why": "<<car[s]_are>> (-s đọc /z/) và <<parke[d]_outside>> (-ed đọc /t/)."},
+      {"s": "It's open, so I picked it up.", "a": [0, 4], "why": "<<It'[s]_open>> và <<picke[d]_it>>. **it up** là t của *it*, không phải đuôi."}
+    ]
+  },
+  "remember": [
+    "Đuôi **-s / -ed** + nguyên âm → đuôi chuyển sang từ sau.",
+    "-ed: /t/, /d/ hoặc /ɪd/ · -s: /s/, /z/ hoặc /ɪz/. Âm nào thì nối âm đó.",
+    "Nghe thấy từ sau “bắt đầu bằng t, d, s, z” lạ: có thể đó là đuôi của từ trước.",
+    "Khi nói, nối đuôi sang từ sau giúp bạn **không bỏ sót** -s, -ed."
+  ]
+}
+]

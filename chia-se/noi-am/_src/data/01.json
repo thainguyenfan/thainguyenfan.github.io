@@ -1,0 +1,64 @@
+[
+{
+  "no": 1, "part": "Phần 1 · Nối âm", "title": "Phụ âm nối nguyên âm", "en": "Consonant + vowel linking",
+  "kind": "Nối âm", "level": "A2–B1",
+  "rule": "Khi một từ **kết thúc bằng phụ âm** và từ ngay sau **bắt đầu bằng nguyên âm**, phụ âm cuối sẽ “chuyển nhà” sang từ sau. Hai từ được đọc liền như một từ.",
+  "formula": [{"l": "phụ âm cuối", "t": "tur[n]"}, "+", {"l": "nguyên âm đầu", "t": "off"}, "→", {"l": "nghe như", "t": "tur·[n]off", "res": 1}],
+  "formula_say": "turn off",
+  "facts": [
+    {"h": "Tính theo ÂM, không theo chữ", "p": "<<ma[k](e)_it>>: chữ cuối là e nhưng âm cuối là /k/, nên vẫn nối. <<a[n]_(h)our>>: h câm, nên hour bắt đầu bằng nguyên âm."},
+    {"h": "Cẩn thận với u, y, w", "p": "*university* đọc {juː}, *you* đọc {juː}, *one* đọc {wʌn}. Mở đầu là âm /j/ hoặc /w/ (giống phụ âm), nên **không** nối theo kiểu này."},
+    {"h": "Vì sao người Việt thấy khó?", "p": "Tiếng Việt đọc rời từng tiếng, phụ âm cuối như trong “các, cát” chỉ khép miệng, không bật ra. Tiếng Anh thì bật phụ âm cuối sang từ sau, nên ranh giới giữa hai từ biến mất."}
+  ],
+  "lab": {
+    "pairs": [
+      {"t": "a[n]_aim", "vi": "một mục tiêu"}, {"t": "a name", "vi": "một cái tên"},
+      {"t": "a[n]_ice man", "vi": "người bán đá"}, {"t": "a nice man", "vi": "một người tốt"}
+    ],
+    "note": "**Thí nghiệm nhỏ:** nghe từng cặp trên dưới. Hai cụm trong mỗi cặp gần như giống hệt nhau, người bản xứ cũng phải dựa vào ngữ cảnh để hiểu. Nếu bạn cứ đợi nghe chữ *an* tách riêng thì sẽ không bao giờ nghe ra."
+  },
+  "ex_hint": "chữ cam là phụ âm “chuyển nhà” · chữ gạch là chữ câm",
+  "examples": [
+    {"en": "tur[n]_off", "snd": "tur-noff", "ipa": "/tɜːr‿nɔːf/", "vi": "tắt (đèn, máy)"},
+    {"en": "pic[k]_i[t]_up", "snd": "pi-ki-tup", "ipa": "/pɪ‿kɪ‿tʌp/", "vi": "nhặt lên"},
+    {"en": "loo[k]_at", "snd": "loo-kat", "ipa": "/lʊ‿kæt/", "vi": "nhìn vào"},
+    {"en": "co[m](e)_in", "snd": "cuh-min", "ipa": "/kʌ‿mɪn/", "vi": "mời vào", "note": "**come** có e câm, âm cuối là /m/, nên m nối sang **in**."},
+    {"en": "a[n]_apple", "snd": "a-napple", "ipa": "/ə‿næpəl/", "vi": "một quả táo"},
+    {"en": "fin[d]_out", "snd": "fine-dout", "ipa": "/faɪn‿daʊt/", "vi": "tìm ra, phát hiện"},
+    {"en": "ful[l]_of", "snd": "fu-luv", "ipa": "/fʊ‿ləv/", "vi": "đầy, đầy những", "note": "**of** đọc yếu chỉ còn {əv}, dính hẳn vào từ trước."},
+    {"en": "thi[s]_is", "snd": "thi-siz", "ipa": "/ðɪ‿sɪz/", "vi": "đây là"},
+    {"en": "a[n]_(h)our", "snd": "a-nour", "ipa": "/ə‿naʊər/", "vi": "một tiếng đồng hồ", "note": "**h** câm nên hour bắt đầu bằng nguyên âm, vì vậy dùng **an** và nối luôn."},
+    {"en": "ma[k](e)_it", "snd": "may-kit", "ipa": "/meɪ‿kɪt/", "vi": "làm được, kịp"},
+    {"en": "firs[t]_o[f]_all", "snd": "fur-stuh-vall", "ipa": "/fɜːrs‿tə‿vɔːl/", "vi": "trước hết", "note": "Ba từ thành một khối. Nghe ra **first of all** là nhờ biết cụm này, không phải nhờ nghe từng từ."},
+    {"en": "clea[n]_up", "snd": "clee-nup", "ipa": "/kliː‿nʌp/", "vi": "dọn dẹp"}
+  ],
+  "sent_hint": "nối liên tiếp nhiều chỗ",
+  "sentences": [
+    {"en": "Co[m](e)_i[n]_and sit down.", "vi": "Mời vào ngồi đi."},
+    {"en": "Ca[n]_I hav(e)_a glas[s]_of water?", "vi": "Cho tôi xin một ly nước được không?"},
+    {"en": "I will be bac[k]_i[n]_a[n]_(h)our.", "vi": "Một tiếng nữa tôi quay lại."},
+    {"en": "Tur[n]_of[f]_all the lights.", "vi": "Tắt hết đèn đi."},
+    {"en": "Thi[s]_is mad(e)_of old wood.", "vi": "Cái này làm bằng gỗ cũ."}
+  ],
+  "shadow_tip": "Sau mỗi câu có một khoảng lặng để bạn nói lại. Cố nói liền mạch như một từ dài, đừng ngắt ở chỗ có dấu ‿.",
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ nối",
+    "intro": "Bấm vào **khe giữa hai từ** ở những chỗ có nối âm phụ âm + nguyên âm (bấm lần nữa để bỏ). Có vài câu bẫy, nhớ quy luật “tính theo âm, không theo chữ”. Làm xong thì bấm **Kiểm tra**, rồi nghe lại câu.",
+    "items": [
+      {"s": "Come in and sit down.", "a": [0, 1], "why": "<<Come_in_and>>: m nối sang in, n nối sang and. **and sit** và **sit down** đều là phụ âm gặp phụ âm nên không nối kiểu này."},
+      {"s": "I need an hour.", "a": [1, 2], "why": "<<need_an_hour>> → “nee-də-nour”. Bẫy là **hour**: h câm nên vẫn nối. **I need** thì I kết thúc bằng nguyên âm, need bắt đầu bằng phụ âm."},
+      {"s": "She is a university student.", "a": [1], "why": "Chỉ có <<is_a>> (“i-zə”). Bẫy là **a university**: university mở đầu bằng âm /j/ như “diu”, không phải nguyên âm. **She is** là nguyên âm gặp nguyên âm, kiểu nối khác, sẽ học ở bài sau."},
+      {"s": "Make it a little bigger.", "a": [0, 1], "why": "<<Make_it_a>> → “may-ki-tə”. Bẫy là **Make**: chữ cuối là e nhưng âm cuối là /k/, nên vẫn nối."},
+      {"s": "They live in an old house.", "a": [1, 2, 3], "why": "<<live_in_an_old>> → “li-vi-nə-nold”, bốn từ dính thành một chuỗi. **old house** không nối vì h ở đây được đọc."},
+      {"s": "Can you look at it?", "a": [2, 3], "why": "<<look_at_it>> → “loo-ka-tit”. Bẫy là **Can you**: you mở đầu bằng âm /j/ nên không nối kiểu phụ âm + nguyên âm."}
+    ]
+  },
+  "remember": [
+    "**Phụ âm cuối + nguyên âm đầu** → đọc liền, phụ âm chuyển sang từ sau.",
+    "Tính theo **âm**: *make it* vẫn nối (e câm), *an hour* vẫn nối (h câm).",
+    "*you, one, university* mở đầu bằng âm /j/, /w/: **không** nối kiểu này.",
+    "Khi nói: nối giúp bạn **giữ được âm cuối**, vì âm cuối được bật sang nguyên âm sau, rất dễ phát âm."
+  ],
+  "notes": ["Một số ví dụ có chữ t giữa hai nguyên âm (như *at all*), giọng Mỹ sẽ đọc gần như d. Hiện tượng này có bài riêng ở Phần 5."]
+}
+]

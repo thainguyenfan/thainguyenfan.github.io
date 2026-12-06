@@ -1,0 +1,41 @@
+[
+{
+  "no": 1, "title_vi": "Sự cố chiều thứ Sáu", "title_en": "A Friday Afternoon Outage", "topic": "IT · Vận hành",
+  "story": [
+    "Chiều thứ Sáu, tôi đang định gập laptop về sớm thì Slack đỏ rực cả màn hình: hệ thống thanh toán bị [outage|1], khách hàng không đặt được đơn nào. Sếp chỉ nhắn đúng một chữ: [urgent|2].",
+    "Cả team lập tức nhảy vào call để [troubleshoot|3]. Log dài hàng nghìn dòng, ai cũng muốn sửa chỗ mình nghi ngờ, nên anh lead phải [prioritize|4] lại: việc đầu tiên là cho khách thanh toán được đã, nguyên nhân tính sau.",
+    "Bốn mươi phút sau, bạn backend tìm ra một [workaround|5]: tạm chuyển traffic sang server dự phòng. Hệ thống chạy lại, nhưng bản release định tung ra tối nay thì đành phải [postpone|6] sang tuần sau.",
+    "Sáng thứ Hai, tôi được giao viết báo cáo gửi các [stakeholder|7]. Báo cáo phải thật [thorough|8]: nguyên nhân, ảnh hưởng bao lâu, và làm gì để chuyện này không lặp lại. Bài học rút ra cho cả team: đừng bao giờ deploy vào chiều thứ Sáu."
+  ],
+  "vocab": [
+    {"w": "outage", "ipa": "*ˈaʊ*.tɪdʒ", "pos": "n", "mean": "sự cố ngừng hoạt động (mất điện, sập dịch vụ)", "syn": "≈ downtime, service disruption", "ex": "The **outage** lasted two hours.", "hook": "**out** + -age → khoảng thời gian hệ thống bị “out”", "trap": "“-age” đọc {ɪdʒ} như **village**, không phải **age** {eɪdʒ}"},
+    {"w": "urgent", "ipa": "*ˈɝː*.dʒənt", "pos": "adj", "toeic": true, "mean": "khẩn cấp, gấp", "syn": "≈ pressing, critical · (n) urgency", "ex": "This is an **urgent** request from the client.", "hook": "tiêu đề email “[URGENT]” = mở ngay, đừng để mai", "trap": "{ɝː} uốn lưỡi kiểu Mỹ; “g” đọc {dʒ}, không phải {ɡ}"},
+    {"w": "troubleshoot", "ipa": "*ˈtrʌb*.əl.ʃuːt", "pos": "v", "mean": "dò tìm và xử lý sự cố", "syn": "≈ debug, diagnose · (n) troubleshooting", "ex": "We spent an hour **troubleshooting** the login issue.", "hook": "**trouble** (rắc rối) + **shoot** (bắn) → “bắn hạ” rắc rối", "trap": "“ou” đọc {ʌ} như **cup**; nhấn TROU"},
+    {"w": "prioritize", "ipa": "praɪ*ˈɔːr*.ə.taɪz", "pos": "v", "toeic": true, "mean": "ưu tiên, sắp xếp thứ tự ưu tiên", "syn": "≈ put first, rank · (n) priority", "ex": "Let’s **prioritize** bugs that affect customers.", "hook": "**prior** = trước → đưa lên trước", "trap": "nhấn âm 2: pri·OR·i·tize, không phải PRI·or·i·tize"},
+    {"w": "workaround", "ipa": "*ˈwɝːk*.ə.raʊnd", "pos": "n", "mean": "cách xử lý tạm thời, đi vòng qua lỗi", "syn": "≈ temporary fix · ≠ permanent fix", "ex": "There’s no fix yet, but we have a **workaround**.", "hook": "**work around** = làm vòng quanh, không đụng thẳng vào lỗi", "trap": "danh từ viết liền, nhấn WORK; động từ “work aROUND” viết rời"},
+    {"w": "postpone", "ipa": "poʊst*ˈpoʊn*", "pos": "v", "toeic": true, "mean": "hoãn, dời lại", "syn": "≈ put off, delay · ≠ bring forward", "ex": "The release was **postponed** until next week.", "hook": "**post** (sau, như P.S.) + pone (đặt) → đặt ra sau", "trap": "nhấn PONE; TOEIC hay đi với **until** / **to** + thời gian"},
+    {"w": "stakeholder", "ipa": "*ˈsteɪk*.hoʊl.dɚ", "pos": "n", "toeic": true, "mean": "bên liên quan (người có quyền lợi trong dự án)", "syn": "≈ interested party, client, sponsor", "ex": "We’ll update all **stakeholders** on Monday.", "hook": "**stake** (phần góp vốn) + **holder** → người “nắm phần”", "trap": "**stake** đọc giống hệt **steak** (bít tết) {steɪk}"},
+    {"w": "thorough", "ipa": "*ˈθɝː*.oʊ", "pos": "adj", "toeic": true, "mean": "kỹ lưỡng, chi tiết, cẩn thận", "syn": "≈ detailed, comprehensive · (adv) thoroughly", "ex": "Please do a **thorough** code review.", "hook": "làm “tới nơi tới chốn”: đi **through** hết mọi thứ", "trap": "đừng lẫn **through** {θruː}, **though** {ðoʊ}; “th” {θ} đặt lưỡi giữa răng"}
+  ],
+  "stress": [
+    "**PRI**·or -> pri·**OR**·i·ty -> pri·**OR**·i·tize",
+    "**UR**·gent -> **UR**·gen·cy ((giữ nguyên))",
+    "**WORK**·a·round <-> work a·**ROUND** ((n ↔ v))",
+    "**THOR**·ough -> **THOR**·ough·ly"
+  ],
+  "rules": [
+    "Danh từ ghép viết liền (**outage, workaround, stakeholder**): nhấn **âm đầu**.",
+    "Cụm động từ viết rời (**work around, put off**): nhấn **từ sau**."
+  ],
+  "quiz": {
+    "bank": ["outage", "prioritize", "postpone", "thorough", "workaround"],
+    "items": [
+      ["The client meeting has been ___ until Thursday.", "postponed"],
+      ["A network ___ affected users in three countries.", "outage"],
+      ["New team members should ___ learning the codebase.", "prioritize"],
+      ["The QA team tested the feature ___.", "thoroughly"],
+      ["Restarting the app is only a ___, not a real fix.", "workaround"]
+    ]
+  }
+}
+]

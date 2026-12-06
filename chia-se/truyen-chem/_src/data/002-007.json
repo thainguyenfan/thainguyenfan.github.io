@@ -1,0 +1,226 @@
+[
+{
+  "no": 2, "title_vi": "Ngày đầu nhận việc", "title_en": "My First Day at Work", "topic": "Công việc · Onboarding",
+  "story": [
+    "Ngày đầu tiên đi làm ở công ty phần mềm, tôi đến sớm ba mươi phút vì quá [eager|6]. Chị HR dẫn tôi vào phòng họp nhỏ cho buổi [orientation|1]: giới thiệu lịch sử công ty, nội quy và chế độ nghỉ phép.",
+    "Sau đó anh IT giao cho tôi [equipment|7] gồm laptop, màn hình và tai nghe, kèm một tờ giấy dài toàn mật khẩu. Tôi gặp [supervisor|2] trực tiếp của mình là anh Minh, người nói rất nhanh nhưng cười rất hiền.",
+    "Anh Minh gửi tôi đường link tới đống [documentation|5] của dự án và dặn: tuần này chưa cần code, cứ [familiarize|4] với hệ thống trước đã. Mở ra thấy hơn hai trăm trang, tôi thật sự [overwhelmed|3].",
+    "Cuối ngày anh vỗ vai tôi: “Ai mới vào cũng thế, từ từ rồi quen.” Tôi về nhà mệt nhưng vui, vì ít nhất cũng đã biết bàn mình ngồi ở đâu."
+  ],
+  "vocab": [
+    {"w": "orientation", "ipa": "ˌɔːr.i.en*ˈteɪ*.ʃən", "pos": "n", "toeic": true, "mean": "buổi định hướng, giới thiệu cho người mới", "syn": "≈ induction, onboarding session", "ex": "All new hires must attend the **orientation** on Monday.", "hook": "**orient** = định hướng (như la bàn) → giúp người mới biết đường", "trap": "5 âm tiết; nhấn TA ngay trước -tion"},
+    {"w": "supervisor", "ipa": "*ˈsuː*.pɚ.vaɪ.zɚ", "pos": "n", "toeic": true, "mean": "người giám sát, quản lý trực tiếp", "syn": "≈ manager, line manager, boss", "ex": "Please send the report to your **supervisor**.", "hook": "super (bên trên) + vis (nhìn) → người nhìn từ trên xuống", "trap": "nhấn SU {ˈsuː}, không nhấn VI"},
+    {"w": "overwhelmed", "ipa": "ˌoʊ.vɚ*ˈwelmd*", "pos": "adj", "mean": "choáng ngợp, quá tải", "syn": "≈ swamped, stressed · (adj) overwhelming", "ex": "I felt **overwhelmed** by all the new information.", "hook": "over (quá) + whelm (nhấn chìm) → bị “sóng” công việc nhấn chìm", "trap": "“wh” đọc {w}; -ed sau m đọc {d}, không thêm âm tiết"},
+    {"w": "familiarize", "ipa": "fə*ˈmɪl*.jə.raɪz", "pos": "v", "mean": "làm quen với", "syn": "≈ get to know · familiarize yourself **with** sth", "ex": "Take a few days to **familiarize** yourself with the code.", "hook": "**familiar** (quen thuộc) + -ize → làm cho quen", "trap": "nhấn MI: fa·MIL·iar·ize; “li” đọc {jə}"},
+    {"w": "documentation", "ipa": "ˌdɑː.kjə.men*ˈteɪ*.ʃən", "pos": "n", "mean": "tài liệu (hướng dẫn) kỹ thuật", "syn": "≈ docs, manual, guide", "ex": "The API **documentation** is out of date.", "hook": "**document** + -ation → cả bộ tài liệu", "trap": "-tion kéo trọng âm: DOC·u·ment → doc·u·men·TA·tion"},
+    {"w": "eager", "ipa": "*ˈiː*.ɡɚ", "pos": "adj", "mean": "háo hức, hăng hái", "syn": "≈ keen, enthusiastic · eager **to** do sth", "ex": "She is **eager** to learn new skills.", "hook": "đọc gần như “ý-gơ” → ý chí hừng hực", "trap": "{iː} kéo dài; đừng nhầm với **eagle** (đại bàng)"},
+    {"w": "equipment", "ipa": "ɪ*ˈkwɪp*.mənt", "pos": "n", "toeic": true, "mean": "thiết bị, dụng cụ", "syn": "≈ devices, hardware, tools", "ex": "Please return all office **equipment** before you leave.", "hook": "**equip** (trang bị) + -ment", "trap": "không đếm được: KHÔNG nói “equipments”, nói **a piece of equipment**"}
+  ],
+  "stress": [
+    "**DOC**·u·ment -> doc·u·men·**TA**·tion",
+    "fa·**MIL**·iar -> fa·mil·i·**AR**·i·ty",
+    "**OR**·i·ent -> or·i·en·**TA**·tion",
+    "**SU**·per·vise -> **SU**·per·vi·sor ((giữ nguyên))"
+  ],
+  "rules": [
+    "Đuôi **-tion, -ity**: nhấn âm tiết **ngay trước** đuôi.",
+    "Đuôi **-ize, -or, -ment** thường **không** đổi trọng âm của từ gốc."
+  ],
+  "quiz": {
+    "bank": ["orientation", "supervisor", "overwhelmed", "familiarize", "equipment"],
+    "items": [
+      ["New employees must attend a two-day ___ program.", "orientation"],
+      ["Please ask your ___ to approve the vacation request.", "supervisor"],
+      ["She felt ___ by the number of emails in her inbox.", "overwhelmed"],
+      ["Staff should ___ themselves with the safety rules.", "familiarize"],
+      ["All computer ___ must be returned on your last day.", "equipment"]
+    ]
+  }
+},
+{
+  "no": 3, "title_vi": "Buổi standup mười lăm phút", "title_en": "The 15-Minute Stand-up", "topic": "Agile · Scrum",
+  "story": [
+    "Chín giờ mười lăm mỗi sáng, cả team đứng quanh màn hình cho buổi standup. Quy tắc của chị Scrum Master rất rõ: phải [punctual|7], và mỗi người chỉ nói thật [brief|1] ba ý: hôm qua làm gì, hôm nay làm gì, có vướng gì không.",
+    "Hôm nay anh Tuấn báo [progress|2] tính năng đăng nhập bằng Google: xong tám mươi phần trăm. Nhưng anh có một [blocker|3]: chưa có API key từ phía khách hàng. Đây là một [dependency|5] mà team không tự giải quyết được.",
+    "Đến lượt Hùng, cậu kể say sưa mười phút về một lỗi lạ vẫn đang [ongoing|6], chi tiết như đọc log. Chị Scrum Master nhẹ nhàng ngắt lời: “Em nói [concise|4] thôi, chi tiết mình bàn riêng sau nhé.”",
+    "Buổi họp kết thúc đúng mười lăm phút. Không ai thích bị ngắt lời, nhưng ai cũng thích được về chỗ code sớm."
+  ],
+  "vocab": [
+    {"w": "brief", "ipa": "*briːf*", "pos": "adj", "toeic": true, "mean": "ngắn gọn, vắn tắt (về thời gian)", "syn": "≈ short, quick · (v) brief sb = tóm tắt cho ai", "ex": "Let’s keep the meeting **brief**.", "hook": "**briefcase** = cặp đựng giấy tờ tóm tắt", "trap": "“ie” đọc {iː}; danh từ **a brief** = bản tóm tắt yêu cầu"},
+    {"w": "progress", "ipa": "*ˈprɑː*.ɡres", "pos": "n", "toeic": true, "mean": "tiến độ, sự tiến triển", "syn": "≈ advancement · make progress", "ex": "We are making good **progress** on the new feature.", "hook": "pro (về phía trước) + gress (bước đi)", "trap": "không đếm được: không nói “a progress”; động từ nhấn GRESS {prəˈɡres}"},
+    {"w": "blocker", "ipa": "*ˈblɑː*.kɚ", "pos": "n", "mean": "vấn đề cản trở, chặn tiến độ", "syn": "≈ obstacle, impediment", "ex": "Do you have any **blockers** today?", "hook": "**block** (chặn) + -er → thứ chặn đường", "trap": "“o” kiểu Mỹ đọc {ɑː}, miệng mở rộng như “a”"},
+    {"w": "concise", "ipa": "kən*ˈsaɪs*", "pos": "adj", "toeic": true, "mean": "súc tích, ngắn gọn mà đủ ý", "syn": "≈ to the point, succinct · ≠ wordy", "ex": "Write a **concise** summary of the issue.", "hook": "con + cise (cắt, như **scissors**) → cắt bớt chữ thừa", "trap": "nhấn CISE {ˈsaɪs}; “c” cuối đọc {s}"},
+    {"w": "dependency", "ipa": "dɪ*ˈpen*.dən.si", "pos": "n", "mean": "sự phụ thuộc (vào bên khác, thư viện khác)", "syn": "≈ reliance · (adj) dependent **on**", "ex": "This task has a **dependency** on the design team.", "hook": "**depend** (phụ thuộc) + -ency", "trap": "giữ trọng âm như **depend**: de·PEN·den·cy"},
+    {"w": "ongoing", "ipa": "*ˈɑːn*.ɡoʊ.ɪŋ", "pos": "adj", "toeic": true, "mean": "đang diễn ra, chưa kết thúc", "syn": "≈ current, continuing, in progress", "ex": "The investigation is still **ongoing**.", "hook": "**on** + **going** → vẫn đang chạy", "trap": "nhấn ON; viết liền một từ"},
+    {"w": "punctual", "ipa": "*ˈpʌŋk*.tʃu.əl", "pos": "adj", "toeic": true, "mean": "đúng giờ", "syn": "≈ on time · (n) punctuality", "ex": "Please be **punctual** for the client call.", "hook": "liên tưởng **point** → đúng điểm, đúng phút", "trap": "“u” đọc {ʌ}; “-tual” đọc {tʃu.əl}"}
+  ],
+  "stress": [
+    "**PRO**·gress ((n)) <-> pro·**GRESS** ((v))",
+    "de·**PEND** -> de·**PEN**·den·cy",
+    "**PUNC**·tu·al -> punc·tu·**AL**·i·ty",
+    "con·**CISE** -> con·**CISE**·ly"
+  ],
+  "rules": [
+    "Từ hai âm tiết vừa là danh từ vừa là động từ (**PROgress / proGRESS**): danh từ nhấn **trước**, động từ nhấn **sau**."
+  ],
+  "quiz": {
+    "bank": ["brief", "progress", "concise", "ongoing", "punctual"],
+    "items": [
+      ["The manager gave a ___ update at the start of the meeting.", "brief"],
+      ["We have made a lot of ___ since last month.", "progress"],
+      ["Your email should be clear and ___.", "concise"],
+      ["Negotiations with the supplier are still ___.", "ongoing"],
+      ["Employees are expected to be ___ for all meetings.", "punctual"]
+    ]
+  }
+},
+{
+  "no": 4, "title_vi": "Lần đầu bị review code", "title_en": "My First Code Review", "topic": "Phần mềm · Code review",
+  "story": [
+    "Tôi tạo pull request đầu tiên với tâm trạng rất tự tin: code chạy được, test xanh hết. Một tiếng sau, anh senior để lại hai mươi ba comment.",
+    "Đọc comment đầu tiên, mặt tôi nóng bừng. Tôi bắt đầu thấy [defensive|4], định gõ lại “nhưng code vẫn chạy mà anh”. Rồi tôi dừng tay, đọc kỹ lại. Đó không phải chê bai, đó là [constructive|1] [criticism|2]: tên biến khó hiểu, hàm quá dài, chưa đúng [convention|7] đặt tên của team.",
+    "Anh còn để lại vài [suggestion|5] rất cụ thể, ví dụ tách hàm tám mươi dòng thành ba hàm nhỏ cho [readable|3] hơn. Tôi sửa theo từng góp ý và thấy code gọn hẳn.",
+    "Chiều hôm đó, anh bấm [approve|6] kèm một dòng: “Good job, lần sau sẽ nhanh hơn.” Tôi chụp màn hình lưu lại làm kỷ niệm."
+  ],
+  "vocab": [
+    {"w": "constructive", "ipa": "kən*ˈstrʌk*.tɪv", "pos": "adj", "toeic": true, "mean": "mang tính xây dựng", "syn": "≈ helpful, useful · ≠ destructive", "ex": "Thank you for your **constructive** feedback.", "hook": "**construct** (xây dựng) + -ive", "trap": "nhấn STRUC; “con” đọc nhẹ {kən}"},
+    {"w": "criticism", "ipa": "*ˈkrɪt*.ɪ.sɪ.zəm", "pos": "n", "mean": "lời phê bình, chỉ trích", "syn": "≈ critique, negative feedback · (v) criticize", "ex": "He doesn’t take **criticism** well.", "hook": "**critic** (nhà phê bình) + -ism", "trap": "chữ “c” thứ hai đọc {s}; nhấn CRIT"},
+    {"w": "readable", "ipa": "*ˈriː*.də.bəl", "pos": "adj", "mean": "dễ đọc", "syn": "≈ clear, legible · (n) readability", "ex": "Short functions make code more **readable**.", "hook": "**read** + -able (có thể)", "trap": "nhấn REA; -able đọc rất nhẹ {əbəl}"},
+    {"w": "defensive", "ipa": "dɪ*ˈfen*.sɪv", "pos": "adj", "mean": "phòng thủ, dễ tự ái khi bị góp ý", "syn": "≈ sensitive, touchy · get defensive", "ex": "Try not to get **defensive** during code reviews.", "hook": "**defense** (phòng thủ) → như hậu vệ chặn bóng", "trap": "luôn nhấn FEN: de·FEN·sive"},
+    {"w": "suggestion", "ipa": "səɡ*ˈdʒes*.tʃən", "pos": "n", "toeic": true, "mean": "lời gợi ý, đề xuất", "syn": "≈ recommendation, proposal · make a suggestion", "ex": "Do you have any **suggestions** for improvement?", "hook": "(v) **suggest** + -ion", "trap": "“-stion” đọc {stʃən}, khác “-tion” {ʃən}"},
+    {"w": "approve", "ipa": "ə*ˈpruːv*", "pos": "v", "toeic": true, "mean": "phê duyệt, chấp thuận", "syn": "≈ accept, sign off · (n) approval · approve **of** sth = tán thành", "ex": "The manager **approved** the budget yesterday.", "hook": "a + **prove** (chứng minh) → đã chứng minh ổn nên duyệt", "trap": "“o” đọc {uː} như **move**, không phải “ô”"},
+    {"w": "convention", "ipa": "kən*ˈven*.ʃən", "pos": "n", "toeic": true, "mean": "quy ước; hội nghị lớn", "syn": "≈ standard, rule · (adj) conventional", "ex": "Follow the team’s naming **conventions**.", "hook": "con (cùng) + vent (đến) → mọi người cùng đồng ý", "trap": "TOEIC hay dùng nghĩa **hội nghị**: a sales convention"}
+  ],
+  "stress": [
+    "con·**STRUCT** -> con·**STRUC**·tive",
+    "**CRIT**·ic -> **CRIT**·i·cism -> **CRIT**·i·cize",
+    "ap·**PROVE** -> ap·**PROV**·al",
+    "con·**VEN**·tion -> con·**VEN**·tion·al"
+  ],
+  "rules": [
+    "Đuôi **-ive, -al, -ism**: thường **giữ** trọng âm của từ gốc."
+  ],
+  "quiz": {
+    "bank": ["constructive", "criticism", "suggestion", "approve", "convention"],
+    "items": [
+      ["The director ___ the new marketing plan last week.", "approved"],
+      ["Our team welcomes ___ comments from customers.", "constructive"],
+      ["Thank you for your helpful ___ about the schedule.", "suggestion"],
+      ["The annual software ___ will be held in Da Nang.", "convention"],
+      ["The new policy received strong ___ from employees.", "criticism"]
+    ]
+  }
+},
+{
+  "no": 5, "title_vi": "Chạy deadline", "title_en": "Racing Against the Deadline", "topic": "Công việc · Thời gian",
+  "story": [
+    "Hai tuần trước, khi khách hỏi bao lâu làm xong module báo cáo, tôi tự tin trả lời: mười ngày. Giờ nhìn lại, tôi đã [underestimate|4] độ phức tạp của nó, nhất là phần xuất file Excel.",
+    "Còn ba ngày nữa là tới [deadline|1] mà mới xong một nửa. Thêm hai ticket khẩn của dự án khác, [workload|5] của tôi tăng gấp đôi. Tôi bắt đầu làm [overtime|6] tới mười một giờ đêm, cà phê thay cơm.",
+    "Đến ngày thứ hai thì tôi hiểu cứ thế này không ổn. Tôi gặp PM, nói thật tình hình và xin [extension|2] ba ngày. Chị PM bảo: “Lần sau ước lượng cho [realistic|3] hơn, và báo sớm hơn nhé.”",
+    "Cuối cùng tôi cũng [accomplish|7] được mục tiêu: module xong đúng hạn mới mà không phải thức trắng đêm nào. Bài học: nói thật sớm luôn tốt hơn cố gồng tới phút chót."
+  ],
+  "vocab": [
+    {"w": "deadline", "ipa": "*ˈded*.laɪn", "pos": "n", "toeic": true, "mean": "hạn chót", "syn": "≈ due date, time limit · meet / miss a deadline", "ex": "We must meet the **deadline** on Friday.", "hook": "**dead** + **line** → vượt vạch là “chết”", "trap": "“d” cuối của dead gần như nuốt: {ˈde(d).laɪn}"},
+    {"w": "extension", "ipa": "ɪk*ˈsten*.ʃən", "pos": "n", "toeic": true, "mean": "sự gia hạn; số máy lẻ (điện thoại)", "syn": "≈ more time · (v) extend", "ex": "Can I ask for a one-week **extension**?", "hook": "**extend** (kéo dài) + -sion", "trap": "TOEIC: **extension 204** = số máy lẻ 204; nhấn TEN"},
+    {"w": "realistic", "ipa": "ˌriː.ə*ˈlɪs*.tɪk", "pos": "adj", "toeic": true, "mean": "thực tế, khả thi", "syn": "≈ practical, achievable · ≠ unrealistic", "ex": "Please give me a **realistic** estimate.", "hook": "**real** + -istic", "trap": "đuôi -ic: nhấn ngay trước nó, re·a·LIS·tic"},
+    {"w": "underestimate", "ipa": "ˌʌn.dɚ*ˈes*.tə.meɪt", "pos": "v", "mean": "đánh giá thấp, ước lượng thiếu", "syn": "≈ underrate · ≠ overestimate", "ex": "Never **underestimate** how long testing takes.", "hook": "**under** (dưới) + **estimate** (ước lượng)", "trap": "nhấn ES; động từ đuôi {meɪt}, danh từ đuôi {mət}"},
+    {"w": "workload", "ipa": "*ˈwɝːk*.loʊd", "pos": "n", "toeic": true, "mean": "khối lượng công việc", "syn": "≈ amount of work · heavy workload", "ex": "My **workload** is too heavy this month.", "hook": "**work** + **load** (tải) → “tải” công việc", "trap": "danh từ ghép: nhấn WORK"},
+    {"w": "overtime", "ipa": "*ˈoʊ*.vɚ.taɪm", "pos": "n, adv", "toeic": true, "mean": "giờ làm thêm; làm thêm giờ", "syn": "≈ extra hours · work overtime", "ex": "The team worked **overtime** to finish the project.", "hook": "**over** (vượt) + **time** → quá giờ", "trap": "nhấn O; nói “work overtime”, không có “the”"},
+    {"w": "accomplish", "ipa": "ə*ˈkɑːm*.plɪʃ", "pos": "v", "toeic": true, "mean": "hoàn thành, đạt được", "syn": "≈ achieve, complete · (n) accomplishment", "ex": "We **accomplished** all our goals this quarter.", "hook": "cùng họ với **complete** (hoàn thành)", "trap": "kiểu Mỹ “com” đọc {kɑːm}; nhấn COM"}
+  ],
+  "stress": [
+    "ex·**TEND** -> ex·**TEN**·sion",
+    "**RE**·al -> re·a·**LIS**·tic -> re·**AL**·i·ty",
+    "**ES**·ti·mate -> un·der·**ES**·ti·mate",
+    "ac·**COM**·plish -> ac·**COM**·plish·ment"
+  ],
+  "rules": [
+    "Đuôi **-ic, -ity, -sion**: nhấn âm tiết **ngay trước** đuôi.",
+    "**-ate**: động từ đọc {eɪt}, danh từ / tính từ đọc {ət}."
+  ],
+  "quiz": {
+    "bank": ["deadline", "extension", "realistic", "workload", "overtime"],
+    "items": [
+      ["The supplier asked for a two-week ___ on the delivery date.", "extension"],
+      ["Staff who work ___ will receive extra pay.", "overtime"],
+      ["We need to set ___ goals for the next quarter.", "realistic"],
+      ["The ___ for applications is March 15.", "deadline"],
+      ["Hiring two more developers will reduce our ___.", "workload"]
+    ]
+  }
+},
+{
+  "no": 6, "title_vi": "Phỏng vấn vị trí developer", "title_en": "The Developer Interview", "topic": "Tuyển dụng",
+  "story": [
+    "Tuần trước, một [recruiter|1] nhắn tin trên LinkedIn mời tôi ứng tuyển [position|3] Senior Backend ở một công ty fintech. Lương hấp dẫn, nên tôi gật đầu ngay.",
+    "Vòng một là bài test online. Vòng hai, tôi ngồi trước ba người phỏng vấn. Họ nói thẳng: có hơn năm mươi [candidate|2] cho vị trí này, nên họ muốn [assess|5] cả kỹ năng lẫn thái độ.",
+    "Họ hỏi về [qualification|4] của tôi: bằng cấp, chứng chỉ AWS, năm năm kinh nghiệm. Rồi họ cho một bài thiết kế hệ thống. Tôi vẽ sơ đồ, giải thích từng lựa chọn, cố giữ giọng [confident|7] dù tim đập thình thịch.",
+    "Ba ngày sau, chị recruiter gọi lại: “Họ nói phần thiết kế của anh rất [impressive|6].” Tôi nhận offer, và tối đó mời cả nhà đi ăn lẩu."
+  ],
+  "vocab": [
+    {"w": "recruiter", "ipa": "rɪ*ˈkruː*.tɚ", "pos": "n", "toeic": true, "mean": "nhân viên tuyển dụng", "syn": "≈ headhunter, HR · (v) recruit · (n) recruitment", "ex": "A **recruiter** contacted me about a new job.", "hook": "re + cruit (tăng thêm) → tìm thêm người", "trap": "“ui” đọc {uː}; t kiểu Mỹ nghe gần như “đ” lướt"},
+    {"w": "candidate", "ipa": "*ˈkæn*.dɪ.dət", "pos": "n", "toeic": true, "mean": "ứng viên", "syn": "≈ applicant · shortlisted candidate", "ex": "We interviewed five **candidates** for the role.", "hook": "**can** + **did** → ứng viên “làm được, đã làm”", "trap": "nhấn CAN; đuôi -ate đọc {dət} hoặc {deɪt}"},
+    {"w": "position", "ipa": "pə*ˈzɪʃ*.ən", "pos": "n", "toeic": true, "mean": "vị trí, chức vụ", "syn": "≈ role, job, post", "ex": "She applied for the **position** of project manager.", "hook": "liên tưởng **pose** → đứng ở một vị trí", "trap": "“s” đọc {z}; nhấn SI"},
+    {"w": "qualification", "ipa": "ˌkwɑː.lə.fə*ˈkeɪ*.ʃən", "pos": "n", "toeic": true, "mean": "bằng cấp, trình độ chuyên môn", "syn": "≈ credentials, certificate · (adj) qualified", "ex": "What **qualifications** do you need for this job?", "hook": "**quality** → “chất lượng” đã được chứng nhận", "trap": "5 âm tiết, nhấn CA; “qu” đọc {kw}"},
+    {"w": "assess", "ipa": "ə*ˈses*", "pos": "v", "toeic": true, "mean": "đánh giá, thẩm định", "syn": "≈ evaluate, judge · (n) assessment", "ex": "We will **assess** your coding skills with a short test.", "hook": "hai cặp “ss” → kiểm tra hai lần mới đánh giá", "trap": "nhấn SESS {ˈses}; âm đầu là {ə} rất nhẹ"},
+    {"w": "impressive", "ipa": "ɪm*ˈpres*.ɪv", "pos": "adj", "toeic": true, "mean": "ấn tượng, gây ấn tượng tốt", "syn": "≈ remarkable, outstanding · (v) impress", "ex": "Her presentation was very **impressive**.", "hook": "im + **press** (ấn) → “ấn” sâu vào trí nhớ", "trap": "**impressive** (vật gây ấn tượng) ≠ **impressed** (người bị ấn tượng)"},
+    {"w": "confident", "ipa": "*ˈkɑːn*.fə.dənt", "pos": "adj", "mean": "tự tin", "syn": "≈ self-assured · (n) confidence · confident **about / in**", "ex": "I feel **confident** about tomorrow’s interview.", "hook": "con + fid (tin tưởng, như **faith**)", "trap": "nhấn CON; đừng nhầm **confidential** (bí mật), nhấn DEN"}
+  ],
+  "stress": [
+    "**QUAL**·i·fy -> qual·i·fi·**CA**·tion",
+    "**CON**·fi·dent -> con·fi·**DEN**·tial",
+    "re·**CRUIT** -> re·**CRUIT**·ment",
+    "as·**SESS** -> as·**SESS**·ment"
+  ],
+  "rules": [
+    "Đuôi **-ment** không đổi trọng âm; đuôi **-tion, -tial** kéo trọng âm về **ngay trước** nó."
+  ],
+  "quiz": {
+    "bank": ["candidate", "position", "qualification", "assess", "impressive"],
+    "items": [
+      ["The company is looking for a ___ with strong leadership skills.", "candidate"],
+      ["Applicants must have a university degree and relevant ___.", "qualifications"],
+      ["The ___ of sales manager is still open.", "position"],
+      ["Managers will ___ each employee’s performance in December.", "assess"],
+      ["The new office building is very ___.", "impressive"]
+    ]
+  }
+},
+{
+  "no": 7, "title_vi": "Khách hàng khó tính", "title_en": "A Demanding Client", "topic": "Dự án · Khách hàng",
+  "story": [
+    "Khách hàng mới của team là một chuỗi nhà hàng, và ông giám đốc bên đó nổi tiếng [demanding|1]. Ngay buổi họp đầu, ông đưa ra danh sách [requirement|7] dài ba trang, kèm một câu: “Tháng sau phải chạy.”",
+    "Đọc kỹ thì nhiều mục rất mơ hồ, ví dụ “app phải nhanh và đẹp”. Chị BA của team kiên nhẫn đặt câu hỏi để [clarify|3] từng ý: nhanh là bao nhiêu giây, đẹp là theo phong cách nào?",
+    "Rõ ràng [expectation|2] của khách cao hơn nhiều so với thời gian và ngân sách. Anh PM ngồi [negotiate|5] suốt hai tiếng. Cuối cùng hai bên [compromise|4]: tháng sau ra bản cơ bản, tính năng nâng cao để giai đoạn hai.",
+    "Ba tháng sau, ông giám đốc gửi email cảm ơn, nói ông rất [satisfied|6]. Cả team không tin vào mắt mình, in email ra dán lên tường."
+  ],
+  "vocab": [
+    {"w": "demanding", "ipa": "dɪ*ˈmæn*.dɪŋ", "pos": "adj", "toeic": true, "mean": "khó tính, đòi hỏi cao; (việc) vất vả", "syn": "≈ difficult, challenging · ≠ easygoing", "ex": "It’s a **demanding** job, but I love it.", "hook": "**demand** (đòi hỏi) + -ing", "trap": "kiểu Mỹ “a” đọc {æ}; nhấn MAN"},
+    {"w": "expectation", "ipa": "ˌek.spek*ˈteɪ*.ʃən", "pos": "n", "toeic": true, "mean": "sự kỳ vọng, mong đợi", "syn": "≈ hope · meet / exceed expectations", "ex": "The results exceeded our **expectations**.", "hook": "(v) **expect** (mong đợi) + -ation", "trap": "nhấn TA; TOEIC: **meet expectations** = đạt kỳ vọng"},
+    {"w": "clarify", "ipa": "*ˈkler*.ə.faɪ", "pos": "v", "toeic": true, "mean": "làm rõ", "syn": "≈ explain, make clear · (n) clarification", "ex": "Could you **clarify** what you mean by “fast”?", "hook": "**clear** (rõ) + -ify → làm cho rõ", "trap": "nhấn CLAR; Mỹ đọc {ˈkler}, Anh đọc {ˈklær}"},
+    {"w": "compromise", "ipa": "*ˈkɑːm*.prə.maɪz", "pos": "n, v", "mean": "(sự) thỏa hiệp; làm tổn hại", "syn": "≈ middle ground, deal · reach a compromise", "ex": "After a long discussion, we reached a **compromise**.", "hook": "com (cùng) + **promise** (hứa) → cùng hứa nhường nhau", "trap": "nhấn COM; nghĩa 2: **compromise security** = làm suy yếu bảo mật"},
+    {"w": "negotiate", "ipa": "nə*ˈɡoʊ*.ʃi.eɪt", "pos": "v", "toeic": true, "mean": "đàm phán, thương lượng", "syn": "≈ bargain, discuss terms · (n) negotiation", "ex": "We need to **negotiate** a better price with the supplier.", "hook": "đọc gần như “nơ-gâu-shi-ết”", "trap": "“ti” đọc {ʃi}; nhấn GO"},
+    {"w": "satisfied", "ipa": "*ˈsæt*.ɪs.faɪd", "pos": "adj", "toeic": true, "mean": "hài lòng", "syn": "≈ pleased, happy · satisfied **with** sth · (n) satisfaction", "ex": "Most customers are **satisfied** with our service.", "hook": "**satisfy** (làm hài lòng) → được làm hài lòng", "trap": "**satisfied** (người hài lòng) ≠ **satisfactory** (đạt yêu cầu)"},
+    {"w": "requirement", "ipa": "rɪ*ˈkwaɪɚ*.mənt", "pos": "n", "toeic": true, "mean": "yêu cầu, điều kiện bắt buộc", "syn": "≈ need, specification · (v) require", "ex": "The system meets all security **requirements**.", "hook": "**require** (đòi hỏi) + -ment", "trap": "“qui” đọc {kwaɪ}; nhấn QUIRE"}
+  ],
+  "stress": [
+    "ex·**PECT** -> ex·pec·**TA**·tion",
+    "ne·**GO**·ti·ate -> ne·go·ti·**A**·tion",
+    "**CLAR**·i·fy -> clar·i·fi·**CA**·tion",
+    "**SAT**·is·fy -> sat·is·**FAC**·tion"
+  ],
+  "rules": [
+    "Thêm **-tion** là trọng âm nhảy về **ngay trước** -tion, dù từ gốc nhấn ở đâu."
+  ],
+  "quiz": {
+    "bank": ["demanding", "clarify", "negotiate", "satisfied", "requirement"],
+    "items": [
+      ["Could you ___ the payment terms in the contract?", "clarify"],
+      ["Our customers are very ___ with the new design.", "satisfied"],
+      ["The sales team will ___ a new contract with the distributor.", "negotiate"],
+      ["Fluency in English is a ___ for this position.", "requirement"],
+      ["Working in customer service can be very ___.", "demanding"]
+    ]
+  }
+}
+]

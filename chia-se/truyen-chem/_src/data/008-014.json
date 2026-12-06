@@ -1,0 +1,261 @@
+[
+{
+  "no": 8, "title_vi": "Bug chỉ xuất hiện trên production", "title_en": "The Bug That Only Lives in Production", "topic": "Phần mềm · Debug",
+  "story": [
+    "Khách báo lỗi: thỉnh thoảng bấm nút thanh toán thì app quay mãi không dừng. Tôi thử trên máy mình cả trăm lần mà không [reproduce|1] được. Lỗi kiểu [intermittent|2] thế này là loại đáng sợ nhất.",
+    "Tôi bắt đầu [investigate|3]: đọc log, so sánh từng request. Thì ra lỗi chỉ xảy ra trên production, không bao giờ xuất hiện ở [environment|4] test. Ba ngày trôi qua vẫn chưa tìm ra nguyên nhân, thật sự [frustrating|6].",
+    "Tối thứ Tư, chị DevOps ghé qua hỏi: “Em đã so sánh [configuration|7] của hai server chưa?” Hóa ra timeout trên production chỉ có hai giây, còn trên test là ba mươi giây.",
+    "Sửa đúng một dòng config, lỗi biến mất. Ba ngày đau đầu, một dòng sửa. Nhưng [eventually|5] thì bug nào cũng phải lộ mặt."
+  ],
+  "vocab": [
+    {"w": "reproduce", "ipa": "ˌriː.prə*ˈduːs*", "pos": "v", "mean": "tái hiện (lỗi); sao chép", "syn": "≈ recreate, replicate · (n) reproduction", "ex": "I can’t **reproduce** the bug on my laptop.", "hook": "re (lại) + **produce** (tạo ra) → tạo ra lần nữa", "trap": "nhấn DUCE; Mỹ đọc {duːs}, Anh đọc {djuːs}"},
+    {"w": "intermittent", "ipa": "ˌɪn.tɚ*ˈmɪt*.ənt", "pos": "adj", "mean": "lúc có lúc không, không liên tục", "syn": "≈ occasional, sporadic · ≠ constant", "ex": "Users report **intermittent** connection problems.", "hook": "inter (ở giữa) + mit (gửi) → chen ngắt quãng ở giữa", "trap": "nhấn MIT; “tt” kiểu Mỹ thường nghe như bị nuốt"},
+    {"w": "investigate", "ipa": "ɪn*ˈves*.tə.ɡeɪt", "pos": "v", "toeic": true, "mean": "điều tra, xem xét kỹ", "syn": "≈ look into, examine · (n) investigation", "ex": "Our team is **investigating** the cause of the problem.", "hook": "in + vestig (dấu chân) → lần theo dấu vết", "trap": "nhấn VES; đuôi -gate đọc {ɡeɪt}"},
+    {"w": "environment", "ipa": "ɪn*ˈvaɪ*.rən.mənt", "pos": "n", "toeic": true, "mean": "môi trường (dev, test, production; tự nhiên; làm việc)", "syn": "≈ setting, system · (adj) environmental", "ex": "Test the change in the staging **environment** first.", "hook": "environ (xung quanh) + -ment", "trap": "nói nhanh hay mất “n” giữa: {ɪnˈvaɪ.ɚ.mənt}; nhấn VI"},
+    {"w": "eventually", "ipa": "ɪ*ˈven*.tʃu.ə.li", "pos": "adv", "toeic": true, "mean": "cuối cùng, rốt cuộc", "syn": "≈ finally, in the end · ≠ immediately", "ex": "We **eventually** found the cause of the bug.", "hook": "**event** (sự kiện) → tới sự kiện cuối cùng", "trap": "KHÔNG có nghĩa “có lẽ”; nhấn VEN"},
+    {"w": "frustrating", "ipa": "*ˈfrʌs*.treɪ.tɪŋ", "pos": "adj", "mean": "gây bực bội, làm nản", "syn": "≈ annoying, irritating · (adj) frustrated", "ex": "It’s **frustrating** when the build fails again.", "hook": "nghe như “phát-rồ” → khiến ta phát rồ", "trap": "**frustrating** (việc gây bực) ≠ **frustrated** (người thấy bực)"},
+    {"w": "configuration", "ipa": "kənˌfɪɡ.jə*ˈreɪ*.ʃən", "pos": "n", "mean": "cấu hình", "syn": "≈ settings, setup · (v) configure · config", "ex": "Check the server **configuration** before deploying.", "hook": "con + **figure** (hình dạng) → sắp đặt hình dạng hệ thống", "trap": "“gu” đọc {ɡjə}; nhấn RA"}
+  ],
+  "stress": [
+    "re·pro·**DUCE** -> re·pro·**DUC**·tion",
+    "in·**VES**·ti·gate -> in·ves·ti·**GA**·tion",
+    "con·**FIG**·ure -> con·fig·u·**RA**·tion",
+    "**FRUS**·trate -> frus·**TRA**·tion"
+  ],
+  "rules": [
+    "Động từ đuôi **-ate** thêm **-ion**: trọng âm nhảy vào **-A-** ngay trước -tion."
+  ],
+  "quiz": {
+    "bank": ["reproduce", "investigate", "environment", "eventually", "frustrating"],
+    "items": [
+      ["The IT department is ___ the cause of the network failure.", "investigating"],
+      ["After several delays, the shipment ___ arrived.", "eventually"],
+      ["Waiting on hold for an hour is very ___.", "frustrating"],
+      ["The company provides a safe working ___ for all staff.", "environment"],
+      ["Please describe the steps needed to ___ the error.", "reproduce"]
+    ]
+  }
+},
+{
+  "no": 9, "title_vi": "Buổi đánh giá cuối năm", "title_en": "The Annual Performance Review", "topic": "Nhân sự · Lương thưởng",
+  "story": [
+    "Cuối năm, công ty tổ chức buổi [appraisal|1] cho từng nhân viên. Tôi chuẩn bị cả tuần, vì đây là cơ hội duy nhất trong năm để nói chuyện lương.",
+    "Tôi mở file ghi lại [achievement|3] của mình: giảm thời gian tải trang từ năm giây xuống một giây, kèm cặp hai bạn junior, xử lý ba sự cố lớn. Chị quản lý gật đầu: “[performance|2] của em năm nay rất tốt.”",
+    "Lấy hết can đảm, tôi xin [raise|7] mười lăm phần trăm. Chị hỏi lại: “Em [justify|5] con số đó thế nào?” Tôi đưa ra mức lương thị trường và nhấn mạnh [contribution|4] của mình vào dự án lớn nhất công ty.",
+    "Một tuần sau, tôi nhận email: được tăng mười hai phần trăm. Không bằng mong muốn, nhưng tôi thấy mình [deserve|6] nó, vì đã chuẩn bị bằng số liệu chứ không chỉ bằng cảm xúc."
+  ],
+  "vocab": [
+    {"w": "appraisal", "ipa": "ə*ˈpreɪ*.zəl", "pos": "n", "toeic": true, "mean": "buổi đánh giá năng lực; sự định giá", "syn": "≈ performance review, evaluation · (v) appraise", "ex": "My annual **appraisal** is next Tuesday.", "hook": "a + **praise** (khen) → buổi được khen (và góp ý)", "trap": "“s” đọc {z}; nhấn PRAI"},
+    {"w": "performance", "ipa": "pɚ*ˈfɔːr*.məns", "pos": "n", "toeic": true, "mean": "hiệu suất, kết quả làm việc; màn trình diễn", "syn": "≈ results · (v) perform", "ex": "Her **performance** this year was excellent.", "hook": "**perform** (thực hiện, biểu diễn) + -ance", "trap": "nhấn FOR; “per” đọc rất nhẹ {pɚ}"},
+    {"w": "achievement", "ipa": "ə*ˈtʃiːv*.mənt", "pos": "n", "toeic": true, "mean": "thành tích, thành tựu", "syn": "≈ accomplishment, success · (v) achieve", "ex": "Launching the app in two months was a big **achievement**.", "hook": "**achieve** (đạt được) + -ment", "trap": "“ch” đọc {tʃ}; “ie” đọc {iː}"},
+    {"w": "contribution", "ipa": "ˌkɑːn.trə*ˈbjuː*.ʃən", "pos": "n", "toeic": true, "mean": "sự đóng góp", "syn": "≈ input, involvement · make a contribution **to**", "ex": "Thank you for your **contribution** to the project.", "hook": "con (cùng) + tribute (trao tặng) → cùng góp vào", "trap": "động từ nhấn TRIB: con·TRIB·ute; danh từ nhấn BU"},
+    {"w": "justify", "ipa": "*ˈdʒʌs*.tə.faɪ", "pos": "v", "toeic": true, "mean": "biện minh, chứng minh là hợp lý", "syn": "≈ explain, defend · (n) justification", "ex": "Can you **justify** the extra cost?", "hook": "**just** (công bằng) + -ify → làm cho thấy là công bằng", "trap": "nhấn JUS; “-ify” đọc {ə.faɪ}"},
+    {"w": "deserve", "ipa": "dɪ*ˈzɝːv*", "pos": "v", "mean": "xứng đáng", "syn": "≈ earn, be worthy of", "ex": "You **deserve** a break after this project.", "hook": "làm tốt thì “đi xơi” phần thưởng xứng đáng", "trap": "“s” đọc {z}; đừng nhầm **dessert** (tráng miệng), **desert** (sa mạc)"},
+    {"w": "raise", "ipa": "*reɪz*", "pos": "n, v", "toeic": true, "mean": "(n) sự tăng lương; (v) nâng lên, nêu ra", "syn": "≈ pay rise (UK), salary increase · raise a question", "ex": "I asked my manager for a **raise**.", "hook": "**raise** your hand = giơ tay → lương cũng “giơ” lên", "trap": "**raise** cần tân ngữ (nâng cái gì); **rise** thì không (tự tăng)"}
+  ],
+  "stress": [
+    "con·**TRIB**·ute -> con·tri·**BU**·tion",
+    "**JUS**·ti·fy -> jus·ti·fi·**CA**·tion",
+    "per·**FORM** -> per·**FOR**·mance",
+    "ap·**PRAISE** -> ap·**PRAI**·sal"
+  ],
+  "rules": [
+    "**raise** + tân ngữ: They **raised** prices. **rise** không tân ngữ: Prices **rose**."
+  ],
+  "quiz": {
+    "bank": ["performance", "achievement", "contribution", "justify", "raise"],
+    "items": [
+      ["The company will ___ salaries by 5% next year.", "raise"],
+      ["Employees with excellent ___ will receive a bonus.", "performance"],
+      ["The manager praised Ms. Lee for her ___ to the project.", "contribution"],
+      ["Winning the national award was a great ___ for our team.", "achievement"],
+      ["It is difficult to ___ such a high price.", "justify"]
+    ]
+  }
+},
+{
+  "no": 10, "title_vi": "Làm việc từ xa", "title_en": "Working Remotely", "topic": "Công việc · Remote",
+  "story": [
+    "Từ khi công ty cho làm [remote|1] hoàn toàn, tôi tưởng mình sắp có cuộc sống trong mơ: giờ giấc [flexible|2], không kẹt xe, trưa còn ngủ được một giấc.",
+    "Nhưng sau một tháng, mọi thứ bắt đầu lệch. Bàn làm việc nằm ngay cạnh giường, tivi, tủ lạnh. Mỗi [distraction|6] nhỏ cướp mất mười phút, cộng lại thì [productivity|5] tụt hẳn. Mười giờ đêm vẫn còn trả lời Slack, vì chẳng có [boundary|3] nào giữa giờ làm và giờ nghỉ.",
+    "Tệ hơn, cả tuần không nói chuyện trực tiếp với ai, tôi bắt đầu thấy [isolated|7].",
+    "Tôi quyết định tạo một [routine|4] mới: tám giờ thay đồ như đi làm thật, làm việc ở một góc riêng, sáu giờ tắt laptop, thứ Tư lên văn phòng gặp team. Hai tuần sau, tôi thấy mình như người mới."
+  ],
+  "vocab": [
+    {"w": "remote", "ipa": "rɪ*ˈmoʊt*", "pos": "adj", "toeic": true, "mean": "từ xa; hẻo lánh", "syn": "≈ distant · (adv) remotely · remote control", "ex": "Our company has many **remote** employees.", "hook": "**remote control** = điều khiển từ xa", "trap": "nhấn MOTE; “re” đọc nhẹ {rɪ}"},
+    {"w": "flexible", "ipa": "*ˈflek*.sə.bəl", "pos": "adj", "toeic": true, "mean": "linh hoạt", "syn": "≈ adaptable · flexible hours · (n) flexibility", "ex": "We offer **flexible** working hours.", "hook": "**flex** cơ bắp → uốn được, linh hoạt", "trap": "nhấn FLEX; đuôi -ible đọc rất nhẹ {sə.bəl}"},
+    {"w": "boundary", "ipa": "*ˈbaʊn*.dɚ.i", "pos": "n", "mean": "ranh giới, giới hạn", "syn": "≈ limit, line · set boundaries", "ex": "It’s important to set **boundaries** between work and home.", "hook": "**bound** (giới hạn), như **out of bounds**", "trap": "nói nhanh kiểu Mỹ thường chỉ còn 2 âm tiết {ˈbaʊn.dri}"},
+    {"w": "routine", "ipa": "ruː*ˈtiːn*", "pos": "n", "mean": "thói quen hằng ngày, nề nếp", "syn": "≈ habit, schedule · daily routine · (adj) thường lệ", "ex": "Exercise is part of my morning **routine**.", "hook": "**route** (lộ trình) → đi đúng lộ trình mỗi ngày", "trap": "nhấn TINE {ˈtiːn}; “ou” đọc {uː}"},
+    {"w": "productivity", "ipa": "ˌproʊ.dʌk*ˈtɪv*.ə.ti", "pos": "n", "toeic": true, "mean": "năng suất", "syn": "≈ efficiency, output · (adj) productive", "ex": "The new tool increased team **productivity**.", "hook": "**product** → tạo ra nhiều sản phẩm", "trap": "trọng âm nhảy: pro·DUC·tive → pro·duc·TIV·i·ty"},
+    {"w": "distraction", "ipa": "dɪ*ˈstræk*.ʃən", "pos": "n", "mean": "điều gây xao nhãng", "syn": "≈ interruption · (v) distract", "ex": "Social media is a big **distraction** at work.", "hook": "dis (rời xa) + tract (kéo, như **tractor**) → kéo ra xa", "trap": "nhấn STRAC; -tion đọc {ʃən}"},
+    {"w": "isolated", "ipa": "*ˈaɪ*.sə.leɪ.tɪd", "pos": "adj", "mean": "cô lập, lẻ loi", "syn": "≈ lonely, cut off · ≠ connected", "ex": "Remote workers sometimes feel **isolated**.", "hook": "Latin insula = đảo (**island**) → như sống trên đảo", "trap": "“i” đọc {aɪ}; -ed sau t đọc {ɪd}, thêm một âm tiết"}
+  ],
+  "stress": [
+    "**FLEX**·i·ble -> flex·i·**BIL**·i·ty",
+    "pro·**DUC**·tive -> pro·duc·**TIV**·i·ty",
+    "**I**·so·late -> i·so·**LA**·tion",
+    "re·**MOTE** -> re·**MOTE**·ly"
+  ],
+  "rules": [
+    "Đuôi **-ity**: luôn nhấn âm tiết **ngay trước** -ity."
+  ],
+  "quiz": {
+    "bank": ["remote", "flexible", "routine", "productivity", "distraction"],
+    "items": [
+      ["The new software helped improve ___ by 20%.", "productivity"],
+      ["Many employees prefer ___ schedules.", "flexible"],
+      ["Checking email is part of my morning ___.", "routine"],
+      ["Noise from the construction site is a major ___.", "distraction"],
+      ["The company allows staff to work ___ two days a week.", "remotely"]
+    ]
+  }
+},
+{
+  "no": 11, "title_vi": "Dự án trễ tiến độ", "title_en": "A Project Falling Behind", "topic": "Quản lý dự án",
+  "story": [
+    "Dự án app giao đồ ăn đã đi được nửa chặng đường, nhưng [milestone|1] thứ hai là bản beta đã trễ hai tuần. Nhìn biểu đồ, tôi biết chậm thêm nữa thì không kịp ngày ra mắt.",
+    "Nguyên nhân thì rõ: khách liên tục thêm tính năng, khiến [scope|2] phình to gấp rưỡi. Trong khi đó team chỉ có bốn người, không đủ [resource|4] để làm hết.",
+    "Tôi quyết định [escalate|5] vấn đề lên giám đốc dự án. Sau buổi họp, chị đồng ý [allocate|3] thêm hai developer từ team khác. Hai bên cũng [adjust|6] kế hoạch: một số tính năng phụ sẽ làm sau khi ra mắt.",
+    "Nhờ vậy, bản beta chỉ [delay|7] thêm ba ngày thay vì một tháng. Bài học của tôi: thấy cháy thì báo sớm, đừng ôm một mình."
+  ],
+  "vocab": [
+    {"w": "milestone", "ipa": "*ˈmaɪl*.stoʊn", "pos": "n", "toeic": true, "mean": "cột mốc (quan trọng của dự án)", "syn": "≈ checkpoint, key stage", "ex": "Finishing the beta is an important **milestone**.", "hook": "**mile** (dặm) + **stone** (đá) → cột đá ghi số dặm bên đường", "trap": "nhấn MILE; “i” đọc {aɪ}"},
+    {"w": "scope", "ipa": "*skoʊp*", "pos": "n", "mean": "phạm vi (công việc, dự án)", "syn": "≈ range, extent · scope creep = phạm vi phình dần", "ex": "Adding new features will increase the project **scope**.", "hook": "**telescope** → phạm vi kính nhìn tới được", "trap": "“o” là nguyên âm đôi {oʊ}, không đọc “ốp”"},
+    {"w": "allocate", "ipa": "*ˈæl*.ə.keɪt", "pos": "v", "toeic": true, "mean": "phân bổ, cấp phát", "syn": "≈ assign, distribute · (n) allocation", "ex": "We need to **allocate** more budget to marketing.", "hook": "al + **locate** (đặt vị trí) → đặt nguồn lực vào đúng chỗ", "trap": "nhấn AL; đừng đọc theo **locate** (lo·CATE)"},
+    {"w": "resource", "ipa": "*ˈriː*.sɔːrs", "pos": "n", "toeic": true, "mean": "nguồn lực, tài nguyên", "syn": "≈ supply, means · human resources (HR)", "ex": "We don’t have enough **resources** to finish on time.", "hook": "re + **source** (nguồn) → nguồn để dùng", "trap": "Mỹ nhấn RE {ˈriː}; Anh nhấn SOURCE"},
+    {"w": "escalate", "ipa": "*ˈes*.kə.leɪt", "pos": "v", "mean": "báo lên cấp trên; leo thang", "syn": "≈ raise to management · (n) escalation", "ex": "If the issue isn’t fixed today, please **escalate** it.", "hook": "**escalator** (thang cuốn) → đưa vấn đề lên tầng trên", "trap": "nhấn ES; 3 âm tiết"},
+    {"w": "adjust", "ipa": "ə*ˈdʒʌst*", "pos": "v", "toeic": true, "mean": "điều chỉnh", "syn": "≈ change, modify · (n) adjustment", "ex": "We had to **adjust** the schedule after the delay.", "hook": "a + **just** (vừa khít) → chỉnh cho vừa", "trap": "“d” gần như câm: {əˈdʒʌst}"},
+    {"w": "delay", "ipa": "dɪ*ˈleɪ*", "pos": "v, n", "toeic": true, "mean": "trì hoãn; sự chậm trễ", "syn": "≈ hold up · without delay = ngay lập tức", "ex": "The flight was **delayed** by two hours.", "hook": "de + **lay** (đặt) → đặt lùi lại", "trap": "danh từ cũng nhấn LAY, không đổi"}
+  ],
+  "stress": [
+    "**AL**·lo·cate -> al·lo·**CA**·tion",
+    "**ES**·ca·late -> es·ca·**LA**·tion",
+    "ad·**JUST** -> ad·**JUST**·ment",
+    "**RE**·source ((Mỹ)) <-> re·**SOURCE** ((Anh))"
+  ],
+  "rules": [
+    "Động từ đuôi **-ate** có 3 âm tiết (**AL**·lo·cate, **ES**·ca·late): thường nhấn **âm đầu**."
+  ],
+  "quiz": {
+    "bank": ["milestone", "allocate", "resource", "adjust", "delay"],
+    "items": [
+      ["The board decided to ___ $2 million for the new factory.", "allocate"],
+      ["The opening of the store was ___ due to bad weather.", "delayed"],
+      ["Reaching one million users was a major ___ for the company.", "milestone"],
+      ["You can ___ the brightness of the screen in Settings.", "adjust"],
+      ["The human ___ department handles all hiring.", "resources"]
+    ]
+  }
+},
+{
+  "no": 12, "title_vi": "Demo cho nhà đầu tư", "title_en": "The Investor Demo", "topic": "Khởi nghiệp",
+  "story": [
+    "Startup của chúng tôi có đúng mười phút để demo trước ba [investor|1]. Đêm trước, cả team tập đến hai giờ sáng. Tôi là người cầm mic, và tôi [nervous|7] đến mức tay run.",
+    "Anh CEO dặn: “Đừng khoe hết mọi [feature|3]. Chỉ [highlight|4] ba điểm khác biệt nhất thôi.” Chúng tôi cũng [anticipate|6] trước những câu hỏi khó về doanh thu và đối thủ, chuẩn bị sẵn câu trả lời.",
+    "Đang [demonstrate|2] tính năng gợi ý món ăn bằng AI thì wifi phòng họp chập chờn. Tôi bình tĩnh chuyển sang video quay sẵn, đúng như phương án dự phòng.",
+    "Cuối buổi, một nhà đầu tư nói: “Sản phẩm để lại [impression|5] tốt, nhưng điều tôi thích hơn là cách team xử lý sự cố.” Hai tuần sau, chúng tôi gọi vốn thành công vòng đầu tiên."
+  ],
+  "vocab": [
+    {"w": "investor", "ipa": "ɪn*ˈves*.tɚ", "pos": "n", "toeic": true, "mean": "nhà đầu tư", "syn": "≈ backer, shareholder · (v) invest · (n) investment", "ex": "The startup is looking for new **investors**.", "hook": "**invest** (đầu tư) + -or", "trap": "nhấn VES; đuôi -or đọc {tɚ}"},
+    {"w": "demonstrate", "ipa": "*ˈdem*.ən.streɪt", "pos": "v", "toeic": true, "mean": "trình diễn, chứng minh", "syn": "≈ show, present · (n) demonstration = demo", "ex": "Let me **demonstrate** how the app works.", "hook": "**demo** chính là viết tắt của demonstration", "trap": "nhấn DEM; không phải de·MON·strate"},
+    {"w": "feature", "ipa": "*ˈfiː*.tʃɚ", "pos": "n, v", "toeic": true, "mean": "tính năng; (v) có, làm nổi bật", "syn": "≈ function, characteristic", "ex": "The new version has several useful **features**.", "hook": "**feature film** = phim chính → tính năng chính", "trap": "“ea” đọc {iː}; -ture đọc {tʃɚ}"},
+    {"w": "highlight", "ipa": "*ˈhaɪ*.laɪt", "pos": "v, n", "toeic": true, "mean": "làm nổi bật; điểm nổi bật", "syn": "≈ emphasize, stress", "ex": "The report **highlights** three main problems.", "hook": "**high** + **light** → rọi đèn cao vào → nổi bật", "trap": "“gh” câm cả hai lần; nhấn HIGH"},
+    {"w": "impression", "ipa": "ɪm*ˈpreʃ*.ən", "pos": "n", "toeic": true, "mean": "ấn tượng", "syn": "≈ feeling, opinion · make a good impression", "ex": "First **impressions** are very important in business.", "hook": "im + **press** → “in dấu” vào tâm trí", "trap": "nhấn PRES; -ssion đọc {ʃən}"},
+    {"w": "anticipate", "ipa": "æn*ˈtɪs*.ə.peɪt", "pos": "v", "toeic": true, "mean": "dự đoán trước, lường trước", "syn": "≈ expect, foresee · (n) anticipation", "ex": "We **anticipate** strong sales next quarter.", "hook": "anti (trước) + cip (nắm lấy) → nắm lấy trước", "trap": "nhấn TIC; “c” đọc {s}"},
+    {"w": "nervous", "ipa": "*ˈnɝː*.vəs", "pos": "adj", "mean": "hồi hộp, lo lắng", "syn": "≈ anxious, tense · ≠ calm", "ex": "I always get **nervous** before presentations.", "hook": "**nerve** (dây thần kinh) → thần kinh căng như dây đàn", "trap": "“er” đọc {ɝː}; -ous đọc {əs}"}
+  ],
+  "stress": [
+    "**DEM**·on·strate -> dem·on·**STRA**·tion",
+    "an·**TIC**·i·pate -> an·tic·i·**PA**·tion",
+    "in·**VEST** -> in·**VEST**·ment",
+    "im·**PRESS** -> im·**PRES**·sion"
+  ],
+  "rules": [
+    "**-ate** thêm **-ion**: trọng âm nhảy về **-A-** ngay trước -tion (**DEM**onstrate → demon**STRA**tion)."
+  ],
+  "quiz": {
+    "bank": ["investor", "demonstrate", "feature", "highlight", "anticipate"],
+    "items": [
+      ["The sales representative will ___ the new printer to customers.", "demonstrate"],
+      ["The CEO’s speech ___ the company’s success in Asia.", "highlighted"],
+      ["We ___ a 10% increase in demand next year.", "anticipate"],
+      ["The latest phone ___ a larger screen and a better camera.", "features"],
+      ["Several foreign ___ have shown interest in the project.", "investors"]
+    ]
+  }
+},
+{
+  "no": 13, "title_vi": "Email lừa đảo", "title_en": "A Phishing Email", "topic": "Bảo mật",
+  "story": [
+    "Sáng thứ Hai, tôi nhận email “từ phòng IT”: tài khoản của bạn sắp bị khóa, hãy đăng nhập lại qua đường link bên dưới. Kèm theo là một [attachment|2] tên “HuongDan.pdf.exe”.",
+    "Nhìn kỹ, tôi thấy nhiều điểm [suspicious|1]: địa chỉ gửi không phải tên miền công ty, câu chữ sai chính tả, giọng điệu thì rất gấp gáp.",
+    "Tôi không bấm link, cũng không nhập [credential|4] nào. Thay vào đó, tôi gọi thẳng cho anh IT để [verify|3]. Anh nói ngay: “Không phải bên anh gửi. Email [legitimate|6] của công ty không bao giờ hỏi mật khẩu.”",
+    "Anh IT lập tức gửi [alert|7] cho toàn công ty. Hóa ra đã có hai người bấm vào link. Từ đó, tôi luôn [cautious|5] với mọi email bắt mình hành động gấp."
+  ],
+  "vocab": [
+    {"w": "suspicious", "ipa": "sə*ˈspɪʃ*.əs", "pos": "adj", "toeic": true, "mean": "đáng ngờ; nghi ngờ", "syn": "≈ questionable, fishy · suspicious **of** sb · (v) suspect", "ex": "Report any **suspicious** emails to IT.", "hook": "**suspect** (nghi phạm) → trông đáng ngờ", "trap": "nhấn SPI; “-cious” đọc {ʃəs}"},
+    {"w": "attachment", "ipa": "ə*ˈtætʃ*.mənt", "pos": "n", "toeic": true, "mean": "tệp đính kèm", "syn": "≈ attached file · (v) attach", "ex": "Please see the **attachment** for details.", "hook": "**attach** (gắn vào) + -ment", "trap": "“tch” đọc {tʃ}; nhấn TACH"},
+    {"w": "verify", "ipa": "*ˈver*.ə.faɪ", "pos": "v", "toeic": true, "mean": "xác minh, kiểm chứng", "syn": "≈ confirm, check · (n) verification", "ex": "Please **verify** your email address.", "hook": "ver (thật, như **very**) + -ify → làm rõ là thật", "trap": "nhấn VER; đuôi đọc {ə.faɪ}"},
+    {"w": "credential", "ipa": "krə*ˈden*.ʃəl", "pos": "n", "mean": "thông tin đăng nhập; giấy tờ, bằng cấp chứng nhận", "syn": "≈ login details · thường dùng số nhiều", "ex": "Never share your **credentials** with anyone.", "hook": "cred (tin, như **credit**) → thứ chứng minh bạn đáng tin", "trap": "hay dùng **credentials**; “-tial” đọc {ʃəl}"},
+    {"w": "cautious", "ipa": "*ˈkɑː*.ʃəs", "pos": "adj", "toeic": true, "mean": "thận trọng", "syn": "≈ careful, wary · (n) caution", "ex": "Be **cautious** when opening links from strangers.", "hook": "biển báo **CAUTION** = cẩn thận", "trap": "“au” kiểu Mỹ đọc {ɑː}; -tious đọc {ʃəs}"},
+    {"w": "legitimate", "ipa": "lə*ˈdʒɪt*.ə.mət", "pos": "adj", "mean": "hợp pháp, chính đáng, thật", "syn": "≈ genuine, valid · ≠ fake · (inf) legit", "ex": "Is this a **legitimate** website or a scam?", "hook": "cùng gốc với **legal** (hợp pháp)", "trap": "nhấn GIT; tính từ đuôi -ate đọc {mət}"},
+    {"w": "alert", "ipa": "ə*ˈlɝːt*", "pos": "n, v, adj", "mean": "cảnh báo; báo động; tỉnh táo", "syn": "≈ warning · (v) notify, warn", "ex": "The system sends an **alert** when the server is down.", "hook": "nghe như “ơ-lớt” → lướt nhanh tới báo động", "trap": "nhấn LERT; {ɝː} uốn lưỡi"}
+  ],
+  "stress": [
+    "sus·**PECT** ((v)) -> sus·**PI**·cious",
+    "**VER**·i·fy -> ver·i·fi·**CA**·tion",
+    "le·**GIT**·i·mate -> le·**GIT**·i·ma·cy",
+    "**CAU**·tion -> **CAU**·tious"
+  ],
+  "rules": [
+    "Đuôi **-cious, -tious, -tial** đọc {ʃəs}, {ʃəl}; nhấn âm tiết **ngay trước** đuôi."
+  ],
+  "quiz": {
+    "bank": ["suspicious", "attachment", "verify", "cautious", "legitimate"],
+    "items": [
+      ["Please open the ___ to view the full report.", "attachment"],
+      ["Customers must ___ their identity before changing the password.", "verify"],
+      ["Investors are ___ about the economy this year.", "cautious"],
+      ["Security staff noticed a ___ package in the lobby.", "suspicious"],
+      ["The company has a ___ reason for collecting this data.", "legitimate"]
+    ]
+  }
+},
+{
+  "no": 14, "title_vi": "Chuyển hệ thống lên cloud", "title_en": "Moving to the Cloud", "topic": "Hạ tầng · Cloud",
+  "story": [
+    "Công ty tôi chạy hệ thống trên ba server đặt ngay trong phòng kho, mỗi lần mất điện là cả công ty ngồi chơi. Năm nay, sếp quyết định [migrate|1] toàn bộ lên cloud.",
+    "Lý do thì nhiều. [infrastructure|2] cũ đã chín năm tuổi, chi phí [maintenance|5] mỗi năm một tăng. Dịch vụ cloud thì [scalable|3]: dịp Tết khách đông, bấm vài nút là có thêm server; hết Tết thì tắt bớt để giảm [expense|7].",
+    "Quá trình [transition|4] kéo dài ba tháng. Chúng tôi chuyển từng dịch vụ một, chạy song song hai hệ thống suốt hai tuần để chắc chắn không mất dữ liệu.",
+    "Giờ hệ thống [reliable|6] hơn hẳn, cả năm chưa sập lần nào. Chỉ có phòng kho là hơi buồn, vì mất chỗ ngồi mát nhất công ty."
+  ],
+  "vocab": [
+    {"w": "migrate", "ipa": "*ˈmaɪ*.ɡreɪt", "pos": "v", "mean": "di chuyển, chuyển đổi (dữ liệu, hệ thống)", "syn": "≈ move, transfer · (n) migration", "ex": "We plan to **migrate** our database next month.", "hook": "chim **migrate** (di cư) theo mùa → dữ liệu cũng “di cư”", "trap": "Mỹ nhấn MI {ˈmaɪ}; Anh có thể nhấn GRATE"},
+    {"w": "infrastructure", "ipa": "*ˈɪn*.frə.strʌk.tʃɚ", "pos": "n", "toeic": true, "mean": "cơ sở hạ tầng", "syn": "≈ foundation, systems", "ex": "The city is investing in new **infrastructure**.", "hook": "infra (bên dưới) + **structure** (cấu trúc)", "trap": "nhấn IN; -ture đọc {tʃɚ}"},
+    {"w": "scalable", "ipa": "*ˈskeɪ*.lə.bəl", "pos": "adj", "mean": "có thể mở rộng quy mô", "syn": "≈ expandable · (n) scalability", "ex": "We need a **scalable** solution for more users.", "hook": "**scale** (quy mô) + -able", "trap": "nhấn SCA {ˈskeɪ}"},
+    {"w": "transition", "ipa": "træn*ˈzɪʃ*.ən", "pos": "n, v", "toeic": true, "mean": "(sự) chuyển đổi, chuyển giao", "syn": "≈ change, shift · smooth transition", "ex": "The **transition** to the new system went smoothly.", "hook": "trans (qua, như **transfer**) → đi từ bên này sang bên kia", "trap": "“s” thường đọc {z}; nhấn SI"},
+    {"w": "maintenance", "ipa": "*ˈmeɪn*.tən.əns", "pos": "n", "toeic": true, "mean": "sự bảo trì, bảo dưỡng", "syn": "≈ upkeep, servicing · (v) maintain", "ex": "The website will be down for **maintenance** tonight.", "hook": "**maintain** (duy trì) → nhưng viết “-tenance”", "trap": "viết KHÔNG có “ai” thứ hai; nhấn MAIN (khác main·TAIN)"},
+    {"w": "reliable", "ipa": "rɪ*ˈlaɪ*.ə.bəl", "pos": "adj", "toeic": true, "mean": "đáng tin cậy, ổn định", "syn": "≈ dependable, stable · (v) rely **on**", "ex": "We need a more **reliable** internet connection.", "hook": "**rely** (dựa vào) + -able → dựa vào được", "trap": "nhấn LI {ˈlaɪ}"},
+    {"w": "expense", "ipa": "ɪk*ˈspens*", "pos": "n", "toeic": true, "mean": "chi phí, khoản chi", "syn": "≈ cost, spending · (adj) expensive", "ex": "Travel **expenses** will be paid by the company.", "hook": "**expensive** (đắt) bỏ đuôi → khoản tiền phải chi", "trap": "TOEIC: **expense report** = báo cáo chi phí; nhấn PENSE"}
+  ],
+  "stress": [
+    "main·**TAIN** -> **MAIN**·te·nance",
+    "**MI**·grate -> mi·**GRA**·tion",
+    "re·**LY** -> re·**LI**·a·ble -> re·li·a·**BIL**·i·ty",
+    "ex·**PENSE** -> ex·**PEN**·sive"
+  ],
+  "rules": [
+    "**maintain → maintenance**: danh từ chuyển trọng âm lên **âm đầu** và đổi cách viết; rất hay bị viết sai."
+  ],
+  "quiz": {
+    "bank": ["infrastructure", "transition", "maintenance", "reliable", "expense"],
+    "items": [
+      ["The elevator is closed for ___ until Friday.", "maintenance"],
+      ["Employees must submit receipts for all travel ___.", "expenses"],
+      ["The government plans to improve the country’s ___.", "infrastructure"],
+      ["Our new supplier is more ___ than the old one.", "reliable"],
+      ["The ___ to the new accounting software took six weeks.", "transition"]
+    ]
+  }
+}
+]

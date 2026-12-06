@@ -1,0 +1,59 @@
+[
+{
+  "no": 4, "title_vi": "Sơn Tinh, Thủy Tinh", "title_en": "The Mountain God and the Water God", "age": "6+",
+  "cover": [["mountain", 6, 22, 108, 94], ["rain", 54, 0, 62, 48]],
+  "story": [
+    {
+      "text": "Vua Hùng có một nàng [princess|1] xinh đẹp tên là Mị Nương. [King|2] muốn tìm cho con gái một người chồng thật tài giỏi.",
+      "alt": "Vua Hùng và công chúa Mị Nương",
+      "scene": {"bg": "land", "items": [["king", 48, 38, 58, 98], ["princess", 124, 42, 56, 96]]}
+    },
+    {
+      "text": "Có hai chàng trai đến cầu hôn. Sơn Tinh ở trên [mountain|3], vẫy tay về đâu là núi mọc lên đến đó. Thủy Tinh ở dưới biển, gọi gió là gió đến, hô [rain|4] là mưa về.",
+      "alt": "Sơn Tinh bên núi, Thủy Tinh dưới mưa",
+      "scene": {"bg": "land", "items": [["mountain", 0, 26, 104, 104], ["hero", 78, 54, 46, 78], ["rain", 150, 4, 84, 70], ["kid2", 178, 62, 42, 70]]}
+    },
+    {
+      "text": "Vua ra điều kiện: ai mang đủ lễ vật đến trước thì được cưới công chúa. Lễ vật gồm [elephant|5] chín ngà, [chicken|6] chín cựa và [horse|7] chín hồng mao.",
+      "alt": "Ba lễ vật: voi, gà và ngựa",
+      "scene": {"bg": "land", "items": [["elephant", 2, 40, 96, 96], ["chicken", 96, 72, 64, 64], ["horse", 150, 40, 92, 92]]}
+    },
+    {
+      "text": "Sáng sớm hôm sau, Sơn Tinh mang lễ vật đến trước, rước công chúa về núi. Thủy Tinh đến sau, nổi giận, dâng nước đánh Sơn Tinh, làm mưa to gió lớn.",
+      "alt": "Mưa lớn, nước dâng quanh ngọn núi có Sơn Tinh và công chúa",
+      "scene": {"bg": "sea", "items": [["rain", 10, -4, 92, 74], ["rain", 104, 0, 70, 58], ["mountain", 136, 34, 104, 104], ["hero", 172, 22, 28, 48], ["princess", 196, 24, 26, 46]]}
+    },
+    {
+      "text": "Nước dâng cao bao nhiêu, Sơn Tinh lại nâng núi cao bấy nhiêu. Cuối cùng, Thủy Tinh thua, phải rút về. Nhưng năm nào Thủy Tinh cũng dâng nước đánh Sơn Tinh, vì thế mới có mùa lũ.",
+      "alt": "Ngọn núi cao vút trên mặt nước",
+      "scene": {"bg": "sea", "items": [["mountain", 54, -6, 136, 142], ["hero", 108, 6, 30, 52]]}
+    }
+  ],
+  "vocab": [
+    {"w": "princess", "ipa": "*ˈprɪn*.ses", "pos": "n", "icon": "princess", "mean": "công chúa", "ex": "The **princess** is beautiful.", "ex_vi": "Công chúa rất xinh đẹp.", "tip": "Hoàng tử là **prince**, công chúa là **princess**."},
+    {"w": "king", "ipa": "*kɪŋ*", "pos": "n", "icon": "king", "mean": "nhà vua", "ex": "The **king** lives in a big house.", "ex_vi": "Nhà vua sống trong một ngôi nhà to.", "tip": "Âm cuối {ŋ} giống “ng” trong tiếng Việt."},
+    {"w": "mountain", "ipa": "*ˈmaʊn*.tən", "pos": "n", "icon": "mountain", "mean": "ngọn núi", "ex": "The **mountain** is very high.", "ex_vi": "Ngọn núi rất cao.", "tip": "Âm “tain” đọc thật nhẹ, gần như {tn}."},
+    {"w": "rain", "ipa": "*reɪn*", "pos": "n", "icon": "rain", "mean": "mưa", "ex": "I like the **rain**.", "ex_vi": "Tớ thích mưa.", "tip": "Trời đang mưa: **It is raining.**"},
+    {"w": "elephant", "ipa": "*ˈel*.ə.fənt", "pos": "n", "icon": "elephant", "mean": "con voi", "ex": "The **elephant** is very big.", "ex_vi": "Con voi rất to.", "tip": "“ph” đọc là {f}."},
+    {"w": "chicken", "ipa": "*ˈtʃɪk*.ɪn", "pos": "n", "icon": "chicken", "mean": "con gà", "ex": "The **chicken** eats rice.", "ex_vi": "Con gà ăn thóc.", "tip": "Gà trống là **rooster**, gà mái là **hen**."},
+    {"w": "horse", "ipa": "*hɔːrs*", "pos": "n", "icon": "horse", "mean": "con ngựa", "ex": "The **horse** runs fast.", "ex_vi": "Con ngựa chạy nhanh.", "tip": "Cong lưỡi ở {r}, kết thúc bằng {s}."}
+  ],
+  "retell": [
+    {"en": "The **king** has a beautiful daughter, a **princess**.", "vi": "Nhà vua có một cô con gái xinh đẹp, một nàng công chúa."},
+    {"en": "Two men want to marry her.", "vi": "Hai chàng trai muốn cưới nàng."},
+    {"en": "One man lives on a **mountain**. One man lives in the sea.", "vi": "Một chàng sống trên núi. Một chàng sống dưới biển."},
+    {"en": "The gifts are an **elephant**, a **chicken** and a **horse**.", "vi": "Lễ vật là một con voi, một con gà và một con ngựa."},
+    {"en": "The mountain man comes first. He marries the princess.", "vi": "Chàng trai trên núi đến trước. Chàng cưới được công chúa."},
+    {"en": "The sea man is angry. He makes heavy **rain**.", "vi": "Chàng trai dưới biển nổi giận. Chàng làm mưa thật to."}
+  ],
+  "quiz": [
+    {"icon": "elephant", "options": ["elephant", "horse", "rain"], "answer": "elephant"},
+    {"icon": "mountain", "options": ["king", "mountain", "chicken"], "answer": "mountain"},
+    {"icon": "rain", "options": ["princess", "elephant", "rain"], "answer": "rain"},
+    {"icon": "chicken", "options": ["chicken", "mountain", "king"], "answer": "chicken"},
+    {"icon": "horse", "options": ["rain", "horse", "princess"], "answer": "horse"},
+    {"icon": "king", "options": ["king", "chicken", "elephant"], "answer": "king"}
+  ],
+  "moral": {"vi": "Truyện giải thích vì sao năm nào cũng có mùa mưa lũ, và ca ngợi người xưa kiên cường chống thiên tai.", "en": "People can be strong against floods."}
+}
+]

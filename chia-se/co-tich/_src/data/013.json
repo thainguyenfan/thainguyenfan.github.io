@@ -1,0 +1,59 @@
+[
+{
+  "no": 13, "title_vi": "Sự tích cây vú sữa", "title_en": "The Milk Fruit Tree", "age": "5+",
+  "cover": [["banyan", 6, 4, 108, 110], ["vusua", 26, 30, 22, 22], ["vusua", 66, 22, 20, 20], ["vusua", 82, 46, 20, 20]],
+  "story": [
+    {
+      "text": "Ngày xưa, có một [boy|1] được mẹ cưng chiều nên chỉ ham [play|2]. Một lần bị mẹ mắng, cậu vùng vằng bỏ nhà đi.",
+      "alt": "Cậu bé chạy đi chơi, mẹ đứng gọi",
+      "scene": {"bg": "land", "items": [["woman", 20, 50, 50, 86], ["ball", 112, 96, 40, 40], ["kid", 168, 56, 48, 80]]}
+    },
+    {
+      "text": "Người [mother|3] thương con, ngày nào cũng ra đứng ở cửa chờ con về. Bà chờ mãi, chờ mãi, mà con vẫn không về.",
+      "alt": "Người mẹ đứng trước cửa chờ con",
+      "scene": {"bg": "land", "items": [["house", 30, 30, 92, 92], ["woman", 130, 50, 50, 86]]}
+    },
+    {
+      "text": "Cậu bé đi khắp nơi, vừa đói vừa rét, liền nhớ đến mẹ và tìm đường về [home|4]. Nhưng ngôi nhà vắng tanh, không còn thấy mẹ đâu nữa.",
+      "alt": "Cậu bé trở về ngôi nhà vắng",
+      "scene": {"bg": "land", "items": [["kid", 40, 56, 48, 80], ["house", 110, 30, 92, 92]]}
+    },
+    {
+      "text": "Cậu ôm lấy một [tree|5] xanh trong vườn, khóc gọi mẹ. Cây bỗng run rẩy, nở hoa trắng, rồi kết những quả [fruit|6] tròn, tím như ánh mắt mẹ.",
+      "alt": "Cây trong vườn trĩu quả tím, cậu bé đứng bên",
+      "scene": {"bg": "land", "items": [["kid", 26, 56, 48, 80], ["banyan", 84, 4, 124, 136], ["vusua", 108, 40, 22, 22], ["vusua", 156, 28, 20, 20], ["vusua", 176, 56, 20, 20]]}
+    },
+    {
+      "text": "Cậu bé hái một quả, cắn vào. Một dòng nước trắng, thơm và ngọt như [milk|7] mẹ chảy ra. Người ta gọi đó là cây vú sữa.",
+      "alt": "Cậu bé cầm quả vú sữa, bên cạnh ly sữa",
+      "scene": {"bg": "land", "items": [["kid", 36, 56, 48, 80], ["vusua", 104, 70, 62, 62], ["milk", 178, 72, 52, 60]]}
+    }
+  ],
+  "vocab": [
+    {"w": "boy", "ipa": "*bɔɪ*", "pos": "n", "icon": "kid", "mean": "cậu bé", "ex": "The **boy** is running.", "ex_vi": "Cậu bé đang chạy.", "tip": "{ɔɪ} giống “oi”."},
+    {"w": "play", "ipa": "*pleɪ*", "pos": "v", "icon": "ball", "mean": "chơi", "ex": "Let’s **play**!", "ex_vi": "Mình cùng chơi nào!", "tip": "{pl} đọc liền: “p-lây”."},
+    {"w": "mother", "ipa": "*ˈmʌð*.ɚ", "pos": "n", "icon": "woman", "mean": "mẹ", "ex": "I love my **mother**.", "ex_vi": "Tớ yêu mẹ.", "tip": "Gọi thân mật là **mom**."},
+    {"w": "home", "ipa": "*hoʊm*", "pos": "n", "icon": "house", "mean": "nhà", "ex": "I go **home**.", "ex_vi": "Tớ về nhà.", "tip": "Về nhà là **go home**, không có **to**."},
+    {"w": "tree", "ipa": "*triː*", "pos": "n", "icon": "banyan", "mean": "cái cây", "ex": "This **tree** is very big.", "ex_vi": "Cái cây này rất to.", "tip": "Kéo dài âm {iː}: “tri-i”."},
+    {"w": "fruit", "ipa": "*fruːt*", "pos": "n", "icon": "vusua", "mean": "quả, trái cây", "ex": "I like **fruit**.", "ex_vi": "Tớ thích trái cây.", "tip": "Chữ **i** câm: đọc “phrút”."},
+    {"w": "milk", "ipa": "*mɪlk*", "pos": "n", "icon": "milk", "mean": "sữa", "ex": "I drink **milk**.", "ex_vi": "Tớ uống sữa.", "tip": "Âm {l} cuối: chạm đầu lưỡi lên răng trên."}
+  ],
+  "retell": [
+    {"en": "A little **boy** likes to **play**.", "vi": "Một cậu bé thích chơi."},
+    {"en": "He runs away from his **mother**.", "vi": "Cậu bỏ mẹ đi."},
+    {"en": "He is cold and hungry. He comes back **home**.", "vi": "Cậu vừa lạnh vừa đói. Cậu trở về nhà."},
+    {"en": "His mother is not there. He cries under a **tree**.", "vi": "Mẹ không còn ở đó. Cậu khóc dưới gốc cây."},
+    {"en": "The tree has round purple **fruit**.", "vi": "Cái cây có những quả tròn màu tím."},
+    {"en": "The fruit tastes like **milk**.", "vi": "Quả có vị như sữa."}
+  ],
+  "quiz": [
+    {"icon": "ball", "options": ["play", "boy", "home"], "answer": "play"},
+    {"icon": "woman", "options": ["tree", "mother", "fruit"], "answer": "mother"},
+    {"icon": "house", "options": ["home", "milk", "play"], "answer": "home"},
+    {"icon": "vusua", "options": ["boy", "fruit", "mother"], "answer": "fruit"},
+    {"icon": "milk", "options": ["milk", "tree", "home"], "answer": "milk"},
+    {"icon": "kid", "options": ["fruit", "play", "boy"], "answer": "boy"}
+  ],
+  "moral": {"vi": "Hãy biết yêu thương và vâng lời cha mẹ.", "en": "Love your mom and dad."}
+}
+]

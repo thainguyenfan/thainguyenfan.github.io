@@ -1,0 +1,58 @@
+[
+{
+  "no": 3, "title_vi": "Thánh Gióng", "title_en": "Giong, the Iron Horse Hero", "age": "5+",
+  "cover": [["horse", 4, 30, 112, 90], ["hero", 32, 0, 52, 86]],
+  "story": [
+    {
+      "text": "Ngày xưa, ở làng Gióng có một [baby|1] đã lên ba mà chưa biết nói, chưa biết cười, cũng chẳng biết đi, cứ nằm im một chỗ.",
+      "alt": "Em bé nằm trước nhà, bên cạnh mẹ",
+      "scene": {"bg": "land", "items": [["house", 6, 30, 90, 90], ["baby", 100, 66, 74, 74], ["woman", 180, 50, 50, 86]]}
+    },
+    {
+      "text": "Giặc Ân kéo đến xâm lược. Nghe sứ giả đi tìm người tài giỏi đánh giặc, cậu bé bỗng cất tiếng nói: “Mẹ ơi, mời sứ giả vào đây!”",
+      "alt": "Cậu bé ngồi dậy nói chuyện với sứ giả",
+      "scene": {"bg": "land", "items": [["baby", 26, 64, 76, 76], ["man", 120, 48, 52, 88], ["woman", 180, 50, 50, 86]]}
+    },
+    {
+      "text": "Từ hôm đó, cậu ăn bao nhiêu [rice|2] cũng không no, áo vừa mặc xong đã chật. Bà con trong làng góp gạo nuôi cậu. Cậu lớn nhanh như thổi, cao to và rất [strong|3].",
+      "alt": "Gióng lớn bổng lên bên những bát cơm",
+      "scene": {"bg": "land", "items": [["rice", 10, 76, 56, 56], ["rice", 52, 90, 44, 44], ["hero", 104, 4, 82, 140], ["man", 190, 64, 42, 72]]}
+    },
+    {
+      "text": "Nhà vua cho rèn một con [horse|4] sắt, một bộ áo giáp sắt và một cây roi sắt. Gióng vươn vai thành tráng sĩ, nhảy lên lưng ngựa. Ngựa hí vang, phun lửa, lao thẳng vào quân giặc.",
+      "alt": "Tráng sĩ Gióng cưỡi ngựa sắt phun lửa",
+      "scene": {"bg": "land", "items": [["horse", 30, 30, 124, 116], ["hero", 60, 0, 54, 90], ["fire", 166, 66, 62, 62]]}
+    },
+    {
+      "text": "Roi sắt gãy, Gióng nhổ những bụi [bamboo|5] bên đường quật vào giặc. Giặc tan, Gióng cưỡi ngựa lên đỉnh núi, rồi cả người lẫn ngựa bay vút lên [sky|6].",
+      "alt": "Bụi tre bên đường, Gióng cưỡi ngựa bay lên trời",
+      "scene": {"bg": "sky", "items": [["bamboo", 4, 40, 86, 110], ["horse", 116, 18, 104, 96, "rot:-14"], ["hero", 140, -8, 46, 78, "rot:-14"]]}
+    }
+  ],
+  "vocab": [
+    {"w": "baby", "ipa": "*ˈbeɪ*.bi", "pos": "n", "icon": "baby", "mean": "em bé", "ex": "The **baby** is sleeping.", "ex_vi": "Em bé đang ngủ.", "tip": "Hai âm tiết, nhấn âm đầu: BÂY-bi."},
+    {"w": "rice", "ipa": "*raɪs*", "pos": "n", "icon": "rice", "mean": "cơm, gạo", "ex": "I eat **rice** every day.", "ex_vi": "Ngày nào tớ cũng ăn cơm.", "tip": "Kết thúc bằng {s}, đừng đọc thành **rise** {raɪz}."},
+    {"w": "strong", "ipa": "*strɔːŋ*", "pos": "adj", "icon": "hero", "mean": "khoẻ, mạnh", "ex": "My dad is very **strong**.", "ex_vi": "Bố tớ rất khoẻ.", "tip": "Ba phụ âm {str} đọc liền, không chèn “ơ”."},
+    {"w": "horse", "ipa": "*hɔːrs*", "pos": "n", "icon": "horse", "mean": "con ngựa", "ex": "The **horse** runs fast.", "ex_vi": "Con ngựa chạy nhanh.", "tip": "Cong lưỡi ở {r}, kết thúc bằng {s}."},
+    {"w": "bamboo", "ipa": "bæm.*ˈbuː*", "pos": "n", "icon": "bamboo", "mean": "cây tre", "ex": "Pandas eat **bamboo**.", "ex_vi": "Gấu trúc ăn tre.", "tip": "Nhấn âm sau: bam-BUU."},
+    {"w": "sky", "ipa": "*skaɪ*", "pos": "n", "icon": "sky", "mean": "bầu trời", "ex": "The **sky** is blue.", "ex_vi": "Bầu trời màu xanh.", "tip": "Âm {sk} đọc liền: “s-kai”."}
+  ],
+  "retell": [
+    {"en": "Giong is a **baby**. He cannot talk.", "vi": "Gióng là một em bé. Cậu chưa biết nói."},
+    {"en": "One day, he says, “I want to fight!”", "vi": "Một hôm, cậu nói: “Con muốn đi đánh giặc!”"},
+    {"en": "He eats a lot of **rice**.", "vi": "Cậu ăn rất nhiều cơm."},
+    {"en": "He grows big and **strong**.", "vi": "Cậu lớn lên cao to và khoẻ mạnh."},
+    {"en": "He rides an iron **horse**. He fights with **bamboo**.", "vi": "Cậu cưỡi ngựa sắt. Cậu đánh giặc bằng tre."},
+    {"en": "Then he flies up into the **sky**.", "vi": "Rồi cậu bay lên trời."}
+  ],
+  "quiz": [
+    {"icon": "horse", "options": ["horse", "rice", "sky"], "answer": "horse"},
+    {"icon": "bamboo", "options": ["baby", "bamboo", "strong"], "answer": "bamboo"},
+    {"icon": "rice", "options": ["sky", "horse", "rice"], "answer": "rice"},
+    {"icon": "baby", "options": ["baby", "bamboo", "horse"], "answer": "baby"},
+    {"icon": "sky", "options": ["strong", "sky", "rice"], "answer": "sky"},
+    {"icon": "hero", "options": ["rice", "baby", "strong"], "answer": "strong"}
+  ],
+  "moral": {"vi": "Yêu quê hương, dũng cảm đứng lên bảo vệ đất nước.", "en": "Be brave. Love your country."}
+}
+]

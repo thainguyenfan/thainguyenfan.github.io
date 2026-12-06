@@ -1,0 +1,253 @@
+[
+{
+  "no": 85, "title_vi": "Bàn giao dự án", "title_en": "Handing Off the Project", "topic": "Quản lý dự án",
+  "story": [
+    "Tôi được điều sang dự án mới, nên phải bàn giao hệ thống báo cáo cho anh Phúc. Tôi có một tuần để [transfer|2] toàn bộ kiến thức.",
+    "Ngày đầu, tôi trình bày [overview|1] kiến trúc hệ thống: dữ liệu đi từ đâu, qua những bước nào, lưu ở đâu. Những ngày sau, chúng tôi ngồi cùng nhau sửa bug thật để anh Phúc quen dần.",
+    "Tôi lập danh sách các việc còn [pending|5]: hai tính năng đang làm dở, một lỗi khách báo chưa có cách xử lý. Mỗi mục đều ghi rõ bối cảnh và người [contact|6] bên khách hàng.",
+    "Cuối tuần, tôi chính thức chuyển [ownership|3] repo và quyền truy cập server cho anh Phúc. Mọi thứ diễn ra [smoothly|4]. Một tháng sau, anh nhắn: “Cảm ơn tài liệu của em, chưa phải gọi em lần nào.” Đó là lời khen tôi thích nhất."
+  ],
+  "vocab": [
+    {"w": "overview", "ipa": "*ˈoʊ*.vɚ.vjuː", "pos": "n", "toeic": true, "mean": "cái nhìn tổng quan", "syn": "≈ summary, outline · give an overview **of**", "ex": "Let me give you a quick **overview** of the project.", "hook": "**over** (bao quát) + **view** (nhìn)", "trap": "nhấn O"},
+    {"w": "transfer", "ipa": "træns*ˈfɝː*", "pos": "v, n", "toeic": true, "mean": "chuyển (giao, tiền, công tác)", "syn": "≈ move, hand over · bank transfer", "ex": "She was **transferred** to the Hanoi office.", "hook": "trans (qua) + fer (mang) → mang qua chỗ khác", "trap": "động từ nhấn FER; danh từ nhấn TRANS"},
+    {"w": "ownership", "ipa": "*ˈoʊ*.nɚ.ʃɪp", "pos": "n", "mean": "quyền sở hữu; tinh thần làm chủ", "syn": "≈ possession · take ownership **of**", "ex": "Team members should take **ownership** of their work.", "hook": "**owner** (chủ) + -ship", "trap": "“w” câm; âm đầu {oʊ}"},
+    {"w": "smoothly", "ipa": "*ˈsmuːð*.li", "pos": "adv", "toeic": true, "mean": "suôn sẻ, trơn tru", "syn": "≈ without problems · run smoothly", "ex": "The event went **smoothly**.", "hook": "**smoothie** = sinh tố mịn → trơn tru", "trap": "“th” đọc {ð}"},
+    {"w": "pending", "ipa": "*ˈpen*.dɪŋ", "pos": "adj", "toeic": true, "mean": "đang chờ xử lý, chưa giải quyết", "syn": "≈ waiting, unresolved", "ex": "Your order status is **pending**.", "hook": "trạng thái **Pending** trong app ngân hàng", "trap": "TOEIC: **pending approval** = đang chờ duyệt"},
+    {"w": "contact", "ipa": "*ˈkɑːn*.tækt", "pos": "n, v", "toeic": true, "mean": "người liên lạc; liên hệ", "syn": "≈ get in touch with · point of contact", "ex": "Please **contact** us if you have any questions.", "hook": "**contact lens** = kính áp tròng, chạm vào mắt", "trap": "động từ không có giới từ: contact **us**, không nói “contact to us”"}
+  ],
+  "stress": [
+    "trans·**FER** ((v)) <-> **TRANS**·fer ((n))",
+    "**O**·ver·view",
+    "**OWN**·er -> **OWN**·er·ship",
+    "**CON**·tact ((n và v))"
+  ],
+  "rules": [
+    "**contact sb** (không có “to”): Please **contact** the HR team."
+  ],
+  "quiz": {
+    "bank": ["overview", "transfer", "smoothly", "pending", "contact"],
+    "items": [
+      ["The final decision is ___ until the manager returns.", "pending"],
+      ["If the machine breaks, ___ the technician.", "contact"],
+      ["The speaker began with a brief ___ of the topic.", "overview"],
+      ["You can ___ money online at any time.", "transfer"],
+      ["Thanks to good planning, the move went ___.", "smoothly"]
+    ]
+  }
+},
+{
+  "no": 86, "title_vi": "Đặt OKR cho quý mới", "title_en": "Setting OKRs", "topic": "Quản lý · Mục tiêu",
+  "story": [
+    "Đầu quý, công ty bắt đầu áp dụng OKR. Mỗi team phải đặt một [objective|1] lớn, kèm vài kết quả then chốt để đo lường.",
+    "Team tôi đặt mục tiêu “làm app nhanh hơn”. Chị coach lắc đầu: “Chưa [measurable|2]. Nhanh hơn là bao nhiêu? Đo bằng gì?” Chúng tôi sửa thành: thời gian mở app giảm từ bốn giây xuống còn hai giây.",
+    "Chị cũng nói OKR nên [ambitious|3] một chút, đạt bảy mươi phần trăm là tốt rồi. Nhưng vẫn phải [achievable|6], đặt viển vông quá thì team sẽ nản.",
+    "Quan trọng nhất là OKR của team phải [align|4] với [strategy|5] chung của công ty: năm nay tập trung giữ chân người dùng. App nhanh hơn thì người dùng ở lại lâu hơn, nên mục tiêu của chúng tôi khớp hoàn toàn. Cuối quý, team đạt hai phẩy ba giây, cả nhóm đi ăn lẩu ăn mừng."
+  ],
+  "vocab": [
+    {"w": "objective", "ipa": "əb*ˈdʒek*.tɪv", "pos": "n, adj", "mean": "mục tiêu; khách quan", "syn": "≈ goal, aim · (adj) ≠ subjective", "ex": "Our main **objective** is to increase sales.", "hook": "**object** (đối tượng) → thứ mình nhắm tới", "trap": "nhấn JEC; tính từ nghĩa “khách quan”"},
+    {"w": "measurable", "ipa": "*ˈmeʒ*.ɚ.ə.bəl", "pos": "adj", "mean": "đo lường được", "syn": "≈ quantifiable · SMART goals: Specific, **Measurable**…", "ex": "Goals should be specific and **measurable**.", "hook": "**measure** (đo) + -able", "trap": "“s” đọc {ʒ}; nhấn MEAS"},
+    {"w": "ambitious", "ipa": "æm*ˈbɪʃ*.əs", "pos": "adj", "mean": "đầy tham vọng", "syn": "≈ aspiring, bold · (n) ambition", "ex": "The company has **ambitious** plans for growth.", "hook": "**ambition** (tham vọng) + -ous", "trap": "nhấn BI; “t” đọc {ʃ}"},
+    {"w": "align", "ipa": "ə*ˈlaɪn*", "pos": "v", "mean": "căn chỉnh; làm cho khớp, đồng thuận", "syn": "≈ match, line up · align **with** · (n) alignment", "ex": "Our goals must **align** with company strategy.", "hook": "a + **line** → xếp thẳng hàng; **text-align** trong CSS", "trap": "“g” câm: {əˈlaɪn}"},
+    {"w": "strategy", "ipa": "*ˈstræt*.ə.dʒi", "pos": "n", "toeic": true, "mean": "chiến lược", "syn": "≈ plan, approach · (adj) strategic", "ex": "We need a new marketing **strategy**.", "hook": "game **strategy** = game chiến thuật", "trap": "nhấn STRAT; tính từ **strategic** nhấn TE"},
+    {"w": "achievable", "ipa": "ə*ˈtʃiː*.və.bəl", "pos": "adj", "mean": "có thể đạt được", "syn": "≈ attainable, realistic · ≠ unrealistic", "ex": "Set goals that are challenging but **achievable**.", "hook": "**achieve** (đạt được) + -able", "trap": "nhấn CHIE"}
+  ],
+  "stress": [
+    "**MEAS**·ure -> **MEAS**·ur·a·ble",
+    "am·**BI**·tion -> am·**BI**·tious",
+    "**STRAT**·e·gy -> stra·**TE**·gic",
+    "a·**CHIEVE** -> a·**CHIEV**·a·ble"
+  ],
+  "rules": [
+    "Chữ “g” câm: ali**g**n, desi**g**n, si**g**n, forei**g**n."
+  ],
+  "quiz": {
+    "bank": ["objective", "measurable", "ambitious", "align", "strategy"],
+    "items": [
+      ["The ___ of the training is to improve customer service.", "objective"],
+      ["She is very ___ and wants to become a director.", "ambitious"],
+      ["The company changed its pricing ___ last year.", "strategy"],
+      ["Results must be ___ so we can track progress.", "measurable"],
+      ["Make sure your plan is ___ed with the budget.", "align"]
+    ]
+  }
+},
+{
+  "no": 87, "title_vi": "Ngày làm việc cuối cùng", "title_en": "My Last Day", "topic": "Sự nghiệp · Chia tay",
+  "story": [
+    "Sau bảy năm, hôm nay là ngày cuối cùng của tôi ở công ty. Tôi dọn [belongings|3] vào một thùng các-tông: cái cốc có hình mèo, cây xương rồng, xấp sticky note.",
+    "Buổi chiều, team tổ chức tiệc [farewell|1] nho nhỏ ở pantry, có bánh kem và một tấm thiệp ký tên cả phòng. Tôi vốn không phải người [sentimental|2], nhưng đọc tới dòng chữ của cậu intern năm nào thì rưng rưng.",
+    "Tôi viết email chào tạm biệt toàn công ty, bày tỏ lòng [gratitude|4] với sếp đã tin tưởng giao việc, với đồng nghiệp đã kiên nhẫn chỉ dạy. Tôi sẽ [cherish|6] những năm tháng ở đây.",
+    "Anh HR nhắc tôi tham gia nhóm [alumni|5] của công ty: “Ở đây không ai thực sự rời đi đâu.” Tôi ôm thùng đồ ra thang máy, quay lại nhìn văn phòng lần cuối."
+  ],
+  "vocab": [
+    {"w": "farewell", "ipa": "ˌfer*ˈwel*", "pos": "n, adj", "mean": "lời chào tạm biệt, chia tay", "syn": "≈ goodbye · farewell party", "ex": "We held a **farewell** party for our manager.", "hook": "**fare well** = đi đường bình an", "trap": "nhấn WELL"},
+    {"w": "sentimental", "ipa": "ˌsen.t̬ə*ˈmen*.t̬əl", "pos": "adj", "mean": "đa cảm, dễ xúc động; mang giá trị tình cảm", "syn": "≈ emotional, nostalgic · sentimental value", "ex": "This old watch has **sentimental** value.", "hook": "**sentiment** (tình cảm) + -al", "trap": "nhấn MEN"},
+    {"w": "belongings", "ipa": "bɪ*ˈlɑːŋ*.ɪŋz", "pos": "n", "toeic": true, "mean": "đồ đạc cá nhân", "syn": "≈ possessions, personal items", "ex": "Please take all your **belongings** with you.", "hook": "**belong to** (thuộc về) → đồ thuộc về mình", "trap": "luôn số nhiều; TOEIC: **personal belongings**"},
+    {"w": "gratitude", "ipa": "*ˈɡræt*.ə.tuːd", "pos": "n", "mean": "lòng biết ơn", "syn": "≈ thanks, appreciation · (adj) grateful (bài 25)", "ex": "I want to express my **gratitude** to the team.", "hook": "**grateful** → gratitude", "trap": "nhấn GRAT"},
+    {"w": "alumni", "ipa": "ə*ˈlʌm*.naɪ", "pos": "n", "mean": "cựu sinh viên, cựu nhân viên", "syn": "≈ former members · số ít: alumnus", "ex": "The university has a strong **alumni** network.", "hook": "Latin “người được nuôi dưỡng”", "trap": "đuôi “i” đọc {aɪ}; là số nhiều"},
+    {"w": "cherish", "ipa": "*ˈtʃer*.ɪʃ", "pos": "v", "mean": "trân trọng, nâng niu", "syn": "≈ treasure, value", "ex": "I will always **cherish** these memories.", "hook": "nghe như “che-rịt” → che chở thứ quý giá", "trap": "nhấn CHER"}
+  ],
+  "stress": [
+    "**SEN**·ti·ment -> sen·ti·**MEN**·tal",
+    "be·**LONG** -> be·**LONG**·ings",
+    "**GRATE**·ful -> **GRAT**·i·tude",
+    "a·**LUM**·nus -> a·**LUM**·ni"
+  ],
+  "rules": [
+    "Số nhiều kiểu Latin: alumn**us** → alumn**i** · curricul**um** → curricul**a** · dat**um** → dat**a**."
+  ],
+  "quiz": {
+    "bank": ["farewell", "sentimental", "belongings", "gratitude", "cherish"],
+    "items": [
+      ["Passengers should not leave their ___ unattended.", "belongings"],
+      ["She sent flowers to show her ___.", "gratitude"],
+      ["We said ___ to our friends at the airport.", "farewell"],
+      ["I ___ the time I spent with my grandparents.", "cherish"],
+      ["He’s very ___ about his old school.", "sentimental"]
+    ]
+  }
+},
+{
+  "no": 88, "title_vi": "Mua sắm thiết bị cho văn phòng", "title_en": "Buying Equipment in Bulk", "topic": "Mua hàng · Cung ứng",
+  "story": [
+    "Công ty tuyển thêm năm mươi người, phòng [procurement|1] nhờ tôi tư vấn chọn laptop và màn hình. Tôi cùng chị Thu đi gặp ba [supplier|2] khác nhau.",
+    "Mỗi nhà cung cấp gửi một bộ [catalog|5] dày cộp. Tôi không chọn máy rẻ nhất, mà chọn dòng [durable|6], vỏ nhôm, bàn phím bền, vì nhân viên sẽ dùng ít nhất bốn năm.",
+    "Vì mua [bulk|3] năm mươi bộ, chị Thu thương lượng được giá giảm mười hai phần trăm, kèm miễn phí cài đặt. Hợp đồng ghi rõ thời hạn [delivery|4]: trong vòng hai tuần.",
+    "Đúng hẹn, xe tải chở hàng tới. Tôi kiểm tra từng máy, đánh số, cài phần mềm. Ngày nhân viên mới tới, mỗi bàn đã có sẵn một bộ máy, kèm tờ hướng dẫn đăng nhập."
+  ],
+  "vocab": [
+    {"w": "procurement", "ipa": "proʊ*ˈkjʊr*.mənt", "pos": "n", "mean": "việc thu mua, mua sắm (cho tổ chức)", "syn": "≈ purchasing, sourcing · (v) procure", "ex": "The **procurement** team handles all office purchases.", "hook": "pro + cure (chăm lo) → lo đủ đồ cho công ty", "trap": "nhấn CURE"},
+    {"w": "supplier", "ipa": "sə*ˈplaɪ*.ɚ", "pos": "n", "toeic": true, "mean": "nhà cung cấp", "syn": "≈ provider, vendor (bài 17) · (v) supply", "ex": "We changed our paper **supplier** last year.", "hook": "**supply** (cung cấp) + -er", "trap": "nhấn PLI"},
+    {"w": "bulk", "ipa": "*bʌlk*", "pos": "n, adj", "toeic": true, "mean": "số lượng lớn; phần lớn", "syn": "≈ large quantity · in bulk · the bulk **of**", "ex": "Buying in **bulk** is cheaper.", "hook": "Costco bán hàng **bulk**", "trap": "TOEIC: **bulk order** = đơn hàng số lượng lớn"},
+    {"w": "delivery", "ipa": "dɪ*ˈlɪv*.ɚ.i", "pos": "n", "toeic": true, "mean": "sự giao hàng", "syn": "≈ shipment · (v) deliver · free delivery", "ex": "We offer free **delivery** on orders over $50.", "hook": "**deliver** (giao) + -y; app **delivery** đồ ăn", "trap": "nhấn LIV"},
+    {"w": "catalog", "ipa": "*ˈkæt*.əl.ɑːɡ", "pos": "n", "toeic": true, "mean": "danh mục sản phẩm, catalô", "syn": "≈ brochure, list · Anh viết catalogue", "ex": "Please see our online **catalog** for prices.", "hook": "**catalog** = cuốn danh mục sản phẩm", "trap": "nhấn CAT; Mỹ viết catalog, Anh catalogue"},
+    {"w": "durable", "ipa": "*ˈdʊr*.ə.bəl", "pos": "adj", "toeic": true, "mean": "bền", "syn": "≈ long-lasting, sturdy · (n) durability", "ex": "This bag is made of **durable** material.", "hook": "**during** (trong suốt) → dùng được suốt thời gian dài", "trap": "nhấn DUR"}
+  ],
+  "stress": [
+    "pro·**CURE** -> pro·**CURE**·ment",
+    "sup·**PLY** -> sup·**PLI**·er",
+    "de·**LIV**·er -> de·**LIV**·er·y",
+    "**DU**·ra·ble -> du·ra·**BIL**·i·ty"
+  ],
+  "rules": [
+    "TOEIC: **in bulk** (số lượng lớn) · **bulk discount** (giảm giá mua sỉ) · **delivery date** (ngày giao hàng)."
+  ],
+  "quiz": {
+    "bank": ["supplier", "bulk", "delivery", "catalog", "durable"],
+    "items": [
+      ["Restaurants often buy rice in ___.", "bulk"],
+      ["Our new ___ will be mailed to customers next week.", "catalog"],
+      ["These boots are ___ enough for mountain hiking.", "durable"],
+      ["The ___ raised prices by 5% this year.", "supplier"],
+      ["Expect ___ within three to five business days.", "delivery"]
+    ]
+  }
+},
+{
+  "no": 89, "title_vi": "Văn phòng mở quá ồn", "title_en": "The Noisy Open Office", "topic": "Môi trường làm việc",
+  "story": [
+    "Văn phòng mới thiết kế kiểu mở, không vách ngăn. Nhìn hiện đại, nhưng chỉ sau một tuần, cả team dev bắt đầu kêu: không thể [concentrate|1] được.",
+    "Bên phải là team sales gọi điện cả ngày, bên trái là team marketing họp đứng. Mỗi [interruption|3] nhỏ như một câu hỏi hay một tiếng cười cũng làm tôi mất mười lăm phút mới tập trung lại được.",
+    "Nhiều người nhớ những ô [cubicle|2] ở văn phòng cũ: chật thật, nhưng yên tĩnh. Có người đeo tai nghe chống ồn cả ngày, có người đành [tolerate|5] cho qua.",
+    "Cuối cùng, công ty lắp thêm [partition|4] cách âm giữa các khu, và mở hai phòng “tập trung” nhỏ, ai cần yên tĩnh thì đặt chỗ. Team sales cũng được chuyển sang góc riêng. Năng suất team dev tăng hẳn."
+  ],
+  "vocab": [
+    {"w": "concentrate", "ipa": "*ˈkɑːn*.sən.treɪt", "pos": "v", "mean": "tập trung", "syn": "≈ focus · concentrate **on** · (n) concentration", "ex": "I can’t **concentrate** with all this noise.", "hook": "con + **center** (trung tâm) → dồn về trung tâm", "trap": "nhấn CON; đi với **on**"},
+    {"w": "cubicle", "ipa": "*ˈkjuː*.bɪ.kəl", "pos": "n", "mean": "ô làm việc có vách ngăn", "syn": "≈ workstation, booth", "ex": "He works in a small **cubicle** near the window.", "hook": "**cube** (khối vuông) → ô vuông nhỏ", "trap": "nhấn CU {ˈkjuː}"},
+    {"w": "interruption", "ipa": "ˌɪn.t̬ə*ˈrʌp*.ʃən", "pos": "n", "mean": "sự gián đoạn, làm phiền", "syn": "≈ disruption, disturbance · (v) interrupt (bài 23)", "ex": "I work better without **interruptions**.", "hook": "**interrupt** + -ion", "trap": "nhấn RUP"},
+    {"w": "partition", "ipa": "pɑːr*ˈtɪʃ*.ən", "pos": "n, v", "mean": "vách ngăn; phân vùng (ổ cứng)", "syn": "≈ divider, screen · disk partition", "ex": "Glass **partitions** separate the meeting rooms.", "hook": "**part** (phần) → chia ra thành phần", "trap": "nhấn TI"},
+    {"w": "tolerate", "ipa": "*ˈtɑː*.lə.reɪt", "pos": "v", "mean": "chịu đựng, khoan dung", "syn": "≈ put up with, bear · (n) tolerance", "ex": "We do not **tolerate** rude behavior.", "hook": "**fault tolerance** = khả năng chịu lỗi của hệ thống", "trap": "nhấn TOL"}
+  ],
+  "stress": [
+    "**CON**·cen·trate -> con·cen·**TRA**·tion",
+    "in·ter·**RUPT** -> in·ter·**RUP**·tion",
+    "**TOL**·er·ate -> **TOL**·er·ance",
+    "**CU**·bi·cle"
+  ],
+  "rules": [
+    "**put up with** (chịu đựng) = **tolerate**: I can’t **put up with** the noise."
+  ],
+  "quiz": {
+    "bank": ["concentrate", "cubicle", "interruption", "partition", "tolerate"],
+    "items": [
+      ["Please turn off your phone so you can ___ on the test.", "concentrate"],
+      ["A wooden ___ divides the room into two areas.", "partition"],
+      ["The meeting continued without ___.", "interruption"],
+      ["Some plants can ___ very cold weather.", "tolerate"],
+      ["Each employee has a ___ with a desk and a lamp.", "cubicle"]
+    ]
+  }
+},
+{
+  "no": 90, "title_vi": "Chương trình săn lỗi có thưởng", "title_en": "Our Bug Bounty Program", "topic": "Bảo mật · Cộng đồng",
+  "story": [
+    "Công ty mở chương trình bug bounty: ai tìm ra lỗ hổng bảo mật trong app sẽ được [reward|1] từ một trăm tới năm nghìn đô, tùy mức độ.",
+    "Tuần đầu, một [researcher|2] bảo mật người Ấn Độ gửi báo cáo: anh tìm được cách xem đơn hàng của người khác chỉ bằng việc đổi một con số trên đường link. Anh hành xử [responsibly|3]: báo riêng cho công ty, không công khai.",
+    "Team đánh giá [severity|5] là “cao”, vì kẻ xấu có thể [exploit|4] lỗi này để lấy thông tin hàng triệu khách hàng. Chúng tôi vá lỗi trong vòng hai mươi bốn giờ.",
+    "Anh nhận ba nghìn đô, kèm [credit|6] trên trang “Hall of Fame” của công ty. Sếp nói: “Ba nghìn đô quá rẻ so với cái giá của một vụ lộ dữ liệu.”"
+  ],
+  "vocab": [
+    {"w": "reward", "ipa": "rɪ*ˈwɔːrd*", "pos": "n, v", "toeic": true, "mean": "phần thưởng; thưởng", "syn": "≈ prize, bonus · (adj) rewarding (đáng giá)", "ex": "There is a **reward** for finding the lost dog.", "hook": "re + **award** (bài 83)", "trap": "TOEIC: **rewards program** = chương trình tích điểm; **rewarding job** = việc đáng làm"},
+    {"w": "researcher", "ipa": "*ˈriː*.sɝː.tʃɚ", "pos": "n", "mean": "nhà nghiên cứu", "syn": "≈ scientist, analyst · security researcher", "ex": "**Researchers** found a new way to store energy.", "hook": "**research** (bài 77) + -er", "trap": "Mỹ thường nhấn RE"},
+    {"w": "responsibly", "ipa": "rɪ*ˈspɑːn*.sə.bli", "pos": "adv", "mean": "một cách có trách nhiệm", "syn": "≈ sensibly · (adj) responsible", "ex": "Please drink **responsibly**.", "hook": "**responsible** (có trách nhiệm) + -ly; responsible disclosure", "trap": "nhấn SPON"},
+    {"w": "exploit", "ipa": "ɪk*ˈsplɔɪt*", "pos": "v, n", "mean": "khai thác, lợi dụng; (n) mã khai thác lỗ hổng", "syn": "≈ take advantage of, abuse", "ex": "Hackers **exploited** a bug in the login page.", "hook": "ex (ra) + ploit → vắt kiệt lợi ích ra", "trap": "động từ nhấn PLOIT; danh từ nhấn EX"},
+    {"w": "severity", "ipa": "sə*ˈver*.ə.t̬i", "pos": "n", "mean": "mức độ nghiêm trọng", "syn": "≈ seriousness · (adj) severe", "ex": "Bugs are sorted by **severity**.", "hook": "**severe** (nghiêm trọng) + -ity", "trap": "trọng âm nhảy: se·**VERE** -> se·**VER**·i·ty"},
+    {"w": "credit", "ipa": "*ˈkred*.ɪt", "pos": "n, v", "toeic": true, "mean": "sự ghi nhận công lao; tín dụng", "syn": "≈ recognition (bài 75) · give credit **to** · credit card", "ex": "She deserves **credit** for the project’s success.", "hook": "**credits** cuối phim = danh sách ghi công", "trap": "nhấn CRED"}
+  ],
+  "stress": [
+    "re·**SPON**·si·ble -> re·**SPON**·si·bly",
+    "ex·**PLOIT** ((v)) <-> **EX**·ploit ((n))",
+    "se·**VERE** -> se·**VER**·i·ty",
+    "re·**WARD** -> re·**WARD**·ing"
+  ],
+  "rules": [
+    "**take credit for** (nhận công) · **give sb credit for** (ghi công cho ai)."
+  ],
+  "quiz": {
+    "bank": ["reward", "researcher", "exploit", "severity", "credit"],
+    "items": [
+      ["The team leader gave ___ to everyone who helped.", "credit"],
+      ["Doctors were surprised by the ___ of the illness.", "severity"],
+      ["Scammers try to ___ people’s trust.", "exploit"],
+      ["Customers earn ___ points with every purchase.", "reward"],
+      ["A ___ from Oxford will speak at the conference.", "researcher"]
+    ]
+  }
+},
+{
+  "no": 91, "title_vi": "Thuyết trình bằng tiếng Anh ở hội thảo", "title_en": "My First English Talk", "topic": "Thuyết trình · Kỹ năng",
+  "story": [
+    "Tôi được chọn làm [presentation|1] hai mươi phút bằng tiếng Anh tại một hội thảo công nghệ ở Singapore. Chủ đề là cách team tôi giảm chi phí cloud.",
+    "Chị mentor khuyên: ít chữ, nhiều hình. Mỗi slide chỉ một ý, dùng phần [visual|2] như biểu đồ và sơ đồ thay vì đoạn văn dài. Mở đầu bằng một câu hỏi để [captivate|3] khán giả ngay từ đầu.",
+    "Tôi tập cả [gesture|4]: tay mở, không khoanh tay, không đút túi quần. Chị còn dặn: sau mỗi ý quan trọng, hãy [pause|5] hai giây cho người nghe kịp hiểu, đừng nói một mạch vì run.",
+    "Hôm đó, tôi kết thúc bằng việc [summarize|6] ba bài học chính trong một slide. Có tới tám câu hỏi từ khán giả. Một anh kỹ sư tới xin danh thiếp: “Bài nói dễ hiểu nhất trong ngày.”"
+  ],
+  "vocab": [
+    {"w": "presentation", "ipa": "ˌprez.ən*ˈteɪ*.ʃən", "pos": "n", "toeic": true, "mean": "bài thuyết trình", "syn": "≈ talk, speech · give a presentation · (v) present", "ex": "She gave an excellent **presentation**.", "hook": "**present** (trình bày) + -ation", "trap": "nói **give / make a presentation**, không nói “do a presentation” trong văn trang trọng"},
+    {"w": "visual", "ipa": "*ˈvɪʒ*.u.əl", "pos": "adj, n", "mean": "thuộc thị giác; hình ảnh minh họa", "syn": "≈ graphic · visual aids", "ex": "Use **visuals** to make your point clearer.", "hook": "**vision** (tầm nhìn) → visual", "trap": "“s” đọc {ʒ}; nhấn VIS"},
+    {"w": "captivate", "ipa": "*ˈkæp*.tə.veɪt", "pos": "v", "mean": "thu hút, làm say mê", "syn": "≈ fascinate, hold attention · (adj) captivating", "ex": "Her story **captivated** the audience.", "hook": "**capture** (bắt giữ) → bắt giữ sự chú ý", "trap": "nhấn CAP"},
+    {"w": "gesture", "ipa": "*ˈdʒes*.tʃɚ", "pos": "n", "mean": "cử chỉ; hành động thể hiện", "syn": "≈ movement, signal · a kind gesture", "ex": "He made a **gesture** for me to sit down.", "hook": "điều khiển bằng **gesture** trên điện thoại = cử chỉ vuốt", "trap": "“g” đọc {dʒ}"},
+    {"w": "pause", "ipa": "*pɑːz*", "pos": "v, n", "mean": "tạm dừng", "syn": "≈ stop briefly, break", "ex": "**Pause** for a moment before the key point.", "hook": "nút **Pause** ⏸ trên YouTube", "trap": "“s” đọc {z}; khác **pose** (tạo dáng)"},
+    {"w": "summarize", "ipa": "*ˈsʌm*.ə.raɪz", "pos": "v", "mean": "tóm tắt", "syn": "≈ sum up · (n) summary (bài 42)", "ex": "Let me **summarize** the main points.", "hook": "**summary** → summarize", "trap": "nhấn SUM"}
+  ],
+  "stress": [
+    "pre·**SENT** ((v)) -> pres·en·**TA**·tion",
+    "**VI**·sion -> **VIS**·u·al -> **VIS**·u·al·ize",
+    "**CAP**·ti·vate -> **CAP**·ti·vat·ing",
+    "**SUM**·ma·ry -> **SUM**·ma·rize"
+  ],
+  "rules": [
+    "Câu chuyển ý khi thuyết trình: **To summarize, …** · **Let’s move on to …** · **Any questions?**"
+  ],
+  "quiz": {
+    "bank": ["presentation", "visual", "gesture", "pause", "summarize"],
+    "items": [
+      ["Could you ___ the report in two sentences?", "summarize"],
+      ["The speaker used charts as ___ aids.", "visual"],
+      ["He waved his hand in a friendly ___.", "gesture"],
+      ["The sales team will give a ___ to the board.", "presentation"],
+      ["She ___d for a moment before answering.", "pause"]
+    ]
+  }
+}
+]

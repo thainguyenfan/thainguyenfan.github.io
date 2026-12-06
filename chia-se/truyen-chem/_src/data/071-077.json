@@ -1,0 +1,255 @@
+[
+{
+  "no": 71, "title_vi": "Đại hội cổ đông", "title_en": "The Shareholders’ Meeting", "topic": "Tài chính · Doanh nghiệp",
+  "story": [
+    "Công ty tôi vừa lên sàn chứng khoán năm ngoái. Năm nay, lần đầu tiên tôi được cử hỗ trợ kỹ thuật cho đại hội [shareholder|2]: lo màn hình, micro và livestream.",
+    "Anh CFO lên trình bày kết quả kinh doanh. Doanh thu tăng [steady|6] qua từng quý, [profit|1] cả năm đạt hai trăm tỷ, [exceed|3] mục tiêu đặt ra mười lăm phần trăm.",
+    "Một cổ đông lớn tuổi hỏi về [margin|5]: “Doanh thu tăng nhưng tỉ suất lợi nhuận lại giảm, vì sao?” Anh CFO giải thích công ty đang đầu tư mạnh cho sản phẩm mới, nên chi phí tạm thời tăng.",
+    "Cuối buổi, hội đồng quản trị công bố mức [dividend|4] mười phần trăm bằng tiền mặt. Cả hội trường vỗ tay. Tôi ngồi sau bàn kỹ thuật, thở phào vì livestream không bị giật lần nào."
+  ],
+  "vocab": [
+    {"w": "profit", "ipa": "*ˈprɑː*.fɪt", "pos": "n, v", "toeic": true, "mean": "lợi nhuận; có lợi", "syn": "≈ earnings, gain · ≠ loss · make a profit", "ex": "The company made a **profit** of $2 million.", "hook": "**profitable** (bài 49) bỏ đuôi", "trap": "đọc giống **prophet** (nhà tiên tri)"},
+    {"w": "shareholder", "ipa": "*ˈʃer*.hoʊl.dɚ", "pos": "n", "toeic": true, "mean": "cổ đông", "syn": "≈ stockholder, investor", "ex": "The **shareholders** approved the merger.", "hook": "**share** (cổ phần) + **holder** (người nắm giữ)", "trap": "nhấn SHARE"},
+    {"w": "exceed", "ipa": "ɪk*ˈsiːd*", "pos": "v", "toeic": true, "mean": "vượt quá", "syn": "≈ surpass, go beyond · (adj) excessive", "ex": "Sales **exceeded** our expectations.", "hook": "ex (ra ngoài) + ceed (đi) → đi quá giới hạn", "trap": "TOEIC: **exceed expectations**; **do not exceed** (không vượt quá)"},
+    {"w": "dividend", "ipa": "*ˈdɪv*.ə.dend", "pos": "n", "mean": "cổ tức", "syn": "≈ payout, share of profits", "ex": "The company pays a **dividend** twice a year.", "hook": "**divide** (chia) → tiền lợi nhuận được chia", "trap": "nhấn DIV"},
+    {"w": "margin", "ipa": "*ˈmɑːr*.dʒɪn", "pos": "n", "mean": "biên lợi nhuận; lề (trang giấy)", "syn": "≈ profit margin · by a wide margin (cách biệt lớn)", "ex": "Our profit **margin** is about 20%.", "hook": "**margin** trong CSS = lề ngoài", "trap": "“g” đọc {dʒ}; nhấn MAR"},
+    {"w": "steady", "ipa": "*ˈsted*.i", "pos": "adj", "toeic": true, "mean": "đều đặn, ổn định", "syn": "≈ stable, constant · (adv) steadily", "ex": "There has been a **steady** increase in sales.", "hook": "“**Steady!**” = giữ vững!", "trap": "“ea” đọc {e} như **head**"}
+  ],
+  "stress": [
+    "**PROF**·it -> **PROF**·it·a·ble",
+    "ex·**CEED** -> ex·**CES**·sive",
+    "di·**VIDE** -> **DIV**·i·dend",
+    "**STEAD**·y -> **STEAD**·i·ly"
+  ],
+  "rules": [
+    "TOEIC xu hướng: **a steady increase** (tăng đều) · **a sharp decline** (giảm mạnh) · **exceed the target** (vượt chỉ tiêu)."
+  ],
+  "quiz": {
+    "bank": ["profit", "shareholder", "exceed", "margin", "steady"],
+    "items": [
+      ["The car’s speed must not ___ 60 km/h in this area.", "exceed"],
+      ["The store made a small ___ last year.", "profit"],
+      ["Prices have remained ___ for six months.", "steady"],
+      ["Write your comments in the ___ of the page.", "margin"],
+      ["Every ___ received a copy of the annual report.", "shareholder"]
+    ]
+  }
+},
+{
+  "no": 72, "title_vi": "Chọn ngôn ngữ cho dự án mới", "title_en": "Choosing a Language for the New Project", "topic": "Kỹ thuật · Quyết định",
+  "story": [
+    "Dự án mới cần chọn ngôn ngữ cho backend. Team chia hai phe: một phe muốn Go cho nhanh, phe kia muốn giữ Java vì đã quen.",
+    "Anh tech lead đề nghị so sánh cho khách quan. Java [mature|3], có [ecosystem|5] thư viện khổng lồ và [community|2] rất đông, gặp lỗi gì cũng tìm được câu trả lời trên mạng.",
+    "Go thì đang tăng [popularity|4], chạy nhẹ, phù hợp hệ thống nhiều request. Nhưng [drawback|7] là team chưa ai có kinh nghiệm, và một số thư viện nội bộ không [compatible|1].",
+    "Cuối cùng, team chọn Kotlin: chạy được trên nền Java, dùng lại được thư viện cũ, mà cú pháp hiện đại hơn. Một ngôn ngữ [versatile|6], làm backend cũng được, làm app Android cũng được. Hai phe bắt tay làm hòa."
+  ],
+  "vocab": [
+    {"w": "compatible", "ipa": "kəm*ˈpæt*.ə.bəl", "pos": "adj", "mean": "tương thích", "syn": "≈ suitable, consistent · compatible **with** · ≠ incompatible", "ex": "This charger is **compatible** with all phones.", "hook": "com (cùng) + pat (chịu đựng, như **patient**) → chịu được nhau", "trap": "nhấn PAT; đi với **with**"},
+    {"w": "community", "ipa": "kə*ˈmjuː*.nə.ti", "pos": "n", "toeic": true, "mean": "cộng đồng", "syn": "≈ society, group · local community", "ex": "The library is open to the local **community**.", "hook": "**common** (chung) → nhóm người có điểm chung", "trap": "nhấn MU {ˈmjuː}"},
+    {"w": "mature", "ipa": "mə*ˈtʃʊr*", "pos": "adj, v", "mean": "trưởng thành, đã ổn định", "syn": "≈ developed, established · ≠ immature · (n) maturity", "ex": "React is a **mature** framework.", "hook": "**mature** = chín (trái cây) → công nghệ đã chín muồi", "trap": "Mỹ đọc {məˈtʃʊr}; nhấn TURE"},
+    {"w": "popularity", "ipa": "ˌpɑː.pjə*ˈler*.ə.ti", "pos": "n", "mean": "sự phổ biến, được ưa chuộng", "syn": "≈ fame, demand · (adj) popular · gain popularity", "ex": "The app is gaining **popularity** among students.", "hook": "**popular** + -ity", "trap": "trọng âm nhảy: POP·u·lar → pop·u·LAR·i·ty"},
+    {"w": "ecosystem", "ipa": "*ˈiː*.koʊ.sɪs.təm", "pos": "n", "mean": "hệ sinh thái", "syn": "≈ environment, network", "ex": "Apple has a strong **ecosystem** of devices.", "hook": "**eco** (môi trường) + **system**", "trap": "nhấn EE {ˈiː}"},
+    {"w": "versatile", "ipa": "*ˈvɝː*.sə.təl", "pos": "adj", "mean": "đa năng, linh hoạt", "syn": "≈ flexible, all-round · (n) versatility", "ex": "Python is a very **versatile** language.", "hook": "vers (xoay, như **reverse**) → xoay được nhiều hướng", "trap": "Mỹ đuôi {təl}; Anh đuôi {taɪl}"},
+    {"w": "drawback", "ipa": "*ˈdrɑː*.bæk", "pos": "n", "mean": "nhược điểm", "syn": "≈ disadvantage, downside · ≠ advantage", "ex": "The main **drawback** is the high cost.", "hook": "**draw back** = kéo lùi lại → điểm kéo mình lại", "trap": "nhấn DRAW"}
+  ],
+  "stress": [
+    "**POP**·u·lar -> pop·u·**LAR**·i·ty",
+    "ma·**TURE** -> ma·**TUR**·i·ty",
+    "com·**PAT**·i·ble -> com·pat·i·**BIL**·i·ty",
+    "**VER**·sa·tile -> ver·sa·**TIL**·i·ty"
+  ],
+  "rules": [
+    "Đuôi **-ity** kéo trọng âm về âm ngay trước nó: pop·u·**LAR**·i·ty, ma·**TUR**·i·ty."
+  ],
+  "quiz": {
+    "bank": ["compatible", "community", "mature", "versatile", "drawback"],
+    "items": [
+      ["One ___ of living downtown is the noise.", "drawback"],
+      ["Make sure the software is ___ with your operating system.", "compatible"],
+      ["She is very ___ for her age.", "mature"],
+      ["The company donates to the local ___ every year.", "community"],
+      ["This ___ jacket can be worn in any season.", "versatile"]
+    ]
+  }
+},
+{
+  "no": 73, "title_vi": "Website cho người khiếm thị", "title_en": "Building for Accessibility", "topic": "Thiết kế · Hòa nhập",
+  "story": [
+    "Một ngày, công ty nhận email từ một khách hàng khiếm thị: anh ấy không thể đặt vé trên website của chúng tôi, vì phần mềm đọc màn hình không đọc được các nút bấm.",
+    "Sếp quyết định dành hẳn một sprint để cải thiện [accessibility|1]. Tôi tìm hiểu và nhận ra: những người có [disability|2] như khiếm thị, khiếm thính hay khó cử động tay đang gặp rất nhiều [barrier|5] khi dùng web.",
+    "Team sửa từng chỗ: thêm mô tả cho hình ảnh, tăng [contrast|6] giữa chữ và nền, cho phép điều khiển toàn bộ bằng bàn phím. Chúng tôi còn mời anh khách hàng kia tới [assist|4] team kiểm thử.",
+    "Một tháng sau, anh ấy tự đặt được vé lần đầu tiên, rồi gửi email cảm ơn khiến cả team xúc động. Từ đó, thiết kế [inclusive|3] trở thành tiêu chuẩn bắt buộc cho mọi tính năng mới."
+  ],
+  "vocab": [
+    {"w": "accessibility", "ipa": "əkˌses.ə*ˈbɪl*.ə.ti", "pos": "n", "mean": "khả năng tiếp cận (cho mọi người, kể cả người khuyết tật)", "syn": "≈ a11y · (adj) accessible", "ex": "Web **accessibility** helps people with disabilities.", "hook": "**access** (truy cập) + -ibility; viết tắt a11y (11 chữ ở giữa)", "trap": "nhấn BIL; 6 âm tiết"},
+    {"w": "disability", "ipa": "ˌdɪs.ə*ˈbɪl*.ə.ti", "pos": "n", "mean": "khuyết tật", "syn": "≈ impairment · (adj) disabled", "ex": "The building is designed for people with **disabilities**.", "hook": "dis (không) + **ability** (khả năng)", "trap": "nhấn BIL"},
+    {"w": "inclusive", "ipa": "ɪn*ˈkluː*.sɪv", "pos": "adj", "mean": "hòa nhập, bao gồm mọi người; đã bao gồm", "syn": "≈ open to all · ≠ exclusive · (v) include", "ex": "We want to build an **inclusive** workplace.", "hook": "**include** (bao gồm) → không bỏ ai ra ngoài", "trap": "TOEIC: **all-inclusive** = trọn gói (đã bao gồm hết)"},
+    {"w": "assist", "ipa": "ə*ˈsɪst*", "pos": "v", "toeic": true, "mean": "hỗ trợ, giúp đỡ", "syn": "≈ help, support · assist **with** · (n) assistance", "ex": "Our staff will **assist** you with check-in.", "hook": "**assistant** (bài 38) bỏ đuôi", "trap": "nhấn SIST"},
+    {"w": "barrier", "ipa": "*ˈbær*.i.ɚ", "pos": "n", "mean": "rào cản", "syn": "≈ obstacle · language barrier", "ex": "Language can be a **barrier** to communication.", "hook": "**bar** (thanh chắn) → rào chắn", "trap": "nhấn BAR; TOEIC: **language barrier** = rào cản ngôn ngữ"},
+    {"w": "contrast", "ipa": "*ˈkɑːn*.træst", "pos": "n, v", "mean": "độ tương phản; sự trái ngược", "syn": "≈ difference · in contrast", "ex": "Use high **contrast** between text and background.", "hook": "**contra** (ngược) → hai thứ đối nhau", "trap": "danh từ nhấn CON; động từ nhấn TRAST"}
+  ],
+  "stress": [
+    "ac·**CESS**·i·ble -> ac·cess·i·**BIL**·i·ty",
+    "a·**BIL**·i·ty -> dis·a·**BIL**·i·ty",
+    "in·**CLUDE** -> in·**CLU**·sive",
+    "**CON**·trast ((n)) <-> con·**TRAST** ((v))"
+  ],
+  "rules": [
+    "**in contrast** (ngược lại) · **all-inclusive** (trọn gói) · **language barrier** (rào cản ngôn ngữ)."
+  ],
+  "quiz": {
+    "bank": ["disability", "inclusive", "assist", "barrier", "contrast"],
+    "items": [
+      ["The price is ___ of breakfast and taxes.", "inclusive"],
+      ["The receptionist will ___ you with your luggage.", "assist"],
+      ["The bright colors are in sharp ___ with the dark background.", "contrast"],
+      ["High prices are a major ___ to entering the market.", "barrier"],
+      ["The theater offers special seating for guests with a ___.", "disability"]
+    ]
+  }
+},
+{
+  "no": 74, "title_vi": "Bữa trưa ở căng tin", "title_en": "Lunch in the Cafeteria", "topic": "Đời sống công sở",
+  "story": [
+    "Tôi là người [introvert|6]. Suốt ba tháng đầu ở công ty mới, trưa nào tôi cũng ăn một mình trước màn hình, vừa ăn vừa đọc tài liệu.",
+    "Một hôm, chị Hà bên QA kéo tôi xuống [cafeteria|1]: “Ăn trưa với tụi chị đi, đừng ngồi một mình hoài.” Bàn ăn rất [casual|2]: kể chuyện phim, chuyện con cái, chuyện quán bún mới mở.",
+    "Thỉnh thoảng có vài câu [gossip|3] về sếp mới hay chuyện ai sắp nghỉ, tôi chỉ ngồi nghe, không góp lời. Dần dần, những người [acquaintance|4] trở thành bạn thân.",
+    "Tôi nhận ra [socialize|5] không phải lãng phí thời gian. Nhờ quen chị Hà, mỗi lần có bug khó tôi biết ngay cần hỏi ai. Giờ trưa nào tôi cũng xuống căng tin, đôi khi còn là người rủ trước."
+  ],
+  "vocab": [
+    {"w": "cafeteria", "ipa": "ˌkæf.ə*ˈtɪr*.i.ə", "pos": "n", "toeic": true, "mean": "căng tin, nhà ăn tự phục vụ", "syn": "≈ canteen, dining hall", "ex": "Lunch is served in the **cafeteria** from 11:30.", "hook": "**café** + -teria → quán ăn tự phục vụ", "trap": "nhấn TER; 5 âm tiết"},
+    {"w": "casual", "ipa": "*ˈkæʒ*.u.əl", "pos": "adj", "toeic": true, "mean": "thoải mái, bình thường, không trang trọng", "syn": "≈ informal, relaxed · ≠ formal", "ex": "Fridays are **casual** dress days.", "hook": "**casual Friday** = thứ Sáu được mặc thường phục", "trap": "“s” đọc {ʒ}"},
+    {"w": "gossip", "ipa": "*ˈɡɑː*.səp", "pos": "n, v", "mean": "chuyện ngồi lê đôi mách; buôn chuyện", "syn": "≈ rumor, chatter", "ex": "Don’t believe office **gossip**.", "hook": "**Gossip Girl** → cô gái buôn chuyện", "trap": "nhấn GOS; không đếm được"},
+    {"w": "acquaintance", "ipa": "ə*ˈkweɪn*.təns", "pos": "n", "mean": "người quen (chưa thân)", "syn": "≈ contact · make sb’s acquaintance", "ex": "He’s not a close friend, just an **acquaintance**.", "hook": "**acquaint** (làm quen) + -ance", "trap": "“cqu” đọc {kw}; nhấn QUAIN"},
+    {"w": "socialize", "ipa": "*ˈsoʊ*.ʃə.laɪz", "pos": "v", "mean": "giao lưu, hòa nhập", "syn": "≈ mix, mingle · socialize **with**", "ex": "I like to **socialize** with colleagues after work.", "hook": "**social** (xã hội) + -ize", "trap": "“c” đọc {ʃ}; nhấn SO"},
+    {"w": "introvert", "ipa": "*ˈɪn*.trə.vɝːt", "pos": "n", "mean": "người hướng nội", "syn": "≈ quiet person · ≠ extrovert · (adj) introverted", "ex": "As an **introvert**, I need quiet time to recharge.", "hook": "intro (vào trong) + vert (hướng) → hướng vào trong", "trap": "nhấn IN"}
+  ],
+  "stress": [
+    "**SO**·cial -> **SO**·cial·ize",
+    "ac·**QUAINT** -> ac·**QUAINT**·ance",
+    "**IN**·tro·vert <-> **EX**·tro·vert",
+    "caf·e·**TE**·ri·a"
+  ],
+  "rules": [
+    "**introvert** (hướng nội) ≠ **extrovert** (hướng ngoại)."
+  ],
+  "quiz": {
+    "bank": ["cafeteria", "casual", "gossip", "acquaintance", "socialize"],
+    "items": [
+      ["Employees can buy meals in the ___ on the second floor.", "cafeteria"],
+      ["The dress code for the party is ___.", "casual"],
+      ["She met an old ___ at the airport.", "acquaintance"],
+      ["Team events give staff a chance to ___.", "socialize"],
+      ["Spreading ___ about coworkers is unprofessional.", "gossip"]
+    ]
+  }
+},
+{
+  "no": 75, "title_vi": "Đóng góp cho mã nguồn mở", "title_en": "Contributing to Open Source", "topic": "Cộng đồng · Mã nguồn mở",
+  "story": [
+    "Team tôi dùng một thư viện mã nguồn mở để vẽ biểu đồ đã ba năm. Một hôm phát hiện lỗi, tôi tự sửa và gửi pull request. Người duyệt là anh [maintainer|2] duy nhất của dự án, một kỹ sư ở Đức.",
+    "Tôi ngạc nhiên khi biết anh làm việc này hoàn toàn [volunteer|1], tối nào cũng dành hai tiếng sau giờ làm. Thư viện có hàng triệu lượt tải mỗi tháng, nhưng tiền [donation|3] chỉ đủ trả phí server.",
+    "Tôi đề xuất với sếp: công ty dùng miễn phí bao lâu nay rồi, nên đóng góp lại. Sếp đồng ý trở thành [sponsor|4], mỗi tháng tài trợ hai trăm đô.",
+    "Anh maintainer viết email rất cảm động: anh [appreciate|5] sự hỗ trợ, và tên công ty được đưa vào trang [recognition|6] của dự án. Còn tôi, từ đó mỗi tháng đều cố gửi ít nhất một pull request."
+  ],
+  "vocab": [
+    {"w": "volunteer", "ipa": "ˌvɑː.lən*ˈtɪr*", "pos": "n, v, adj", "mean": "tình nguyện viên; tình nguyện", "syn": "≈ unpaid helper · (adj) voluntary", "ex": "She **volunteers** at the animal shelter on weekends.", "hook": "vol (muốn, như **voluntary**) → tự muốn làm", "trap": "nhấn TEER ở cuối"},
+    {"w": "maintainer", "ipa": "meɪn*ˈteɪ*.nɚ", "pos": "n", "mean": "người duy trì (dự án)", "syn": "≈ caretaker · (v) maintain · (n) maintenance", "ex": "The **maintainer** reviewed my pull request.", "hook": "**maintain** (duy trì) + -er", "trap": "nhấn TAIN"},
+    {"w": "donation", "ipa": "doʊ*ˈneɪ*.ʃən", "pos": "n", "toeic": true, "mean": "sự quyên góp, khoản tặng", "syn": "≈ contribution, gift · (v) donate", "ex": "All **donations** go to the children’s hospital.", "hook": "**donate** (tặng) → nút **Donate** trên GitHub", "trap": "nhấn NA"},
+    {"w": "sponsor", "ipa": "*ˈspɑːn*.sɚ", "pos": "n, v", "toeic": true, "mean": "nhà tài trợ; tài trợ", "syn": "≈ backer, supporter · (n) sponsorship", "ex": "The event is **sponsored** by a local bank.", "hook": "**GitHub Sponsors** = tài trợ cho dev", "trap": "nhấn SPON"},
+    {"w": "appreciate", "ipa": "ə*ˈpriː*.ʃi.eɪt", "pos": "v", "toeic": true, "mean": "trân trọng, cảm kích", "syn": "≈ value, be grateful for · (n) appreciation", "ex": "I really **appreciate** your help.", "hook": "**price** (giá) → thấy giá trị của điều gì", "trap": "“c” đọc {ʃ}; **I’d appreciate it if you could…** (rất lịch sự)"},
+    {"w": "recognition", "ipa": "ˌrek.əɡ*ˈnɪʃ*.ən", "pos": "n", "mean": "sự công nhận, ghi nhận", "syn": "≈ acknowledgment · in recognition of · (v) recognize", "ex": "She received **recognition** for her hard work.", "hook": "**recognize** (nhận ra) → nhận ra công sức", "trap": "nhấn NI"}
+  ],
+  "stress": [
+    "vol·un·**TEER** -> **VOL**·un·tar·y",
+    "do·**NATE** ((Mỹ: DO·nate)) -> do·**NA**·tion",
+    "ap·**PRE**·ci·ate -> ap·pre·ci·**A**·tion",
+    "**REC**·og·nize -> rec·og·**NI**·tion"
+  ],
+  "rules": [
+    "Email lịch sự: **I’d appreciate it if you could** send the file by Friday."
+  ],
+  "quiz": {
+    "bank": ["volunteer", "donation", "sponsor", "appreciate", "recognition"],
+    "items": [
+      ["We ___ your patience during the renovation.", "appreciate"],
+      ["The marathon is looking for a new ___.", "sponsor"],
+      ["He received an award in ___ of his service.", "recognition"],
+      ["The museum is free, but a ___ is welcome.", "donation"],
+      ["She works as a ___ at the hospital.", "volunteer"]
+    ]
+  }
+},
+{
+  "no": 76, "title_vi": "Tòa nhà mất điện", "title_en": "Power Cut at the Office Building", "topic": "An toàn · Sự cố",
+  "story": [
+    "Ba giờ chiều, cả tòa nhà bỗng mất điện. Máy lạnh tắt, đèn tắt, chỉ còn đèn [emergency|2] màu xanh sáng ở cầu thang.",
+    "Mười giây sau, máy [generator|1] tự khởi động, server phòng IT vẫn chạy bình thường. Nhưng tiếp đó có mùi khét từ tầng hầm, ban quản lý tòa nhà yêu cầu mọi người [evacuate|3].",
+    "May là tháng trước công ty vừa tổ chức [drill|5] chữa cháy, nên ai cũng biết phải làm gì. Mọi người đi theo [protocol|4]: không dùng thang máy, đi cầu thang bộ, tập trung ở bãi xe và điểm danh theo nhóm.",
+    "Không ai hoảng loạn, ai cũng giữ [calm|6]. Hóa ra chỉ là một tủ điện bị chập, không có cháy. Ba mươi phút sau, mọi người quay lại làm việc, và lần đầu tiên tôi thấy buổi diễn tập hôm trước thật sự đáng giá."
+  ],
+  "vocab": [
+    {"w": "generator", "ipa": "*ˈdʒen*.ə.reɪ.tɚ", "pos": "n", "mean": "máy phát điện", "syn": "≈ power unit · backup generator", "ex": "The hospital has a backup **generator**.", "hook": "**generate** (tạo ra, bài 38) + -or → máy tạo ra điện", "trap": "nhấn GEN"},
+    {"w": "emergency", "ipa": "ɪ*ˈmɝː*.dʒən.si", "pos": "n, adj", "toeic": true, "mean": "trường hợp khẩn cấp", "syn": "≈ crisis · emergency exit", "ex": "In case of **emergency**, call 115.", "hook": "**emerge** (nổi lên) → chuyện bất ngờ nổi lên", "trap": "TOEIC: **emergency exit** = lối thoát hiểm"},
+    {"w": "evacuate", "ipa": "ɪ*ˈvæk*.ju.eɪt", "pos": "v", "mean": "sơ tán", "syn": "≈ leave, clear · (n) evacuation", "ex": "Staff were asked to **evacuate** the building.", "hook": "e (ra) + **vacu**um (trống rỗng) → làm cho tòa nhà trống", "trap": "nhấn VAC"},
+    {"w": "protocol", "ipa": "*ˈproʊ*.tə.kɑːl", "pos": "n", "mean": "quy trình, giao thức", "syn": "≈ procedure · HTTP = HyperText Transfer **Protocol**", "ex": "Follow the safety **protocol** in an emergency.", "hook": "HTTP có chữ **P** = Protocol", "trap": "nhấn PRO"},
+    {"w": "drill", "ipa": "*drɪl*", "pos": "n, v", "toeic": true, "mean": "cuộc diễn tập; máy khoan", "syn": "≈ practice exercise · fire drill", "ex": "We have a fire **drill** every six months.", "hook": "**fire drill** = diễn tập chữa cháy", "trap": "TOEIC: **fire drill** rất hay gặp"},
+    {"w": "calm", "ipa": "*kɑːm*", "pos": "adj, n, v", "mean": "bình tĩnh; sự yên tĩnh", "syn": "≈ relaxed, peaceful · stay calm · calm down", "ex": "Please stay **calm** and follow the instructions.", "hook": "“Keep **calm** and carry on”", "trap": "“l” câm: {kɑːm}"}
+  ],
+  "stress": [
+    "**GEN**·er·ate -> **GEN**·er·a·tor",
+    "e·**MERGE** -> e·**MER**·gen·cy",
+    "e·**VAC**·u·ate -> e·vac·u·**A**·tion",
+    "**PRO**·to·col"
+  ],
+  "rules": [
+    "Chữ “l” câm: ca**l**m, wa**l**k, ta**l**k, ha**l**f."
+  ],
+  "quiz": {
+    "bank": ["generator", "emergency", "evacuate", "drill", "calm"],
+    "items": [
+      ["The ___ exit is at the end of the hallway.", "emergency"],
+      ["Residents were told to ___ before the storm arrived.", "evacuate"],
+      ["The office will hold a fire ___ on Thursday morning.", "drill"],
+      ["A backup ___ keeps the lights on during power cuts.", "generator"],
+      ["The pilot asked the passengers to remain ___.", "calm"]
+    ]
+  }
+},
+{
+  "no": 77, "title_vi": "Hợp tác với trường đại học", "title_en": "Partnering with a University", "topic": "Tuyển dụng · Giáo dục",
+  "story": [
+    "Công ty tôi ký [partnership|1] với một trường đại học công nghệ. Mục tiêu [mutual|6]: sinh viên được thực tập ở môi trường thật, còn công ty tìm được nhân tài sớm.",
+    "Tôi được cử tham gia góp ý [curriculum|5] môn Kỹ nghệ phần mềm. Nhiều nội dung đã cũ từ mười năm trước, chúng tôi đề xuất thêm Git, test tự động và làm việc theo Agile.",
+    "Công ty cũng tài trợ mười suất [scholarship|4] cho sinh viên giỏi có hoàn cảnh khó khăn, và đặt hàng nhóm [research|2] của trường nghiên cứu về xử lý tiếng Việt cho chatbot.",
+    "Hai năm sau, năm sinh viên [graduate|3] từ chương trình đã về làm chính thức ở công ty. Một bạn từng nhận học bổng giờ là kỹ sư giỏi nhất team AI. Thầy trưởng khoa nói đây là sự hợp tác mà cả hai bên đều có lợi."
+  ],
+  "vocab": [
+    {"w": "partnership", "ipa": "*ˈpɑːrt*.nɚ.ʃɪp", "pos": "n", "toeic": true, "mean": "sự hợp tác, quan hệ đối tác", "syn": "≈ alliance, cooperation · in partnership **with**", "ex": "We formed a **partnership** with a local university.", "hook": "**partner** (đối tác) + -ship", "trap": "nhấn PART"},
+    {"w": "research", "ipa": "*ˈriː*.sɝːtʃ", "pos": "n, v", "mean": "sự nghiên cứu; nghiên cứu", "syn": "≈ study, investigation · do research **on**", "ex": "She is doing **research** on climate change.", "hook": "re (lại) + **search** (tìm) → tìm đi tìm lại", "trap": "danh từ không đếm được: không nói “a research”"},
+    {"w": "graduate", "ipa": "*ˈɡrædʒ*.u.eɪt", "pos": "v, n", "toeic": true, "mean": "tốt nghiệp; người đã tốt nghiệp", "syn": "≈ finish school · graduate **from** · (n) graduation", "ex": "He **graduated** from university in 2022.", "hook": "**grade** (bậc) → lên tới bậc cuối", "trap": "động từ đuôi {eɪt}; danh từ đuôi {ət}"},
+    {"w": "scholarship", "ipa": "*ˈskɑː*.lɚ.ʃɪp", "pos": "n", "mean": "học bổng", "syn": "≈ grant, award · win a scholarship", "ex": "She won a full **scholarship** to study abroad.", "hook": "**school** → **scholar** (học giả) + -ship", "trap": "“ch” đọc {k}; nhấn SCHOL"},
+    {"w": "curriculum", "ipa": "kə*ˈrɪk*.jə.ləm", "pos": "n", "mean": "chương trình học", "syn": "≈ syllabus, course content · số nhiều: curricula", "ex": "Coding is now part of the school **curriculum**.", "hook": "Latin “đường đua” → lộ trình học; **CV = curriculum vitae**", "trap": "nhấn RIC"},
+    {"w": "mutual", "ipa": "*ˈmjuː*.tʃu.əl", "pos": "adj", "mean": "chung, lẫn nhau, đôi bên", "syn": "≈ shared, common · mutual benefit / friend", "ex": "The deal is to our **mutual** benefit.", "hook": "**mutual friend** trên Facebook = bạn chung", "trap": "“t” đọc {tʃ}"}
+  ],
+  "stress": [
+    "**PART**·ner -> **PART**·ner·ship",
+    "**GRAD**·u·ate -> grad·u·**A**·tion",
+    "cur·**RIC**·u·lum",
+    "**RE**·search ((n, Mỹ)) <-> re·**SEARCH** ((v))"
+  ],
+  "rules": [
+    "**research** không đếm được: do **some** research, không nói “a research”."
+  ],
+  "quiz": {
+    "bank": ["partnership", "research", "graduate", "scholarship", "mutual"],
+    "items": [
+      ["The two companies have a long-term ___.", "partnership"],
+      ["She plans to ___ next June.", "graduate"],
+      ["The decision was made by ___ agreement.", "mutual"],
+      ["More ___ is needed before we launch the product.", "research"],
+      ["He applied for a ___ to study in Japan.", "scholarship"]
+    ]
+  }
+}
+]

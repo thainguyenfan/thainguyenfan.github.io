@@ -1,0 +1,60 @@
+[
+{
+  "no": 18, "title_vi": "Sự tích Hồ Ba Bể", "title_en": "The Legend of Ba Be Lake", "age": "6+",
+  "cover_bg": "sea",
+  "cover": [["lake", 0, 20, 120, 100], ["hut", 44, 40, 34, 34]],
+  "story": [
+    {
+      "text": "Ngày xưa, làng nọ mở hội lớn. Một bà cụ rất [old|1], quần áo rách rưới, đi xin ăn. Ai cũng xua đuổi, không cho bà vào.",
+      "alt": "Bà cụ ăn xin bị mọi người xua đuổi",
+      "scene": {"bg": "land", "items": [["grandma", 26, 50, 52, 86], ["house", 96, 30, 86, 86], ["man", 184, 54, 46, 78, "flip"]]}
+    },
+    {
+      "text": "Chỉ có hai mẹ con nghèo rất [kind|2], mời bà vào nhà, cho bà ăn [rice|3] và nghỉ lại qua đêm.",
+      "alt": "Hai mẹ con mời bà cụ ăn cơm",
+      "scene": {"bg": "land", "items": [["hut", 2, 36, 82, 82], ["woman", 82, 52, 44, 78], ["kid", 122, 64, 36, 60], ["rice", 158, 98, 30, 30], ["grandma", 192, 52, 44, 78]]}
+    },
+    {
+      "text": "Đêm ấy, bà cụ hiện nguyên hình là một con giao long. Sáng ra, bà đưa hai mẹ con một gói tro và hai mảnh vỏ trấu, dặn: “Sắp có lụt lớn, hãy rắc tro quanh nhà.”",
+      "alt": "Bà cụ hoá thành giao long trong đêm",
+      "scene": {"bg": "night", "items": [["woman", 8, 58, 42, 72], ["dragon", 62, 6, 120, 120], ["kid", 194, 70, 32, 54]]}
+    },
+    {
+      "text": "Quả nhiên, tối hôm đó [water|4] từ dưới đất phun lên, ngập cả làng. Hai mảnh vỏ trấu biến thành hai chiếc [boat|5]. Hai mẹ con chèo thuyền đi cứu được rất nhiều người.",
+      "alt": "Hai mẹ con chèo thuyền cứu người trong nước lụt",
+      "scene": {"bg": "sea", "items": [["water", 106, 0, 48, 48], ["woman", 38, 32, 30, 52], ["boat", 8, 46, 100, 92], ["kid", 160, 44, 26, 44], ["boat", 132, 54, 92, 84]]}
+    },
+    {
+      "text": "Cả vùng đất biến thành một [lake|6] rộng mênh mông. Chỉ có ngôi nhà của hai mẹ con là không bị ngập, trở thành một hòn [island|7] nhỏ giữa hồ. Đó là hồ Ba Bể ngày nay.",
+      "alt": "Hồ rộng, ngôi nhà nhỏ trên hòn đảo giữa hồ",
+      "scene": {"bg": "sea", "items": [["island", 64, 72, 112, 56], ["hut", 92, 40, 46, 46]]}
+    }
+  ],
+  "vocab": [
+    {"w": "old", "ipa": "*oʊld*", "pos": "adj", "icon": "grandma", "mean": "già, cũ", "ex": "My grandpa is **old**.", "ex_vi": "Ông tớ đã già.", "tip": "Ngược nghĩa: **young** (trẻ) hoặc **new** (mới)."},
+    {"w": "kind", "ipa": "*kaɪnd*", "pos": "adj", "icon": "happy", "mean": "tốt bụng", "ex": "She is very **kind**.", "ex_vi": "Cô ấy rất tốt bụng.", "tip": "{aɪ} giống “ai”: “kai-nd”."},
+    {"w": "rice", "ipa": "*raɪs*", "pos": "n", "icon": "rice", "mean": "cơm, gạo", "ex": "I eat **rice** every day.", "ex_vi": "Ngày nào tớ cũng ăn cơm.", "tip": "Kết thúc bằng {s}, đừng đọc thành **rise** {raɪz}."},
+    {"w": "water", "ipa": "*ˈwɑː*.tɚ", "pos": "n", "icon": "water", "mean": "nước", "ex": "I drink **water**.", "ex_vi": "Tớ uống nước.", "tip": "Giọng Mỹ: “t” giữa từ đọc nhẹ như “đ”: “WA-đơ”."},
+    {"w": "boat", "ipa": "*boʊt*", "pos": "n", "icon": "boat", "mean": "con thuyền", "ex": "We go by **boat**.", "ex_vi": "Chúng tớ đi bằng thuyền.", "tip": "{oʊ}: tròn môi dần, giống “âu”."},
+    {"w": "lake", "ipa": "*leɪk*", "pos": "n", "icon": "lake", "mean": "cái hồ", "ex": "There are fish in the **lake**.", "ex_vi": "Có cá trong hồ.", "tip": "{eɪ} giống “ây”: “lêik”."},
+    {"w": "island", "ipa": "*ˈaɪ*.lənd", "pos": "n", "icon": "island", "mean": "hòn đảo", "ex": "There is a tree on the **island**.", "ex_vi": "Có một cái cây trên đảo.", "tip": "Chữ **s** câm: đọc “AI-lần-đ”."}
+  ],
+  "retell": [
+    {"en": "An **old** woman is hungry. Nobody helps her.", "vi": "Một bà cụ đói bụng. Không ai giúp bà."},
+    {"en": "A mother and her son are **kind**.", "vi": "Hai mẹ con rất tốt bụng."},
+    {"en": "They give her some **rice**.", "vi": "Họ cho bà ăn cơm."},
+    {"en": "At night, **water** comes up from the ground.", "vi": "Ban đêm, nước từ dưới đất phun lên."},
+    {"en": "The mother and son help people with a **boat**.", "vi": "Hai mẹ con dùng thuyền cứu người."},
+    {"en": "The village becomes a big **lake**. Their house becomes an **island**.", "vi": "Ngôi làng biến thành một cái hồ lớn. Nhà của họ trở thành một hòn đảo."}
+  ],
+  "quiz": [
+    {"icon": "grandma", "options": ["old", "rice", "lake"], "answer": "old"},
+    {"icon": "rice", "options": ["boat", "rice", "kind"], "answer": "rice"},
+    {"icon": "water", "options": ["water", "island", "old"], "answer": "water"},
+    {"icon": "boat", "options": ["lake", "kind", "boat"], "answer": "boat"},
+    {"icon": "lake", "options": ["lake", "water", "rice"], "answer": "lake"},
+    {"icon": "island", "options": ["island", "boat", "water"], "answer": "island"}
+  ],
+  "moral": {"vi": "Ở hiền gặp lành. Hãy giúp đỡ những người gặp khó khăn.", "en": "Help people in need."}
+}
+]

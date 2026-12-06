@@ -1,0 +1,59 @@
+[
+{
+  "no": 20, "title_vi": "Đeo nhạc cho mèo", "title_en": "Who Will Bell the Cat?", "age": "5+",
+  "cover": [["cat", 30, 20, 84, 84], ["bell", 4, 4, 40, 40], ["mouse", 0, 76, 44, 44]],
+  "story": [
+    {
+      "text": "Trong một ngôi [house|1] to có rất nhiều [mice|2|maɪs]. Đêm nào chúng cũng kéo nhau ra ăn vụng, chẳng sợ gì cả.",
+      "alt": "Ngôi nhà to và đàn chuột",
+      "scene": {"bg": "land", "items": [["house", 6, 24, 100, 100], ["mouse", 116, 88, 54, 54], ["mouse", 170, 94, 48, 48, "flip"]]}
+    },
+    {
+      "text": "Rồi nhà ấy nuôi một con [cat|3] rất giỏi bắt chuột. Chuột không dám ra lấy [rice|4] nữa. Con nào cũng đói và [scared|5].",
+      "alt": "Con mèo canh bát cơm, chú chuột sợ hãi",
+      "scene": {"bg": "land", "items": [["cat", 16, 46, 96, 96], ["rice", 120, 92, 42, 42], ["mouse", 170, 92, 50, 50, "flip"]]}
+    },
+    {
+      "text": "Chuột họp nhau bàn cách. Một con nói: “Ta hãy đeo một cái [bell|6] vào cổ mèo. Mèo đi đến đâu, chuông kêu đến đó, ta sẽ kịp chạy trốn.”",
+      "alt": "Đàn chuột họp bàn, ở giữa là cái chuông",
+      "scene": {"bg": "land", "items": [["mouse", 8, 90, 50, 50], ["mouse", 54, 96, 42, 42], ["bell", 98, 26, 64, 64], ["mouse", 172, 90, 50, 50, "flip"]]}
+    },
+    {
+      "text": "Cả đàn chuột reo hò khen hay. Nhưng ai sẽ đi đeo chuông? Chuột cống, chuột nhắt, chuột chù… con nào cũng đùn đẩy, chẳng con nào dám đi.",
+      "alt": "Đàn chuột sợ hãi đùn đẩy nhau",
+      "scene": {"bg": "land", "items": [["mouse", 10, 92, 48, 48], ["scared", 94, 20, 56, 56], ["mouse", 100, 94, 46, 46], ["mouse", 176, 92, 48, 48, "flip"]]}
+    },
+    {
+      "text": "Cuối cùng, một con chuột [old|7] lên tiếng: “Nghĩ ra ý hay thì dễ, làm được mới khó.” Cả đàn im lặng. Đến nay, vẫn chưa con chuột nào dám đeo chuông cho mèo.",
+      "alt": "Chú chuột già nói chuyện, con mèo ngồi xa xa",
+      "scene": {"bg": "land", "items": [["mouse", 26, 70, 76, 76], ["cat", 150, 50, 86, 86]]}
+    }
+  ],
+  "vocab": [
+    {"w": "house", "ipa": "*haʊs*", "pos": "n", "icon": "house", "mean": "ngôi nhà", "ex": "This **house** is big.", "ex_vi": "Ngôi nhà này to.", "tip": "{aʊ} giống “ao”: “hao-s”."},
+    {"w": "mouse", "ipa": "*maʊs*", "pos": "n", "icon": "mouse", "mean": "con chuột", "ex": "The **mouse** is small.", "ex_vi": "Con chuột nhỏ.", "tip": "Số nhiều: **mice** {maɪs}."},
+    {"w": "cat", "ipa": "*kæt*", "pos": "n", "icon": "cat", "mean": "con mèo", "ex": "The **cat** says “meow”.", "ex_vi": "Con mèo kêu “meo”.", "tip": "{æ}: mở miệng rộng, “khét”."},
+    {"w": "rice", "ipa": "*raɪs*", "pos": "n", "icon": "rice", "mean": "cơm, gạo", "ex": "I eat **rice** every day.", "ex_vi": "Ngày nào tớ cũng ăn cơm.", "tip": "Kết thúc bằng {s}, đừng đọc thành **rise** {raɪz}."},
+    {"w": "scared", "ipa": "*skerd*", "pos": "adj", "icon": "scared", "mean": "sợ hãi", "ex": "The mouse is **scared**.", "ex_vi": "Con chuột sợ hãi.", "tip": "Tớ sợ mèo: **I am scared of cats.**"},
+    {"w": "bell", "ipa": "*bel*", "pos": "n", "icon": "bell", "mean": "cái chuông", "ex": "The **bell** rings.", "ex_vi": "Chuông reo.", "tip": "Kết thúc bằng {l}: chạm đầu lưỡi lên răng."},
+    {"w": "old", "ipa": "*oʊld*", "pos": "adj", "icon": "oldman", "mean": "già, cũ", "ex": "My grandpa is **old**.", "ex_vi": "Ông tớ đã già.", "tip": "Ngược nghĩa: **young** (trẻ) hoặc **new** (mới)."}
+  ],
+  "retell": [
+    {"en": "Many **mice** live in a big **house**.", "vi": "Nhiều con chuột sống trong một ngôi nhà to."},
+    {"en": "A **cat** lives there too.", "vi": "Một con mèo cũng sống ở đó."},
+    {"en": "The mice cannot get the **rice**. They are **scared**.", "vi": "Lũ chuột không lấy được cơm. Chúng sợ hãi."},
+    {"en": "One mouse says, “Let’s put a **bell** on the cat.”", "vi": "Một con chuột nói: “Hãy đeo chuông cho mèo.”"},
+    {"en": "“Good idea! But who will do it?”", "vi": "“Ý hay đấy! Nhưng ai sẽ làm?”"},
+    {"en": "An **old** mouse says, “Talking is easy. Doing is hard.”", "vi": "Một con chuột già nói: “Nói thì dễ. Làm mới khó.”"}
+  ],
+  "quiz": [
+    {"icon": "mouse", "options": ["mouse", "cat", "bell"], "answer": "mouse"},
+    {"icon": "cat", "options": ["rice", "cat", "house"], "answer": "cat"},
+    {"icon": "bell", "options": ["bell", "scared", "old"], "answer": "bell"},
+    {"icon": "rice", "options": ["house", "old", "rice"], "answer": "rice"},
+    {"icon": "scared", "options": ["scared", "mouse", "rice"], "answer": "scared"},
+    {"icon": "house", "options": ["cat", "house", "scared"], "answer": "house"}
+  ],
+  "moral": {"vi": "Nói thì dễ, làm mới khó. Hãy đưa ra ý kiến mà mình làm được.", "en": "Talking is easy. Doing is hard."}
+}
+]

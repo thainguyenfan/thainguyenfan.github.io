@@ -1,0 +1,257 @@
+[
+{
+  "no": 64, "title_vi": "Giải thích cho người không làm IT", "title_en": "Explaining Tech to Non-Tech People", "topic": "Giao tiếp · Thuyết trình",
+  "story": [
+    "Tôi được mời trình bày về dự án cloud cho ban giám đốc, toàn những người làm kinh doanh và tài chính. Bản nháp đầu tiên của tôi đầy [jargon|1]: Kubernetes, container, auto-scaling…",
+    "Chị trưởng phòng đọc xong lắc đầu: “Em nói đúng, nhưng [audience|6] của em sẽ chẳng hiểu gì. Bỏ bớt chi tiết [technical|2] đi, nói cái họ quan tâm: tiết kiệm bao nhiêu tiền, rủi ro là gì.”",
+    "Tôi viết lại, tìm cách [simplify|3] mọi thứ. Thay vì giải thích server, tôi dùng một [analogy|4]: “Hiện nay mình mua nguyên một chiếc xe để chạy mỗi tuần vài lần. Cloud giống như đi taxi: dùng bao nhiêu trả bấy nhiêu.”",
+    "Buổi trình bày suôn sẻ, không ai bị [confuse|5]. Anh giám đốc tài chính còn hỏi thêm câu rất hay về chi phí. Tôi rút ra bài học: nói cho người khác hiểu mới là giỏi, nói cho họ thấy mình giỏi thì chưa."
+  ],
+  "vocab": [
+    {"w": "jargon", "ipa": "*ˈdʒɑːr*.ɡən", "pos": "n", "mean": "thuật ngữ chuyên ngành (khó hiểu với người ngoài)", "syn": "≈ technical terms · avoid jargon", "ex": "Try to explain it without technical **jargon**.", "hook": "nghe như “gia-gân” → lời nói gân guốc, khó nuốt", "trap": "“j” đọc {dʒ}; nhấn JAR; không đếm được"},
+    {"w": "technical", "ipa": "*ˈtek*.nɪ.kəl", "pos": "adj", "toeic": true, "mean": "thuộc kỹ thuật", "syn": "≈ specialized · technical support", "ex": "Call **technical** support if the app crashes.", "hook": "**tech** = công nghệ", "trap": "“ch” đọc {k}; TOEIC: **technical difficulties** = sự cố kỹ thuật"},
+    {"w": "simplify", "ipa": "*ˈsɪm*.plə.faɪ", "pos": "v", "mean": "đơn giản hóa", "syn": "≈ make easier · ≠ complicate · (n) simplification", "ex": "Can you **simplify** this diagram?", "hook": "**simple** + -ify (làm cho)", "trap": "nhấn SIM"},
+    {"w": "analogy", "ipa": "ə*ˈnæl*.ə.dʒi", "pos": "n", "mean": "phép so sánh, ví von", "syn": "≈ comparison · draw an analogy", "ex": "He used a simple **analogy** to explain the idea.", "hook": "ana + **logic** → logic tương tự", "trap": "nhấn NAL; “g” đọc {dʒ}"},
+    {"w": "confuse", "ipa": "kən*ˈfjuːz*", "pos": "v", "mean": "làm bối rối; nhầm lẫn", "syn": "≈ puzzle · confuse A **with** B · (n) confusion", "ex": "Don’t **confuse** “affect” with “effect”.", "hook": "con + fuse (trộn lẫn) → trộn lẫn lung tung", "trap": "“s” đọc {z}; **confused** (bị rối) ≠ **confusing** (gây rối)"},
+    {"w": "audience", "ipa": "*ˈɑː*.di.əns", "pos": "n", "toeic": true, "mean": "khán giả, người nghe, đối tượng", "syn": "≈ listeners, viewers · target audience", "ex": "Know your **audience** before you present.", "hook": "**audio** (âm thanh) → những người nghe", "trap": "nhấn AU; TOEIC: **target audience** = khách hàng mục tiêu"}
+  ],
+  "stress": [
+    "**SIM**·ple -> **SIM**·pli·fy -> sim·pli·fi·**CA**·tion",
+    "**AN**·a·log ((adj)) -> a·**NAL**·o·gy",
+    "con·**FUSE** -> con·**FU**·sion",
+    "**TECH**·ni·cal -> tech·ni·**CAL**·i·ty"
+  ],
+  "rules": [
+    "**confused** (người bị rối) ≠ **confusing** (thứ gây rối): The manual is **confusing**, so I’m **confused**."
+  ],
+  "quiz": {
+    "bank": ["jargon", "simplify", "analogy", "confuse", "audience"],
+    "items": [
+      ["The new form will ___ the application process.", "simplify"],
+      ["The speech was well received by the ___.", "audience"],
+      ["Legal documents are often full of ___.", "jargon"],
+      ["The two brands have similar logos, which may ___ customers.", "confuse"],
+      ["The teacher used an ___ comparing the heart to a pump.", "analogy"]
+    ]
+  }
+},
+{
+  "no": 65, "title_vi": "Dữ liệu biết nói", "title_en": "When the Data Spoke", "topic": "Dữ liệu · Phân tích",
+  "story": [
+    "Doanh số app giảm liên tục ba tháng, sếp nhờ tôi [analyze|1] dữ liệu người dùng để tìm nguyên nhân. Tôi dựng một [dashboard|3] theo dõi số người dùng mỗi ngày, chia theo thiết bị và khu vực.",
+    "Sau một tuần, tôi thấy một [pattern|2] lạ: người dùng Android bỏ app nhiều gấp ba người dùng iPhone, nhất là sau bản cập nhật tháng Sáu.",
+    "Tôi lấy một [sample|6] gồm năm trăm người dùng Android đã bỏ app để xem kỹ hơn. Dữ liệu cho thấy có [correlation|7] rõ rệt giữa máy cấu hình yếu và tỉ lệ bỏ app. Nhưng anh lead nhắc: tương quan chưa chắc là nguyên nhân, phải [interpret|5] cẩn thận.",
+    "Kiểm tra thêm, team phát hiện bản cập nhật làm app chạy rất chậm trên máy yếu. Sửa xong, tỉ lệ bỏ app giảm một nửa. [conclusion|4] của tôi trong báo cáo chỉ có một câu: đừng đoán, hãy nhìn dữ liệu."
+  ],
+  "vocab": [
+    {"w": "analyze", "ipa": "*ˈæn*.əl.aɪz", "pos": "v", "toeic": true, "mean": "phân tích", "syn": "≈ examine, study · (n) analysis · (n) analyst", "ex": "We need to **analyze** the survey results.", "hook": "ana (tách) + lyze (gỡ) → tách ra để xem", "trap": "Mỹ viết -yze, Anh viết analyse"},
+    {"w": "pattern", "ipa": "*ˈpæt*.ɚn", "pos": "n", "mean": "khuôn mẫu, xu hướng lặp lại; họa tiết", "syn": "≈ trend, regularity · design pattern", "ex": "We noticed a **pattern** in customer complaints.", "hook": "**design pattern** trong lập trình = mẫu thiết kế lặp lại", "trap": "Mỹ: “tt” đọc {ɾ} → “pa-đờn”"},
+    {"w": "dashboard", "ipa": "*ˈdæʃ*.bɔːrd", "pos": "n", "mean": "bảng điều khiển, bảng số liệu tổng quan", "syn": "≈ control panel · sales dashboard", "ex": "Check the **dashboard** for real-time sales data.", "hook": "**dashboard** ô tô = bảng đồng hồ trước mặt tài xế", "trap": "nhấn DASH"},
+    {"w": "conclusion", "ipa": "kən*ˈkluː*.ʒən", "pos": "n", "mean": "kết luận", "syn": "≈ result, decision · (v) conclude · in conclusion", "ex": "What **conclusion** can we draw from this data?", "hook": "con + clude (đóng, như **close**) → khép lại vấn đề", "trap": "“s” đọc {ʒ}; nhấn CLU"},
+    {"w": "interpret", "ipa": "ɪn*ˈtɝː*.prət", "pos": "v", "mean": "diễn giải, giải thích; phiên dịch", "syn": "≈ explain, understand · (n) interpretation", "ex": "It’s hard to **interpret** these numbers correctly.", "hook": "**interpreter** = phiên dịch viên (bài 40)", "trap": "nhấn TER"},
+    {"w": "sample", "ipa": "*ˈsæm*.pəl", "pos": "n, v", "toeic": true, "mean": "mẫu (thử); lấy mẫu", "syn": "≈ example, specimen · free sample", "ex": "We tested a **sample** of 500 users.", "hook": "**sample** ở siêu thị = mẫu ăn thử", "trap": "TOEIC: **free samples** = hàng mẫu miễn phí"},
+    {"w": "correlation", "ipa": "ˌkɔːr.ə*ˈleɪ*.ʃən", "pos": "n", "mean": "sự tương quan", "syn": "≈ connection, relationship · (v) correlate", "ex": "There is a strong **correlation** between price and sales.", "hook": "co (cùng) + **relation** (quan hệ)", "trap": "nhấn LA; hai chữ “r”"}
+  ],
+  "stress": [
+    "**AN**·a·lyze -> a·**NAL**·y·sis -> **AN**·a·lyst",
+    "con·**CLUDE** -> con·**CLU**·sion",
+    "in·**TER**·pret -> in·ter·pre·**TA**·tion",
+    "**COR**·re·late -> cor·re·**LA**·tion"
+  ],
+  "rules": [
+    "**correlation is not causation**: tương quan không có nghĩa là nguyên nhân."
+  ],
+  "quiz": {
+    "bank": ["analyze", "pattern", "conclusion", "interpret", "sample"],
+    "items": [
+      ["Customers can request a free ___ of the product.", "sample"],
+      ["The team needs more time to ___ the sales figures.", "analyze"],
+      ["After a long meeting, they came to the ___ that the plan was too risky.", "conclusion"],
+      ["Experts ___ the results in different ways.", "interpret"],
+      ["The rug has a beautiful floral ___.", "pattern"]
+    ]
+  }
+},
+{
+  "no": 66, "title_vi": "Bản quyền phần mềm hết hạn", "title_en": "The Expired Licenses", "topic": "Mua sắm · Phần mềm",
+  "story": [
+    "Sáng thứ Hai, cả team thiết kế không mở được phần mềm đồ họa. Hóa ra [license|1] của công ty đã [expire|3] từ hôm Chủ nhật mà không ai để ý.",
+    "Tôi được giao xử lý. Trước đây công ty mua theo [subscription|2] tháng, mỗi người một tài khoản. Tôi gọi cho nhà cung cấp, họ báo nếu chuyển sang gói [annual|4] thì được [discount|5] hai mươi phần trăm.",
+    "Tôi tính toán, làm tờ trình gửi sếp: [purchase|6] gói năm cho mười lăm người tiết kiệm được gần bốn mươi triệu so với trả theo tháng. Sếp duyệt ngay trong buổi chiều.",
+    "Để không lặp lại sự cố, tôi lập một bảng theo dõi tất cả phần mềm công ty đang dùng, kèm ngày hết hạn, và cài lời nhắc trước ba mươi ngày. Không ai muốn thứ Hai nào cũng bắt đầu bằng màn hình báo lỗi bản quyền."
+  ],
+  "vocab": [
+    {"w": "license", "ipa": "*ˈlaɪ*.səns", "pos": "n, v", "toeic": true, "mean": "giấy phép, bản quyền sử dụng", "syn": "≈ permit · driver’s license · software license", "ex": "You need a **license** to use this software commercially.", "hook": "**driver’s license** = bằng lái xe", "trap": "Mỹ viết license (n và v); Anh: licence (n), license (v)"},
+    {"w": "subscription", "ipa": "səb*ˈskrɪp*.ʃən", "pos": "n", "toeic": true, "mean": "gói thuê bao, đăng ký dài hạn", "syn": "≈ membership · (v) subscribe **to**", "ex": "My Netflix **subscription** renews every month.", "hook": "nút **Subscribe** trên YouTube", "trap": "nhấn SCRIP; động từ **subscribe** nhấn SCRIBE"},
+    {"w": "expire", "ipa": "ɪk*ˈspaɪr*", "pos": "v", "toeic": true, "mean": "hết hạn", "syn": "≈ run out, end · (n) expiration · expiry date", "ex": "My passport **expires** next month.", "hook": "ex (ra) + spire (thở) → trút hơi thở cuối", "trap": "TOEIC: **expiration date** = ngày hết hạn"},
+    {"w": "annual", "ipa": "*ˈæn*.ju.əl", "pos": "adj", "toeic": true, "mean": "hằng năm", "syn": "≈ yearly · (adv) annually", "ex": "The **annual** meeting is held in December.", "hook": "**anniversary** (ngày kỷ niệm) cùng gốc “năm”", "trap": "nhấn AN; TOEIC: **annual report** = báo cáo thường niên"},
+    {"w": "discount", "ipa": "*ˈdɪs*.kaʊnt", "pos": "n, v", "toeic": true, "mean": "sự giảm giá", "syn": "≈ reduction, markdown · at a discount", "ex": "Members get a 10% **discount**.", "hook": "dis (bớt) + **count** (đếm) → đếm bớt tiền", "trap": "danh từ nhấn DIS"},
+    {"w": "purchase", "ipa": "*ˈpɝː*.tʃəs", "pos": "v, n", "toeic": true, "mean": "mua; sự mua hàng", "syn": "≈ buy · proof of purchase", "ex": "You can **purchase** tickets online.", "hook": "pur + **chase** (đuổi theo) → đuổi theo món hàng", "trap": "đuôi đọc {tʃəs}, không đọc “chây”"}
+  ],
+  "stress": [
+    "sub·**SCRIBE** -> sub·**SCRIP**·tion",
+    "ex·**PIRE** -> ex·pi·**RA**·tion",
+    "**AN**·nu·al -> **AN**·nu·al·ly",
+    "**PUR**·chase ((n và v giống nhau))"
+  ],
+  "rules": [
+    "TOEIC: **expiration date** (ngày hết hạn) · **proof of purchase** (bằng chứng mua hàng) · **annual fee** (phí thường niên)."
+  ],
+  "quiz": {
+    "bank": ["license", "subscription", "expire", "annual", "purchase"],
+    "items": [
+      ["Please keep your receipt as proof of ___.", "purchase"],
+      ["The company holds its ___ picnic every June.", "annual"],
+      ["Coupons ___ at the end of the month.", "expire"],
+      ["A magazine ___ costs $40 a year.", "subscription"],
+      ["Restaurants need a ___ to sell alcohol.", "license"]
+    ]
+  }
+},
+{
+  "no": 67, "title_vi": "Đặt tên cho sản phẩm mới", "title_en": "Naming the New Product", "topic": "Marketing · Thương hiệu",
+  "story": [
+    "Team sắp ra mắt app quản lý chi tiêu, nhưng tranh cãi cả tuần vẫn chưa có tên. Sếp muốn một cái tên [catchy|1], dễ [memorable|2], phát âm được bằng cả tiếng Việt lẫn tiếng Anh.",
+    "Mọi người đề xuất ba mươi cái tên. Chị marketing nhắc: trước khi chọn phải kiểm tra [trademark|3], kẻo trùng với một công ty nào đó rồi bị kiện. Lọc xong, chỉ còn năm cái tên.",
+    "Để chọn khách quan, chúng tôi làm [survey|5] với hai trăm người dùng thử. Kết quả, tên “Ví Vui” được thích nhất: ngắn, vui, và nói lên đúng chức năng của app.",
+    "Trong buổi họp cuối, sếp cho cả team [vote|6]. Kết quả [unanimous|7]: mười hai trên mười hai phiếu. Tuần sau, designer bắt tay vào làm logo và bộ nhận diện [brand|4] màu cam tươi."
+  ],
+  "vocab": [
+    {"w": "catchy", "ipa": "*ˈkætʃ*.i", "pos": "adj", "mean": "dễ nhớ, bắt tai", "syn": "≈ memorable, appealing · catchy name / song", "ex": "The song has a really **catchy** tune.", "hook": "**catch** (bắt) + -y → bắt lấy tai người nghe", "trap": "nhấn CATCH"},
+    {"w": "memorable", "ipa": "*ˈmem*.ɚ.ə.bəl", "pos": "adj", "mean": "đáng nhớ, dễ nhớ", "syn": "≈ unforgettable · (n) memory", "ex": "Thank you for a **memorable** evening.", "hook": "**memory** (trí nhớ) + -able", "trap": "nhấn MEM; 4 âm tiết"},
+    {"w": "trademark", "ipa": "*ˈtreɪd*.mɑːrk", "pos": "n", "mean": "nhãn hiệu đã đăng ký", "syn": "≈ brand name, logo · ™", "ex": "The company registered the name as a **trademark**.", "hook": "**trade** (thương mại) + **mark** (dấu) → ký hiệu ™", "trap": "nhấn TRADE"},
+    {"w": "brand", "ipa": "*brænd*", "pos": "n, v", "toeic": true, "mean": "thương hiệu", "syn": "≈ label, make · brand awareness · (n) branding", "ex": "Apple is one of the most valuable **brands** in the world.", "hook": "**brand** = dấu đóng lên gia súc → dấu riêng của mình", "trap": "“a” đọc {æ}"},
+    {"w": "survey", "ipa": "*ˈsɝː*.veɪ", "pos": "n, v", "toeic": true, "mean": "cuộc khảo sát; khảo sát", "syn": "≈ poll, questionnaire · conduct a survey", "ex": "We conducted a customer **survey** last month.", "hook": "sur (trên) + vey (nhìn, như **view**) → nhìn bao quát", "trap": "danh từ nhấn SUR; động từ có thể nhấn VEY"},
+    {"w": "vote", "ipa": "*voʊt*", "pos": "v, n", "mean": "bỏ phiếu; lá phiếu", "syn": "≈ elect, choose · vote **for / against**", "ex": "Let’s **vote** on the new logo.", "hook": "**vote** cho idol yêu thích", "trap": "“o” đọc {oʊ}; **vote on** (biểu quyết về)"},
+    {"w": "unanimous", "ipa": "ju*ˈnæn*.ə.məs", "pos": "adj", "mean": "nhất trí hoàn toàn", "syn": "≈ united, in complete agreement · (adv) unanimously", "ex": "The decision was **unanimous**.", "hook": "uni (một) + anim (tâm hồn, như **animal**) → chung một ý", "trap": "âm đầu đọc {ju}; nhấn NAN"}
+  ],
+  "stress": [
+    "**MEM**·o·ry -> **MEM**·o·ra·ble",
+    "u·**NAN**·i·mous -> u·**NAN**·i·mous·ly",
+    "**SUR**·vey ((n)) <-> sur·**VEY** ((v))",
+    "**TRADE**·mark"
+  ],
+  "rules": [
+    "**unanimous** bắt đầu bằng âm {ju}, nên dùng **a**: a unanimous decision."
+  ],
+  "quiz": {
+    "bank": ["catchy", "memorable", "brand", "survey", "unanimous"],
+    "items": [
+      ["Our wedding day was the most ___ day of my life.", "memorable"],
+      ["According to a recent ___, most users prefer dark mode.", "survey"],
+      ["The board made a ___ decision to approve the budget.", "unanimous"],
+      ["The ad has a ___ slogan that everyone remembers.", "catchy"],
+      ["Customers often prefer a well-known ___.", "brand"]
+    ]
+  }
+},
+{
+  "no": 68, "title_vi": "Đi làm ngày ngập", "title_en": "Commuting Through the Flood", "topic": "Đời sống · Thời tiết",
+  "story": [
+    "Sáng đó, mưa lớn từ nửa đêm khiến nhiều tuyến đường bị [flood|1]. Tôi dắt xe ra khỏi hẻm, nước đã ngập tới đầu gối.",
+    "Đường chính không đi được, tôi phải [detour|2] qua ba con hẻm khác. Đi được nửa đường thì xe chết máy, tôi bị [stranded|3] giữa đường, xung quanh toàn nước.",
+    "Tôi vội nhắn tin [inform|4] sếp rằng mình sẽ tới trễ, kèm ảnh chụp đường ngập. Tôi xin lỗi, nói đây là tình huống [unavoidable|5] và tôi sẽ làm bù buổi tối.",
+    "Sếp trả lời rất [considerate|6]: “An toàn là trên hết. Em về nhà làm từ xa luôn đi, khỏi lên văn phòng.” Tôi dắt xe về, vừa lội nước vừa cảm thấy mình may mắn vì có một người sếp tâm lý."
+  ],
+  "vocab": [
+    {"w": "flood", "ipa": "*flʌd*", "pos": "n, v", "mean": "lũ lụt; làm ngập", "syn": "≈ overflow, inundate · be flooded with (bị tràn ngập)", "ex": "Many streets were **flooded** after the storm.", "hook": "nghĩa bóng: **flooded with emails** = ngập trong email", "trap": "“oo” đọc {ʌ} như **blood**, không đọc {uː}"},
+    {"w": "detour", "ipa": "*ˈdiː*.tʊr", "pos": "n, v", "toeic": true, "mean": "đường vòng; đi vòng", "syn": "≈ diversion, alternative route", "ex": "We had to take a **detour** because of the roadwork.", "hook": "de (rời) + **tour** (chuyến đi) → rời đường chính", "trap": "nhấn DE; TOEIC: **take a detour**"},
+    {"w": "stranded", "ipa": "*ˈstræn*.dɪd", "pos": "adj", "mean": "bị mắc kẹt", "syn": "≈ stuck, trapped", "ex": "Hundreds of passengers were **stranded** at the airport.", "hook": "**strand** = bờ biển → con thuyền mắc cạn trên bờ", "trap": "nhấn STRAN"},
+    {"w": "inform", "ipa": "ɪn*ˈfɔːrm*", "pos": "v", "toeic": true, "mean": "thông báo, báo tin", "syn": "≈ notify, tell · inform sb **of / about** sth", "ex": "Please **inform** us of any changes.", "hook": "**information** (thông tin) bỏ đuôi → inform", "trap": "nhấn FORM; **inform** + người: inform the manager"},
+    {"w": "unavoidable", "ipa": "ˌʌn.ə*ˈvɔɪ*.də.bəl", "pos": "adj", "mean": "không thể tránh khỏi", "syn": "≈ inevitable · ≠ avoidable", "ex": "The delay was **unavoidable** due to bad weather.", "hook": "un (không) + **avoid** (tránh) + able", "trap": "nhấn VOI"},
+    {"w": "considerate", "ipa": "kən*ˈsɪd*.ɚ.ət", "pos": "adj", "mean": "chu đáo, biết nghĩ cho người khác", "syn": "≈ thoughtful, kind · ≠ inconsiderate", "ex": "It was very **considerate** of you to call.", "hook": "**consider** (cân nhắc) → cân nhắc cảm xúc người khác", "trap": "≠ **considerable** (đáng kể)"}
+  ],
+  "stress": [
+    "in·**FORM** -> in·for·**MA**·tion",
+    "a·**VOID** -> un·a·**VOID**·a·ble",
+    "con·**SID**·er -> con·**SID**·er·ate",
+    "**DE**·tour"
+  ],
+  "rules": [
+    "**considerate** (chu đáo) ≠ **considerable** (đáng kể): a **considerable** amount of money."
+  ],
+  "quiz": {
+    "bank": ["flood", "detour", "stranded", "inform", "considerate"],
+    "items": [
+      ["Please ___ the front desk if you need extra towels.", "inform"],
+      ["Drivers should take a ___ around the construction site.", "detour"],
+      ["Thanks for being so ___ and keeping the noise down.", "considerate"],
+      ["The storm left many travelers ___ at the station.", "stranded"],
+      ["Heavy rain caused a ___ in the downtown area.", "flood"]
+    ]
+  }
+},
+{
+  "no": 69, "title_vi": "Bảo vệ ý tưởng trước sếp", "title_en": "Pitching My Idea to the Boss", "topic": "Giao tiếp · Thuyết phục",
+  "story": [
+    "Tôi muốn đề xuất chuyển hệ thống thông báo sang dùng một dịch vụ mới, rẻ hơn và ổn định hơn. Nhưng tôi biết sếp không thích thay đổi, nên phải chuẩn bị thật kỹ để [persuade|1] anh ấy.",
+    "Tôi viết một tài liệu ngắn trình bày [rationale|5]: dịch vụ cũ mỗi tháng lỗi ba lần, chi phí cao hơn bốn mươi phần trăm. Mỗi [argument|2] đều có số liệu đi kèm.",
+    "Trong buổi họp, sếp đưa ra [objection|4] đầu tiên: “Chuyển đổi mất bao lâu? Có ảnh hưởng người dùng không?” Tôi đã lường trước, trình bày kế hoạch chuyển dần từng nhóm người dùng, có phương án quay lại nếu lỗi.",
+    "Câu hỏi nào tôi cũng có câu trả lời. Cuối cùng tôi [convince|3] được sếp. Anh gật đầu: “Được, anh cho [approval|6]. Làm thử với mười phần trăm người dùng trước.” Hóa ra sếp không ghét thay đổi, sếp chỉ ghét rủi ro không có kế hoạch."
+  ],
+  "vocab": [
+    {"w": "persuade", "ipa": "pɚ*ˈsweɪd*", "pos": "v", "mean": "thuyết phục (ai làm gì)", "syn": "≈ talk into · persuade sb **to do** · (adj) persuasive", "ex": "I **persuaded** my manager to try the new tool.", "hook": "nghe như “pơ-swết” → nói ngọt như đường (suave)", "trap": "“su” đọc {sw}; nhấn SUADE"},
+    {"w": "argument", "ipa": "*ˈɑːrɡ*.jə.mənt", "pos": "n", "mean": "lý lẽ, luận điểm; cuộc cãi nhau", "syn": "≈ reasoning, case · (v) argue", "ex": "She made a strong **argument** for the change.", "hook": "**argue** (tranh luận) → argument", "trap": "không có “e”: arg**u**ment (khác argue)"},
+    {"w": "convince", "ipa": "kən*ˈvɪns*", "pos": "v", "mean": "thuyết phục (ai tin điều gì)", "syn": "≈ persuade · convince sb **that / of** · (adj) convincing", "ex": "He **convinced** me that the plan would work.", "hook": "con + vince (thắng, như **victory**) → thắng được lòng tin", "trap": "nhấn VINCE; **convince** = làm tin, **persuade** = làm hành động"},
+    {"w": "objection", "ipa": "əb*ˈdʒek*.ʃən", "pos": "n", "mean": "sự phản đối, ý kiến phản bác", "syn": "≈ protest, complaint · (v) object **to**", "ex": "Does anyone have any **objections**?", "hook": "“**Objection!**” — câu kinh điển của luật sư trong phim", "trap": "nhấn JEC"},
+    {"w": "rationale", "ipa": "ˌræʃ.ə*ˈnæl*", "pos": "n", "mean": "lý do cơ bản, cơ sở lập luận", "syn": "≈ reason, logic · the rationale **behind / for**", "ex": "Can you explain the **rationale** behind this decision?", "hook": "**rational** (hợp lý) + e → lý lẽ hợp lý", "trap": "nhấn NAL ở cuối; “t” đọc {ʃ}"},
+    {"w": "approval", "ipa": "ə*ˈpruː*.vəl", "pos": "n", "toeic": true, "mean": "sự chấp thuận, phê duyệt", "syn": "≈ consent, permission · give approval · (v) approve", "ex": "The project needs the director’s **approval**.", "hook": "**approve** (bài 4) + -al", "trap": "trong truyện dùng nghĩa “anh chấp thuận”; nhấn PRO"}
+  ],
+  "stress": [
+    "per·**SUADE** -> per·**SUA**·sion -> per·**SUA**·sive",
+    "**AR**·gue -> **AR**·gu·ment",
+    "ob·**JECT** ((v)) -> ob·**JEC**·tion",
+    "**RA**·tion·al -> ra·tion·**ALE**"
+  ],
+  "rules": [
+    "**convince** sb **that** … (làm ai tin) · **persuade** sb **to do** … (làm ai làm gì)."
+  ],
+  "quiz": {
+    "bank": ["persuade", "argument", "convince", "objection", "approval"],
+    "items": [
+      ["The board gave its ___ for the new design.", "approval"],
+      ["We tried to ___ him to stay for dinner.", "persuade"],
+      ["She raised an ___ to the proposed budget cuts.", "objection"],
+      ["The lawyer presented a strong ___ in court.", "argument"],
+      ["Nothing could ___ her that the story was true.", "convince"]
+    ]
+  }
+},
+{
+  "no": 70, "title_vi": "Dựng CI/CD lần đầu", "title_en": "Setting Up CI/CD", "topic": "DevOps · Tự động hóa",
+  "story": [
+    "Trước đây, mỗi lần [deploy|2] là một buổi tối căng thẳng: anh DevOps làm [manual|6] hai mươi bước, sai một bước là cả hệ thống lỗi. Vì sợ, team chỉ dám phát hành mỗi tháng một lần.",
+    "Tôi được giao dựng một [pipeline|1] CI/CD. Mỗi khi có người merge code, hệ thống tự [trigger|4] một loạt việc: chạy test, build, rồi đưa lên môi trường staging.",
+    "Mỗi nhánh code được [integrate|3] liên tục vào nhánh chính, lỗi được phát hiện ngay trong ngày thay vì dồn tới cuối tháng. Nếu bản mới có vấn đề, chỉ cần bấm một nút để [rollback|5] về bản cũ trong vòng hai phút.",
+    "Ba tháng sau, team phát hành [frequent|7] hơn hẳn, mỗi tuần ba bốn lần, mà không ai phải thức khuya. Anh DevOps giờ có thời gian đi học thêm, còn buổi tối deploy thì đã thành chuyện kể cho người mới nghe."
+  ],
+  "vocab": [
+    {"w": "pipeline", "ipa": "*ˈpaɪp*.laɪn", "pos": "n", "mean": "đường ống; quy trình nối tiếp tự động", "syn": "≈ workflow · in the pipeline (đang được chuẩn bị)", "ex": "Our CI **pipeline** runs all tests automatically.", "hook": "**pipe** (ống) + **line** → nước chảy qua từng đoạn ống", "trap": "TOEIC: **in the pipeline** = đang chuẩn bị, sắp ra mắt"},
+    {"w": "deploy", "ipa": "dɪ*ˈplɔɪ*", "pos": "v", "mean": "triển khai, đưa lên môi trường chạy thật", "syn": "≈ release, roll out · (n) deployment", "ex": "We **deploy** new code every Friday.", "hook": "nghĩa gốc: triển khai quân → đưa code ra “chiến trường”", "trap": "nhấn PLOY"},
+    {"w": "integrate", "ipa": "*ˈɪn*.tə.ɡreɪt", "pos": "v", "mean": "tích hợp, hợp nhất", "syn": "≈ combine, merge · integrate **with / into** · (n) integration", "ex": "The app **integrates** with Google Calendar.", "hook": "**integer** (số nguyên) → làm thành một khối nguyên", "trap": "nhấn IN; CI = **Continuous Integration**"},
+    {"w": "trigger", "ipa": "*ˈtrɪɡ*.ɚ", "pos": "v, n", "mean": "kích hoạt; cò súng, tác nhân", "syn": "≈ set off, cause", "ex": "Pushing to main **triggers** a new build.", "hook": "**trigger** = cò súng → bóp cò là chạy", "trap": "nhấn TRIG"},
+    {"w": "rollback", "ipa": "*ˈroʊl*.bæk", "pos": "n, v", "mean": "quay về bản cũ; cắt giảm", "syn": "≈ revert · (v) roll back (viết rời)", "ex": "We did a **rollback** after the release failed.", "hook": "**roll** (lăn) + **back** (lại)", "trap": "danh từ viết liền; động từ viết rời **roll back**"},
+    {"w": "manual", "ipa": "*ˈmæn*.ju.əl", "pos": "adj, n", "toeic": true, "mean": "thủ công, bằng tay; sách hướng dẫn", "syn": "≈ by hand · ≠ automatic · user manual", "ex": "Manual testing takes too much time.", "hook": "manu (tay, như **manufacture**) → làm bằng tay", "trap": "TOEIC: **instruction manual** = sách hướng dẫn"},
+    {"w": "frequent", "ipa": "*ˈfriː*.kwənt", "pos": "adj", "toeic": true, "mean": "thường xuyên", "syn": "≈ regular, common · (adv) frequently · (n) frequency", "ex": "He is a **frequent** visitor to our store.", "hook": "**FAQ** = **Frequently** Asked Questions", "trap": "TOEIC: **frequent flyer** = khách bay thường xuyên"}
+  ],
+  "stress": [
+    "de·**PLOY** -> de·**PLOY**·ment",
+    "**IN**·te·grate -> in·te·**GRA**·tion",
+    "**FRE**·quent -> **FRE**·quen·cy",
+    "**ROLL**·back ((n)) <-> roll **BACK** ((v))"
+  ],
+  "rules": [
+    "CI/CD = **Continuous Integration / Continuous Delivery** (tích hợp liên tục / phân phối liên tục)."
+  ],
+  "quiz": {
+    "bank": ["pipeline", "integrate", "trigger", "manual", "frequent"],
+    "items": [
+      ["Please read the instruction ___ before using the device.", "manual"],
+      ["Several new products are in the ___ for next year.", "pipeline"],
+      ["Stress can ___ headaches in some people.", "trigger"],
+      ["The new software will ___ easily with our current system.", "integrate"],
+      ["The airline offers rewards to ___ flyers.", "frequent"]
+    ]
+  }
+}
+]

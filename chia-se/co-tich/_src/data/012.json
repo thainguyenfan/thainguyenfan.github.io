@@ -1,0 +1,59 @@
+[
+{
+  "no": 12, "title_vi": "Chú Cuội cung trăng", "title_en": "Cuoi on the Moon", "age": "5+",
+  "cover_bg": "night",
+  "cover": [["moon", 2, 2, 80, 80], ["banyan", 56, 46, 60, 64], ["man", 92, 74, 24, 40]],
+  "story": [
+    {
+      "text": "Ngày xưa, có anh tiều phu tên là Cuội. Một hôm vào rừng, Cuội thấy một con [tiger|1] mẹ nhai một chiếc [leaf|2] rồi đắp lên vết thương của hổ con. Hổ con liền tỉnh lại.",
+      "alt": "Cuội nấp nhìn hổ mẹ cứu hổ con bằng lá cây",
+      "scene": {"bg": "land", "items": [["man", 8, 50, 48, 84], ["tiger", 66, 36, 116, 112], ["leaf", 188, 20, 42, 42]]}
+    },
+    {
+      "text": "Cuội biết đó là một cây [tree|3] thuốc quý, liền đào về trồng ở góc vườn. Anh dùng lá cây cứu sống được rất nhiều người.",
+      "alt": "Cuội trồng cây đa thuốc ở góc vườn",
+      "scene": {"bg": "land", "items": [["man", 36, 50, 48, 84], ["banyan", 92, 10, 124, 134], ["kid", 200, 70, 34, 58]]}
+    },
+    {
+      "text": "Cuội dặn vợ: “Nhớ tưới [water|4] sạch cho cây, đừng tưới nước bẩn, kẻo cây bay lên trời mất.” Nhưng vợ Cuội rất hay quên.",
+      "alt": "Vợ Cuội đứng cạnh cây đa với giọt nước",
+      "scene": {"bg": "land", "items": [["woman", 30, 52, 48, 84], ["water", 78, 84, 40, 40], ["banyan", 112, 10, 124, 134]]}
+    },
+    {
+      "text": "Một hôm, vợ Cuội quên mất, đổ nước bẩn vào gốc cây. Cây đa bỗng rung rinh, bật gốc, bay vút lên [sky|5]. Cuội chạy về, vội níu lấy rễ cây và bị kéo bay theo.",
+      "alt": "Cây đa bay lên trời, Cuội níu rễ cây",
+      "scene": {"bg": "sky", "items": [["banyan", 80, 0, 104, 112], ["man", 116, 96, 30, 50, "rot:12"]]}
+    },
+    {
+      "text": "Cây đa bay mãi, bay mãi, lên tới cung [moon|6]. Từ đó, chú Cuội ngồi dưới gốc cây đa trên mặt trăng. Đêm rằm, nhìn lên trăng, ta thấy bóng chú Cuội.",
+      "alt": "Chú Cuội ngồi dưới gốc cây đa trên mặt trăng",
+      "scene": {"bg": "night", "items": [["moon", 14, 6, 112, 112], ["banyan", 128, 40, 76, 82], ["man", 196, 74, 28, 46]]}
+    }
+  ],
+  "vocab": [
+    {"w": "tiger", "ipa": "*ˈtaɪ*.ɡɚ", "pos": "n", "icon": "tiger", "mean": "con hổ", "ex": "The **tiger** has black stripes.", "ex_vi": "Con hổ có vằn đen.", "tip": "{aɪ} giống “ai”: TAI-gơ."},
+    {"w": "leaf", "ipa": "*liːf*", "pos": "n", "icon": "leaf", "mean": "chiếc lá", "ex": "The **leaf** is green.", "ex_vi": "Chiếc lá màu xanh.", "tip": "Số nhiều: **leaves** {liːvz}."},
+    {"w": "tree", "ipa": "*triː*", "pos": "n", "icon": "banyan", "mean": "cái cây", "ex": "This **tree** is very big.", "ex_vi": "Cái cây này rất to.", "tip": "Kéo dài âm {iː}: “tri-i”."},
+    {"w": "water", "ipa": "*ˈwɑː*.tɚ", "pos": "n", "icon": "water", "mean": "nước", "ex": "I drink **water**.", "ex_vi": "Tớ uống nước.", "tip": "Giọng Mỹ: “t” giữa từ đọc nhẹ như “đ”: “WA-đơ”."},
+    {"w": "sky", "ipa": "*skaɪ*", "pos": "n", "icon": "sky", "mean": "bầu trời", "ex": "The **sky** is blue.", "ex_vi": "Bầu trời màu xanh.", "tip": "Âm {sk} đọc liền: “s-kai”."},
+    {"w": "moon", "ipa": "*muːn*", "pos": "n", "icon": "moon", "mean": "mặt trăng", "ex": "The **moon** is bright.", "ex_vi": "Mặt trăng sáng.", "tip": "Kéo dài {uː}: “mu-un”."}
+  ],
+  "retell": [
+    {"en": "Cuoi sees a **tiger** in the forest.", "vi": "Cuội nhìn thấy một con hổ trong rừng."},
+    {"en": "The tiger uses a magic **leaf**.", "vi": "Con hổ dùng một chiếc lá thần."},
+    {"en": "Cuoi takes the magic **tree** home.", "vi": "Cuội mang cây thần về nhà."},
+    {"en": "His wife gives the tree dirty **water**.", "vi": "Vợ anh tưới nước bẩn cho cây."},
+    {"en": "The tree flies up into the **sky**.", "vi": "Cái cây bay lên trời."},
+    {"en": "Cuoi goes with it to the **moon**.", "vi": "Cuội bay theo lên mặt trăng."}
+  ],
+  "quiz": [
+    {"icon": "tiger", "options": ["tiger", "moon", "leaf"], "answer": "tiger"},
+    {"icon": "moon", "options": ["tree", "moon", "water"], "answer": "moon"},
+    {"icon": "leaf", "options": ["sky", "tiger", "leaf"], "answer": "leaf"},
+    {"icon": "water", "options": ["water", "leaf", "sky"], "answer": "water"},
+    {"icon": "sky", "options": ["moon", "sky", "tree"], "answer": "sky"},
+    {"icon": "banyan", "options": ["tree", "water", "tiger"], "answer": "tree"}
+  ],
+  "moral": {"vi": "Hãy nhớ lời dặn dò và cẩn thận trong mọi việc.", "en": "Listen carefully and remember."}
+}
+]

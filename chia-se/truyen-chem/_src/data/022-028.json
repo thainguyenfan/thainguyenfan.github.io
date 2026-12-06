@@ -1,0 +1,261 @@
+[
+{
+  "no": 22, "title_vi": "Đi công tác Singapore", "title_en": "A Business Trip to Singapore", "topic": "Công tác",
+  "story": [
+    "Lần đầu được cử đi công tác nước ngoài, tôi sang Singapore [attend|4] một [conference|3] về điện toán đám mây trong ba ngày. Chị admin gửi trước cho tôi [itinerary|1] chi tiết: giờ bay, lịch hội thảo, cả giờ ăn tối với đối tác.",
+    "[accommodation|2] là một khách sạn ngay cạnh trung tâm hội nghị, đi bộ năm phút. Chị dặn đi dặn lại: “Giữ hết [receipt|6] nhé, taxi, ăn uống, kể cả chai nước. Về công ty mới [reimburse|7] được.”",
+    "Ba ngày trôi qua rất nhanh. Tôi học được nhiều và quen thêm vài người cùng ngành. Hôm về, giờ [departure|5] là sáu giờ sáng, tôi suýt ngủ quên vì đêm trước đi ăn với đối tác tới khuya.",
+    "Về tới nơi, tôi mở ví ra: hóa đơn nhàu nát, có tờ còn bị ướt. Mất cả buổi chiều để dán từng tờ vào báo cáo chi phí. Lần sau, tôi sẽ chụp ảnh hóa đơn ngay khi nhận."
+  ],
+  "vocab": [
+    {"w": "itinerary", "ipa": "aɪ*ˈtɪn*.ə.rer.i", "pos": "n", "toeic": true, "mean": "lịch trình chuyến đi", "syn": "≈ schedule, travel plan", "ex": "I’ve emailed you the **itinerary** for your trip.", "hook": "gốc iter = con đường → bản đồ các chặng đường", "trap": "nhấn TIN; âm đầu đọc {aɪ}"},
+    {"w": "accommodation", "ipa": "əˌkɑː.mə*ˈdeɪ*.ʃən", "pos": "n", "toeic": true, "mean": "chỗ ở", "syn": "≈ lodging, housing · (v) accommodate", "ex": "The company will pay for your **accommodation**.", "hook": "hai “c”, hai “m” → phòng đủ rộng cho hai người", "trap": "viết đúng a-cc-o-mm-odation; nhấn DA"},
+    {"w": "conference", "ipa": "*ˈkɑːn*.fɚ.əns", "pos": "n", "toeic": true, "mean": "hội nghị, hội thảo", "syn": "≈ convention, summit · conference call", "ex": "She is speaking at a tech **conference** next week.", "hook": "con (cùng) + fer (mang) → mọi người mang ý tưởng tới", "trap": "nhấn CON; nói nhanh còn 2 âm tiết {ˈkɑːn.frəns}"},
+    {"w": "attend", "ipa": "ə*ˈtend*", "pos": "v", "toeic": true, "mean": "tham dự", "syn": "≈ go to, be present at · (n) attendance · attendee", "ex": "About 500 people **attended** the event.", "hook": "a + tend (hướng về) → hướng tới sự kiện", "trap": "KHÔNG có **to**: attend a meeting"},
+    {"w": "departure", "ipa": "dɪ*ˈpɑːr*.tʃɚ", "pos": "n", "toeic": true, "mean": "sự khởi hành", "syn": "≈ leaving · ≠ arrival · (v) depart", "ex": "Please arrive two hours before **departure**.", "hook": "**depart** (rời đi) + -ure; sân bay có bảng **Departures**", "trap": "-ture đọc {tʃɚ}; nhấn PAR"},
+    {"w": "receipt", "ipa": "rɪ*ˈsiːt*", "pos": "n", "toeic": true, "mean": "hóa đơn, biên lai; sự nhận được", "syn": "≈ proof of purchase · upon receipt = khi nhận được", "ex": "Keep the **receipt** in case you want to return it.", "hook": "**receive** (nhận) → giấy chứng nhận đã nhận tiền", "trap": "chữ **p câm**: {rɪˈsiːt}"},
+    {"w": "reimburse", "ipa": "ˌriː.ɪm*ˈbɝːs*", "pos": "v", "toeic": true, "mean": "hoàn trả (chi phí)", "syn": "≈ pay back · (n) reimbursement", "ex": "The company will **reimburse** your travel costs.", "hook": "re (lại) + im + burse (ví tiền, như **purse**) → trả lại vào ví", "trap": "nhấn BURSE; 3 âm tiết"}
+  ],
+  "stress": [
+    "ac·**COM**·mo·date -> ac·com·mo·**DA**·tion",
+    "con·**FER** -> **CON**·fer·ence",
+    "at·**TEND** -> at·**TEN**·dance -> at·ten·**DEE**",
+    "re·im·**BURSE** -> re·im·**BURSE**·ment"
+  ],
+  "rules": [
+    "Chữ câm: recei**p**t (p câm), đừng đọc thành “ri-xíp”.",
+    "**attend** + sự kiện, không có **to**: attend a conference."
+  ],
+  "quiz": {
+    "bank": ["itinerary", "accommodation", "attend", "receipt", "reimburse"],
+    "items": [
+      ["All employees are required to ___ the safety training.", "attend"],
+      ["Please submit your ___ within 30 days to get your money back.", "receipts"],
+      ["The travel agency will send you a detailed ___.", "itinerary"],
+      ["The price includes flights and ___ for five nights.", "accommodation"],
+      ["We will ___ you for any expenses related to the trip.", "reimburse"]
+    ]
+  }
+},
+{
+  "no": 23, "title_vi": "Cuộc họp online giật lag", "title_en": "The Laggy Video Call", "topic": "Giao tiếp · Họp online",
+  "story": [
+    "Mười giờ sáng, cuộc họp online với khách hàng Úc có tám [participant|5]. Vừa bắt đầu trình bày thì hình của tôi đứng im, tiếng thì rè rè. [connection|1] internet ở nhà lại trở chứng.",
+    "Đứa em đang xem phim 4K ở phòng bên, chiếm hết [bandwidth|4]. Tôi vội tắt camera, nhắn em dừng phim. Cùng lúc đó, tiếng máy khoan nhà hàng xóm vang lên, tôi phải [mute|3] micro liên tục.",
+    "Khách bên kia thì cứ phải [interrupt|2] để hỏi lại: “Sorry, could you repeat that?” Sau mười lăm phút, anh PM đề nghị: “Hay mình [reschedule|6] sang chiều nay nhé?”",
+    "Tôi gửi email xin lỗi khách vì sự [inconvenience|7]. Chiều đó tôi lên văn phòng họp lại, mọi thứ suôn sẻ. Tối về, tôi đăng ký ngay gói internet mạnh gấp đôi."
+  ],
+  "vocab": [
+    {"w": "connection", "ipa": "kə*ˈnek*.ʃən", "pos": "n", "mean": "kết nối; mối quan hệ", "syn": "≈ link · (v) connect · internet connection", "ex": "The **connection** keeps dropping.", "hook": "**connect** (kết nối) + -ion", "trap": "nhấn NEC; “-ction” đọc {kʃən}"},
+    {"w": "interrupt", "ipa": "ˌɪn.tə*ˈrʌpt*", "pos": "v", "mean": "ngắt lời, làm gián đoạn", "syn": "≈ cut in, disrupt · (n) interruption", "ex": "Sorry to **interrupt**, but can I ask a question?", "hook": "inter (giữa) + rupt (vỡ, như **erupt**) → làm vỡ ngang giữa", "trap": "nhấn RUPT; câu lịch sự: “Sorry to interrupt, but…”"},
+    {"w": "mute", "ipa": "*mjuːt*", "pos": "v, adj", "mean": "tắt tiếng", "syn": "≈ silence · ≠ unmute · on mute", "ex": "Please **mute** your microphone when you’re not speaking.", "hook": "nút **mute** trên remote tivi", "trap": "“u” đọc {juː}; câu quen thuộc: “You’re on mute!”"},
+    {"w": "bandwidth", "ipa": "*ˈbænd*.wɪdθ", "pos": "n", "mean": "băng thông; (nghĩa bóng) thời gian, sức lực", "syn": "≈ capacity · I don’t have the bandwidth = tôi không còn sức", "ex": "Video calls use a lot of **bandwidth**.", "hook": "**band** (dải) + **width** (độ rộng) → độ rộng của dải truyền", "trap": "cụm {dθ} cuối: sau {d} đưa lưỡi ra giữa răng"},
+    {"w": "participant", "ipa": "pɑːr*ˈtɪs*.ə.pənt", "pos": "n", "toeic": true, "mean": "người tham gia", "syn": "≈ attendee · (v) participate **in**", "ex": "Each **participant** will receive a certificate.", "hook": "**part** (phần) → người có phần trong sự kiện", "trap": "nhấn TIC: par·TIC·i·pant"},
+    {"w": "reschedule", "ipa": "ˌriː*ˈskedʒ*.uːl", "pos": "v", "toeic": true, "mean": "dời lịch, đổi lịch", "syn": "≈ move, rearrange · reschedule **for** + thời gian", "ex": "Can we **reschedule** the meeting for Thursday?", "hook": "re (lại) + **schedule** (lên lịch)", "trap": "Mỹ “sch” đọc {sk}; Anh đọc {ʃ}"},
+    {"w": "inconvenience", "ipa": "ˌɪn.kən*ˈviː*.ni.əns", "pos": "n", "toeic": true, "mean": "sự bất tiện", "syn": "≈ trouble, nuisance · (adj) inconvenient", "ex": "We apologize for any **inconvenience**.", "hook": "in (không) + **convenience** (tiện lợi)", "trap": "nhấn VE {ˈviː}; 5 âm tiết"}
+  ],
+  "stress": [
+    "con·**NECT** -> con·**NEC**·tion",
+    "par·**TIC**·i·pate -> par·tic·i·**PA**·tion",
+    "**SCHED**·ule -> re·**SCHED**·ule",
+    "con·**VEN**·ient -> in·con·**VEN**·ience"
+  ],
+  "rules": [
+    "Tiền tố **re-, in-, un-** không làm đổi trọng âm của từ gốc."
+  ],
+  "quiz": {
+    "bank": ["connection", "interrupt", "participant", "reschedule", "inconvenience"],
+    "items": [
+      ["The road repairs may cause some ___ to drivers.", "inconvenience"],
+      ["Please don’t ___ the speaker during the presentation.", "interrupt"],
+      ["The dentist’s office called to ___ my appointment.", "reschedule"],
+      ["All ___ must register before the workshop begins.", "participants"],
+      ["The hotel offers a free high-speed internet ___.", "connection"]
+    ]
+  }
+},
+{
+  "no": 24, "title_vi": "Lên kế hoạch sprint", "title_en": "Sprint Planning", "topic": "Agile · Kế hoạch",
+  "story": [
+    "Sáng thứ Hai đầu sprint, cả team ngồi trước bảng Jira. Product Owner kéo ra hai mươi ticket ưu tiên cao nhất từ [backlog|1] và hỏi: “Sprint này mình làm được bao nhiêu?”",
+    "Chúng tôi lần lượt [estimate|2] từng ticket bằng story point. Ticket “thêm nút xuất PDF” nghe thì đơn giản, nhưng anh Bình chỉ ra [complexity|6] thật sự: phải hỗ trợ tiếng Việt có dấu và mười loại báo cáo.",
+    "Tổng cộng hai mươi ticket là chín mươi point, trong khi [capacity|3] của team chỉ khoảng sáu mươi, vì có một bạn nghỉ phép. Làm hết là không [feasible|4].",
+    "Cuối cùng team [commit|5] mười bốn ticket. Đó là một [trade-off|7] hợp lý: Product Owner hơi tiếc, nhưng chị nói thà hứa ít mà làm được còn hơn hứa nhiều rồi trễ."
+  ],
+  "vocab": [
+    {"w": "backlog", "ipa": "*ˈbæk*.lɑːɡ", "pos": "n", "toeic": true, "mean": "danh sách việc tồn đọng, chờ làm", "syn": "≈ pending work · product backlog", "ex": "We have a huge **backlog** of orders.", "hook": "**back** (phía sau) + **log** (khúc gỗ) → đống gỗ chất phía sau chờ xử lý", "trap": "TOEIC: **a backlog of orders** = đơn hàng tồn; nhấn BACK"},
+    {"w": "estimate", "ipa": "*ˈes*.tə.meɪt", "pos": "v, n", "toeic": true, "mean": "ước tính, ước lượng", "syn": "≈ calculate, guess · rough estimate", "ex": "We **estimate** the project will take three months.", "hook": "đo “mét” bằng mắt → ước lượng", "trap": "động từ đuôi {meɪt}, danh từ đuôi {mət}"},
+    {"w": "capacity", "ipa": "kə*ˈpæs*.ə.ti", "pos": "n", "toeic": true, "mean": "năng lực, sức chứa, công suất", "syn": "≈ ability, volume · at full capacity", "ex": "The factory is working at full **capacity**.", "hook": "cùng gốc với **capable** (có khả năng)", "trap": "nhấn PA: ca·PAC·i·ty; “c” giữa đọc {s}"},
+    {"w": "feasible", "ipa": "*ˈfiː*.zə.bəl", "pos": "adj", "mean": "khả thi", "syn": "≈ possible, realistic · (n) feasibility study", "ex": "Is it **feasible** to finish by Friday?", "hook": "nghe như “phi-dơ-bồ” → “phi” được tới đích", "trap": "“s” đọc {z}; nhấn FEA"},
+    {"w": "commit", "ipa": "kə*ˈmɪt*", "pos": "v", "toeic": true, "mean": "cam kết; (git) lưu thay đổi", "syn": "≈ promise, pledge · be committed **to** · (n) commitment", "ex": "The team **committed** to delivering ten features.", "hook": "**git commit** = chốt thay đổi → chốt lời hứa", "trap": "nhấn MIT; quá khứ gấp đôi “t”: **committed**"},
+    {"w": "complexity", "ipa": "kəm*ˈplek*.sə.ti", "pos": "n", "mean": "độ phức tạp", "syn": "≈ difficulty · (adj) complex", "ex": "We underestimated the **complexity** of the task.", "hook": "**complex** (phức tạp) + -ity", "trap": "trọng âm nhảy: COM·plex → com·PLEX·i·ty"},
+    {"w": "trade-off", "ipa": "*ˈtreɪd*.ɔːf", "pos": "n", "mean": "sự đánh đổi", "syn": "≈ compromise, balance · a trade-off **between** A and B", "ex": "There’s always a **trade-off** between speed and quality.", "hook": "**trade** (trao đổi) + **off** → đổi cái này lấy cái kia", "trap": "nhấn TRADE; cũng viết **tradeoff**"}
+  ],
+  "stress": [
+    "**COM**·plex -> com·**PLEX**·i·ty",
+    "**CA**·pa·ble -> ca·**PAC**·i·ty",
+    "com·**MIT** -> com·**MIT**·ment",
+    "**FEA**·si·ble -> fea·si·**BIL**·i·ty"
+  ],
+  "rules": [
+    "Động từ 2 âm tiết nhấn âm sau (com**MIT**, pre**FER**) thì gấp đôi phụ âm cuối: commi**tt**ed, prefe**rr**ed."
+  ],
+  "quiz": {
+    "bank": ["backlog", "estimate", "capacity", "feasible", "commit"],
+    "items": [
+      ["The stadium has a seating ___ of 40,000.", "capacity"],
+      ["Experts ___ that sales will grow by 8% this year.", "estimate"],
+      ["The company is ___ to reducing its energy use.", "committed"],
+      ["The engineers are studying whether the plan is ___.", "feasible"],
+      ["The warehouse has a large ___ of unfilled orders.", "backlog"]
+    ]
+  }
+},
+{
+  "no": 25, "title_vi": "Nộp đơn nghỉ việc", "title_en": "Handing In My Resignation", "topic": "Sự nghiệp",
+  "story": [
+    "Sau bốn năm ở công ty đầu tiên, tôi nhận được một [opportunity|2] mới: vị trí tech lead ở một công ty lớn hơn. Tôi đã quyết định [resign|1], nhưng nghĩ tới lúc nói với sếp là tim đập thình thịch.",
+    "Tôi xin gặp riêng chị quản lý, nộp đơn và nói tôi sẽ làm đủ thời gian [notice|3] ba mươi ngày. Chị im lặng một lúc, rồi hỏi tôi có muốn ở lại nếu được tăng lương không. Tôi cảm ơn, nhưng vẫn giữ quyết định.",
+    "Tôi nói thật lòng mình rất [grateful|4]: chị là người nhận tôi lúc mới ra trường, dạy tôi từ cách viết code tới cách nói chuyện với khách. Ba mươi ngày sau đó, tôi dồn sức cho việc [handover|5]: viết tài liệu, kèm người thay thế, ghi lại mọi thứ chỉ mình tôi biết.",
+    "Ngày cuối, team tặng tôi một chiếc cốc in hình con bug. Tôi không [regret|6] quyết định của mình, nhưng vẫn rơm rớm nước mắt khi bước ra khỏi tòa nhà."
+  ],
+  "vocab": [
+    {"w": "resign", "ipa": "rɪ*ˈzaɪn*", "pos": "v", "toeic": true, "mean": "từ chức, nghỉ việc", "syn": "≈ quit, step down · resign **from** · (n) resignation", "ex": "She **resigned** from her job last month.", "hook": "re + **sign** → ký một lần cuối: ký đơn nghỉ", "trap": "“s” đọc {z}, “g” câm; khác **re-sign** (ký lại) {ˌriːˈsaɪn}"},
+    {"w": "opportunity", "ipa": "ˌɑː.pɚ*ˈtuː*.nə.ti", "pos": "n", "toeic": true, "mean": "cơ hội", "syn": "≈ chance, opening · job opportunity", "ex": "This is a great **opportunity** to learn new skills.", "hook": "op + **port** (cảng) → tàu vào đúng cảng, gặp thời cơ", "trap": "nhấn TU: op·por·TU·ni·ty"},
+    {"w": "notice", "ipa": "*ˈnoʊ*.tɪs", "pos": "n, v", "toeic": true, "mean": "thời gian báo trước; thông báo; (v) để ý", "syn": "≈ warning, announcement · give notice", "ex": "You must give at least 30 days’ **notice**.", "hook": "**note** (ghi chú) → giấy ghi báo trước", "trap": "TOEIC: **until further notice** = cho tới khi có thông báo mới"},
+    {"w": "grateful", "ipa": "*ˈɡreɪt*.fəl", "pos": "adj", "mean": "biết ơn", "syn": "≈ thankful · grateful **for** sth / **to** sb · (n) gratitude", "ex": "I’m very **grateful** for your help.", "hook": "lòng biết ơn **great** + **full** (đầy)", "trap": "viết **grate**ful, không phải “great”ful"},
+    {"w": "handover", "ipa": "*ˈhænd*.oʊ.vɚ", "pos": "n", "mean": "sự bàn giao", "syn": "≈ transfer · (v) hand over (viết rời)", "ex": "Please prepare a **handover** document for your replacement.", "hook": "**hand** (tay) + **over** (qua) → trao qua tay", "trap": "danh từ viết liền, nhấn HAND; động từ **hand OVER** viết rời"},
+    {"w": "regret", "ipa": "rɪ*ˈɡret*", "pos": "v, n", "toeic": true, "mean": "hối tiếc; (thư trang trọng) rất tiếc", "syn": "≈ be sorry · (adj) regrettable", "ex": "We **regret** to inform you that the event is canceled.", "hook": "nghe như “ri-grét” → tiếc “rét” cả người", "trap": "TOEIC: **We regret to inform you** = chúng tôi rất tiếc phải báo"}
+  ],
+  "stress": [
+    "re·**SIGN** -> res·ig·**NA**·tion",
+    "op·por·**TUNE** -> op·por·**TU**·ni·ty",
+    "re·**GRET** -> re·**GRET**·ta·ble",
+    "**HAND**·o·ver ((n)) <-> hand **O**·ver ((v))"
+  ],
+  "rules": [
+    "**regret to do** (rất tiếc phải làm, văn trang trọng) ≠ **regret doing** (hối tiếc vì đã làm)."
+  ],
+  "quiz": {
+    "bank": ["resign", "opportunity", "notice", "grateful", "regret"],
+    "items": [
+      ["We ___ to inform you that your application was unsuccessful.", "regret"],
+      ["The office will be closed until further ___.", "notice"],
+      ["Mr. Tanaka decided to ___ after ten years as CEO.", "resign"],
+      ["We are ___ for your continued support.", "grateful"],
+      ["The internship is an excellent ___ to gain experience.", "opportunity"]
+    ]
+  }
+},
+{
+  "no": 26, "title_vi": "Khách đổi yêu cầu phút chót", "title_en": "Last-Minute Changes", "topic": "Dự án · Thay đổi",
+  "story": [
+    "Hai ngày trước khi bàn giao, khách gửi email: “Bên em muốn [modify|1] màn hình thanh toán, thêm ví điện tử và đổi luôn luồng đăng ký.” Cả team nhìn nhau ngán ngẩm.",
+    "Anh BA mở lại bản [specification|2] đã ký hai tháng trước: không hề có ví điện tử. Anh phân tích [impact|3]: phải sửa ba màn hình, viết lại phần kết nối thanh toán, test lại toàn bộ. Ít nhất hai tuần.",
+    "PM gửi khách bảng báo giá cho phần việc [additional|4], kèm lịch mới. Khách lúc đầu rất [reluctant|6], không muốn trả thêm [charge|5] nào, vì nghĩ đây chỉ là thay đổi “nhỏ thôi mà”.",
+    "Sau một cuộc gọi dài, PM giải thích từng hạng mục bằng số giờ cụ thể. Cuối cùng khách gửi [confirmation|7] bằng email. Bài học: mọi thay đổi phải có giấy trắng mực đen."
+  ],
+  "vocab": [
+    {"w": "modify", "ipa": "*ˈmɑː*.də.faɪ", "pos": "v", "toeic": true, "mean": "sửa đổi, điều chỉnh", "syn": "≈ change, alter · (n) modification", "ex": "We need to **modify** the design slightly.", "hook": "bản **mod** game = bản đã sửa đổi", "trap": "nhấn MO {ˈmɑː}; đuôi {də.faɪ}"},
+    {"w": "specification", "ipa": "ˌspes.ə.fə*ˈkeɪ*.ʃən", "pos": "n", "toeic": true, "mean": "bản đặc tả, thông số kỹ thuật", "syn": "≈ spec, requirements · (v) specify", "ex": "The product must meet all technical **specifications**.", "hook": "**specific** (cụ thể) → mô tả cụ thể từng chi tiết", "trap": "5 âm tiết, nhấn CA; nói tắt là **spec**"},
+    {"w": "impact", "ipa": "*ˈɪm*.pækt", "pos": "n", "toeic": true, "mean": "tác động, ảnh hưởng", "syn": "≈ effect, influence · have an impact **on**", "ex": "The new law will have a big **impact** on small businesses.", "hook": "im + pact (đập vào) → cú va chạm để lại dấu", "trap": "danh từ nhấn IM; động từ có thể nhấn PACT"},
+    {"w": "additional", "ipa": "ə*ˈdɪʃ*.ən.əl", "pos": "adj", "toeic": true, "mean": "thêm, bổ sung", "syn": "≈ extra, further · (n) addition", "ex": "There is an **additional** fee for express delivery.", "hook": "**add** (thêm) + -itional", "trap": "nhấn DI: ad·DI·tion·al"},
+    {"w": "charge", "ipa": "*tʃɑːrdʒ*", "pos": "n, v", "toeic": true, "mean": "phí; (v) tính phí; sạc", "syn": "≈ fee, cost · free of charge = miễn phí", "ex": "Delivery is free of **charge** for orders over $50.", "hook": "**charger** (cục sạc) → “sạc” tiền vào hóa đơn", "trap": "TOEIC: **in charge of** = phụ trách"},
+    {"w": "reluctant", "ipa": "rɪ*ˈlʌk*.tənt", "pos": "adj", "mean": "miễn cưỡng, ngần ngại", "syn": "≈ unwilling, hesitant · reluctant **to** do sth", "ex": "He was **reluctant** to accept the new terms.", "hook": "re (ngược) + luct (vật lộn) → vật lộn chống lại", "trap": "nhấn LUC; “u” đọc {ʌ}"},
+    {"w": "confirmation", "ipa": "ˌkɑːn.fɚ*ˈmeɪ*.ʃən", "pos": "n", "toeic": true, "mean": "sự xác nhận", "syn": "≈ verification, proof · (v) confirm", "ex": "You will receive a **confirmation** email shortly.", "hook": "**confirm** (xác nhận) + -ation", "trap": "trọng âm nhảy: con·FIRM → con·fir·MA·tion"}
+  ],
+  "stress": [
+    "**MOD**·i·fy -> mod·i·fi·**CA**·tion",
+    "spe·**CIF**·ic -> spec·i·fi·**CA**·tion",
+    "con·**FIRM** -> con·fir·**MA**·tion",
+    "ad·**DI**·tion -> ad·**DI**·tion·al"
+  ],
+  "rules": [
+    "**in charge of** = phụ trách · **free of charge** = miễn phí · **charge sb for sth** = tính phí ai cho cái gì."
+  ],
+  "quiz": {
+    "bank": ["modify", "impact", "additional", "charge", "reluctant"],
+    "items": [
+      ["Customers can return items free of ___ within 14 days.", "charge"],
+      ["Many employees are ___ to change their working habits.", "reluctant"],
+      ["The software can be ___ to meet your needs.", "modified"],
+      ["Please contact us if you need ___ information.", "additional"],
+      ["Rising fuel prices have had a serious ___ on airlines.", "impact"]
+    ]
+  }
+},
+{
+  "no": 27, "title_vi": "Viết tài liệu hướng dẫn", "title_en": "Writing a User Guide", "topic": "Phần mềm · Tài liệu",
+  "story": [
+    "Sếp giao tôi viết hướng dẫn cài đặt cho khách hàng không rành IT. Bản đầu tiên tôi viết trong một buổi chiều, đầy [terminology|5] kiểu “deploy container lên cluster”. Đọc lại, chính tôi cũng thấy khó hiểu.",
+    "Anh lead góp ý: trước khi viết, hãy làm một [outline|3]: khách cần làm gì trước, làm gì sau. Mỗi bước chỉ một [instruction|1] ngắn, dùng từ đơn giản. Chỗ nào khó, hãy chụp màn hình để [illustrate|6].",
+    "Tôi ngồi [revise|7] ba lần. Lần cuối, tôi nhờ mẹ, người chỉ biết dùng Zalo, làm theo hướng dẫn. Mẹ làm tới bước bảy thì hỏi: “Nút Settings nằm đâu con?” Tôi thêm ảnh chỉ đúng vị trí nút đó.",
+    "Bản cuối ngắn hơn một nửa, nhưng [straightforward|4] và [accurate|2] hơn hẳn. Tháng đó, số ticket hỗ trợ về cài đặt giảm sáu mươi phần trăm."
+  ],
+  "vocab": [
+    {"w": "instruction", "ipa": "ɪn*ˈstrʌk*.ʃən", "pos": "n", "toeic": true, "mean": "lời hướng dẫn, chỉ dẫn", "syn": "≈ direction, guideline · follow the instructions", "ex": "Please read the **instructions** carefully before use.", "hook": "**instructor** (người hướng dẫn) → lời của người hướng dẫn", "trap": "hay dùng số nhiều; nhấn STRUC"},
+    {"w": "accurate", "ipa": "*ˈæk*.jɚ.ət", "pos": "adj", "toeic": true, "mean": "chính xác", "syn": "≈ correct, precise · ≠ inaccurate · (n) accuracy", "ex": "Make sure the data is **accurate**.", "hook": "“**a cure**” → chữa đúng bệnh, chính xác", "trap": "nhấn AC; đuôi -ate đọc {ət}"},
+    {"w": "outline", "ipa": "*ˈaʊt*.laɪn", "pos": "n, v", "toeic": true, "mean": "dàn ý; phác thảo, trình bày sơ lược", "syn": "≈ summary, plan · (v) describe briefly", "ex": "The manager **outlined** the plan for next year.", "hook": "**out** + **line** → vẽ đường viền bên ngoài trước", "trap": "nhấn OUT"},
+    {"w": "straightforward", "ipa": "ˌstreɪt*ˈfɔːr*.wɚd", "pos": "adj", "mean": "đơn giản, dễ hiểu; thẳng thắn", "syn": "≈ simple, clear · ≠ complicated", "ex": "The installation process is **straightforward**.", "hook": "**straight** (thẳng) + **forward** (phía trước) → đi thẳng một mạch", "trap": "“gh” câm; nhấn FOR"},
+    {"w": "terminology", "ipa": "ˌtɝː.mə*ˈnɑː*.lə.dʒi", "pos": "n", "mean": "thuật ngữ", "syn": "≈ jargon, vocabulary", "ex": "Avoid technical **terminology** when talking to clients.", "hook": "**term** (thuật ngữ) + -ology (môn học)", "trap": "nhấn NOL: ter·mi·NOL·o·gy"},
+    {"w": "illustrate", "ipa": "*ˈɪl*.ə.streɪt", "pos": "v", "mean": "minh họa", "syn": "≈ show, demonstrate · (n) illustration", "ex": "These charts **illustrate** our sales growth.", "hook": "**illustration** = tranh minh họa", "trap": "Mỹ nhấn IL: IL·lus·trate"},
+    {"w": "revise", "ipa": "rɪ*ˈvaɪz*", "pos": "v", "toeic": true, "mean": "sửa lại, chỉnh sửa", "syn": "≈ edit, update · (n) revision · revised version", "ex": "Please **revise** the report and send it back.", "hook": "re (lại) + vise (nhìn, như **vision**) → nhìn lại để sửa", "trap": "“s” đọc {z}; Anh-Anh còn nghĩa “ôn bài”"}
+  ],
+  "stress": [
+    "**AC**·cu·rate -> **AC**·cu·ra·cy ((giữ nguyên))",
+    "**IL**·lus·trate -> il·lus·**TRA**·tion",
+    "re·**VISE** -> re·**VI**·sion",
+    "**TERM** -> ter·mi·**NOL**·o·gy"
+  ],
+  "rules": [
+    "Đuôi **-ology**: luôn nhấn âm **-OL-** (tech**NOL**ogy, termi**NOL**ogy, psy**CHOL**ogy)."
+  ],
+  "quiz": {
+    "bank": ["instruction", "accurate", "outline", "straightforward", "revise"],
+    "items": [
+      ["The director ___ her plans for the new branch at the meeting.", "outlined"],
+      ["Follow the ___ on the screen to complete the setup.", "instructions"],
+      ["The ___ budget will be sent to all managers tomorrow.", "revised"],
+      ["Applying for a refund is a ___ process.", "straightforward"],
+      ["The weather forecast was not very ___.", "accurate"]
+    ]
+  }
+},
+{
+  "no": 28, "title_vi": "Tăng tốc ứng dụng", "title_en": "Speeding Up the App", "topic": "Phần mềm · Hiệu năng",
+  "story": [
+    "Người dùng phàn nàn trang danh sách sản phẩm tải mất tám giây. Sếp giao tôi một tuần để [optimize|1] nó. Việc đầu tiên tôi làm không phải sửa code, mà là [measure|5]: mỗi bước mất bao lâu?",
+    "Tôi chạy [benchmark|7] và thấy [bottleneck|2] nằm ở database: mỗi lần tải trang, app gửi tới hai trăm truy vấn nhỏ thay vì một truy vấn lớn. Thêm vào đó, [latency|3] giữa server ở Mỹ và người dùng ở Việt Nam là gần ba trăm mili giây.",
+    "Tôi gộp truy vấn, thêm cache và chuyển ảnh sang CDN đặt ở Singapore. Code mới ngắn hơn và [efficient|4] hơn nhiều.",
+    "Kết quả: thời gian tải giảm từ tám giây xuống một giây rưỡi. Đó là một cải thiện [significant|6], và tỷ lệ khách đặt hàng tăng mười hai phần trăm ngay tuần sau."
+  ],
+  "vocab": [
+    {"w": "optimize", "ipa": "*ˈɑːp*.tə.maɪz", "pos": "v", "mean": "tối ưu hóa", "syn": "≈ improve, fine-tune · (n) optimization", "ex": "We need to **optimize** the database queries.", "hook": "**optimal** (tối ưu) + -ize", "trap": "nhấn OP; “ti” đọc {tə}"},
+    {"w": "bottleneck", "ipa": "*ˈbɑː*.təl.nek", "pos": "n", "mean": "nút thắt cổ chai, điểm nghẽn", "syn": "≈ obstacle, blockage", "ex": "The approval process is the main **bottleneck**.", "hook": "**bottle** (chai) + **neck** (cổ) → cổ chai hẹp làm nước chảy chậm", "trap": "Mỹ: “tt” đọc như “đ” lướt {ˈbɑː.ɾəl}"},
+    {"w": "latency", "ipa": "*ˈleɪ*.tən.si", "pos": "n", "mean": "độ trễ", "syn": "≈ delay, lag · low / high latency", "ex": "Users in Asia experience high **latency**.", "hook": "**late** (muộn) → độ muộn của tín hiệu", "trap": "nhấn LA {ˈleɪ}"},
+    {"w": "efficient", "ipa": "ɪ*ˈfɪʃ*.ənt", "pos": "adj", "toeic": true, "mean": "hiệu quả (không lãng phí)", "syn": "≈ productive, economical · (n) efficiency", "ex": "The new system is faster and more **efficient**.", "hook": "ef + fic (làm, như **factory**) → làm ra nhiều mà tốn ít", "trap": "**efficient** (ít lãng phí) ≠ **effective** (đạt mục tiêu)"},
+    {"w": "measure", "ipa": "*ˈmeʒ*.ɚ", "pos": "v, n", "toeic": true, "mean": "đo lường; (n) biện pháp", "syn": "≈ calculate · take measures = áp dụng biện pháp", "ex": "We **measure** customer satisfaction every month.", "hook": "**measuring tape** = thước dây", "trap": "“s” đọc {ʒ} như **pleasure**; TOEIC: **safety measures**"},
+    {"w": "significant", "ipa": "sɪɡ*ˈnɪf*.ə.kənt", "pos": "adj", "toeic": true, "mean": "đáng kể, quan trọng", "syn": "≈ considerable · (adv) significantly", "ex": "There was a **significant** increase in sales.", "hook": "**sign** (dấu hiệu) → đủ lớn để thành dấu hiệu", "trap": "nhấn NIF; “g” ở đây đọc rõ {ɡ}"},
+    {"w": "benchmark", "ipa": "*ˈbentʃ*.mɑːrk", "pos": "n, v", "mean": "điểm chuẩn, phép đo so sánh", "syn": "≈ standard, reference point", "ex": "Run a **benchmark** before and after the change.", "hook": "**bench** (bàn thợ) + **mark** (vạch) → vạch khắc làm chuẩn đo", "trap": "nhấn BENCH"}
+  ],
+  "stress": [
+    "**OP**·ti·mize -> op·ti·mi·**ZA**·tion",
+    "ef·**FI**·cient -> ef·**FI**·cien·cy",
+    "sig·**NIF**·i·cant -> sig·**NIF**·i·cance",
+    "**MEA**·sure -> **MEA**·sure·ment"
+  ],
+  "rules": [
+    "**efficient** = làm nhanh, ít tốn kém · **effective** = đạt được kết quả mong muốn."
+  ],
+  "quiz": {
+    "bank": ["optimize", "bottleneck", "efficient", "measure", "significant"],
+    "items": [
+      ["The new machines are more energy-___ than the old ones.", "efficient"],
+      ["The company saw a ___ drop in costs after the change.", "significant"],
+      ["Slow approvals are the biggest ___ in our process.", "bottleneck"],
+      ["We use surveys to ___ customer satisfaction.", "measure"],
+      ["The website was ___ for mobile devices.", "optimized"]
+    ]
+  }
+}
+]

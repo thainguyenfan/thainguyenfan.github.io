@@ -1,0 +1,59 @@
+[
+{
+  "no": 15, "title_vi": "Cóc kiện trời", "title_en": "The Toad and the King of the Sky", "age": "5+",
+  "cover": [["drum", 50, 10, 66, 66], ["frog", 6, 52, 64, 64]],
+  "story": [
+    {
+      "text": "Ngày xưa, có một năm trời không có [rain|1], hạn hán kéo dài. Cây cỏ chết khô, sông hồ cạn nứt, muông thú khát nước.",
+      "alt": "Mặt trời chói chang, khu rừng khô hạn",
+      "scene": {"bg": "land", "items": [["forest", 0, 30, 110, 110], ["sky", 130, 0, 96, 96]]}
+    },
+    {
+      "text": "Một con [toad|2] nhỏ bé quyết định lên [sky|3] kiện ông Trời, đòi Trời phải làm mưa.",
+      "alt": "Chú cóc nhìn lên bầu trời",
+      "scene": {"bg": "land", "items": [["frog", 36, 70, 72, 72], ["sky", 130, 4, 100, 100]]}
+    },
+    {
+      "text": "Trên đường đi, cóc rủ thêm cua, gấu, cáo, đàn [bees|4|biːz] và cả [tiger|5] cùng đi. Ai cũng muốn trời mưa.",
+      "alt": "Cóc đi cùng đàn ong và con hổ",
+      "scene": {"bg": "land", "items": [["frog", 8, 82, 54, 54], ["bee", 58, 18, 54, 54], ["bee", 104, 42, 38, 38], ["tiger", 130, 36, 110, 104]]}
+    },
+    {
+      "text": "Đến cửa nhà Trời, cóc đánh ba hồi [drum|6] thật to. Trời sai gà ra mổ cóc, sai chó ra cắn, sai thần sấm ra đánh, nhưng đều bị các bạn của cóc đánh bại.",
+      "alt": "Cóc đánh trống trước cửa nhà Trời",
+      "scene": {"bg": "sky", "items": [["drum", 40, 40, 90, 90], ["frog", 126, 80, 56, 56], ["chicken", 180, 66, 56, 56, "flip"]]}
+    },
+    {
+      "text": "Ngọc Hoàng, vị [king|7] của nhà trời, đành mời cóc vào và hứa làm mưa ngay. Từ đó, hễ cóc nghiến răng là trời đổ mưa.",
+      "alt": "Ngọc Hoàng hứa làm mưa, cóc vui mừng",
+      "scene": {"bg": "sky", "items": [["king", 36, 36, 58, 98], ["frog", 108, 84, 50, 50], ["rain", 160, 10, 76, 76]]}
+    }
+  ],
+  "vocab": [
+    {"w": "rain", "ipa": "*reɪn*", "pos": "n", "icon": "rain", "mean": "mưa", "ex": "I like the **rain**.", "ex_vi": "Tớ thích mưa.", "tip": "Trời đang mưa: **It is raining.**"},
+    {"w": "toad", "ipa": "*toʊd*", "pos": "n", "icon": "frog", "mean": "con cóc", "ex": "The **toad** is small.", "ex_vi": "Con cóc nhỏ.", "tip": "Cóc là **toad**, ếch là **frog**."},
+    {"w": "sky", "ipa": "*skaɪ*", "pos": "n", "icon": "sky", "mean": "bầu trời", "ex": "The **sky** is blue.", "ex_vi": "Bầu trời màu xanh.", "tip": "Âm {sk} đọc liền: “s-kai”."},
+    {"w": "bee", "ipa": "*biː*", "pos": "n", "icon": "bee", "mean": "con ong", "ex": "The **bee** makes honey.", "ex_vi": "Con ong làm mật.", "tip": "Đọc giống chữ cái **B**."},
+    {"w": "tiger", "ipa": "*ˈtaɪ*.ɡɚ", "pos": "n", "icon": "tiger", "mean": "con hổ", "ex": "The **tiger** has black stripes.", "ex_vi": "Con hổ có vằn đen.", "tip": "{aɪ} giống “ai”: TAI-gơ."},
+    {"w": "drum", "ipa": "*drʌm*", "pos": "n", "icon": "drum", "mean": "cái trống", "ex": "He hits the **drum**.", "ex_vi": "Cậu ấy đánh trống.", "tip": "{dr} đọc liền, gần như “chr”."},
+    {"w": "king", "ipa": "*kɪŋ*", "pos": "n", "icon": "king", "mean": "nhà vua", "ex": "The **king** lives in a big house.", "ex_vi": "Nhà vua sống trong một ngôi nhà to.", "tip": "Âm cuối {ŋ} giống “ng” trong tiếng Việt."}
+  ],
+  "retell": [
+    {"en": "There is no **rain**. Everything is dry.", "vi": "Trời không mưa. Mọi thứ đều khô cạn."},
+    {"en": "A little **toad** goes up to the **sky**.", "vi": "Một chú cóc nhỏ lên trời."},
+    {"en": "**Bees** and a **tiger** go with him.", "vi": "Đàn ong và một con hổ đi cùng cóc."},
+    {"en": "The toad hits the **drum** three times.", "vi": "Cóc đánh trống ba lần."},
+    {"en": "The **king** of the sky is surprised.", "vi": "Vua trời rất ngạc nhiên."},
+    {"en": "He says, “OK, I will make rain.”", "vi": "Ông nói: “Được rồi, ta sẽ làm mưa.”"}
+  ],
+  "quiz": [
+    {"icon": "frog", "options": ["toad", "bee", "drum"], "answer": "toad"},
+    {"icon": "drum", "options": ["rain", "drum", "king"], "answer": "drum"},
+    {"icon": "bee", "options": ["bee", "tiger", "sky"], "answer": "bee"},
+    {"icon": "tiger", "options": ["sky", "toad", "tiger"], "answer": "tiger"},
+    {"icon": "rain", "options": ["rain", "king", "bee"], "answer": "rain"},
+    {"icon": "sky", "options": ["drum", "sky", "toad"], "answer": "sky"}
+  ],
+  "moral": {"vi": "Dù nhỏ bé, nếu biết đoàn kết thì sẽ có sức mạnh lớn.", "en": "Small friends together are strong."}
+}
+]

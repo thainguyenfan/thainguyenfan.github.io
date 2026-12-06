@@ -1,0 +1,60 @@
+[
+{
+  "no": 1, "title_vi": "Cây khế", "title_en": "The Star Fruit Tree", "age": "5+",
+  "cover": [["tree", 4, 14, 84, 100], ["bird", 50, 22, 66, 66, "flip"]],
+  "story": [
+    {
+      "text": "Ngày xưa, có hai [brothers|1|ˈbrʌðɚz] sống cùng nhau. Khi cha mẹ mất, người anh tham lam lấy hết nhà cửa, ruộng vườn. Người em rất [poor|2], chỉ được một túp lều nhỏ và một cây khế.",
+      "alt": "Hai anh em, ngôi nhà to của người anh và túp lều của người em",
+      "scene": {"bg": "land", "items": [["house", 4, 26, 94, 94], ["brothers", 86, 44, 86, 92], ["hut", 160, 44, 78, 78]]}
+    },
+    {
+      "text": "Người em chăm chỉ tưới nước, bắt sâu cho [tree|3] khế. Cây lớn thật nhanh, ra rất nhiều quả, quả nào cũng mọng nước và ngọt lịm.",
+      "alt": "Người em đứng cạnh cây khế sai quả",
+      "scene": {"bg": "land", "items": [["tree", 96, 6, 124, 134], ["kid", 52, 64, 44, 74]]}
+    },
+    {
+      "text": "Một hôm, có một con [bird|4] khổng lồ bay đến [eat|5] khế. Người em buồn rầu: “Chim ơi, nhà tôi chỉ có cây khế này thôi.” Chim đáp: “Ăn một quả, trả cục [gold|6]. May [bag|7] ba gang, mang đi mà đựng.”",
+      "alt": "Con chim lớn đậu cạnh cây khế",
+      "scene": {"bg": "land", "items": [["tree", 14, 8, 116, 134], ["bird", 118, 22, 104, 104, "flip"]]}
+    },
+    {
+      "text": "Hôm sau, chim chở người em bay qua [sea|8] tới một hòn đảo đầy châu báu. Người em chỉ lấy vừa đủ một túi ba gang rồi về. Từ đó, em không còn nghèo nữa.",
+      "alt": "Chim chở người em bay qua biển tới đảo vàng",
+      "scene": {"bg": "sea", "items": [["island", 128, 72, 108, 54], ["gold", 150, 58, 52, 52], ["kid", 34, 0, 38, 62, "rot:-8"], ["bird", 14, 18, 100, 100, "rot:-8"]]}
+    },
+    {
+      "text": "Người anh biết chuyện, liền đổi hết nhà cửa lấy cây khế. Hắn may một cái túi to mười hai gang, nhét thật nhiều vàng. Túi nặng quá, chim bay không nổi, người anh rơi tõm xuống biển sâu.",
+      "alt": "Người anh tham lam với túi vàng to rơi xuống biển",
+      "scene": {"bg": "sea", "items": [["bird", 18, 8, 96, 96, "rot:16"], ["kid2", 120, 52, 40, 66, "rot:24"], ["bag", 150, 72, 76, 76, "rot:-10"]]}
+    }
+  ],
+  "vocab": [
+    {"w": "brother", "ipa": "*ˈbrʌð*.ɚ", "pos": "n", "icon": "brothers", "mean": "anh trai, em trai", "ex": "He is my **brother**.", "ex_vi": "Cậu ấy là anh trai của tớ.", "tip": "“th” đọc {ð}: đặt đầu lưỡi giữa hai hàm răng rồi đọc."},
+    {"w": "poor", "ipa": "*pʊr*", "pos": "adj", "icon": "hut", "mean": "nghèo", "ex": "The man is **poor**.", "ex_vi": "Người đàn ông nghèo.", "tip": "Ngược nghĩa: **rich** (giàu)."},
+    {"w": "tree", "ipa": "*triː*", "pos": "n", "icon": "tree", "mean": "cái cây", "ex": "This **tree** is very big.", "ex_vi": "Cái cây này rất to.", "tip": "Kéo dài âm {iː}: “tri-i”."},
+    {"w": "bird", "ipa": "*bɝːd*", "pos": "n", "icon": "bird", "mean": "con chim", "ex": "The **bird** can fly.", "ex_vi": "Con chim biết bay.", "tip": "Cong lưỡi khi đọc {ɝː}, nhớ đọc âm {d} ở cuối."},
+    {"w": "eat", "ipa": "*iːt*", "pos": "v", "icon": "eat", "mean": "ăn", "ex": "I **eat** a banana.", "ex_vi": "Tớ ăn một quả chuối.", "tip": "Nhớ bật nhẹ âm {t} ở cuối."},
+    {"w": "gold", "ipa": "*ɡoʊld*", "pos": "n", "icon": "gold", "mean": "vàng (kim loại)", "ex": "I see a lot of **gold**.", "ex_vi": "Tớ thấy rất nhiều vàng.", "tip": "Màu vàng là **yellow**, còn **gold** là vàng bạc."},
+    {"w": "bag", "ipa": "*bæɡ*", "pos": "n", "icon": "bag", "mean": "cái túi", "ex": "My **bag** is small.", "ex_vi": "Cái túi của tớ nhỏ.", "tip": "{æ}: mở miệng rộng, đọc giữa “a” và “e”."},
+    {"w": "sea", "ipa": "*siː*", "pos": "n", "icon": "sea", "mean": "biển", "ex": "Fish live in the **sea**.", "ex_vi": "Cá sống ở biển.", "tip": "Đọc giống hệt **see** (nhìn)."}
+  ],
+  "retell": [
+    {"en": "Two **brothers** live in a village.", "vi": "Hai anh em sống ở một ngôi làng."},
+    {"en": "The young brother is **poor**. He has a star fruit **tree**.", "vi": "Người em nghèo. Cậu có một cây khế."},
+    {"en": "One day, a big **bird** comes to **eat** the fruit.", "vi": "Một hôm, một con chim lớn đến ăn quả."},
+    {"en": "The bird says, “Eat one, pay **gold**. Make a small **bag**.”", "vi": "Chim nói: “Ăn một quả, trả vàng. Hãy may một cái túi nhỏ.”"},
+    {"en": "The bird flies over the **sea** to an island of gold.", "vi": "Chim bay qua biển tới một hòn đảo vàng."},
+    {"en": "The greedy brother takes too much gold. He falls into the sea.", "vi": "Người anh tham lam lấy quá nhiều vàng. Hắn rơi xuống biển."}
+  ],
+  "quiz": [
+    {"icon": "bird", "options": ["bag", "bird", "sea"], "answer": "bird"},
+    {"icon": "gold", "options": ["gold", "tree", "eat"], "answer": "gold"},
+    {"icon": "sea", "options": ["poor", "brother", "sea"], "answer": "sea"},
+    {"icon": "bag", "options": ["bird", "bag", "gold"], "answer": "bag"},
+    {"icon": "tree", "options": ["eat", "sea", "tree"], "answer": "tree"},
+    {"icon": "eat", "options": ["eat", "poor", "bag"], "answer": "eat"}
+  ],
+  "moral": {"vi": "Chăm chỉ, hiền lành thì được đền đáp. Tham lam thì mất tất cả.", "en": "Be kind. Don’t be greedy."}
+}
+]

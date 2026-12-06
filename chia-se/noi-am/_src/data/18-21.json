@@ -1,0 +1,198 @@
+[
+{
+  "no": 18, "part": "Phần 4 · Đồng hoá", "title": "t + you thành “ch”, d + you thành “j”", "en": "Assimilation: /t/ + /j/ → /tʃ/, /d/ + /j/ → /dʒ/",
+  "kind": "Đồng hoá", "level": "B1",
+  "rule": "Khi **/t/** gặp âm **/j/** (đầu *you, your, year*), hai âm nhập lại thành **/tʃ/** (“ch”). Khi **/d/** gặp /j/, chúng thành **/dʒ/** (“j”). *meet you* → “mee-chu”, *did you* → “di-ju”.",
+  "formula": [{"l": "t + y", "t": "mee[t]_[y]ou"}, "→", {"l": "nghe như", "t": "mee·chu", "res": 1}, "·", {"l": "d + y", "t": "di[d]_[y]ou"}, "→", {"l": "nghe như", "t": "di·ju", "res": 1}],
+  "formula_say": "nice to meet you. did you?",
+  "facts": [
+    {"h": "Vì sao lại thành “ch”?", "p": "Lưỡi chạm chân răng để nói /t/, rồi trượt ngay về vị trí /j/. Lúc trượt đó phát ra “ch”. Bạn thử nói nhanh “mít diu” nhiều lần sẽ thấy nó tự thành “mí-chu”."},
+    {"h": "Hay gặp nhất với *you, your*", "p": "*don’t you, what you, get you, did you, would you, could you, need your*. Cũng gặp với *year*: *last year* → “las-chear”."},
+    {"h": "Trong từ cũng có", "p": "*nature* {ˈneɪtʃər}, *education* {ˌedʒəˈkeɪʃən}, *actually* {ˈæktʃuəli}: chính là t, d + /j/ đã nhập lại từ lâu."}
+  ],
+  "ex_hint": "hai chữ cam nhập lại thành một âm mới",
+  "examples": [
+    {"en": "mee[t]_[y]ou", "snd": "mee-chu", "ipa": "/miː‿tʃuː/", "vi": "gặp bạn"},
+    {"en": "don'[t]_[y]ou", "snd": "don-chu", "ipa": "/doʊn‿tʃuː/", "vi": "bạn không… à"},
+    {"en": "las[t]_[y]ear", "snd": "las-chear", "ipa": "/læs‿tʃɪr/", "vi": "năm ngoái"},
+    {"en": "ge[t]_[y]our", "snd": "ge-chor", "ipa": "/ge‿tʃər/", "vi": "lấy (cái) của bạn"},
+    {"en": "wan[t]_[y]ou", "snd": "wan-chu", "ipa": "/wɑːn‿tʃuː/", "vi": "muốn bạn"},
+    {"en": "di[d]_[y]ou", "snd": "di-ju", "ipa": "/dɪ‿dʒuː/", "vi": "bạn đã… chưa"},
+    {"en": "woul[d]_[y]ou", "snd": "wu-ju", "ipa": "/wʊ‿dʒuː/", "vi": "bạn có muốn"},
+    {"en": "coul[d]_[y]ou", "snd": "cu-ju", "ipa": "/kʊ‿dʒuː/", "vi": "bạn có thể"},
+    {"en": "nee[d]_[y]our", "snd": "nee-jor", "ipa": "/niː‿dʒər/", "vi": "cần (cái) của bạn"},
+    {"en": "tol[d]_[y]ou", "snd": "tol-ju", "ipa": "/toʊl‿dʒuː/", "vi": "đã nói với bạn"}
+  ],
+  "sentences": [
+    {"en": "Nice to mee[t]_[y]ou.", "vi": "Rất vui được gặp bạn."},
+    {"en": "Di[d]_[y]ou see_it las[t]_[y]ear?", "vi": "Năm ngoái bạn có xem nó không?"},
+    {"en": "Coul[d]_[y]ou help me?", "vi": "Bạn giúp tôi được không?"},
+    {"en": "I tol[d]_[y]ou so.", "vi": "Tôi đã bảo rồi mà."},
+    {"en": "Why don'[t]_[y]ou_ask your mom?", "vi": "Sao bạn không hỏi mẹ bạn?"}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ thành “ch” / “j”",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ **t hoặc d** gặp **you / your / year** và nhập lại thành “ch” hoặc “j”.",
+    "items": [
+      {"s": "Nice to meet you.", "a": [2], "why": "<<mee[t]_[y]ou>> → “mee-chu”."},
+      {"s": "Did you see it last year?", "a": [0, 4], "why": "<<Di[d]_[y]ou>> → “di-ju” và <<las[t]_[y]ear>> → “las-chear”."},
+      {"s": "Could you help me?", "a": [0], "why": "<<Coul[d]_[y]ou>> → “cu-ju”."},
+      {"s": "I want you to call him.", "a": [1], "why": "<<wan[t]_[y]ou>> → “wan-chu”."},
+      {"s": "Why don't you ask your mom?", "a": [1], "why": "<<don'[t]_[y]ou>> → “don-chu”. Bẫy là **ask your**: k + y không đổi thành ch."}
+    ]
+  },
+  "remember": [
+    "**t + you/your/year** → “ch” {tʃ}: *meet you* → “mee-chu”.",
+    "**d + you/your** → “j” {dʒ}: *did you* → “di-ju”.",
+    "Chỉ t, d mới đổi. k, p, s… gặp *you* thì không thành ch (s có quy luật riêng ở Bài 19).",
+    "Nghe thấy “chu, ju” giữa câu: nghĩ ngay đến *t you, d you*."
+  ]
+},
+{
+  "no": 19, "part": "Phần 4 · Đồng hoá", "title": "s + you thành “sh”, z + you thành “zh”", "en": "Assimilation: /s/ + /j/ → /ʃ/, /z/ + /j/ → /ʒ/",
+  "kind": "Đồng hoá", "level": "B1",
+  "rule": "Tương tự Bài 18: **/s/** gặp **/j/** thì thành **/ʃ/** (“sh”), **/z/** gặp /j/ thì thành **/ʒ/** (như “s” trong *usually*). *miss you* → “mi-shu”, *as you* → “a-zhu”.",
+  "formula": [{"l": "s + y", "t": "mi[ss]_[y]ou"}, "→", {"l": "nghe như", "t": "mi·shu", "res": 1}, "·", {"l": "z + y", "t": "a[s]_[y]ou"}, "→", {"l": "nghe như", "t": "a·zhu", "res": 1}],
+  "formula_say": "I miss you. as you know",
+  "facts": [
+    {"h": "Nhớ chữ viết có thể đánh lừa", "p": "*is, as, was, how’s, where’s* viết bằng s nhưng đọc /z/, nên gặp *your* thành “zh”: <<i[s]_[y]our>> → “i-zhor”."},
+    {"h": "Âm /ʒ/ là gì?", "p": "Giống “sh” nhưng rung dây thanh, như chữ “gi” đọc kiểu miền Bắc nhưng uốn lưỡi nhẹ. Có trong *usually, measure, television*."},
+    {"h": "*this year* rất hay gặp", "p": "<<thi[s]_[y]ear>> → “thi-shear”. Nghe nhanh dễ tưởng là *the sheer* hoặc một từ lạ."}
+  ],
+  "ex_hint": "hai chữ cam nhập lại thành một âm mới",
+  "examples": [
+    {"en": "thi[s]_[y]ear", "snd": "thi-shear", "ipa": "/ðɪ‿ʃɪr/", "vi": "năm nay"},
+    {"en": "mi[ss]_[y]ou", "snd": "mi-shu", "ipa": "/mɪ‿ʃuː/", "vi": "nhớ bạn"},
+    {"en": "ble[ss]_[y]ou", "snd": "ble-shu", "ipa": "/ble‿ʃuː/", "vi": "(nói khi ai đó hắt hơi)"},
+    {"en": "I gue[ss]_[y]ou", "snd": "I ge-shu", "ipa": "/aɪ ge‿ʃuː/", "vi": "tôi đoán là bạn"},
+    {"en": "in ca[s(e)]_[y]ou", "snd": "in kay-shu", "ipa": "/ɪn keɪ‿ʃuː/", "vi": "phòng khi bạn"},
+    {"en": "a[s]_[y]ou know", "snd": "a-zhu know", "ipa": "/æ‿ʒuː noʊ/", "vi": "như bạn biết"},
+    {"en": "i[s]_[y]our", "snd": "i-zhor", "ipa": "/ɪ‿ʒər/", "vi": "(cái) của bạn có… không"},
+    {"en": "how'[s]_[y]our", "snd": "how-zhor", "ipa": "/haʊ‿ʒər/", "vi": "(cái) của bạn thế nào"},
+    {"en": "wa[s]_[y]our", "snd": "wa-zhor", "ipa": "/wə‿ʒər/", "vi": "(cái) của bạn đã"},
+    {"en": "where'[s]_[y]our", "snd": "wher-zhor", "ipa": "/wer‿ʒər/", "vi": "(cái) của bạn đâu"}
+  ],
+  "sentences": [
+    {"en": "I mi[ss]_[y]ou so much.", "vi": "Tôi nhớ bạn nhiều lắm."},
+    {"en": "How_{w}i[s]_[y]our family?", "vi": "Gia đình bạn thế nào?"},
+    {"en": "Thi[s]_[y]ear was great.", "vi": "Năm nay thật tuyệt."},
+    {"en": "A[s]_[y]ou know, it_is late.", "vi": "Như bạn biết đấy, muộn rồi."},
+    {"en": "Ble[ss]_[y]ou! Wa[s]_[y]our trip fun?", "vi": "Cơm muối! Chuyến đi của bạn vui không?"}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ thành “sh” / “zh”",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ âm **/s/ hoặc /z/** gặp **you / your / year** và nhập lại thành “sh” hoặc “zh”.",
+    "items": [
+      {"s": "I miss you so much.", "a": [1], "why": "<<mi[ss]_[y]ou>> → “mi-shu”."},
+      {"s": "How is your family?", "a": [1], "why": "<<i[s]_[y]our>> → “i-zhor”: *is* đọc /z/."},
+      {"s": "This year was great.", "a": [0], "why": "<<Thi[s]_[y]ear>> → “thi-shear”."},
+      {"s": "As you know, it is late.", "a": [0], "why": "<<A[s]_[y]ou>> → “a-zhu”."},
+      {"s": "Bless you! Was your trip fun?", "a": [0, 2], "why": "<<Ble[ss]_[y]ou>> → “ble-shu” và <<Wa[s]_[y]our>> → “wa-zhor”."}
+    ]
+  },
+  "remember": [
+    "**/s/ + you/your/year** → “sh”: *miss you, this year*.",
+    "**/z/ + you/your** → “zh” {ʒ}: *as you, is your, how’s your*.",
+    "Nghe theo âm: *is, as, was* viết s nhưng là /z/.",
+    "Cùng họ với Bài 18: t → ch, d → j, s → sh, z → zh."
+  ]
+},
+{
+  "no": 20, "part": "Phần 4 · Đồng hoá", "title": "n đổi thành m hoặc ng", "en": "Assimilation of /n/ to /m/ and /ŋ/",
+  "kind": "Đồng hoá", "level": "B1",
+  "rule": "Âm **/n/** cuối từ thường “bắt chước” âm sau: trước **p, b, m** nó thành **/m/** (*ten people* → “tem-people”), trước **k, g** nó thành **/ŋ/** (“ng”: *in case* → “ing-case”).",
+  "formula": [{"l": "n + p", "t": "te[n] people"}, "→", {"l": "nghe như", "t": "tem·people", "res": 1}, "·", {"l": "n + k", "t": "i[n] case"}, "→", {"l": "nghe như", "t": "ing·case", "res": 1}],
+  "formula_say": "ten people, in case",
+  "facts": [
+    {"h": "Vì sao lại đổi?", "p": "p, b, m đều đóng **hai môi**. Nói /n/ rồi lại phải đóng môi thì mệt, nên miệng đóng môi luôn từ đầu → /m/. Tương tự k, g ở **cuống lưỡi** nên /n/ thành “ng”."},
+    {"h": "Có sẵn trong chữ viết", "p": "Chính vì vậy mà tiếng Anh viết *im-possible* (không phải in-possible), *im-balance*. Trong từ *sunglasses, handkerchief* cũng đọc “ng”."},
+    {"h": "Bẫy khi nghe", "p": "*ten people* nghe như “temple people”, *in Paris* như “im Paris”, *can be* như “cam be”. Nghe thấy /m/ lạ trước p, b: thử đổi thành n."}
+  ],
+  "ex_hint": "chữ cam là âm n bị đổi",
+  "examples": [
+    {"en": "te[n] people", "snd": "tem-people", "ipa": "/tem piːpəl/", "vi": "mười người"},
+    {"en": "gree[n] bag", "snd": "greem-bag", "ipa": "/griːm bæg/", "vi": "túi màu xanh"},
+    {"en": "i[n] Paris", "snd": "im-Paris", "ipa": "/ɪm pærɪs/", "vi": "ở Paris"},
+    {"en": "o[n](e) more", "snd": "wum-more", "ipa": "/wʌm mɔːr/", "vi": "thêm một cái nữa"},
+    {"en": "ca[n] be", "snd": "kəm-be", "ipa": "/kəm bi/", "vi": "có thể là"},
+    {"en": "o[n] board", "snd": "om-board", "ipa": "/ɑːm bɔːrd/", "vi": "trên tàu, đồng thuận"},
+    {"en": "i[n] case", "snd": "ing-case", "ipa": "/ɪŋ keɪs/", "vi": "phòng khi"},
+    {"en": "o[n](e) girl", "snd": "wung-girl", "ipa": "/wʌŋ gɜːrl/", "vi": "một cô gái"},
+    {"en": "te[n] cups", "snd": "teng-cups", "ipa": "/teŋ kʌps/", "vi": "mười cái cốc"},
+    {"en": "I ca[n] go", "snd": "I kəng-go", "ipa": "/aɪ kəŋ goʊ/", "vi": "tôi đi được"}
+  ],
+  "sentences": [
+    {"en": "There were te[n] people.", "vi": "Có mười người."},
+    {"en": "It ca[n] be_i[n] case_of rain.", "vi": "Có thể là phòng khi trời mưa."},
+    {"en": "O[n](e) more gree[n] bag, please.", "vi": "Cho thêm một cái túi xanh."},
+    {"en": "I ca[n] go_o[n] Monday.", "vi": "Tôi đi được vào thứ Hai."},
+    {"en": "She_is_i[n] Paris with o[n](e) girl.", "vi": "Cô ấy ở Paris với một cô bé."}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ n đổi thành m / ng",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ âm **/n/ cuối** đổi thành /m/ (trước p, b, m) hoặc “ng” (trước k, g).",
+    "items": [
+      {"s": "There were ten people.", "a": [2], "why": "<<te[n] people>> → “tem-people”."},
+      {"s": "It can be in case of rain.", "a": [1, 3], "why": "<<ca[n] be>> → “kəm-be” và <<i[n] case>> → “ing-case”."},
+      {"s": "One more green tea, please.", "a": [0], "why": "<<O[n](e) more>> → “wum-more”. Bẫy là **green tea**: t cũng đặt lưỡi như n nên n không đổi."},
+      {"s": "I can go on Monday.", "a": [1, 3], "why": "<<ca[n] go>> → “kəng-go” và <<o[n] Monday>> → “om-Monday”."},
+      {"s": "She is in Paris with one girl.", "a": [2, 5], "why": "<<i[n] Paris>> → “im-Paris” và <<o[n](e) girl>> → “wung-girl”."}
+    ]
+  },
+  "remember": [
+    "**n + p, b, m** → /m/: *ten people, in Paris, one more*.",
+    "**n + k, g** → “ng” {ŋ}: *in case, one girl, ten cups*.",
+    "Lý do: miệng chuẩn bị sẵn cho âm phía sau.",
+    "Nghe thấy /m/ hay “ng” lạ: thử thay bằng n."
+  ]
+},
+{
+  "no": 21, "part": "Phần 4 · Đồng hoá", "title": "t, d đổi theo âm phía sau", "en": "Assimilation of /t/ and /d/",
+  "kind": "Đồng hoá", "level": "B1–B2",
+  "rule": "Giống /n/ ở Bài 20, **/t/ và /d/** cuối từ cũng hay đổi theo âm sau: trước **p, b, m** thành **/p/, /b/** (*that man* → “thap-man”), trước **k, g** thành **/k/, /g/** (*good girl* → “goog-girl”). Âm mới này thường bị chặn, không bật.",
+  "formula": [{"l": "t + m", "t": "tha[t] man"}, "→", {"l": "nghe như", "t": "thap·man", "res": 1}, "·", {"l": "d + g", "t": "goo[d] girl"}, "→", {"l": "nghe như", "t": "goog·girl", "res": 1}],
+  "formula_say": "that man, good girl",
+  "facts": [
+    {"h": "Bảng đổi", "p": "**t** → p (trước p, b, m) · k (trước k, g). **d** → b (trước p, b, m) · g (trước k, g). Nhớ cặp: t với p, k (không rung) · d với b, g (rung)."},
+    {"h": "Khó nghe vì bị chặn", "p": "Âm đổi xong thường chỉ chặn lại chứ không bật (giống âm cuối “áp, ác” tiếng Việt). Nên *that car* nghe như “thác car”, *good boy* như “góp boy”."},
+    {"h": "Không bắt buộc khi nói", "p": "Bạn nói “that man” rõ t cũng không sai. Bài này giúp bạn **nhận ra** khi người bản xứ nói nhanh."}
+  ],
+  "ex_hint": "chữ cam là t, d bị đổi",
+  "examples": [
+    {"en": "tha[t] man", "snd": "thap-man", "ipa": "/ðæp mæn/", "vi": "người đàn ông đó"},
+    {"en": "tha[t] boy", "snd": "thap-boy", "ipa": "/ðæp bɔɪ/", "vi": "cậu bé đó"},
+    {"en": "whi[t](e) bread", "snd": "whyp-bread", "ipa": "/waɪp bred/", "vi": "bánh mì trắng"},
+    {"en": "ge[t] back", "snd": "gep-back", "ipa": "/gep bæk/", "vi": "quay lại"},
+    {"en": "goo[d] boy", "snd": "goob-boy", "ipa": "/gʊb bɔɪ/", "vi": "ngoan lắm"},
+    {"en": "re[d] pen", "snd": "reb-pen", "ipa": "/reb pen/", "vi": "bút đỏ"},
+    {"en": "tha[t] car", "snd": "thak-car", "ipa": "/ðæk kɑːr/", "vi": "chiếc xe đó"},
+    {"en": "goo[d] girl", "snd": "goog-girl", "ipa": "/gʊg gɜːrl/", "vi": "cô bé ngoan"},
+    {"en": "ba[d] cold", "snd": "bag-cold", "ipa": "/bæg koʊld/", "vi": "cảm nặng"},
+    {"en": "re[d] cap", "snd": "reg-cap", "ipa": "/reg kæp/", "vi": "mũ đỏ"}
+  ],
+  "sentences": [
+    {"en": "Tha[t] man_is_a goo[d] cook.", "vi": "Người đàn ông đó nấu ăn giỏi."},
+    {"en": "Ge[t] back_in the re[d] car.", "vi": "Quay lại vào chiếc xe đỏ đi."},
+    {"en": "She has_a ba[d] cold.", "vi": "Cô ấy bị cảm nặng."},
+    {"en": "Buy whi[t](e) bread, no[t] brown.", "vi": "Mua bánh mì trắng, đừng mua nâu."},
+    {"en": "He_{y}is_a goo[d] boy.", "vi": "Cậu ấy là đứa trẻ ngoan."}
+  ],
+  "quiz": {
+    "type": "gap", "label": "đánh dấu chỗ t / d bị đổi",
+    "intro": "Bấm vào **khe giữa hai từ** ở chỗ **t hoặc d cuối** đổi thành p, b (trước p, b, m) hoặc k, g (trước k, g).",
+    "items": [
+      {"s": "That man is a good cook.", "a": [0, 4], "why": "<<tha[t] man>> → “thap-man” và <<goo[d] cook>> → “goog-cook”."},
+      {"s": "Get back in the red car.", "a": [0, 4], "why": "<<Ge[t] back>> → “gep-back” và <<re[d] car>> → “reg-car”."},
+      {"s": "She has a bad cold.", "a": [3], "why": "<<ba[d] cold>> → “bag-cold”."},
+      {"s": "Buy white bread, not brown.", "a": [1, 3], "why": "<<whi[t](e) bread>> → “whyp-bread” và <<no[t] brown>> → “nop-brown”."},
+      {"s": "He is a good boy.", "a": [3], "why": "<<goo[d] boy>> → “goob-boy”."}
+    ]
+  },
+  "remember": [
+    "**t, d + p, b, m** → p, b: *that man, good boy*.",
+    "**t, d + k, g** → k, g: *that car, good girl*.",
+    "Âm mới thường bị chặn, không bật, giống âm cuối “áp, ác”.",
+    "Không bắt buộc khi nói, nhưng phải nhận ra khi nghe."
+  ]
+}
+]

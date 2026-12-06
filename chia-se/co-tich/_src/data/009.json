@@ -1,0 +1,58 @@
+[
+{
+  "no": 9, "title_vi": "Thạch Sanh", "title_en": "Thach Sanh the Woodcutter", "age": "6+",
+  "cover": [["banyan", 0, 10, 90, 100], ["kid", 70, 44, 42, 70], ["axe", 84, 74, 36, 40]],
+  "story": [
+    {
+      "text": "Thạch Sanh mồ côi cha mẹ, sống một mình dưới gốc đa. Ngày ngày, chàng vác [axe|1] vào rừng đốn củi. Chàng còn được thiên thần dạy cho nhiều phép thần thông.",
+      "alt": "Thạch Sanh vác rìu dưới gốc đa",
+      "scene": {"bg": "land", "items": [["banyan", 0, 10, 124, 134], ["kid", 132, 56, 50, 82], ["axe", 182, 72, 50, 56]]}
+    },
+    {
+      "text": "Lý Thông gian xảo lừa Thạch Sanh đi canh miếu, nơi có một con [snake|2] khổng lồ chuyên ăn thịt người. Thạch Sanh dũng cảm dùng búa đánh chết chằn tinh.",
+      "alt": "Thạch Sanh dũng cảm đối mặt con chằn tinh",
+      "scene": {"bg": "land", "items": [["kid", 26, 56, 50, 82], ["axe", 70, 56, 44, 50, "rot:-20"], ["snake", 112, 24, 124, 120]]}
+    },
+    {
+      "text": "Một con đại bàng bắt cóc công chúa. Thạch Sanh bắn trúng đại bàng, lần theo vết máu đến một cái [cave|3] sâu và cứu được nàng [princess|4].",
+      "alt": "Thạch Sanh cứu công chúa trước cửa hang",
+      "scene": {"bg": "land", "items": [["cave", 6, 26, 116, 116], ["princess", 128, 46, 54, 92], ["kid", 186, 56, 48, 80]]}
+    },
+    {
+      "text": "Lý Thông cướp công, Thạch Sanh bị nhốt vào ngục. Chàng gảy cây [guitar|5] thần. Công chúa nghe tiếng đàn liền nói được, kể hết sự thật. Nhà vua cho gọi Thạch Sanh đến.",
+      "alt": "Thạch Sanh gảy đàn trong đêm, công chúa lắng nghe",
+      "scene": {"bg": "night", "items": [["kid", 28, 56, 50, 82], ["guitar", 78, 54, 64, 64], ["princess", 168, 46, 52, 90]]}
+    },
+    {
+      "text": "Mười tám nước kéo quân sang đánh. Thạch Sanh gảy đàn, quân giặc bủn rủn tay chân. Chàng mời họ ăn cơm từ một chiếc [pot|6] nhỏ, ăn mãi mà không hết. Quân giặc cảm phục, rút về nước.",
+      "alt": "Thạch Sanh mời quân giặc ăn cơm từ niêu nhỏ",
+      "scene": {"bg": "land", "items": [["pot", 26, 62, 74, 74], ["kid", 110, 56, 50, 82], ["man", 164, 58, 42, 72], ["man", 200, 62, 38, 66]]}
+    }
+  ],
+  "vocab": [
+    {"w": "axe", "ipa": "*æks*", "pos": "n", "icon": "axe", "mean": "cái rìu", "ex": "He cuts wood with an **axe**.", "ex_vi": "Anh ấy chặt củi bằng rìu.", "tip": "Người Mỹ thường viết **ax**."},
+    {"w": "snake", "ipa": "*sneɪk*", "pos": "n", "icon": "snake", "mean": "con rắn", "ex": "The **snake** is long.", "ex_vi": "Con rắn rất dài.", "tip": "Rắn kêu “sss”: nhớ âm {s} ở đầu."},
+    {"w": "cave", "ipa": "*keɪv*", "pos": "n", "icon": "cave", "mean": "hang động", "ex": "It is dark in the **cave**.", "ex_vi": "Trong hang tối om.", "tip": "Âm cuối {v}: răng trên chạm môi dưới."},
+    {"w": "princess", "ipa": "*ˈprɪn*.ses", "pos": "n", "icon": "princess", "mean": "công chúa", "ex": "The **princess** is beautiful.", "ex_vi": "Công chúa rất xinh đẹp.", "tip": "Hoàng tử là **prince**, công chúa là **princess**."},
+    {"w": "guitar", "ipa": "ɡɪ.*ˈtɑːr*", "pos": "n", "icon": "guitar", "mean": "cây đàn", "ex": "I can play the **guitar**.", "ex_vi": "Tớ biết chơi đàn.", "tip": "Nhấn âm sau: gi-TA."},
+    {"w": "pot", "ipa": "*pɑːt*", "pos": "n", "icon": "pot", "mean": "cái nồi", "ex": "The rice is in the **pot**.", "ex_vi": "Cơm ở trong nồi.", "tip": "{ɑː}: mở miệng rộng, “pát”."}
+  ],
+  "retell": [
+    {"en": "Thach Sanh cuts wood with an **axe**.", "vi": "Thạch Sanh đốn củi bằng rìu."},
+    {"en": "He kills a big **snake**.", "vi": "Chàng giết một con rắn lớn."},
+    {"en": "He goes into a dark **cave**.", "vi": "Chàng đi vào một cái hang tối."},
+    {"en": "He saves a **princess**.", "vi": "Chàng cứu một nàng công chúa."},
+    {"en": "He plays a magic **guitar**.", "vi": "Chàng gảy một cây đàn thần."},
+    {"en": "His small **pot** of rice is never empty.", "vi": "Niêu cơm nhỏ của chàng ăn mãi không hết."}
+  ],
+  "quiz": [
+    {"icon": "snake", "options": ["snake", "cave", "pot"], "answer": "snake"},
+    {"icon": "cave", "options": ["axe", "cave", "guitar"], "answer": "cave"},
+    {"icon": "guitar", "options": ["princess", "pot", "guitar"], "answer": "guitar"},
+    {"icon": "pot", "options": ["pot", "snake", "axe"], "answer": "pot"},
+    {"icon": "axe", "options": ["guitar", "axe", "princess"], "answer": "axe"},
+    {"icon": "princess", "options": ["princess", "cave", "snake"], "answer": "princess"}
+  ],
+  "moral": {"vi": "Người tốt bụng, dũng cảm sẽ chiến thắng kẻ xấu xa.", "en": "Good and brave people win."}
+}
+]

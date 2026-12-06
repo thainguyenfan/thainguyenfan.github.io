@@ -1,0 +1,59 @@
+[
+{
+  "no": 2, "title_vi": "Tấm Cám", "title_en": "Tam and Cam", "age": "5+",
+  "cover": [["girl", 34, 14, 54, 92], ["fish", 2, 62, 46, 46], ["shoe", 78, 76, 40, 40]],
+  "story": [
+    {
+      "text": "Ngày xưa, có một [girl|1] tên là Tấm. Mẹ mất sớm, Tấm sống với dì ghẻ và em Cám. Ngày nào Tấm cũng làm việc vất vả, còn Cám thì chỉ rong chơi.",
+      "alt": "Tấm, dì ghẻ và ngôi nhà",
+      "scene": {"bg": "land", "items": [["house", 4, 30, 90, 90], ["woman", 104, 50, 50, 86], ["girl", 166, 58, 48, 80]]}
+    },
+    {
+      "text": "Tấm nuôi một con [fish|2] bống nhỏ dưới giếng, ngày nào cũng để dành cơm cho bống ăn. Dì ghẻ lừa Tấm đi xa rồi bắt mất bống. Tấm rất [sad|3], ngồi khóc một mình.",
+      "alt": "Tấm ngồi bên dòng nước, con cá bống bơi gần đó",
+      "scene": {"bg": "river", "items": [["girl", 36, 52, 50, 84], ["fish", 150, 90, 60, 60]]}
+    },
+    {
+      "text": "Bụt hiện lên, bảo Tấm chôn xương bống vào bốn cái hũ. Ít lâu sau, Tấm đào lên thấy quần áo đẹp và một đôi [shoes|4|ʃuːz] đỏ. Tấm đi hội, đánh rơi một chiếc giày.",
+      "alt": "Bụt hiện lên bên Tấm, cạnh đôi giày đỏ",
+      "scene": {"bg": "land", "items": [["oldman", 22, 40, 56, 94], ["girl", 98, 54, 50, 84], ["shoe", 166, 82, 64, 64]]}
+    },
+    {
+      "text": "[King|5] nhặt được chiếc giày, cho mời tất cả các cô gái đến thử. Chỉ có Tấm đi vừa. Nhà vua đón Tấm về cung, Tấm trở thành hoàng hậu.",
+      "alt": "Nhà vua cầm chiếc giày, Tấm trong áo hoàng hậu",
+      "scene": {"bg": "land", "items": [["king", 30, 38, 58, 98], ["shoe", 96, 100, 36, 36], ["princess", 150, 40, 56, 96]]}
+    },
+    {
+      "text": "Dì ghẻ và Cám ghen tức, hại Tấm nhiều lần. Tấm hoá thành một con [bird|6] vàng anh, rồi thành cây xoan đào, rồi thành quả thị. Cuối cùng, Tấm trở về bên nhà vua và sống [happy|7] mãi mãi.",
+      "alt": "Chim vàng anh bay bên nhà vua và Tấm",
+      "scene": {"bg": "land", "items": [["bird", 6, 6, 74, 74], ["king", 92, 40, 56, 96], ["princess", 156, 42, 54, 94]]}
+    }
+  ],
+  "vocab": [
+    {"w": "girl", "ipa": "*ɡɝːl*", "pos": "n", "icon": "girl", "mean": "cô bé, cô gái", "ex": "The **girl** is kind.", "ex_vi": "Cô bé hiền lành.", "tip": "Bé trai là **boy**, bé gái là **girl**."},
+    {"w": "fish", "ipa": "*fɪʃ*", "pos": "n", "icon": "fish", "mean": "con cá", "ex": "I have a little **fish**.", "ex_vi": "Tớ có một con cá nhỏ.", "tip": "Hai con cá vẫn là **two fish**, không thêm “s”."},
+    {"w": "sad", "ipa": "*sæd*", "pos": "adj", "icon": "sad", "mean": "buồn", "ex": "Why are you **sad**?", "ex_vi": "Sao bạn buồn thế?", "tip": "Ngược nghĩa: **happy** (vui)."},
+    {"w": "shoe", "ipa": "*ʃuː*", "pos": "n", "icon": "shoe", "mean": "chiếc giày", "ex": "My **shoes** are red.", "ex_vi": "Đôi giày của tớ màu đỏ.", "tip": "Một đôi giày: **a pair of shoes**."},
+    {"w": "king", "ipa": "*kɪŋ*", "pos": "n", "icon": "king", "mean": "nhà vua", "ex": "The **king** lives in a big house.", "ex_vi": "Nhà vua sống trong một ngôi nhà to.", "tip": "Âm cuối {ŋ} giống “ng” trong tiếng Việt."},
+    {"w": "bird", "ipa": "*bɝːd*", "pos": "n", "icon": "bird", "mean": "con chim", "ex": "The **bird** can fly.", "ex_vi": "Con chim biết bay.", "tip": "Cong lưỡi khi đọc {ɝː}, nhớ đọc âm {d} ở cuối."},
+    {"w": "happy", "ipa": "*ˈhæp*.i", "pos": "adj", "icon": "happy", "mean": "vui, hạnh phúc", "ex": "I am **happy** today.", "ex_vi": "Hôm nay tớ rất vui.", "tip": "{æ}: mở miệng rộng, đọc giữa “a” và “e”."}
+  ],
+  "retell": [
+    {"en": "Tam is a kind **girl**.", "vi": "Tấm là một cô gái hiền lành."},
+    {"en": "She has a little **fish**.", "vi": "Cô có một con cá nhỏ."},
+    {"en": "The fish is gone. Tam is **sad**.", "vi": "Con cá mất rồi. Tấm buồn lắm."},
+    {"en": "She gets a pair of red **shoes**.", "vi": "Cô có một đôi giày đỏ."},
+    {"en": "The **king** finds one shoe. It fits Tam.", "vi": "Nhà vua nhặt được một chiếc giày. Tấm đi vừa."},
+    {"en": "Tam turns into a **bird**. At last, she is **happy**.", "vi": "Tấm hoá thành chim. Cuối cùng, cô được hạnh phúc."}
+  ],
+  "quiz": [
+    {"icon": "fish", "options": ["fish", "shoe", "king"], "answer": "fish"},
+    {"icon": "shoe", "options": ["bird", "shoe", "girl"], "answer": "shoe"},
+    {"icon": "king", "options": ["king", "happy", "fish"], "answer": "king"},
+    {"icon": "sad", "options": ["happy", "sad", "bird"], "answer": "sad"},
+    {"icon": "bird", "options": ["girl", "bird", "sad"], "answer": "bird"},
+    {"icon": "girl", "options": ["shoe", "king", "girl"], "answer": "girl"}
+  ],
+  "moral": {"vi": "Ở hiền thì gặp lành. Người tốt bụng cuối cùng sẽ được hạnh phúc.", "en": "Be kind, and good things will come."}
+}
+]

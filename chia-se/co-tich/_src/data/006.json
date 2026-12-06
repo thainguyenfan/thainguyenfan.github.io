@@ -1,0 +1,59 @@
+[
+{
+  "no": 6, "title_vi": "Bánh chưng, bánh giầy", "title_en": "The Square Cake and the Round Cake", "age": "5+",
+  "cover": [["cakes", 0, 0, 120, 120]],
+  "story": [
+    {
+      "text": "[King|1] Hùng đã già, muốn chọn người nối ngôi. Vua có rất nhiều [sons|2|sʌnz]. Vua nói: “Ai mang đến món lễ vật ý nghĩa nhất, ta sẽ truyền ngôi.”",
+      "alt": "Vua Hùng và các hoàng tử",
+      "scene": {"bg": "land", "items": [["kid2", 14, 62, 42, 72], ["king", 84, 36, 60, 100], ["kid", 164, 66, 40, 66], ["kid2", 200, 70, 34, 58]]}
+    },
+    {
+      "text": "Các hoàng tử đua nhau tìm của ngon vật lạ. Chỉ có Lang Liêu nghèo, không biết làm gì. Một đêm, chàng mơ thấy một vị thần nói: “Hãy lấy gạo làm [cake|3].”",
+      "alt": "Lang Liêu nằm mơ thấy vị thần",
+      "scene": {"bg": "night", "items": [["kid", 40, 62, 48, 78], ["oldman", 140, 38, 58, 96]]}
+    },
+    {
+      "text": "Tỉnh dậy, Lang Liêu chọn [rice|4] nếp thật trắng, đậu xanh và thịt, rồi gói lại trong những chiếc [leaves|5|liːvz] dong xanh mướt.",
+      "alt": "Lang Liêu với gạo nếp và lá dong",
+      "scene": {"bg": "land", "items": [["rice", 12, 72, 62, 62], ["leaf", 82, 74, 60, 60], ["kid", 160, 56, 50, 82]]}
+    },
+    {
+      "text": "Chàng làm một chiếc bánh hình [square|6] màu xanh, tượng trưng cho đất, gọi là bánh chưng. Rồi chàng làm một chiếc bánh hình [round|7] màu trắng, tượng trưng cho trời, gọi là bánh giầy.",
+      "alt": "Bánh chưng vuông và bánh giầy tròn",
+      "scene": {"bg": "land", "items": [["chung", 26, 46, 84, 84], ["giay", 128, 58, 84, 84]]}
+    },
+    {
+      "text": "Vua nếm thử, thấy bánh ngon và hiểu được ý nghĩa sâu xa. Vua truyền ngôi cho Lang Liêu. Từ đó, Tết nào người Việt cũng gói bánh chưng, bánh giầy.",
+      "alt": "Nhà vua khen bánh của Lang Liêu",
+      "scene": {"bg": "land", "items": [["king", 26, 38, 58, 98], ["cakes", 96, 58, 82, 82], ["kid", 182, 56, 48, 80]]}
+    }
+  ],
+  "vocab": [
+    {"w": "king", "ipa": "*kɪŋ*", "pos": "n", "icon": "king", "mean": "nhà vua", "ex": "The **king** lives in a big house.", "ex_vi": "Nhà vua sống trong một ngôi nhà to.", "tip": "Âm cuối {ŋ} giống “ng” trong tiếng Việt."},
+    {"w": "son", "ipa": "*sʌn*", "pos": "n", "icon": "kid", "mean": "con trai", "ex": "He is the king’s **son**.", "ex_vi": "Cậu ấy là con trai của nhà vua.", "tip": "Đọc giống hệt **sun** (mặt trời)."},
+    {"w": "cake", "ipa": "*keɪk*", "pos": "n", "icon": "cakes", "mean": "cái bánh", "ex": "Mom makes a **cake**.", "ex_vi": "Mẹ làm một cái bánh.", "tip": "{eɪ} giống “ây”: “kêik”."},
+    {"w": "rice", "ipa": "*raɪs*", "pos": "n", "icon": "rice", "mean": "cơm, gạo", "ex": "I eat **rice** every day.", "ex_vi": "Ngày nào tớ cũng ăn cơm.", "tip": "Kết thúc bằng {s}, đừng đọc thành **rise** {raɪz}."},
+    {"w": "leaf", "ipa": "*liːf*", "pos": "n", "icon": "leaf", "mean": "chiếc lá", "ex": "The **leaf** is green.", "ex_vi": "Chiếc lá màu xanh.", "tip": "Số nhiều: **leaves** {liːvz}."},
+    {"w": "square", "ipa": "*skwer*", "pos": "adj", "icon": "chung", "mean": "hình vuông", "ex": "The cake is **square**.", "ex_vi": "Cái bánh hình vuông.", "tip": "Vuông là **square**, tròn là **round**."},
+    {"w": "round", "ipa": "*raʊnd*", "pos": "adj", "icon": "giay", "mean": "hình tròn", "ex": "The ball is **round**.", "ex_vi": "Quả bóng hình tròn.", "tip": "{aʊ} giống “ao”: “rao-n-đ”."}
+  ],
+  "retell": [
+    {"en": "The old **king** has many **sons**.", "vi": "Nhà vua già có nhiều con trai."},
+    {"en": "He says, “Bring me the best gift.”", "vi": "Vua nói: “Hãy mang đến cho ta món quà tốt nhất.”"},
+    {"en": "Lang Lieu is poor. He makes a **cake**.", "vi": "Lang Liêu nghèo. Chàng làm một cái bánh."},
+    {"en": "He uses **rice** and green **leaves**.", "vi": "Chàng dùng gạo và lá xanh."},
+    {"en": "One cake is **square**. One cake is **round**.", "vi": "Một cái bánh hình vuông. Một cái bánh hình tròn."},
+    {"en": "The king likes them. Lang Lieu becomes the new king.", "vi": "Nhà vua rất thích. Lang Liêu trở thành vua mới."}
+  ],
+  "quiz": [
+    {"icon": "cakes", "options": ["cake", "son", "leaf"], "answer": "cake"},
+    {"icon": "leaf", "options": ["rice", "leaf", "round"], "answer": "leaf"},
+    {"icon": "chung", "options": ["square", "round", "king"], "answer": "square"},
+    {"icon": "giay", "options": ["son", "cake", "round"], "answer": "round"},
+    {"icon": "rice", "options": ["rice", "square", "son"], "answer": "rice"},
+    {"icon": "king", "options": ["leaf", "king", "cake"], "answer": "king"}
+  ],
+  "moral": {"vi": "Món quà quý nhất là món quà làm bằng cả tấm lòng.", "en": "The best gift comes from the heart."}
+}
+]

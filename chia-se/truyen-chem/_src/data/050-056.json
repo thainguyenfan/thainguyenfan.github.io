@@ -1,0 +1,258 @@
+[
+{
+  "no": 50, "title_vi": "Tin công ty bị mua lại", "title_en": "The Acquisition Announcement", "topic": "Doanh nghiệp · Tái cấu trúc",
+  "story": [
+    "Cả tuần nay văn phòng xôn xao một tin [rumor|3]: công ty sắp bị bán. Ai cũng thì thầm ở pantry, chẳng ai tập trung làm việc.",
+    "Thứ Sáu, ban giám đốc triệu tập họp toàn công ty. Anh CEO xác nhận: đây không phải một vụ [merger|1] ngang hàng, mà là một vụ [acquisition|2]: một tập đoàn Hàn Quốc sẽ mua lại toàn bộ công ty.",
+    "Không khí lập tức căng thẳng. Mọi người lo [headcount|7] sẽ bị cắt, lo tương lai trở nên [uncertain|6]. Anh CEO cố [reassure|4] mọi người: không ai bị cho nghỉ trong năm đầu, lương và phúc lợi giữ nguyên.",
+    "Anh cũng thừa nhận công ty sẽ [restructure|5] một số phòng ban cho phù hợp với tập đoàn mới. Tối đó, tôi cập nhật lại CV, không phải vì muốn đi, mà để thấy yên tâm hơn."
+  ],
+  "vocab": [
+    {"w": "merger", "ipa": "*ˈmɝː*.dʒɚ", "pos": "n", "toeic": true, "mean": "sự sáp nhập", "syn": "≈ combination, union · (v) merge", "ex": "The **merger** created the largest bank in the country.", "hook": "**merge** (gộp), như **git merge** = gộp nhánh", "trap": "“g” đọc {dʒ}; nhấn MER"},
+    {"w": "acquisition", "ipa": "ˌæk.wə*ˈzɪʃ*.ən", "pos": "n", "toeic": true, "mean": "sự mua lại (công ty); sự tiếp thu", "syn": "≈ purchase, takeover · (v) acquire", "ex": "The **acquisition** was completed last month.", "hook": "**acquire** (đạt được, mua lại) → acqui-sition", "trap": "nhấn ZI; “cqu” đọc {kw}"},
+    {"w": "rumor", "ipa": "*ˈruː*.mɚ", "pos": "n", "mean": "tin đồn", "syn": "≈ gossip, hearsay · Anh viết rumour", "ex": "There’s a **rumor** that the CEO is leaving.", "hook": "nghe như “rù-mờ” → thông tin mờ mờ, chưa rõ", "trap": "Mỹ viết rumor, Anh viết rumo**u**r"},
+    {"w": "reassure", "ipa": "ˌriː.ə*ˈʃʊr*", "pos": "v", "mean": "trấn an", "syn": "≈ comfort, calm · (adj) reassuring", "ex": "The manager **reassured** staff that their jobs were safe.", "hook": "re + **assure** (cam đoan) → cam đoan lại cho yên tâm", "trap": "nhấn SURE {ˈʃʊr}"},
+    {"w": "restructure", "ipa": "ˌriː*ˈstrʌk*.tʃɚ", "pos": "v", "mean": "tái cấu trúc", "syn": "≈ reorganize · (n) restructuring", "ex": "The company plans to **restructure** its sales team.", "hook": "re (lại) + **structure** (cấu trúc)", "trap": "nhấn STRUC"},
+    {"w": "uncertain", "ipa": "ʌn*ˈsɝː*.tən", "pos": "adj", "mean": "không chắc chắn, bấp bênh", "syn": "≈ unclear, unsure · (n) uncertainty", "ex": "The future of the project is **uncertain**.", "hook": "un (không) + **certain** (chắc chắn)", "trap": "nhấn CER; “t” gần như bị nuốt"},
+    {"w": "headcount", "ipa": "*ˈhed*.kaʊnt", "pos": "n", "mean": "số lượng nhân sự", "syn": "≈ number of employees, staff size", "ex": "The company plans to reduce its **headcount** by 10%.", "hook": "**head** (đầu người) + **count** (đếm) → đếm đầu người", "trap": "nhấn HEAD"}
+  ],
+  "stress": [
+    "ac·**QUIRE** -> ac·qui·**SI**·tion",
+    "**CER**·tain -> un·**CER**·tain·ty",
+    "re·as·**SURE** -> re·as·**SUR**·ance",
+    "**MERGE** -> **MER**·ger"
+  ],
+  "rules": [
+    "**merger** = hai công ty gộp làm một · **acquisition** = một công ty mua lại công ty kia."
+  ],
+  "quiz": {
+    "bank": ["merger", "acquisition", "rumor", "reassure", "uncertain"],
+    "items": [
+      ["The ___ of the two airlines will create new jobs.", "merger"],
+      ["The doctor ___ the patient that the test was normal.", "reassured"],
+      ["Don’t believe every ___ you hear in the office.", "rumor"],
+      ["The economic situation remains ___.", "uncertain"],
+      ["The ___ of the startup cost $50 million.", "acquisition"]
+    ]
+  }
+},
+{
+  "no": 51, "title_vi": "Tinh gọn quy trình duyệt", "title_en": "Streamlining the Approval Process", "topic": "Quy trình · Năng suất",
+  "story": [
+    "Ở công ty tôi, muốn mua một con chuột máy tính phải qua [procedure|5] gồm năm bước: điền form giấy, trưởng nhóm ký, phòng tài chính duyệt, giám đốc ký, rồi mới tới phòng mua hàng. Trung bình mất hai tuần.",
+    "Sếp giao tôi tìm cách [streamline|1] quy trình này. Tôi vẽ lại từng bước và phát hiện nhiều bước [redundant|3]: trưởng nhóm và giám đốc kiểm tra đúng cùng một thông tin.",
+    "Tôi đề xuất [eliminate|2] hai bước thừa, bỏ hẳn [paperwork|6], và [automate|4] phần còn lại: nhân viên điền form online, đơn dưới năm triệu tự động được duyệt, trên năm triệu mới cần sếp xác nhận.",
+    "Áp dụng một tháng, thời gian duyệt giảm từ hai tuần xuống hai ngày. Chị kế toán vui nhất, vì không còn phải đi tìm từng tờ giấy kẹp lẫn trong đống hồ sơ."
+  ],
+  "vocab": [
+    {"w": "streamline", "ipa": "*ˈstriːm*.laɪn", "pos": "v", "mean": "tinh gọn, hợp lý hóa", "syn": "≈ simplify, make efficient", "ex": "We need to **streamline** the hiring process.", "hook": "**stream** (dòng nước) + **line** → chảy thẳng một dòng, không vướng", "trap": "nhấn STREAM"},
+    {"w": "eliminate", "ipa": "ɪ*ˈlɪm*.ə.neɪt", "pos": "v", "toeic": true, "mean": "loại bỏ", "syn": "≈ remove, get rid of · (n) elimination", "ex": "The new system **eliminates** manual errors.", "hook": "e (ra) + limin (ngưỡng cửa) → đẩy ra khỏi cửa", "trap": "nhấn LIM; 4 âm tiết"},
+    {"w": "redundant", "ipa": "rɪ*ˈdʌn*.dənt", "pos": "adj", "mean": "thừa, trùng lặp; (Anh) bị cho nghỉ việc", "syn": "≈ unnecessary, duplicate · (n) redundancy", "ex": "Remove any **redundant** code.", "hook": "re + und (sóng) → sóng tràn ra, dư thừa", "trap": "Anh-Anh: **be made redundant** = bị cho nghỉ việc"},
+    {"w": "automate", "ipa": "*ˈɑː*.tə.meɪt", "pos": "v", "mean": "tự động hóa", "syn": "≈ mechanize · (n) automation", "ex": "We **automated** the testing process.", "hook": "**auto** (tự động) + -mate", "trap": "nhấn AU; Mỹ: “t” giữa đọc {ɾ}"},
+    {"w": "procedure", "ipa": "prə*ˈsiː*.dʒɚ", "pos": "n", "toeic": true, "mean": "thủ tục, quy trình", "syn": "≈ process, method · safety procedures", "ex": "Please follow the standard **procedure**.", "hook": "**proceed** (tiến hành) → các bước tiến hành", "trap": "nhấn CE {ˈsiː}; “d” đọc {dʒ}"},
+    {"w": "paperwork", "ipa": "*ˈpeɪ*.pɚ.wɝːk", "pos": "n", "toeic": true, "mean": "giấy tờ, thủ tục giấy tờ", "syn": "≈ documents, forms", "ex": "There’s too much **paperwork** in this job.", "hook": "**paper** + **work** → công việc toàn giấy", "trap": "không đếm được: không nói “paperworks”"}
+  ],
+  "stress": [
+    "e·**LIM**·i·nate -> e·lim·i·**NA**·tion",
+    "**AU**·to·mate -> au·to·**MA**·tion",
+    "pro·**CEED** -> pro·**CE**·dure",
+    "re·**DUN**·dant -> re·**DUN**·dan·cy"
+  ],
+  "rules": [
+    "Danh từ không đếm được: **paperwork, equipment, information, feedback**."
+  ],
+  "quiz": {
+    "bank": ["streamline", "eliminate", "automate", "procedure", "paperwork"],
+    "items": [
+      ["The new software will ___ the ordering process.", "streamline"],
+      ["Please complete the ___ before your first day.", "paperwork"],
+      ["Robots are used to ___ tasks in the factory.", "automate"],
+      ["The goal is to ___ unnecessary costs.", "eliminate"],
+      ["All staff must know the fire safety ___.", "procedure"]
+    ]
+  }
+},
+{
+  "no": 52, "title_vi": "Viết lại CV", "title_en": "Rewriting My Resume", "topic": "Sự nghiệp · Xin việc",
+  "story": [
+    "Tôi gửi CV cho hai mươi công ty mà chỉ một nơi gọi lại. Chị bạn làm HR xem qua [resume|1] của tôi rồi lắc đầu: “Dài ba trang, liệt kê đủ thứ, nhưng nhà tuyển dụng chỉ đọc khoảng sáu giây thôi.”",
+    "Chị khuyên tôi [tailor|6] CV cho từng vị trí: chỉ giữ kinh nghiệm [relevant|2] với công việc đang ứng tuyển. Làm thêm ở quán cà phê hồi sinh viên thì bỏ, còn dự án thương mại điện tử thì đưa lên đầu.",
+    "Chị cũng nói nhiều công ty dùng phần mềm lọc CV tự động, nên phải có đúng [keyword|5] trong mô tả công việc, như “React” hay “REST API”. Thay vì ghi chung chung “biết tiếng Anh”, hãy ghi rõ “[proficient|3] in English, TOEIC 750”.",
+    "Cuối CV, tôi thêm hai người [reference|4]: sếp cũ và giảng viên hướng dẫn. Bản mới chỉ dài một trang. Gửi đi mười nơi, sáu nơi gọi phỏng vấn."
+  ],
+  "vocab": [
+    {"w": "resume", "ipa": "*ˈrez*.ə.meɪ", "pos": "n", "toeic": true, "mean": "sơ yếu lý lịch, CV", "syn": "≈ CV (Anh) · cũng viết résumé", "ex": "Please attach your **resume** to the application.", "hook": "từ Pháp “résumé” = bản tóm tắt", "trap": "danh từ {ˈrez.ə.meɪ} ≠ động từ **resume** {rɪˈzuːm} (tiếp tục)"},
+    {"w": "relevant", "ipa": "*ˈrel*.ə.vənt", "pos": "adj", "toeic": true, "mean": "liên quan, phù hợp", "syn": "≈ related, applicable · ≠ irrelevant · relevant **to**", "ex": "Please include only **relevant** experience.", "hook": "re + lev (nâng, như **lever**) → được nâng lên vì có liên quan", "trap": "nhấn REL, đừng đọc “re-LE-vant”"},
+    {"w": "proficient", "ipa": "prə*ˈfɪʃ*.ənt", "pos": "adj", "toeic": true, "mean": "thành thạo", "syn": "≈ skilled, fluent · proficient **in** · (n) proficiency", "ex": "She is **proficient** in Python and SQL.", "hook": "pro (vượt trước) + fic (làm) → làm giỏi vượt trước", "trap": "nhấn FI; đi với **in**"},
+    {"w": "reference", "ipa": "*ˈref*.ɚ.əns", "pos": "n", "toeic": true, "mean": "người giới thiệu, thư giới thiệu; sự tham khảo", "syn": "≈ referee, recommendation · (v) refer", "ex": "Can you provide two **references** from previous employers?", "hook": "**refer** (giới thiệu, nhắc tới) + -ence", "trap": "nhấn REF; động từ **refer** nhấn FER"},
+    {"w": "keyword", "ipa": "*ˈkiː*.wɝːd", "pos": "n", "mean": "từ khóa", "syn": "≈ search term", "ex": "Use the right **keywords** to pass the screening software.", "hook": "**key** (chìa khóa) + **word** → từ mở cửa", "trap": "nhấn KEY"},
+    {"w": "tailor", "ipa": "*ˈteɪ*.lɚ", "pos": "v, n", "mean": "điều chỉnh cho phù hợp; thợ may", "syn": "≈ customize, adapt · tailor sth **to** sb", "ex": "We **tailor** our services to each client.", "hook": "thợ may (**tailor**) may đo vừa người → CV “may đo” cho từng việc", "trap": "nhấn TAI; **tailor-made** = thiết kế riêng"}
+  ],
+  "stress": [
+    "re·**FER** -> **REF**·er·ence",
+    "**REL**·e·vant -> **REL**·e·vance",
+    "pro·**FI**·cient -> pro·**FI**·cien·cy",
+    "**RES**·u·me ((n)) <-> re·**SUME** ((v))"
+  ],
+  "rules": [
+    "**resume** {ˈrez.ə.meɪ} (n) = CV · **resume** {rɪˈzuːm} (v) = tiếp tục: The meeting will **resume** at 2 p.m."
+  ],
+  "quiz": {
+    "bank": ["resume", "relevant", "proficient", "reference", "tailor"],
+    "items": [
+      ["Applicants should be ___ in at least two languages.", "proficient"],
+      ["Please attach a copy of your ___ to the form.", "resume"],
+      ["Our courses can be ___ to your company’s needs.", "tailored"],
+      ["Only information ___ to the case will be discussed.", "relevant"],
+      ["Mr. Ito agreed to write a ___ letter for me.", "reference"]
+    ]
+  }
+},
+{
+  "no": 53, "title_vi": "Team ba múi giờ", "title_en": "A Team Across Three Time Zones", "topic": "Giao tiếp · Đa văn hóa",
+  "story": [
+    "Team tôi có người ở Việt Nam, Ba Lan và Brazil. Giờ làm của ba nơi chỉ [overlap|1] với nhau đúng hai tiếng mỗi ngày, nên mọi cuộc họp đều phải dồn vào khung giờ đó.",
+    "Phần lớn công việc diễn ra theo kiểu [asynchronous|6]: viết rõ yêu cầu trên Jira, quay video demo, để người kia xem khi thức dậy. Lúc đầu tôi rất vất vả với [accent|4] của anh Tomasz, nghe mãi mới quen.",
+    "Có lần xảy ra [misunderstanding|3]: tôi viết “sẽ làm xong sớm”, ý là trong tuần, còn chị Ana hiểu là trong ngày, rồi thức tới khuya chờ. Từ đó, team thống nhất viết thật [explicit|7]: ngày giờ cụ thể, kèm múi giờ.",
+    "Làm việc trong một team [diverse|5] cũng có nhiều cái hay. Tôi học được những khác biệt [cultural|2] thú vị: người Brazil chào hỏi rất nồng nhiệt, người Ba Lan thì nói thẳng vào việc. Và giờ tôi còn biết làm bánh pierogi."
+  ],
+  "vocab": [
+    {"w": "overlap", "ipa": "ˌoʊ.vɚ*ˈlæp*", "pos": "v, n", "mean": "trùng nhau, chồng lên nhau", "syn": "≈ coincide · (n) an overlap", "ex": "Our working hours **overlap** for two hours.", "hook": "**over** (đè lên) + **lap** (vạt áo) → vạt này đè lên vạt kia", "trap": "động từ nhấn LAP; danh từ nhấn O"},
+    {"w": "cultural", "ipa": "*ˈkʌl*.tʃɚ.əl", "pos": "adj", "mean": "thuộc văn hóa", "syn": "≈ social · (n) culture", "ex": "There are **cultural** differences in how people give feedback.", "hook": "**culture** + -al", "trap": "“t” đọc {tʃ}; nhấn CUL"},
+    {"w": "misunderstanding", "ipa": "ˌmɪs.ʌn.dɚ*ˈstæn*.dɪŋ", "pos": "n", "mean": "sự hiểu lầm", "syn": "≈ confusion · (v) misunderstand", "ex": "Sorry, there was a **misunderstanding** about the deadline.", "hook": "mis (sai) + **understanding** (sự hiểu)", "trap": "nhấn STAN; 5 âm tiết"},
+    {"w": "accent", "ipa": "*ˈæk*.sent", "pos": "n", "mean": "giọng (vùng miền, quốc gia)", "syn": "≈ pronunciation · a strong accent", "ex": "She speaks English with a French **accent**.", "hook": "nghe như “ắc-xen” → giọng có “đặc sản”", "trap": "“cc” đọc {ks}; nhấn AC"},
+    {"w": "diverse", "ipa": "dɪ*ˈvɝːs*", "pos": "adj", "mean": "đa dạng", "syn": "≈ varied, mixed · (n) diversity", "ex": "We have a **diverse** team from ten countries.", "hook": "di (khác) + verse (hướng, như **reverse**) → nhiều hướng khác nhau", "trap": "nhấn VERSE; âm đầu {dɪ} hoặc {daɪ}"},
+    {"w": "asynchronous", "ipa": "eɪ*ˈsɪŋ*.krə.nəs", "pos": "adj", "mean": "không đồng bộ (không cần cùng lúc)", "syn": "≈ not real-time · ≠ synchronous · async", "ex": "Most of our communication is **asynchronous**.", "hook": "a (không) + syn (cùng) + chron (thời gian) → không cùng thời gian", "trap": "“ch” đọc {k}; nhấn SYN"},
+    {"w": "explicit", "ipa": "ɪk*ˈsplɪs*.ɪt", "pos": "adj", "mean": "rõ ràng, nói thẳng ra", "syn": "≈ clear, specific · ≠ implicit, vague", "ex": "Please give **explicit** instructions.", "hook": "ex (ra) + plic (gấp) → mở nếp gấp ra cho rõ", "trap": "nhấn PLIC; “c” đọc {s}"}
+  ],
+  "stress": [
+    "o·ver·**LAP** ((v)) <-> **O**·ver·lap ((n))",
+    "**CUL**·ture -> **CUL**·tur·al",
+    "di·**VERSE** -> di·**VER**·si·ty",
+    "**SYN**·chro·nous -> a·**SYN**·chro·nous"
+  ],
+  "rules": [
+    "**explicit** (nói rõ ra) ≠ **implicit** (ngầm hiểu)."
+  ],
+  "quiz": {
+    "bank": ["overlap", "cultural", "accent", "diverse", "explicit"],
+    "items": [
+      ["The museum holds many ___ events each year.", "cultural"],
+      ["The two meetings ___, so I can only attend one.", "overlap"],
+      ["The company serves a ___ group of customers.", "diverse"],
+      ["The contract gives ___ details about payment.", "explicit"],
+      ["He has a strong Australian ___.", "accent"]
+    ]
+  }
+},
+{
+  "no": 54, "title_vi": "Khi tôi bị burnout", "title_en": "Burning Out", "topic": "Sức khỏe · Cân bằng",
+  "story": [
+    "Sau sáu tháng chạy dự án gấp, ngày nào cũng làm tới mười giờ đêm, tôi bắt đầu thấy lạ. Sáng dậy đã [exhausted|2], nhìn màn hình code là ngán, việc nhỏ cũng làm sai.",
+    "Tôi đi khám. Bác sĩ hỏi kỹ rồi nói đây là [symptom|3] điển hình của [burnout|1]: mệt mỏi kéo dài, mất động lực, khó ngủ, dễ cáu. Không phải vì tôi lười, mà vì đã làm quá sức quá lâu.",
+    "Bác sĩ khuyên tôi chăm sóc sức khỏe [mental|4] nghiêm túc như sức khỏe thể chất. Tôi nói chuyện thẳng với sếp. Bất ngờ là sếp hiểu, cho tôi nghỉ một tuần và giảm bớt việc.",
+    "Tuần đó, tôi [unplug|6] hoàn toàn: tắt Slack, về quê, đi câu cá với bố. Quay lại, tôi tự đặt luật: bảy giờ tối là gập máy. Cố hết sức không phải là cách làm [sustainable|5], chạy đường dài mới quan trọng."
+  ],
+  "vocab": [
+    {"w": "burnout", "ipa": "*ˈbɝːn*.aʊt", "pos": "n", "mean": "tình trạng kiệt sức vì làm việc quá sức", "syn": "≈ exhaustion · (v) burn out", "ex": "Long working hours can lead to **burnout**.", "hook": "**burn out** = cháy hết, như ngọn nến cháy cạn", "trap": "danh từ viết liền, nhấn BURN"},
+    {"w": "exhausted", "ipa": "ɪɡ*ˈzɑː*.stɪd", "pos": "adj", "mean": "kiệt sức", "syn": "≈ worn out, very tired · (adj) exhausting", "ex": "I was **exhausted** after the long trip.", "hook": "**exhaust** (ống xả) → xả cạn năng lượng", "trap": "“h” câm, “x” đọc {ɡz}"},
+    {"w": "symptom", "ipa": "*ˈsɪmp*.təm", "pos": "n", "mean": "triệu chứng", "syn": "≈ sign, indication", "ex": "Headaches are a common **symptom** of stress.", "hook": "sym (cùng) + ptom (rơi) → thứ xuất hiện cùng bệnh", "trap": "“p” đọc rất nhẹ; nhấn SYMP"},
+    {"w": "mental", "ipa": "*ˈmen*.təl", "pos": "adj", "mean": "thuộc tinh thần", "syn": "≈ psychological · mental health", "ex": "Companies should support employees’ **mental** health.", "hook": "cùng gốc với **mind** (tâm trí)", "trap": "Mỹ: “nt” giữa có thể nghe như {n}"},
+    {"w": "sustainable", "ipa": "sə*ˈsteɪ*.nə.bəl", "pos": "adj", "mean": "bền vững, duy trì lâu dài được", "syn": "≈ long-term · (n) sustainability", "ex": "Working 80 hours a week is not **sustainable**.", "hook": "**sustain** (duy trì) + -able", "trap": "nhấn STAI"},
+    {"w": "unplug", "ipa": "ʌn*ˈplʌɡ*", "pos": "v", "mean": "rút phích; (nghĩa bóng) ngắt kết nối với công việc, thiết bị", "syn": "≈ disconnect, switch off", "ex": "On weekends, I try to **unplug** from work.", "hook": "un + **plug** (phích cắm) → rút phích bản thân", "trap": "nhấn PLUG"}
+  ],
+  "stress": [
+    "**BURN**·out ((n)) <-> burn **OUT** ((v))",
+    "ex·**HAUST** -> ex·**HAUS**·tion",
+    "sus·**TAIN** -> sus·**TAIN**·a·ble -> sus·tain·a·**BIL**·i·ty",
+    "**SYMP**·tom -> symp·to·**MAT**·ic"
+  ],
+  "rules": [
+    "Chữ câm: ex**h**austed (h câm), **h**onest, **h**our."
+  ],
+  "quiz": {
+    "bank": ["burnout", "exhausted", "symptom", "mental", "sustainable"],
+    "items": [
+      ["The company is trying to become more environmentally ___.", "sustainable"],
+      ["Fever is a common ___ of the flu.", "symptom"],
+      ["After working all night, the team was ___.", "exhausted"],
+      ["Regular exercise is good for your ___ health.", "mental"],
+      ["Taking regular breaks helps prevent ___.", "burnout"]
+    ]
+  }
+},
+{
+  "no": 55, "title_vi": "Thương lượng offer", "title_en": "Negotiating a Job Offer", "topic": "Sự nghiệp · Lương thưởng",
+  "story": [
+    "Sau ba vòng phỏng vấn, công ty mới gửi [offer|1] qua email. Lương cơ bản cao hơn chỗ cũ mười phần trăm. Tôi định ký ngay, nhưng chị bạn dặn: đừng chỉ nhìn lương, phải nhìn cả [package|3].",
+    "Tôi đọc kỹ phần [benefit|2]: [insurance|5] sức khỏe cho cả gia đình, mười lăm ngày phép, [bonus|6] cuối năm từ một tới ba tháng lương tùy kết quả. Công ty còn chia cho nhân viên một ít [equity|7], tức là cổ phần nhỏ trong công ty.",
+    "Sếp cũ biết tôi định đi, liền đưa ra [counteroffer|4]: tăng lương mười lăm phần trăm nếu tôi ở lại. Tôi phân vân cả tuần.",
+    "Cuối cùng tôi chọn công ty mới, vì cơ hội học hỏi và cổ phần có thể có giá trị lớn sau này. Tôi lịch sự đề nghị tăng thêm năm phần trăm lương cơ bản, và họ đồng ý. Hóa ra, hỏi lịch sự chẳng bao giờ mất gì."
+  ],
+  "vocab": [
+    {"w": "offer", "ipa": "*ˈɔː*.fɚ", "pos": "n, v", "toeic": true, "mean": "lời mời làm việc; đề nghị", "syn": "≈ proposal · job offer · accept / decline an offer", "ex": "She accepted the job **offer** yesterday.", "hook": "**offer** trong siêu thị = ưu đãi", "trap": "nhấn OF; **offer to do** sth (không nói “offer doing”)"},
+    {"w": "benefit", "ipa": "*ˈben*.ə.fɪt", "pos": "n, v", "toeic": true, "mean": "phúc lợi; lợi ích", "syn": "≈ perk, advantage · benefit **from**", "ex": "The company offers excellent **benefits**.", "hook": "bene (tốt) + fit (làm) → điều tốt", "trap": "nhấn BEN; TOEIC: **benefits package** = gói phúc lợi"},
+    {"w": "package", "ipa": "*ˈpæk*.ɪdʒ", "pos": "n", "toeic": true, "mean": "gói (đãi ngộ); bưu kiện", "syn": "≈ bundle · salary / compensation package", "ex": "The salary **package** includes a car and housing.", "hook": "**pack** (đóng gói) + -age", "trap": "đuôi -age đọc {ɪdʒ}"},
+    {"w": "counteroffer", "ipa": "*ˈkaʊn*.tɚ.ɔː.fɚ", "pos": "n", "mean": "đề nghị ngược lại (để giữ chân, mặc cả)", "syn": "≈ counterproposal", "ex": "My boss made a **counteroffer** to keep me.", "hook": "**counter** (ngược lại) + **offer**", "trap": "nhấn COUN"},
+    {"w": "insurance", "ipa": "ɪn*ˈʃʊr*.əns", "pos": "n", "toeic": true, "mean": "bảo hiểm", "syn": "≈ coverage · health insurance · (v) insure", "ex": "The job includes health **insurance**.", "hook": "in + **sure** (chắc chắn) → làm cho chắc chắn an toàn", "trap": "nhấn SUR {ˈʃʊr}"},
+    {"w": "bonus", "ipa": "*ˈboʊ*.nəs", "pos": "n", "toeic": true, "mean": "tiền thưởng", "syn": "≈ reward, extra pay · year-end bonus", "ex": "All staff received a year-end **bonus**.", "hook": "Latin bonus = tốt", "trap": "“o” đầu đọc {oʊ}"},
+    {"w": "equity", "ipa": "*ˈek*.wə.ti", "pos": "n", "mean": "cổ phần; sự công bằng", "syn": "≈ shares, stock · (nghĩa 2) fairness", "ex": "Early employees received **equity** in the startup.", "hook": "**equal** (bằng nhau) → chia phần công bằng", "trap": "nhấn EQ; “qu” đọc {kw}"}
+  ],
+  "stress": [
+    "**BEN**·e·fit -> ben·e·**FI**·cial",
+    "in·**SURE** -> in·**SUR**·ance",
+    "**OF**·fer -> **COUN**·ter·of·fer",
+    "**E**·qual -> **EQ**·ui·ty"
+  ],
+  "rules": [
+    "TOEIC: **benefits package** = gói phúc lợi · **health insurance** = bảo hiểm y tế · **year-end bonus** = thưởng cuối năm."
+  ],
+  "quiz": {
+    "bank": ["offer", "benefit", "package", "insurance", "bonus"],
+    "items": [
+      ["Employees receive a ___ if they meet their sales targets.", "bonus"],
+      ["The company provides health ___ for all full-time staff.", "insurance"],
+      ["Free parking is one of the ___ of working here.", "benefits"],
+      ["He decided to accept the job ___ from the bank.", "offer"],
+      ["The compensation ___ includes stock options.", "package"]
+    ]
+  }
+},
+{
+  "no": 56, "title_vi": "Số hóa tiệm tạp hóa của mẹ", "title_en": "Going Digital at Mom’s Shop", "topic": "Chuyển đổi số",
+  "story": [
+    "Mẹ tôi bán tạp hóa hai mươi năm, mọi thứ ghi vào một cuốn sổ. Tết này về nhà, tôi quyết định giúp mẹ chuyển sang [digital|1]: cài phần mềm bán hàng trên điện thoại.",
+    "Lúc đầu mẹ rất [hesitant|4]: “Sổ vẫn ghi được mà con, máy lỡ hỏng thì sao?” Tôi kiên nhẫn chỉ mẹ từng bước, chụp màn hình in ra dán cạnh quầy.",
+    "Sau hai tuần, mẹ bắt đầu thấy cái lợi. Mỗi [transaction|3] được lưu tự động, cuối ngày biết ngay lãi bao nhiêu. Phần mềm còn [track|6] [inventory|2]: mì gói sắp hết là báo, không còn cảnh khách hỏi mà kệ trống.",
+    "Tôi thêm chương trình [loyalty|7]: khách quen tích điểm đổi quà. Ba tháng sau, mẹ gọi điện khoe với dì: “Chị [adopt|5] công nghệ rồi đó nghe.” Tôi cười cả buổi."
+  ],
+  "vocab": [
+    {"w": "digital", "ipa": "*ˈdɪdʒ*.ə.təl", "pos": "adj", "mean": "kỹ thuật số", "syn": "≈ electronic, online · digital transformation = chuyển đổi số", "ex": "Many shops are going **digital**.", "hook": "**digit** (chữ số) → mọi thứ thành số", "trap": "“g” đọc {dʒ}; nhấn DIG"},
+    {"w": "inventory", "ipa": "*ˈɪn*.vən.tɔːr.i", "pos": "n", "toeic": true, "mean": "hàng tồn kho; việc kiểm kê", "syn": "≈ stock · take inventory", "ex": "We check our **inventory** every Friday.", "hook": "**invent** (tìm ra) → danh sách những thứ tìm thấy trong kho", "trap": "nhấn IN; khác **invent** nhấn VENT"},
+    {"w": "transaction", "ipa": "træn*ˈzæk*.ʃən", "pos": "n", "toeic": true, "mean": "giao dịch", "syn": "≈ deal, payment · online transaction", "ex": "All **transactions** are recorded automatically.", "hook": "trans (qua) + **action** → hành động trao qua lại", "trap": "“s” đọc {z}; nhấn ZAC"},
+    {"w": "hesitant", "ipa": "*ˈhez*.ə.tənt", "pos": "adj", "mean": "do dự, ngập ngừng", "syn": "≈ unsure, reluctant · (v) hesitate", "ex": "Older customers are often **hesitant** to use apps.", "hook": "**hesitate** (do dự) → hesitant", "trap": "“s” đọc {z}; nhấn HES"},
+    {"w": "adopt", "ipa": "ə*ˈdɑːpt*", "pos": "v", "toeic": true, "mean": "áp dụng; nhận nuôi", "syn": "≈ take up, embrace · (n) adoption", "ex": "The company **adopted** a new strategy.", "hook": "**adopt** a dog = nhận nuôi chó → nhận một cách làm mới về nhà", "trap": "≠ **adapt** (thích nghi) {əˈdæpt}"},
+    {"w": "track", "ipa": "*træk*", "pos": "v, n", "toeic": true, "mean": "theo dõi; đường đua", "syn": "≈ monitor, follow · keep track of · on track", "ex": "You can **track** your order online.", "hook": "**tracking number** = mã theo dõi đơn hàng", "trap": "TOEIC: **on track** = đúng tiến độ"},
+    {"w": "loyalty", "ipa": "*ˈlɔɪ*.əl.ti", "pos": "n", "toeic": true, "mean": "lòng trung thành", "syn": "≈ faithfulness · (adj) loyal · loyalty program", "ex": "Members of our **loyalty** program get 10% off.", "hook": "**loyal** (trung thành) + -ty", "trap": "TOEIC: **loyalty card** = thẻ khách hàng thân thiết"}
+  ],
+  "stress": [
+    "**DIG**·it -> **DIG**·i·tal",
+    "**HES**·i·tate -> **HES**·i·tant",
+    "a·**DOPT** -> a·**DOP**·tion",
+    "in·**VENT** <-> **IN**·ven·to·ry"
+  ],
+  "rules": [
+    "**adopt** (áp dụng) ≠ **adapt** (thích nghi): The company **adopted** AI, and staff had to **adapt**."
+  ],
+  "quiz": {
+    "bank": ["inventory", "transaction", "hesitant", "adopt", "track"],
+    "items": [
+      ["The store is closed today to take ___.", "inventory"],
+      ["Customers can ___ their packages using the app.", "track"],
+      ["Many hospitals have ___ electronic records.", "adopted"],
+      ["Each ___ will appear on your monthly statement.", "transaction"],
+      ["She was ___ to sign the contract without legal advice.", "hesitant"]
+    ]
+  }
+}
+]

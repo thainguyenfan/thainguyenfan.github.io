@@ -1,0 +1,253 @@
+[
+{
+  "no": 78, "title_vi": "Đợt đánh giá ISO", "title_en": "The ISO Audit", "topic": "Chất lượng · Quy trình",
+  "story": [
+    "Công ty đang xin [certification|2] ISO 27001 về bảo mật thông tin, vì nhiều khách hàng ngân hàng yêu cầu. Tuần sau, đoàn đánh giá từ tổ chức quốc tế sẽ tới làm [audit|1].",
+    "Cả tháng trước đó, chúng tôi rà soát theo [checklist|5] hơn một trăm mục: ai có quyền vào phòng server, mật khẩu đổi bao lâu một lần, dữ liệu sao lưu ở đâu. Mỗi quy trình đều phải có tài liệu và bằng chứng.",
+    "Trong ba ngày đánh giá, chuyên gia phỏng vấn ngẫu nhiên nhân viên, kiểm tra từng log. Họ tìm ra hai điểm chưa đạt [standard|3]: laptop vài người chưa mã hóa ổ cứng, và có tài khoản của nhân viên đã nghỉ việc vẫn còn hoạt động.",
+    "Chúng tôi có ba mươi ngày để thực hiện hành động [corrective|4]. Team IT sửa xong trong một tuần, gửi bằng chứng. Tháng sau, công ty nhận chứng chỉ, và sếp treo nó ngay ở sảnh lễ tân."
+  ],
+  "vocab": [
+    {"w": "audit", "ipa": "*ˈɑː*.dɪt", "pos": "n, v", "toeic": true, "mean": "cuộc kiểm toán, đánh giá; kiểm toán", "syn": "≈ inspection, review · (n) auditor", "ex": "The company has an annual financial **audit**.", "hook": "**audio** (nghe) → ngày xưa kiểm toán bằng cách đọc to sổ sách cho người nghe", "trap": "nhấn AU; Mỹ: “t” cuối nhẹ"},
+    {"w": "certification", "ipa": "ˌsɝː.t̬ə.fə*ˈkeɪ*.ʃən", "pos": "n", "toeic": true, "mean": "sự chứng nhận, chứng chỉ", "syn": "≈ accreditation · (v) certify · (n) certificate", "ex": "The factory received ISO **certification**.", "hook": "**certificate** (bài 47) → quá trình được cấp chứng nhận", "trap": "nhấn CA"},
+    {"w": "standard", "ipa": "*ˈstæn*.dɚd", "pos": "n, adj", "toeic": true, "mean": "tiêu chuẩn; tiêu chuẩn, thông thường", "syn": "≈ norm, benchmark · meet the standard", "ex": "Our products meet international **standards**.", "hook": "**stand** (đứng) → cái mốc đứng làm chuẩn", "trap": "TOEIC: **standard procedure** = quy trình chuẩn"},
+    {"w": "corrective", "ipa": "kə*ˈrek*.tɪv", "pos": "adj", "mean": "mang tính sửa chữa, khắc phục", "syn": "≈ remedial · corrective action", "ex": "We took **corrective** action immediately.", "hook": "**correct** (sửa cho đúng) + -ive", "trap": "nhấn REC"},
+    {"w": "checklist", "ipa": "*ˈtʃek*.lɪst", "pos": "n", "mean": "danh sách kiểm tra", "syn": "≈ to-do list", "ex": "Go through the **checklist** before each release.", "hook": "**check** (kiểm) + **list** (danh sách)", "trap": "nhấn CHECK"}
+  ],
+  "stress": [
+    "**AU**·dit -> **AU**·di·tor",
+    "cer·**TIF**·i·cate -> cer·ti·fi·**CA**·tion",
+    "cor·**RECT** -> cor·**REC**·tive",
+    "**STAN**·dard -> **STAN**·dard·ize"
+  ],
+  "rules": [
+    "TOEIC: **meet the standard** (đạt tiêu chuẩn) · **take corrective action** (hành động khắc phục)."
+  ],
+  "quiz": {
+    "bank": ["audit", "certification", "standard", "corrective", "checklist"],
+    "items": [
+      ["The hotel meets the highest ___ of service.", "standard"],
+      ["Pilots go through a safety ___ before every flight.", "checklist"],
+      ["The tax office will ___ our accounts next month.", "audit"],
+      ["Nurses need special ___ to work in the ICU.", "certification"],
+      ["The manager took ___ measures after the complaint.", "corrective"]
+    ]
+  }
+},
+{
+  "no": 79, "title_vi": "Năm đầu làm freelance", "title_en": "My First Year as a Freelancer", "topic": "Sự nghiệp · Tự do",
+  "story": [
+    "Sau năm năm làm văn phòng, tôi nghỉ việc để làm [freelance|1]: nhận dự án web từ khách nước ngoài qua Upwork. Tôi mơ về cuộc sống [independent|4]: tự chọn giờ làm, làm ở quán cà phê ven biển.",
+    "Thực tế khó hơn nhiều. [income|2] rất [irregular|3]: tháng này kiếm được năm mươi triệu, tháng sau chỉ năm triệu vì không có khách. Tôi phải học cách để dành ít nhất sáu tháng chi phí.",
+    "Khó nhất là [discipline|5]. Không ai giao việc, không ai nhắc deadline, rất dễ ngủ tới trưa rồi lướt mạng cả chiều. Tôi đặt giờ làm cố định từ tám giờ tới năm giờ, như đang đi làm thật.",
+    "Cuối năm, tôi còn phải tự kê khai và nộp [tax|6] thu nhập cá nhân, lần đầu biết thế nào là thủ tục thuế. Một năm trôi qua, tôi kiếm được nhiều hơn lúc đi làm, nhưng cũng hiểu tự do luôn đi kèm trách nhiệm."
+  ],
+  "vocab": [
+    {"w": "freelance", "ipa": "*ˈfriː*.læns", "pos": "adj, adv, v", "mean": "làm tự do (không thuộc công ty nào)", "syn": "≈ self-employed · (n) freelancer", "ex": "She works **freelance** as a designer.", "hook": "**free** (tự do) + **lance** (cây giáo) → hiệp sĩ đánh thuê tự do", "trap": "nhấn FREE"},
+    {"w": "income", "ipa": "*ˈɪn*.kʌm", "pos": "n", "toeic": true, "mean": "thu nhập", "syn": "≈ earnings, salary · ≠ expenses · income tax", "ex": "His monthly **income** is about 30 million VND.", "hook": "**in** + **come** → tiền đi vào", "trap": "nhấn IN; TOEIC: **income tax** = thuế thu nhập"},
+    {"w": "irregular", "ipa": "ɪ*ˈreɡ*.jə.lɚ", "pos": "adj", "mean": "không đều, thất thường", "syn": "≈ uneven, inconsistent · ≠ regular", "ex": "Freelancers often have **irregular** working hours.", "hook": "ir (không) + **regular** (đều đặn); như **irregular verbs** = động từ bất quy tắc", "trap": "nhấn REG"},
+    {"w": "independent", "ipa": "ˌɪn.dɪ*ˈpen*.dənt", "pos": "adj", "mean": "độc lập, tự chủ", "syn": "≈ self-reliant · independent **of** · (n) independence", "ex": "She wanted to be financially **independent**.", "hook": "in (không) + **depend** (phụ thuộc)", "trap": "nhấn PEN"},
+    {"w": "discipline", "ipa": "*ˈdɪs*.ə.plɪn", "pos": "n, v", "mean": "kỷ luật", "syn": "≈ self-control · (adj) disciplined", "ex": "Working from home requires **discipline**.", "hook": "**disciple** (môn đồ) → người phải tuân theo kỷ luật", "trap": "“sc” đọc {s}; nhấn DIS"},
+    {"w": "tax", "ipa": "*tæks*", "pos": "n, v", "toeic": true, "mean": "thuế; đánh thuế", "syn": "≈ duty, levy · tax return · before / after tax", "ex": "Prices include **tax**.", "hook": "**tax** = thuế, như **VAT** (Value Added Tax)", "trap": "TOEIC: **tax return** = tờ khai thuế; **tax-free** = miễn thuế"}
+  ],
+  "stress": [
+    "**REG**·u·lar -> ir·**REG**·u·lar",
+    "de·**PEND** -> in·de·**PEN**·dent",
+    "**DIS**·ci·pline -> **DIS**·ci·plined",
+    "**FREE**·lance -> **FREE**·lanc·er"
+  ],
+  "rules": [
+    "TOEIC tiền bạc: **income** (thu) ≠ **expense** (chi) · **before tax** (trước thuế) · **tax return** (tờ khai thuế)."
+  ],
+  "quiz": {
+    "bank": ["freelance", "income", "irregular", "independent", "discipline"],
+    "items": [
+      ["Most of the shop’s ___ comes from online sales.", "income"],
+      ["He works as a ___ photographer for several magazines.", "freelance"],
+      ["The bus service is ___ on Sundays.", "irregular"],
+      ["An ___ company will review the results.", "independent"],
+      ["Athletes need strong ___ to train every day.", "discipline"]
+    ]
+  }
+},
+{
+  "no": 80, "title_vi": "Phễu marketing bị thủng", "title_en": "The Leaky Funnel", "topic": "Marketing · Số liệu",
+  "story": [
+    "Team marketing chạy quảng cáo rất mạnh, mỗi tháng có hai trăm nghìn người vào trang app. Nhưng số người trả tiền vẫn ít đến lạ. Sếp nhờ tôi dựng hệ thống đo [metric|3] để tìm xem có vấn đề ở đâu.",
+    "Tôi vẽ [funnel|4] từng bước: vào trang, đăng ký, dùng thử, rồi trả tiền. Tỉ lệ [conversion|1] từ đăng ký sang dùng thử rất tốt, nhưng từ dùng thử sang trả tiền chỉ có một phần trăm.",
+    "Tôi chia người dùng thành từng [segment|5] theo độ tuổi và cách tìm tới app. Sinh viên tới từ TikTok có [engagement|2] cao nhất, ngày nào cũng mở app, nhưng lại không đủ tiền trả gói chín mươi chín nghìn.",
+    "Team ra gói sinh viên giá ba mươi chín nghìn. Ba tháng sau, doanh thu tăng gấp đôi, [retention|6] cũng tốt hơn: tám mươi phần trăm người dùng gia hạn sau tháng đầu tiên."
+  ],
+  "vocab": [
+    {"w": "conversion", "ipa": "kən*ˈvɝː*.ʒən", "pos": "n", "mean": "sự chuyển đổi (từ người xem thành khách mua)", "syn": "≈ change · conversion rate · (v) convert", "ex": "Our **conversion** rate increased to 5%.", "hook": "**convert** (chuyển đổi) + -sion", "trap": "“s” đọc {ʒ}; nhấn VER"},
+    {"w": "engagement", "ipa": "ɪn*ˈɡeɪdʒ*.mənt", "pos": "n", "mean": "mức độ tương tác; lễ đính hôn", "syn": "≈ interaction, involvement · (v) engage", "ex": "The video got high **engagement** on social media.", "hook": "**engagement ring** = nhẫn đính hôn → gắn bó", "trap": "nhấn GAGE"},
+    {"w": "metric", "ipa": "*ˈmet*.rɪk", "pos": "n", "mean": "chỉ số đo lường", "syn": "≈ measure, KPI", "ex": "Revenue is our most important **metric**.", "hook": "**meter** (mét, đo) → con số để đo", "trap": "nhấn MET"},
+    {"w": "funnel", "ipa": "*ˈfʌn*.əl", "pos": "n", "mean": "cái phễu; phễu bán hàng", "syn": "≈ sales funnel, conversion funnel", "ex": "Many users drop out at the top of the **funnel**.", "hook": "nghe như “phăn-nồ” → phễu: miệng to, đáy nhỏ", "trap": "“u” đọc {ʌ}"},
+    {"w": "segment", "ipa": "*ˈseɡ*.mənt", "pos": "n, v", "mean": "phân khúc; chia nhóm", "syn": "≈ section, group · market segment", "ex": "Young professionals are our main **segment**.", "hook": "**segment** = đoạn, khúc → chia khách thành từng khúc", "trap": "danh từ nhấn SEG; động từ có thể nhấn MENT"},
+    {"w": "retention", "ipa": "rɪ*ˈten*.ʃən", "pos": "n", "mean": "sự giữ chân (khách hàng, nhân viên)", "syn": "≈ keeping · (v) retain (bài 63)", "ex": "Customer **retention** is cheaper than acquisition.", "hook": "**retain** (giữ lại) → retention", "trap": "nhấn TEN"}
+  ],
+  "stress": [
+    "con·**VERT** ((v)) -> con·**VER**·sion",
+    "en·**GAGE** -> en·**GAGE**·ment",
+    "re·**TAIN** -> re·**TEN**·tion",
+    "**SEG**·ment ((n)) <-> seg·**MENT** ((v))"
+  ],
+  "rules": [
+    "**conversion rate** (tỉ lệ chuyển đổi) · **retention rate** (tỉ lệ giữ chân) · **market segment** (phân khúc thị trường)."
+  ],
+  "quiz": {
+    "bank": ["conversion", "engagement", "metric", "segment", "retention"],
+    "items": [
+      ["Employee ___ improved after the new benefits were introduced.", "retention"],
+      ["Likes and comments are signs of audience ___.", "engagement"],
+      ["The ___ rate shows how many visitors became customers.", "conversion"],
+      ["Seniors are the fastest-growing ___ of the market.", "segment"],
+      ["Which ___ do you use to measure success?", "metric"]
+    ]
+  }
+},
+{
+  "no": 81, "title_vi": "Đăng nhập ngân hàng không cần OTP", "title_en": "Banking Without OTP", "topic": "Bảo mật · Fintech",
+  "story": [
+    "Team tôi làm app cho một ngân hàng. Năm nay, nhiều khách bị lừa đọc mã OTP cho kẻ gian qua điện thoại. Số vụ [fraud|2] tăng gấp ba so với năm ngoái.",
+    "Ngân hàng yêu cầu thay đổi cách [authentication|1]: giao dịch trên mười triệu phải xác thực [biometric|3], bằng khuôn mặt hoặc vân tay, thay cho mã OTP gửi qua tin nhắn.",
+    "Thử thách lớn nhất là vừa phải [secure|6] vừa phải dễ dùng. Người lớn tuổi phàn nàn bước xác minh [identity|4] lần đầu quá rườm rà: chụp căn cước, quay mặt sang trái, sang phải.",
+    "Team thiết kế lại để trải nghiệm [seamless|5] hơn: chỉ cần nhìn vào camera một giây là xong. Sau sáu tháng, số vụ lừa đảo giảm tám mươi phần trăm, và mẹ tôi khen app “dễ hơn cả gọi điện”."
+  ],
+  "vocab": [
+    {"w": "authentication", "ipa": "ɑːˌθen.t̬ə*ˈkeɪ*.ʃən", "pos": "n", "mean": "sự xác thực", "syn": "≈ verification · two-factor authentication (2FA) · (v) authenticate", "ex": "Enable two-factor **authentication** for better security.", "hook": "**authentic** (thật, chính chủ) → chứng minh là chính chủ", "trap": "nhấn CA; “th” đọc {θ}"},
+    {"w": "fraud", "ipa": "*frɑːd*", "pos": "n", "mean": "sự gian lận, lừa đảo", "syn": "≈ scam, deception · (adj) fraudulent", "ex": "The bank detected several cases of credit card **fraud**.", "hook": "nghe như “phờ-rót” → rót tiền vào túi kẻ gian", "trap": "“au” đọc {ɑː}"},
+    {"w": "biometric", "ipa": "ˌbaɪ.oʊ*ˈmet*.rɪk", "pos": "adj", "mean": "sinh trắc học", "syn": "≈ fingerprint, face ID · biometric data", "ex": "The app supports **biometric** login.", "hook": "**bio** (sự sống) + **metric** (đo, bài 80) → đo cơ thể người", "trap": "nhấn MET"},
+    {"w": "identity", "ipa": "aɪ*ˈden*.t̬ə.ti", "pos": "n", "mean": "danh tính", "syn": "≈ ID · identity theft · (v) identify", "ex": "Please bring a document to prove your **identity**.", "hook": "**ID** = identity", "trap": "“i” đầu đọc {aɪ}; nhấn DEN"},
+    {"w": "seamless", "ipa": "*ˈsiːm*.ləs", "pos": "adj", "mean": "liền mạch, trơn tru", "syn": "≈ smooth, effortless · (adv) seamlessly", "ex": "We want a **seamless** checkout experience.", "hook": "**seam** (đường may) + less → áo không đường may, liền một mảnh", "trap": "nhấn SEAM"},
+    {"w": "secure", "ipa": "sə*ˈkjʊr*", "pos": "adj, v", "toeic": true, "mean": "an toàn, bảo mật; giành được", "syn": "≈ safe, protected · secure a deal · (n) security", "ex": "Your payment details are **secure**.", "hook": "**security** bỏ đuôi; **https** = http **secure**", "trap": "TOEIC: **secure a contract** = giành được hợp đồng"}
+  ],
+  "stress": [
+    "au·**THEN**·tic -> au·then·ti·**CA**·tion",
+    "i·**DEN**·ti·fy -> i·**DEN**·ti·ty",
+    "se·**CURE** -> se·**CU**·ri·ty",
+    "**BI**·o -> bi·o·**MET**·ric"
+  ],
+  "rules": [
+    "**secure** còn nghĩa “giành được”: We **secured** a $2M contract."
+  ],
+  "quiz": {
+    "bank": ["authentication", "fraud", "identity", "seamless", "secure"],
+    "items": [
+      ["Keep your passwords in a ___ place.", "secure"],
+      ["The police arrested him for insurance ___.", "fraud"],
+      ["Passengers must show proof of ___ at check-in.", "identity"],
+      ["The new system allows a ___ transfer of data.", "seamless"],
+      ["Two-step ___ protects your account from hackers.", "authentication"]
+    ]
+  }
+},
+{
+  "no": 82, "title_vi": "Lệch múi giờ, lỡ cuộc họp", "title_en": "The Time Zone Mix-Up", "topic": "Giao tiếp · Lịch họp",
+  "story": [
+    "Khách hàng ở Úc gửi [invitation|3] họp lúc “9 giờ sáng thứ Ba”. Tôi xem lướt, đinh ninh là 9 giờ giờ Việt Nam, nên ghi vào [calendar|2] như vậy.",
+    "Sáng thứ Ba, tôi pha cà phê, chuẩn bị slide thật kỹ. Tám giờ, chị PM nhắn: “Em đâu rồi? Khách đang chờ!” Hóa ra 9 giờ Sydney là 5 giờ sáng ở Việt Nam. Tôi đã [overlook|5] dòng ghi múi giờ nhỏ xíu cuối email.",
+    "Tôi vội vào họp, trễ hơn hai mươi phút. Cực kỳ [embarrassing|6]. Tôi xin lỗi khách. Rất may khách nói chuyện [confusion|1] múi giờ xảy ra thường xuyên, và họ vẫn vui vẻ họp tiếp.",
+    "Từ đó, tôi luôn [convert|4] giờ trước khi nhận lời mời, và chỉnh Google Calendar hiển thị cùng lúc hai múi giờ. Chưa bao giờ trễ thêm lần nào."
+  ],
+  "vocab": [
+    {"w": "confusion", "ipa": "kən*ˈfjuː*.ʒən", "pos": "n", "mean": "sự nhầm lẫn, bối rối", "syn": "≈ misunderstanding, mix-up · (v) confuse (bài 64)", "ex": "There was some **confusion** about the meeting time.", "hook": "**confuse** + -ion", "trap": "“s” đọc {ʒ}"},
+    {"w": "calendar", "ipa": "*ˈkæl*.ən.dɚ", "pos": "n", "toeic": true, "mean": "lịch", "syn": "≈ schedule, planner", "ex": "I’ll add the meeting to my **calendar**.", "hook": "Google **Calendar**", "trap": "viết -**dar**, không phải “-der”"},
+    {"w": "invitation", "ipa": "ˌɪn.vɪ*ˈteɪ*.ʃən", "pos": "n", "toeic": true, "mean": "lời mời, thư mời", "syn": "≈ invite · (v) invite · accept / decline an invitation", "ex": "Thank you for the **invitation** to the party.", "hook": "**invite** (mời) + -ation", "trap": "trọng âm nhảy: in·**VITE** -> in·vi·**TA**·tion"},
+    {"w": "convert", "ipa": "kən*ˈvɝːt*", "pos": "v", "mean": "chuyển đổi, quy đổi", "syn": "≈ change, transform · convert A **into / to** B", "ex": "**Convert** the file to PDF before sending.", "hook": "**converter** = bộ chuyển đổi", "trap": "động từ nhấn VERT"},
+    {"w": "overlook", "ipa": "ˌoʊ.vɚ*ˈlʊk*", "pos": "v", "mean": "bỏ sót, không để ý; nhìn ra (từ trên cao)", "syn": "≈ miss, ignore · (nghĩa 2) look out over", "ex": "I **overlooked** an important detail.", "hook": "**over** (vượt qua) + **look** → nhìn vượt qua, bỏ sót", "trap": "TOEIC: a room **overlooking** the sea = phòng nhìn ra biển"},
+    {"w": "embarrassing", "ipa": "ɪm*ˈber*.ə.sɪŋ", "pos": "adj", "mean": "đáng xấu hổ, ngượng", "syn": "≈ awkward · (adj) embarrassed (cảm thấy ngượng)", "ex": "It was **embarrassing** to forget his name.", "hook": "gấp đôi r, gấp đôi s: em-ba-**rr**-a-**ss**-ing", "trap": "viết sai rất phổ biến; nhấn BAR"}
+  ],
+  "stress": [
+    "in·**VITE** -> in·vi·**TA**·tion",
+    "con·**VERT** ((v)) <-> **CON**·vert ((n))",
+    "o·ver·**LOOK**",
+    "em·**BAR**·rass -> em·**BAR**·rass·ing"
+  ],
+  "rules": [
+    "**overlook** = bỏ sót / nhìn ra · **look over** = xem qua: Please **look over** the report."
+  ],
+  "quiz": {
+    "bank": ["calendar", "invitation", "convert", "overlook", "embarrassing"],
+    "items": [
+      ["Our hotel room ___ the beach.", "overlooks"],
+      ["Please mark the date on your ___.", "calendar"],
+      ["We received an ___ to the opening ceremony.", "invitation"],
+      ["It was ___ when my phone rang during the presentation.", "embarrassing"],
+      ["You can ___ dollars to euros at the airport.", "convert"]
+    ]
+  }
+},
+{
+  "no": 83, "title_vi": "Nhân viên của năm", "title_en": "Employee of the Year", "topic": "Ghi nhận · Văn hóa công ty",
+  "story": [
+    "Cuối năm, công ty mở bình chọn giải [award|1] “Nhân viên của năm”. Ai cũng có thể [nominate|2] một đồng nghiệp, kèm một đoạn ngắn giải thích lý do.",
+    "Rất nhiều người đề cử chị Lan bên team hỗ trợ khách hàng. Năm nay chị có thành tích [exceptional|3]: xử lý hơn năm nghìn yêu cầu, điểm hài lòng của khách luôn trên chín mươi lăm phần trăm, chưa nghỉ một ngày phép nào trong mùa cao điểm.",
+    "Tại buổi [ceremony|5] cuối năm, khi MC đọc tên chị Lan, cả hội trường vỗ tay đứng dậy. Sếp phát biểu: chị là tấm gương về sự [dedication|4] với khách hàng và đồng đội.",
+    "Chị Lan lên sân khấu, rất [humble|6]: “Giải này của cả team, không phải của riêng em.” Rồi chị mời cả team hỗ trợ lên chụp ảnh chung. Tôi nghĩ đó chính là lý do chị xứng đáng."
+  ],
+  "vocab": [
+    {"w": "award", "ipa": "ə*ˈwɔːrd*", "pos": "n, v", "toeic": true, "mean": "giải thưởng; trao giải", "syn": "≈ prize, honor · award-winning", "ex": "She won an **award** for best design.", "hook": "**award** ≈ **reward** (phần thưởng)", "trap": "nhấn WARD; TOEIC: **award-winning** = từng đoạt giải"},
+    {"w": "nominate", "ipa": "*ˈnɑː*.mə.neɪt", "pos": "v", "toeic": true, "mean": "đề cử", "syn": "≈ propose, recommend · (n) nomination · (n) nominee", "ex": "I’d like to **nominate** Minh for team leader.", "hook": "nomin (tên, như **name**) → đưa tên ai đó ra", "trap": "nhấn NOM"},
+    {"w": "exceptional", "ipa": "ɪk*ˈsep*.ʃən.əl", "pos": "adj", "mean": "xuất sắc, phi thường; ngoại lệ", "syn": "≈ outstanding, extraordinary · (n) exception (bài 62)", "ex": "She did an **exceptional** job this year.", "hook": "**exception** (ngoại lệ) → giỏi tới mức ngoại lệ", "trap": "nhấn CEP"},
+    {"w": "dedication", "ipa": "ˌded.ə*ˈkeɪ*.ʃən", "pos": "n", "mean": "sự tận tụy, cống hiến", "syn": "≈ commitment, devotion · (adj) dedicated", "ex": "Thank you for your hard work and **dedication**.", "hook": "**dedicated server** = server dành riêng → dành trọn cho việc", "trap": "nhấn CA"},
+    {"w": "ceremony", "ipa": "*ˈser*.ə.moʊ.ni", "pos": "n", "toeic": true, "mean": "buổi lễ", "syn": "≈ event, celebration · award / opening ceremony", "ex": "The award **ceremony** will be held on Friday.", "hook": "“c” đọc {s} → “se-rơ-mô-ni”", "trap": "nhấn CER; TOEIC: **opening ceremony** = lễ khai mạc"},
+    {"w": "humble", "ipa": "*ˈhʌm*.bəl", "pos": "adj", "mean": "khiêm tốn", "syn": "≈ modest · ≠ arrogant · (n) humility", "ex": "Despite his success, he remains **humble**.", "hook": "Latin humus = đất → cúi sát đất, không kiêu", "trap": "“h” đọc rõ; nhấn HUM"}
+  ],
+  "stress": [
+    "**NOM**·i·nate -> nom·i·**NA**·tion -> nom·i·**NEE**",
+    "ex·**CEP**·tion -> ex·**CEP**·tion·al",
+    "**DED**·i·cate -> ded·i·**CA**·tion",
+    "**CER**·e·mo·ny -> cer·e·**MO**·ni·al"
+  ],
+  "rules": [
+    "**nominate** (đề cử) → **nominee** (người được đề cử) → **winner** (người thắng)."
+  ],
+  "quiz": {
+    "bank": ["award", "nominate", "exceptional", "ceremony", "humble"],
+    "items": [
+      ["The graduation ___ starts at 10 a.m.", "ceremony"],
+      ["The restaurant won an ___ for its service.", "award"],
+      ["Staff can ___ colleagues for the monthly prize.", "nominate"],
+      ["Even after winning, she stayed ___ and kind.", "humble"],
+      ["The hotel offers ___ service at a reasonable price.", "exceptional"]
+    ]
+  }
+},
+{
+  "no": 84, "title_vi": "Thuật toán gợi ý sản phẩm", "title_en": "The Recommendation Engine", "topic": "AI · Đạo đức dữ liệu",
+  "story": [
+    "Team tôi được giao xây hệ thống [recommendation|1] cho sàn thương mại điện tử: ai mua áo thì gợi ý quần, ai xem nồi cơm thì gợi ý chén bát. Mục tiêu là [personalize|2] trang chủ cho từng người.",
+    "[algorithm|3] chạy tốt, doanh số tăng mười lăm phần trăm. Nhưng rồi có khách phàn nàn: vừa nói chuyện với bạn về máy hút bụi, mở app đã thấy quảng cáo máy hút bụi. Họ lo app nghe lén, vi phạm [privacy|4].",
+    "Thật ra app không hề nghe lén, nhưng chuyện đó cho thấy người dùng rất nhạy cảm. Team quyết định hỏi [consent|5] rõ ràng trước khi thu thập dữ liệu, và có nút để tắt cá nhân hóa.",
+    "Một chị data scientist còn phát hiện thuật toán có [bias|6]: phụ nữ hiếm khi được gợi ý đồ công nghệ, dù nhiều người rất quan tâm. Team sửa lại dữ liệu huấn luyện. Từ đó, tôi hiểu làm AI không chỉ là chuyện code."
+  ],
+  "vocab": [
+    {"w": "recommendation", "ipa": "ˌrek.ə.men*ˈdeɪ*.ʃən", "pos": "n", "toeic": true, "mean": "sự gợi ý, đề xuất; thư giới thiệu", "syn": "≈ suggestion · letter of recommendation · (v) recommend", "ex": "I bought this book on a friend’s **recommendation**.", "hook": "**recommend** (giới thiệu) + -ation", "trap": "một “c”, hai “m”: re**c**o**mm**end"},
+    {"w": "personalize", "ipa": "*ˈpɝː*.sən.əl.aɪz", "pos": "v", "mean": "cá nhân hóa", "syn": "≈ customize, tailor (bài 52) · (adj) personalized", "ex": "The app **personalizes** your news feed.", "hook": "**personal** (cá nhân) + -ize", "trap": "nhấn PER"},
+    {"w": "algorithm", "ipa": "*ˈæl*.ɡə.rɪ.ðəm", "pos": "n", "mean": "thuật toán", "syn": "≈ procedure, formula · (adj) algorithmic", "ex": "The search **algorithm** was updated last month.", "hook": "tên nhà toán học al-Khwarizmi", "trap": "“th” đọc {ð}; viết -**rithm**, không phải “-rhythm”"},
+    {"w": "privacy", "ipa": "*ˈpraɪ*.və.si", "pos": "n", "mean": "quyền riêng tư", "syn": "≈ confidentiality · privacy policy · (adj) private", "ex": "Please read our **privacy** policy.", "hook": "**private** (riêng tư) → privacy", "trap": "Mỹ {ˈpraɪ}, Anh {ˈprɪ}"},
+    {"w": "consent", "ipa": "kən*ˈsent*", "pos": "n, v", "mean": "sự đồng ý, chấp thuận", "syn": "≈ permission, agreement · consent **to**", "ex": "We need your **consent** to use your data.", "hook": "con (cùng) + sent (cảm nhận, như **sense**) → cùng cảm nhận, đồng ý", "trap": "nhấn SENT; khác **content**"},
+    {"w": "bias", "ipa": "*ˈbaɪ*.əs", "pos": "n", "mean": "thiên kiến, sự thiên vị", "syn": "≈ prejudice, unfairness · (adj) biased", "ex": "AI systems can learn **bias** from data.", "hook": "nghe như “bai-ợt” → nghiêng về một phía", "trap": "“i” đọc {aɪ}"}
+  ],
+  "stress": [
+    "rec·om·**MEND** -> rec·om·men·**DA**·tion",
+    "**PER**·son·al -> **PER**·son·al·ize",
+    "**AL**·go·rithm -> al·go·**RITH**·mic",
+    "**PRI**·vate -> **PRI**·va·cy"
+  ],
+  "rules": [
+    "Chính tả: re**c**o**mm**end (1 c, 2 m) · algo**rithm** (không phải rhythm)."
+  ],
+  "quiz": {
+    "bank": ["recommendation", "algorithm", "privacy", "consent", "bias"],
+    "items": [
+      ["Patients must give written ___ before surgery.", "consent"],
+      ["The hotel respects the ___ of its guests.", "privacy"],
+      ["The judge was accused of ___ against the company.", "bias"],
+      ["Based on the manager’s ___, we hired her.", "recommendation"],
+      ["The new ___ makes search results more accurate.", "algorithm"]
+    ]
+  }
+}
+]

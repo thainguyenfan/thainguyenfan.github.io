@@ -1,0 +1,260 @@
+[
+{
+  "no": 36, "title_vi": "Xin nghỉ phép đi Nhật", "title_en": "Taking Time Off", "topic": "Nhân sự · Nghỉ phép",
+  "story": [
+    "Sau một năm làm việc liên tục, tôi quyết định dùng hết mười ngày [leave|1] để đi Nhật. Tôi gửi yêu cầu cho sếp trước ba tuần, kèm lời hứa sẽ sắp xếp mọi thứ trước khi đi.",
+    "Sếp duyệt ngay, chỉ dặn: “Em lo [arrangement|3] cho phần việc của mình nhé.” Tôi nhờ anh Đức làm [substitute|4] trong mười ngày, viết sẵn danh sách việc cần theo dõi và cách xử lý từng tình huống.",
+    "Tôi cài email trả lời tự động: “Tôi đang nghỉ phép. Trong thời gian [absence|2] của tôi, vui lòng liên hệ anh Đức.” Tôi cũng báo team rằng mình sẽ không [reachable|5] qua Slack, chỉ gọi điện nếu thật sự khẩn cấp.",
+    "Mười ngày ở Nhật, tôi không mở laptop lần nào. Về nước, tôi thấy mình được [recharge|6] hoàn toàn. Anh Đức chỉ gọi tôi đúng một lần, để nhờ mua giùm hộp bánh."
+  ],
+  "vocab": [
+    {"w": "leave", "ipa": "*liːv*", "pos": "n", "toeic": true, "mean": "kỳ nghỉ phép", "syn": "≈ time off · annual / sick / maternity leave", "ex": "She is on maternity **leave** until March.", "hook": "**leave** (rời đi) → rời công ty vài ngày", "trap": "TOEIC: **on leave** = đang nghỉ phép; **annual leave** = phép năm"},
+    {"w": "absence", "ipa": "*ˈæb*.səns", "pos": "n", "toeic": true, "mean": "sự vắng mặt", "syn": "≈ time away · ≠ presence · (adj) absent", "ex": "During my **absence**, please contact my assistant.", "hook": "**absent** (vắng mặt) → absence", "trap": "nhấn AB; viết đuôi -ence"},
+    {"w": "arrangement", "ipa": "ə*ˈreɪndʒ*.mənt", "pos": "n", "toeic": true, "mean": "sự sắp xếp, thu xếp", "syn": "≈ plan, preparation · make arrangements", "ex": "I’ll make **arrangements** for the meeting room.", "hook": "**arrange** (sắp xếp) + -ment", "trap": "TOEIC: **make arrangements for** = thu xếp cho; nhấn RANGE"},
+    {"w": "substitute", "ipa": "*ˈsʌb*.stə.tuːt", "pos": "n, v", "mean": "người, vật thay thế; thay thế", "syn": "≈ replacement, stand-in · substitute A **for** B", "ex": "Can you find a **substitute** for tomorrow’s meeting?", "hook": "sub (dưới) + stitute (đặt) → đặt vào thế chỗ, như cầu thủ dự bị", "trap": "nhấn SUB; Mỹ đuôi đọc {tuːt}"},
+    {"w": "reachable", "ipa": "*ˈriː*.tʃə.bəl", "pos": "adj", "mean": "có thể liên lạc được", "syn": "≈ available, contactable · ≠ unreachable", "ex": "I’ll be **reachable** by phone if needed.", "hook": "**reach** (với tới, liên lạc) + -able", "trap": "nhấn REACH; “ch” đọc {tʃ}"},
+    {"w": "recharge", "ipa": "ˌriː*ˈtʃɑːrdʒ*", "pos": "v", "mean": "sạc lại; (nghĩa bóng) nạp lại năng lượng", "syn": "≈ refresh, relax · recharge your batteries", "ex": "A short vacation helps you **recharge**.", "hook": "re (lại) + **charge** (sạc) → sạc lại pin cho bản thân", "trap": "nhấn CHARGE"}
+  ],
+  "stress": [
+    "**AB**·sent -> **AB**·sence",
+    "ar·**RANGE** -> ar·**RANGE**·ment",
+    "**SUB**·sti·tute -> sub·sti·**TU**·tion",
+    "re·**CHARGE** -> re·**CHARGE**·a·ble"
+  ],
+  "rules": [
+    "**on leave** = đang nghỉ phép · **sick leave** = nghỉ ốm · **annual leave** = phép năm."
+  ],
+  "quiz": {
+    "bank": ["leave", "absence", "arrangement", "substitute", "reachable"],
+    "items": [
+      ["Mr. Kim is on sick ___ this week.", "leave"],
+      ["Ms. Ho will handle all calls in my ___.", "absence"],
+      ["Our assistant will make travel ___ for the conference.", "arrangements"],
+      ["You can use honey as a ___ for sugar.", "substitute"],
+      ["The manager will be ___ by email during the trip.", "reachable"]
+    ]
+  }
+},
+{
+  "no": 37, "title_vi": "Hackathon cuối tuần", "title_en": "The Weekend Hackathon", "topic": "Sáng tạo · Sự kiện",
+  "story": [
+    "Ba người chúng tôi đăng ký một hackathon kéo dài bốn mươi tám tiếng. Tối thứ Sáu, cả nhóm [brainstorm|2] suốt hai tiếng, viết kín bảng trắng, cuối cùng chọn ý tưởng app giúp người già gọi xe bằng giọng nói.",
+    "Chúng tôi [collaborate|3] theo kiểu chia việc rõ ràng: tôi làm backend, Minh làm giao diện, Thảo lo phần nhận dạng giọng nói. Tới sáng Chủ nhật, cả nhóm có một [prototype|1] chạy được, dù còn vài lỗi nhỏ.",
+    "Mỗi đội có năm phút để [pitch|6] trước ban giám khảo. Thảo đứng thuyết trình, còn tôi cầm điện thoại demo trực tiếp. Một [judge|5] hỏi: “Nếu người dùng nói giọng miền Trung thì sao?” May là Thảo đã test kỹ phần này.",
+    "Chúng tôi giành giải nhì, [prize|7] là mười triệu và một suất vào vườn ươm khởi nghiệp. Ban giám khảo nhận xét ý tưởng không mới nhất, nhưng cách giải quyết rất [innovative|4] và thiết thực."
+  ],
+  "vocab": [
+    {"w": "prototype", "ipa": "*ˈproʊ*.tə.taɪp", "pos": "n", "mean": "bản mẫu thử nghiệm", "syn": "≈ model, draft version, MVP", "ex": "We built a working **prototype** in two days.", "hook": "proto (đầu tiên) + **type** (kiểu) → kiểu đầu tiên", "trap": "nhấn PRO; “o” đọc {oʊ}"},
+    {"w": "brainstorm", "ipa": "*ˈbreɪn*.stɔːrm", "pos": "v, n", "mean": "động não, cùng nghĩ ý tưởng", "syn": "≈ generate ideas · brainstorming session", "ex": "Let’s **brainstorm** some names for the app.", "hook": "**brain** (não) + **storm** (bão) → bão ý tưởng trong đầu", "trap": "nhấn BRAIN"},
+    {"w": "collaborate", "ipa": "kə*ˈlæb*.ə.reɪt", "pos": "v", "toeic": true, "mean": "cộng tác", "syn": "≈ work together · collaborate **with** · (n) collaboration", "ex": "Our team **collaborates** with designers in Japan.", "hook": "co (cùng) + **labor** (lao động) → cùng lao động", "trap": "nhấn LAB; 4 âm tiết"},
+    {"w": "innovative", "ipa": "*ˈɪn*.ə.veɪ.tɪv", "pos": "adj", "toeic": true, "mean": "đổi mới, sáng tạo", "syn": "≈ creative, original · (n) innovation", "ex": "The company is known for its **innovative** products.", "hook": "in + nov (mới, như **novel**) → làm mới", "trap": "Mỹ nhấn IN: IN·no·va·tive"},
+    {"w": "judge", "ipa": "*dʒʌdʒ*", "pos": "n, v", "mean": "giám khảo, thẩm phán; đánh giá", "syn": "≈ evaluator · (n) judgment", "ex": "The **judges** chose three winners.", "hook": "**judge** trong các show “Got Talent”", "trap": "hai âm {dʒ} ở đầu và cuối; “u” đọc {ʌ}"},
+    {"w": "pitch", "ipa": "*pɪtʃ*", "pos": "n, v", "mean": "bài thuyết trình chào hàng, gọi vốn; chào hàng", "syn": "≈ presentation · sales pitch · elevator pitch", "ex": "She gave a great **pitch** to the investors.", "hook": "**pitch** = ném bóng → “ném” ý tưởng cho người nghe", "trap": "**elevator pitch** = bài giới thiệu ngắn 30 giây"},
+    {"w": "prize", "ipa": "*praɪz*", "pos": "n", "mean": "giải thưởng", "syn": "≈ award, reward · first prize", "ex": "The first **prize** is a trip to Tokyo.", "hook": "gần **price** (giá) → giải thưởng có giá trị", "trap": "**prize** {z} ≠ **price** {s}"}
+  ],
+  "stress": [
+    "col·**LAB**·o·rate -> col·lab·o·**RA**·tion",
+    "**IN**·no·vate -> in·no·**VA**·tion",
+    "**PRO**·to·type -> pro·to·**TYP**·i·cal",
+    "**JUDGE** -> **JUDG**·ment"
+  ],
+  "rules": [
+    "**prize** {praɪz} (giải thưởng) ≠ **price** {praɪs} (giá) ≠ **praise** {preɪz} (lời khen)."
+  ],
+  "quiz": {
+    "bank": ["prototype", "collaborate", "innovative", "judge", "prize"],
+    "items": [
+      ["The engineers showed the first ___ of the electric car.", "prototype"],
+      ["The two universities will ___ on a new research project.", "collaborate"],
+      ["She won first ___ in the photography contest.", "prize"],
+      ["The company was praised for its ___ design.", "innovative"],
+      ["A panel of experts will ___ the competition.", "judge"]
+    ]
+  }
+},
+{
+  "no": 38, "title_vi": "Code cùng trợ lý AI", "title_en": "Coding with an AI Assistant", "topic": "Phần mềm · AI",
+  "story": [
+    "Công ty cho cả team dùng thử một [assistant|1] AI để viết code. Anh Sơn, senior lâu năm nhất, tỏ ra [skeptical|5]: “Máy viết thì làm sao tin được?”",
+    "Tuần đầu, tôi nhờ nó [generate|2] các đoạn test và những đoạn code [repetitive|4]. Việc trước đây mất cả buổi, giờ chỉ còn hai mươi phút.",
+    "Nhưng code nó viết không phải lúc nào cũng [precise|3]. Có lần AI viết một hàm trông rất đẹp mà dùng sai múi giờ, suýt làm lệch toàn bộ lịch đặt hàng. Anh Sơn bắt được lỗi trong lúc review.",
+    "Sau một tháng, team rút ra kết luận: AI không [replace|6] được lập trình viên, nhưng giúp làm nhanh hơn, miễn là luôn có [oversight|7] của con người. Anh Sơn giờ cũng dùng nó hằng ngày, dù vẫn càu nhàu."
+  ],
+  "vocab": [
+    {"w": "assistant", "ipa": "ə*ˈsɪs*.tənt", "pos": "n", "toeic": true, "mean": "trợ lý", "syn": "≈ helper, aide · (v) assist · (n) assistance", "ex": "My **assistant** will send you the details.", "hook": "**assist** (hỗ trợ, như kiến tạo trong bóng đá) + -ant", "trap": "nhấn SIS; khác **assistance** (sự hỗ trợ)"},
+    {"w": "generate", "ipa": "*ˈdʒen*.ə.reɪt", "pos": "v", "toeic": true, "mean": "tạo ra, sinh ra", "syn": "≈ produce, create · (n) generation", "ex": "The new product will **generate** more revenue.", "hook": "**generator** (máy phát điện) → máy “tạo ra” điện", "trap": "“g” đọc {dʒ}; TOEIC: **generate profit / revenue**"},
+    {"w": "precise", "ipa": "prɪ*ˈsaɪs*", "pos": "adj", "mean": "chính xác, tỉ mỉ", "syn": "≈ exact, accurate · (adv) precisely · (n) precision", "ex": "Please give me the **precise** time of the error.", "hook": "pre + cise (cắt, như **scissors**) → cắt thật chuẩn", "trap": "nhấn CISE; “s” đọc {s}"},
+    {"w": "repetitive", "ipa": "rɪ*ˈpet*.ə.tɪv", "pos": "adj", "mean": "lặp đi lặp lại, nhàm chán", "syn": "≈ monotonous, routine · (v) repeat", "ex": "AI is good at **repetitive** tasks.", "hook": "**repeat** (lặp lại) + -itive", "trap": "nhấn PET; khác **repeat** nhấn PEAT"},
+    {"w": "skeptical", "ipa": "*ˈskep*.tɪ.kəl", "pos": "adj", "mean": "hoài nghi", "syn": "≈ doubtful · skeptical **about / of** · (n) skeptic", "ex": "Many people are **skeptical** about the new technology.", "hook": "nghe như “xét-pờ” → xét đi xét lại vì chưa tin", "trap": "Mỹ viết **sk**eptical, Anh viết **sc**eptical; “c” đọc {k}"},
+    {"w": "replace", "ipa": "rɪ*ˈpleɪs*", "pos": "v", "toeic": true, "mean": "thay thế", "syn": "≈ substitute · replace A **with** B · (n) replacement", "ex": "We will **replace** the old printers next month.", "hook": "re (lại) + **place** (đặt) → đặt cái khác vào chỗ cũ", "trap": "TOEIC: **replace A with B** = thay A bằng B"},
+    {"w": "oversight", "ipa": "*ˈoʊ*.vɚ.saɪt", "pos": "n", "mean": "sự giám sát; sự sơ suất", "syn": "≈ supervision · (nghĩa 2) mistake, omission", "ex": "The project needs human **oversight**.", "hook": "**over** (bên trên) + **sight** (tầm nhìn) → nhìn từ trên xuống", "trap": "hai nghĩa gần như ngược nhau: giám sát / sơ suất"}
+  ],
+  "stress": [
+    "as·**SIST** -> as·**SIS**·tant -> as·**SIS**·tance",
+    "re·**PEAT** -> re·**PET**·i·tive -> rep·e·**TI**·tion",
+    "pre·**CISE** -> pre·**CI**·sion",
+    "**GEN**·er·ate -> gen·er·**A**·tion"
+  ],
+  "rules": [
+    "**oversight**: sự giám sát (under the oversight of…) · sự sơ suất (It was an oversight)."
+  ],
+  "quiz": {
+    "bank": ["assistant", "generate", "precise", "replace", "skeptical"],
+    "items": [
+      ["The new factory will ___ 500 jobs.", "generate"],
+      ["Please contact my ___ to schedule a meeting.", "assistant"],
+      ["We need to ___ the broken window as soon as possible.", "replace"],
+      ["Investors remain ___ about the company’s plans.", "skeptical"],
+      ["The instructions must be clear and ___.", "precise"]
+    ]
+  }
+},
+{
+  "no": 39, "title_vi": "Khách hàng Nhật Bản", "title_en": "Working with a Japanese Client", "topic": "Giao tiếp · Văn hóa",
+  "story": [
+    "Công ty ký hợp đồng với một khách hàng Nhật. Trước buổi gặp đầu tiên, chị PM tổ chức một buổi học nhanh về [etiquette|2]: trao danh thiếp bằng hai tay, không ngồi trước khi được mời, và nhớ hơi [bow|7] khi chào.",
+    "Buổi họp rất [formal|1]. Phía khách có năm người, nhưng chỉ người lớn tuổi nhất phát biểu. Chị PM giải thích đó là [hierarchy|3] trong công ty Nhật: cấp dưới hiếm khi lên tiếng trước mặt sếp.",
+    "Một [interpreter|4] ngồi giữa dịch hai chiều. Khách hỏi cực kỳ chi tiết: nút này mã màu bao nhiêu, thông báo lỗi viết thế nào. Họ [meticulous|5] tới mức gửi lại tài liệu với hơn một trăm ghi chú nhỏ.",
+    "Ban đầu team hơi áp lực, nhưng dần dần chúng tôi hiểu: sự kỹ lưỡng đó giúp sản phẩm ít lỗi hơn hẳn. Cuối dự án, khách tặng mỗi người một hộp bánh kèm thiệp cảm ơn viết tay, một cử chỉ [courtesy|6] mà cả team nhớ mãi."
+  ],
+  "vocab": [
+    {"w": "formal", "ipa": "*ˈfɔːr*.məl", "pos": "adj", "mean": "trang trọng, chính thức", "syn": "≈ official · ≠ informal, casual", "ex": "Please wear **formal** clothes to the dinner.", "hook": "**form** (khuôn mẫu) → theo đúng khuôn phép", "trap": "nhấn FOR; trái nghĩa **casual**"},
+    {"w": "etiquette", "ipa": "*ˈet*.ɪ.kət", "pos": "n", "mean": "phép lịch sự, nghi thức", "syn": "≈ manners, protocol · business etiquette", "ex": "Learn the business **etiquette** before visiting Japan.", "hook": "gốc Pháp, cùng gốc **ticket** → “tấm vé” vào giới lịch sự", "trap": "nhấn E đầu; đuôi -quette đọc {kət}"},
+    {"w": "hierarchy", "ipa": "*ˈhaɪ*.rɑːr.ki", "pos": "n", "mean": "hệ thống cấp bậc, thứ bậc", "syn": "≈ ranking, chain of command · (adj) hierarchical", "ex": "The company has a strict **hierarchy**.", "hook": "hier (cao, thiêng) + archy (cai trị) → bậc cao cai quản bậc thấp", "trap": "“ch” đọc {k}; nhấn HI {ˈhaɪ}"},
+    {"w": "interpreter", "ipa": "ɪn*ˈtɝː*.prə.tɚ", "pos": "n", "toeic": true, "mean": "phiên dịch viên (dịch nói)", "syn": "≈ translator (dịch viết) · (v) interpret", "ex": "We hired an **interpreter** for the meeting.", "hook": "**interpret** (diễn giải) + -er", "trap": "**interpreter** dịch nói ≠ **translator** dịch viết; nhấn TER"},
+    {"w": "meticulous", "ipa": "mə*ˈtɪk*.jə.ləs", "pos": "adj", "mean": "tỉ mỉ, kỹ lưỡng", "syn": "≈ careful, detailed, precise", "ex": "She is **meticulous** about testing.", "hook": "Latin metus = sợ → sợ sai nên làm tỉ mỉ", "trap": "nhấn TIC; “cu” đọc {kjə}"},
+    {"w": "courtesy", "ipa": "*ˈkɝː*.tə.si", "pos": "n", "toeic": true, "mean": "phép lịch sự, sự nhã nhặn", "syn": "≈ politeness · (adj) courteous", "ex": "It’s common **courtesy** to reply to emails.", "hook": "**court** (cung đình) → cách cư xử nơi cung đình", "trap": "TOEIC: **courtesy shuttle** = xe đưa đón miễn phí"},
+    {"w": "bow", "ipa": "*baʊ*", "pos": "v, n", "mean": "cúi chào", "syn": "≈ nod, bend · take a bow", "ex": "In Japan, people **bow** when they meet.", "hook": "nghe như “bao” → cúi người chào bạn", "trap": "**bow** {baʊ} cúi chào ≠ **bow** {boʊ} cái nơ, cây cung"}
+  ],
+  "stress": [
+    "**FOR**·mal -> for·**MAL**·i·ty",
+    "**HI**·er·ar·chy -> hi·er·**AR**·chi·cal",
+    "in·**TER**·pret -> in·ter·pre·**TA**·tion",
+    "**COUR**·te·sy -> **COUR**·te·ous"
+  ],
+  "rules": [
+    "**bow** có 2 cách đọc: {baʊ} = cúi chào · {boʊ} = cái nơ, cây cung."
+  ],
+  "quiz": {
+    "bank": ["formal", "etiquette", "interpreter", "meticulous", "courtesy"],
+    "items": [
+      ["As a ___, please turn off your phone during the show.", "courtesy"],
+      ["The invitation asked guests to wear ___ clothing.", "formal"],
+      ["Our accountant is ___ in checking every number.", "meticulous"],
+      ["The minister spoke through an ___.", "interpreter"],
+      ["Good email ___ includes a clear subject line.", "etiquette"]
+    ]
+  }
+},
+{
+  "no": 40, "title_vi": "Lên làm team lead", "title_en": "My Promotion to Team Lead", "topic": "Sự nghiệp · Lãnh đạo",
+  "story": [
+    "Sau ba năm làm developer, tôi nhận tin [promotion|1] lên team lead. Vui được đúng một ngày, sau đó tôi nhận ra mình phải học lại từ đầu.",
+    "[responsibility|2] mới không còn là viết code thật tốt, mà là giúp sáu người khác làm việc tốt. Tôi vẫn quen ôm task về mình, tới mức tối nào cũng về trễ, còn team thì không tiến bộ.",
+    "Chị giám đốc kỹ thuật trở thành [mentor|4] của tôi. Chị nói: “[leadership|3] không phải là làm thay, mà là làm cho người khác muốn làm.” Tôi học cách [motivate|5] từng người: ai thích thử thách thì giao bài khó, ai cần tự tin thì khen đúng lúc.",
+    "Khó nhất là xử lý [conflict|6] giữa hai bạn trong team về cách đặt tên biến, chuyện nhỏ mà cãi nhau cả tuần. [pressure|7] lúc đầu rất lớn, nhưng sáu tháng sau, team giao việc đúng hạn mà tôi không phải thức khuya lần nào."
+  ],
+  "vocab": [
+    {"w": "promotion", "ipa": "prə*ˈmoʊ*.ʃən", "pos": "n", "toeic": true, "mean": "sự thăng chức; khuyến mãi", "syn": "≈ advancement · (v) promote · get a promotion", "ex": "She got a **promotion** to sales manager.", "hook": "pro (lên trước) + mot (di chuyển, như **motion**) → tiến lên", "trap": "TOEIC còn nghĩa **khuyến mãi**: a special promotion"},
+    {"w": "responsibility", "ipa": "rɪˌspɑːn.sə*ˈbɪl*.ə.ti", "pos": "n", "toeic": true, "mean": "trách nhiệm", "syn": "≈ duty · take responsibility **for** · (adj) responsible", "ex": "It’s my **responsibility** to check the reports.", "hook": "**response** + **ability** → khả năng đáp lại việc mình làm", "trap": "nhấn BIL; 6 âm tiết"},
+    {"w": "leadership", "ipa": "*ˈliː*.dɚ.ʃɪp", "pos": "n", "mean": "khả năng lãnh đạo; ban lãnh đạo", "syn": "≈ management, guidance · leadership skills", "ex": "He showed strong **leadership** during the crisis.", "hook": "**leader** + -ship (tư cách, vai trò)", "trap": "nhấn LEA; -ship không đổi trọng âm"},
+    {"w": "mentor", "ipa": "*ˈmen*.tɔːr", "pos": "n, v", "mean": "người hướng dẫn, cố vấn; kèm cặp", "syn": "≈ coach, adviser · (n) mentee = người được kèm", "ex": "My **mentor** taught me how to lead a team.", "hook": "Mentor là thầy của Telemachus trong sử thi Hy Lạp", "trap": "nhấn MEN"},
+    {"w": "motivate", "ipa": "*ˈmoʊ*.tə.veɪt", "pos": "v", "toeic": true, "mean": "thúc đẩy, tạo động lực", "syn": "≈ inspire, encourage · (n) motivation", "ex": "Good managers know how to **motivate** their staff.", "hook": "**motive** (động cơ) + -ate", "trap": "nhấn MO; Mỹ: “t” giữa đọc gần {ɾ}"},
+    {"w": "conflict", "ipa": "*ˈkɑːn*.flɪkt", "pos": "n", "toeic": true, "mean": "xung đột, mâu thuẫn; trùng (lịch)", "syn": "≈ disagreement, clash · conflict of interest", "ex": "Managers must handle **conflicts** fairly.", "hook": "con (cùng) + flict (đánh) → đánh nhau", "trap": "TOEIC: **schedule conflict** = trùng lịch; danh từ nhấn CON"},
+    {"w": "pressure", "ipa": "*ˈpreʃ*.ɚ", "pos": "n", "mean": "áp lực", "syn": "≈ stress, strain · under pressure", "ex": "We work well under **pressure**.", "hook": "**press** (ấn) + -ure → bị ấn xuống", "trap": "“ss” đọc {ʃ}"}
+  ],
+  "stress": [
+    "pro·**MOTE** -> pro·**MO**·tion",
+    "re·**SPON**·si·ble -> re·spon·si·**BIL**·i·ty",
+    "**MO**·tive -> mo·ti·**VA**·tion",
+    "**CON**·flict ((n)) <-> con·**FLICT** ((v))"
+  ],
+  "rules": [
+    "TOEIC: **schedule conflict** = trùng lịch · **conflict of interest** = xung đột lợi ích."
+  ],
+  "quiz": {
+    "bank": ["promotion", "responsibility", "motivate", "conflict", "pressure"],
+    "items": [
+      ["I can’t attend the meeting because of a schedule ___.", "conflict"],
+      ["The store is having a special ___ on all shoes this week.", "promotion"],
+      ["Bonuses are used to ___ employees.", "motivate"],
+      ["The manager takes full ___ for the error.", "responsibility"],
+      ["Nurses often work under a lot of ___.", "pressure"]
+    ]
+  }
+},
+{
+  "no": 41, "title_vi": "Làm việc với designer", "title_en": "Working with a Designer", "topic": "Thiết kế · UI/UX",
+  "story": [
+    "Chị Ngân, designer của dự án, gửi tôi bản [mockup|1] trang chủ mới trên Figma. Nhìn rất đẹp: màu sắc nhẹ nhàng, khoảng trắng rộng rãi, đúng [aesthetic|6] hiện đại.",
+    "Nhưng khi bắt tay vào code, tôi gặp vấn đề. [layout|2] chỉ được thiết kế cho màn hình máy tính, còn trên điện thoại các cột chồng lên nhau. Tôi hỏi: “Trang này có cần [responsive|7] không chị?” Chị bảo có chứ, bảy mươi phần trăm người dùng vào bằng điện thoại.",
+    "Tôi cũng góp ý: nút “Mua ngay” ở trang chủ màu xanh, nhưng ở trang sản phẩm lại màu cam. Giao diện cần [consistent|4] để người dùng không bối rối. Chị Ngân gật đầu, ghi chú lại.",
+    "Sau hai vòng [iteration|5], bản thiết kế cuối vừa đẹp vừa dễ dùng. Khi test với người dùng thật, một bác năm mươi tuổi nói: “Dùng cái này dễ quá, chẳng cần ai chỉ.” Đó chính là thiết kế [intuitive|3]."
+  ],
+  "vocab": [
+    {"w": "mockup", "ipa": "*ˈmɑːk*.ʌp", "pos": "n", "mean": "bản mô phỏng thiết kế", "syn": "≈ prototype, wireframe · design mockup", "ex": "The designer sent us a **mockup** of the website.", "hook": "**mock** (giả, như **mock test**) + **up** → bản dựng giả", "trap": "nhấn MOCK; cũng viết **mock-up**"},
+    {"w": "layout", "ipa": "*ˈleɪ*.aʊt", "pos": "n", "toeic": true, "mean": "bố cục, cách bố trí", "syn": "≈ arrangement, design · office layout", "ex": "I like the new **layout** of the office.", "hook": "**lay out** (bày ra) → cách bày biện", "trap": "danh từ viết liền, nhấn LAY; động từ **lay OUT** viết rời"},
+    {"w": "intuitive", "ipa": "ɪn*ˈtuː*.ə.tɪv", "pos": "adj", "mean": "trực quan, dùng là hiểu ngay", "syn": "≈ easy to use, user-friendly · (n) intuition", "ex": "The app has an **intuitive** interface.", "hook": "**intuition** (trực giác) → dùng theo trực giác là được", "trap": "nhấn TU: in·TU·i·tive"},
+    {"w": "consistent", "ipa": "kən*ˈsɪs*.tənt", "pos": "adj", "toeic": true, "mean": "nhất quán, ổn định", "syn": "≈ uniform, steady · ≠ inconsistent · (n) consistency", "ex": "Use **consistent** colors throughout the app.", "hook": "con (cùng) + sist (đứng) → đứng chung một kiểu", "trap": "nhấn SIS; TOEIC: **consistent quality** = chất lượng ổn định"},
+    {"w": "iteration", "ipa": "ˌɪt.ə*ˈreɪ*.ʃən", "pos": "n", "mean": "vòng lặp, phiên bản sau mỗi lần cải tiến", "syn": "≈ version, round · (v) iterate", "ex": "The design improved with each **iteration**.", "hook": "iter (lại) → làm đi làm lại", "trap": "nhấn RA; Mỹ: “t” đọc gần {ɾ}"},
+    {"w": "aesthetic", "ipa": "es*ˈθet*.ɪk", "pos": "n, adj", "mean": "phong cách thẩm mỹ; thuộc thẩm mỹ", "syn": "≈ style, look · (n) aesthetics", "ex": "The product has a clean, modern **aesthetic**.", "hook": "trái với **anesthetic** (thuốc gây mê, làm mất cảm giác)", "trap": "“ae” đọc {e}; nhấn THET"},
+    {"w": "responsive", "ipa": "rɪ*ˈspɑːn*.sɪv", "pos": "adj", "mean": "(web) tự co giãn theo màn hình; phản hồi nhanh", "syn": "≈ adaptive · responsive design", "ex": "The website is fully **responsive** on mobile.", "hook": "**respond** (phản hồi) → giao diện “phản hồi” theo màn hình", "trap": "nhấn SPON; với người: phản hồi nhanh, nhiệt tình"}
+  ],
+  "stress": [
+    "con·**SIST** -> con·**SIS**·tent -> con·**SIS**·ten·cy",
+    "in·**TU**·i·tive <-> in·tu·**I**·tion",
+    "**IT**·er·ate -> it·er·**A**·tion",
+    "aes·**THET**·ic <-> an·es·**THET**·ic"
+  ],
+  "rules": [
+    "**consistent with** = nhất quán với: The results are **consistent with** our forecast."
+  ],
+  "quiz": {
+    "bank": ["mockup", "layout", "intuitive", "consistent", "aesthetic"],
+    "items": [
+      ["Customers love the app’s simple and ___ design.", "intuitive"],
+      ["The magazine changed the ___ of its front page.", "layout"],
+      ["Our products offer ___ quality at a fair price.", "consistent"],
+      ["The architect showed a ___ of the new building.", "mockup"],
+      ["The hotel’s ___ combines modern and traditional styles.", "aesthetic"]
+    ]
+  }
+},
+{
+  "no": 42, "title_vi": "Báo cáo quý cho ban giám đốc", "title_en": "The Quarterly Report", "topic": "Kinh doanh · Báo cáo",
+  "story": [
+    "Mỗi quý, tôi phải trình bày báo cáo [quarterly|1] của sản phẩm cho ban giám đốc. Lần này tôi được dặn: các [executive|3] rất bận, chỉ có mười phút, đừng mang cả trăm biểu đồ lên.",
+    "Tôi mở đầu bằng một trang [summary|4] với ba con số: [revenue|2] tăng mười tám phần trăm, người dùng mới tăng hai mươi lăm phần trăm, chi phí giữ nguyên.",
+    "Rồi tôi chỉ ra một [trend|5] đáng lo: tỷ lệ người dùng quay lại app sau ba mươi ngày đang [decline|6] dần ba tháng liên tiếp. Nếu cứ thế, tăng trưởng sẽ chậm lại vào năm sau.",
+    "Anh CEO hỏi đúng câu tôi đã chuẩn bị: “Vậy kế hoạch là gì?” Tôi đề xuất ba thay đổi để giữ chân người dùng. Ban giám đốc ghi nhận [concern|7] và duyệt ngân sách thử nghiệm ngay trong buổi họp."
+  ],
+  "vocab": [
+    {"w": "quarterly", "ipa": "*ˈkwɔːr*.tɚ.li", "pos": "adj, adv", "toeic": true, "mean": "hằng quý, theo quý", "syn": "≈ every three months · (n) quarter", "ex": "The **quarterly** results will be released on Friday.", "hook": "**quarter** (một phần tư năm = 3 tháng) + -ly", "trap": "nhấn QUAR; Mỹ: “t” đọc gần {ɾ}"},
+    {"w": "revenue", "ipa": "*ˈrev*.ə.nuː", "pos": "n", "toeic": true, "mean": "doanh thu", "syn": "≈ income, sales · ≠ expense", "ex": "Our **revenue** grew by 20% last year.", "hook": "re (quay lại) + venue (đến) → tiền quay về công ty", "trap": "nhấn REV; Mỹ đuôi đọc {nuː}"},
+    {"w": "executive", "ipa": "ɪɡ*ˈzek*.jə.tɪv", "pos": "n, adj", "toeic": true, "mean": "giám đốc, lãnh đạo cấp cao", "syn": "≈ senior manager · chief executive officer (CEO)", "ex": "The **executives** will meet next Monday.", "hook": "**execute** (thực thi) → người điều hành", "trap": "“x” đọc {ɡz}; nhấn ZEC"},
+    {"w": "summary", "ipa": "*ˈsʌm*.ɚ.i", "pos": "n", "toeic": true, "mean": "bản tóm tắt", "syn": "≈ overview · (v) summarize · executive summary", "ex": "Please send me a short **summary** of the meeting.", "hook": "**sum** (tổng) → tổng hợp lại", "trap": "nhấn SUM; khác **summery** (thuộc mùa hè)"},
+    {"w": "trend", "ipa": "*trend*", "pos": "n", "mean": "xu hướng", "syn": "≈ tendency, pattern · (adj) trendy", "ex": "Online shopping is a growing **trend**.", "hook": "**trending** trên mạng xã hội", "trap": "cụm {tr} đầu và {nd} cuối đều phải rõ"},
+    {"w": "decline", "ipa": "dɪ*ˈklaɪn*", "pos": "v, n", "toeic": true, "mean": "giảm sút; từ chối (lịch sự)", "syn": "≈ fall, drop · ≠ rise · decline an invitation", "ex": "Sales **declined** by 5% in March.", "hook": "de (xuống) + cline (nghiêng, như **incline**) → nghiêng xuống", "trap": "TOEIC còn nghĩa **từ chối**: decline an offer"},
+    {"w": "concern", "ipa": "kən*ˈsɝːn*", "pos": "n, v", "toeic": true, "mean": "mối lo ngại; liên quan tới", "syn": "≈ worry, issue · raise concerns", "ex": "Customers raised **concerns** about the price.", "hook": "con + cern (sàng lọc) → điều cần xem kỹ, đáng lo", "trap": "**To whom it may concern** = Kính gửi bên liên quan"}
+  ],
+  "stress": [
+    "**EX**·e·cute -> ex·**EC**·u·tive",
+    "**SUM**·ma·ry -> **SUM**·ma·rize",
+    "**QUAR**·ter -> **QUAR**·ter·ly",
+    "de·**CLINE** ((n và v giống nhau))"
+  ],
+  "rules": [
+    "**decline** có 2 nghĩa TOEIC: giảm (Sales **declined**) · từ chối lịch sự (She **declined** the offer)."
+  ],
+  "quiz": {
+    "bank": ["quarterly", "revenue", "summary", "decline", "concern"],
+    "items": [
+      ["The number of visitors has ___ since last year.", "declined"],
+      ["Advertising is our main source of ___.", "revenue"],
+      ["The board meets ___ to review the budget.", "quarterly"],
+      ["Safety is our main ___.", "concern"],
+      ["Please read the ___ at the beginning of the report.", "summary"]
+    ]
+  }
+}
+]

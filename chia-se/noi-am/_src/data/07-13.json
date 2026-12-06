@@ -1,0 +1,358 @@
+[
+{
+  "no": 7, "part": "Phần 2 · Nuốt âm", "title": "Nuốt /t/ và /d/ giữa hai phụ âm", "en": "Dropping /t/ and /d/ between consonants",
+  "kind": "Nuốt âm", "level": "A2–B1",
+  "rule": "Khi **/t/ hoặc /d/ bị kẹp giữa hai phụ âm**, người bản xứ thường bỏ hẳn nó đi. *last night* → “las-night”, *old man* → “ol-man”. Đây là kiểu nuốt âm phổ biến nhất trong tiếng Anh.",
+  "formula": [{"l": "s · t · n", "t": "las(t)"}, "+", {"l": "phụ âm", "t": "night"}, "→", {"l": "nghe như", "t": "las·night", "res": 1}],
+  "formula_say": "last night",
+  "facts": [
+    {"h": "Điều kiện: kẹp giữa hai phụ âm", "p": "*last night*: s · **t** · n. Nếu sau t là nguyên âm thì t **không** mất mà nối sang: <<las[t]_April>> → “las-tApril”."},
+    {"h": "Trong một từ cũng vậy", "p": "*exactly* → “exac-ly”, *mostly* → “mos-ly”, *friendship* → “frien-ship”, *handsome* → “han-some”."},
+    {"h": "Đừng bỏ khi nói chậm", "p": "Bài này để **nghe** cho ra. Khi bạn nói, nuốt t, d cũng được, nhưng đừng nuốt luôn cả s hay n phía trước: *last* vẫn phải có /s/."}
+  ],
+  "ex_hint": "chữ gạch là /t/ hoặc /d/ bị nuốt",
+  "split_title": "Đọc từng từ rõ ràng",
+  "examples": [
+    {"en": "las(t) night", "snd": "las-night", "ipa": "/læs naɪt/", "vi": "tối qua"},
+    {"en": "nex(t) week", "snd": "nex-week", "ipa": "/neks wiːk/", "vi": "tuần sau"},
+    {"en": "mus(t) be", "snd": "mus-be", "ipa": "/məs bi/", "vi": "chắc hẳn là"},
+    {"en": "firs(t) time", "snd": "firs-time", "ipa": "/fɜːrs taɪm/", "vi": "lần đầu"},
+    {"en": "bes(t) friend", "snd": "bes-friend", "ipa": "/bes frend/", "vi": "bạn thân nhất"},
+    {"en": "jus(t) like", "snd": "jus-like", "ipa": "/dʒʌs laɪk/", "vi": "giống như"},
+    {"en": "ol(d) man", "snd": "ol-man", "ipa": "/oʊl mæn/", "vi": "ông già"},
+    {"en": "secon(d) floor", "snd": "secon-floor", "ipa": "/sekən flɔːr/", "vi": "tầng hai"},
+    {"en": "kin(d) person", "snd": "kine-person", "ipa": "/kaɪn pɜːrsən/", "vi": "người tốt bụng"},
+    {"en": "col(d) drink", "snd": "col-drink", "ipa": "/koʊl drɪŋk/", "vi": "đồ uống lạnh"}
+  ],
+  "sentences": [
+    {"en": "I saw her las(t) night.", "vi": "Tôi gặp cô ấy tối qua."},
+    {"en": "See you nex(t) Monday.", "vi": "Hẹn gặp thứ Hai tuần sau."},
+    {"en": "It mus(t) be the firs(t) time.", "vi": "Chắc hẳn đây là lần đầu."},
+    {"en": "She is my bes(t) friend.", "vi": "Cô ấy là bạn thân nhất của tôi."},
+    {"en": "The ol(d) man live(d) next door.", "vi": "Ông cụ sống ở nhà bên cạnh."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ bị nuốt /t/ hoặc /d/",
+    "intro": "Bấm vào **những từ có /t/ hoặc /d/ cuối bị nuốt** khi nói nhanh (bấm lần nữa để bỏ). Nhớ điều kiện: t, d phải **kẹp giữa hai phụ âm**.",
+    "items": [
+      {"s": "I saw her last night.", "a": [3], "why": "<<las(t) night>>: s · t · n, t bị kẹp nên mất."},
+      {"s": "See you next Monday.", "a": [2], "why": "<<nex(t) Monday>>: *next* kết thúc bằng /kst/, sau là m, nên t mất."},
+      {"s": "She is my best friend.", "a": [3], "why": "<<bes(t) friend>>: s · t · f. *friend* đứng cuối câu, không có phụ âm theo sau nên d vẫn còn (dù rất nhẹ)."},
+      {"s": "It must be the old bridge.", "a": [1, 4], "why": "<<mus(t) be>> và <<ol(d) bridge>>: cả hai đều bị kẹp giữa hai phụ âm."},
+      {"s": "We stayed at the West Lake hotel.", "a": [4], "why": "<<Wes(t) Lake>>: s · t · l. Bẫy là **stayed at**: sau -ed là nguyên âm nên d nối sang (Bài 06), không bị nuốt."}
+    ]
+  },
+  "remember": [
+    "**/t/, /d/ kẹp giữa hai phụ âm** → thường bị nuốt: *last night* → “las-night”.",
+    "Sau t, d là **nguyên âm** thì không mất, mà nối sang.",
+    "Trong từ cũng vậy: *exactly, mostly, friendship, handsome*.",
+    "Nghe thấy “las-night”, “nex-week”: đầu óc tự thêm t vào là bạn đã quen."
+  ]
+},
+{
+  "no": 8, "part": "Phần 2 · Nuốt âm", "title": "NT thành N (giọng Mỹ)", "en": "American NT reduction",
+  "kind": "Nuốt âm", "level": "B1",
+  "rule": "Trong giọng Mỹ, khi **nt** đứng giữa hai nguyên âm và âm tiết sau **không nhấn**, chữ t thường biến mất: *twenty* → “twen-ny”, *internet* → “in-ner-net”.",
+  "formula": [{"l": "n + t", "t": "twen(t)y"}, "→", {"l": "nghe như", "t": "twen·ny", "res": 1}],
+  "formula_say": "twenty",
+  "facts": [
+    {"h": "Chỉ khi âm tiết sau không nhấn", "p": "*TWEN-ty*: âm tiết *ty* nhẹ → mất t. Còn *un-TIL*, *in-TEND*, *four-TEEN*: t mở đầu âm tiết nhấn → **giữ nguyên** t."},
+    {"h": "Bẫy số đếm", "p": "*twenty* → “twenny”, *seventy* → “sevenny”, nhưng *seventeen* vẫn rõ t vì *TEEN* được nhấn. Đây là lý do số hàng chục và số *-teen* dễ nhầm."},
+    {"h": "Giọng Anh thì khác", "p": "Giọng Anh thường giữ t trong *twenty, internet*. Bài này để bạn không bị bất ngờ khi nghe phim, podcast Mỹ."}
+  ],
+  "ex_hint": "chữ gạch là /t/ bị nuốt sau n",
+  "ex_unit": "từ",
+  "tip": "Mỗi ví dụ có nút **Nối** để nghe cách nói tự nhiên và nút **Chậm**. Chọn giọng **en-US** để nghe rõ hiện tượng này",
+  "step2": "Nghe từng từ, chú ý chỗ nt",
+  "examples": [
+    {"en": "twen(t)y", "snd": "twen-ny", "ipa": "/ˈtweni/", "vi": "hai mươi"},
+    {"en": "in(t)ernet", "snd": "in-ner-net", "ipa": "/ˈɪnərnet/", "vi": "mạng internet"},
+    {"en": "cen(t)er", "snd": "cen-ner", "ipa": "/ˈsenər/", "vi": "trung tâm"},
+    {"en": "win(t)er", "snd": "win-ner", "ipa": "/ˈwɪnər/", "vi": "mùa đông", "note": "Nói nhanh *winter* và *winner* nghe gần như giống nhau, dựa vào ngữ cảnh để hiểu."},
+    {"en": "plen(t)y", "snd": "plen-ny", "ipa": "/ˈpleni/", "vi": "nhiều, dư dả"},
+    {"en": "in(t)erview", "snd": "in-ner-view", "ipa": "/ˈɪnərvjuː/", "vi": "phỏng vấn"},
+    {"en": "seven(t)y", "snd": "seven-ny", "ipa": "/ˈsevəni/", "vi": "bảy mươi"},
+    {"en": "prin(t)er", "snd": "prin-ner", "ipa": "/ˈprɪnər/", "vi": "máy in"},
+    {"en": "wan(t)ed", "snd": "wan-nid", "ipa": "/ˈwɑːnɪd/", "vi": "đã muốn"},
+    {"en": "in(t)ernational", "snd": "in-ner-nash-ə-nəl", "ipa": "/ˌɪnərˈnæʃənəl/", "vi": "quốc tế"}
+  ],
+  "sentences": [
+    {"en": "I need twen(t)y dollars.", "vi": "Tôi cần hai mươi đô."},
+    {"en": "The prin(t)er is_in the cen(t)er.", "vi": "Máy in ở chính giữa."},
+    {"en": "We have plen(t)y_of time.", "vi": "Chúng ta còn nhiều thời gian."},
+    {"en": "She wan(t)ed to go_{w}in win(t)er.", "vi": "Cô ấy muốn đi vào mùa đông."},
+    {"en": "I had_an in(t)erview_in Toron(t)o.", "vi": "Tôi có buổi phỏng vấn ở Toronto."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ bị mất /t/ sau n",
+    "intro": "Bấm vào **những từ mà giọng Mỹ bỏ /t/ sau n**. Nhớ bẫy: nếu t mở đầu âm tiết **được nhấn** thì t vẫn giữ.",
+    "items": [
+      {"s": "I need twenty dollars.", "a": [2], "why": "<<twen(t)y>> → “twenny”: âm tiết *ty* không nhấn."},
+      {"s": "The printer is in the center.", "a": [1, 5], "why": "<<prin(t)er>> và <<cen(t)er>>: đều là *nt* + âm tiết nhẹ."},
+      {"s": "Wait until the winter.", "a": [3], "why": "<<win(t)er>> mất t. Bẫy là **until** {ənˈtɪl}: t mở đầu âm tiết nhấn *TIL* nên giữ nguyên."},
+      {"s": "She wanted to enter the room.", "a": [1, 3], "why": "<<wan(t)ed>> → “wannid”, <<en(t)er>> → “enner”."},
+      {"s": "I had an interview in Toronto.", "a": [3, 5], "why": "<<in(t)erview>> và <<Toron(t)o>>. Người Canada còn nói gọn thành “Tronno”."}
+    ]
+  },
+  "remember": [
+    "Giọng Mỹ: **nt + âm tiết nhẹ** → mất t: *twenty, center, internet*.",
+    "t mở đầu **âm tiết nhấn** thì giữ: *until, fourteen, intend*.",
+    "*winter* ≈ *winner*, *twenty* ≈ “twenny”: đoán theo ngữ cảnh.",
+    "Khi nói, bạn có thể giữ t cho rõ, không sai. Quan trọng là nghe ra."
+  ]
+},
+{
+  "no": 9, "part": "Phần 2 · Nuốt âm", "title": "T bị chặn (âm tắc thanh hầu)", "en": "Stop T and glottal stop",
+  "kind": "Nuốt âm", "level": "B1",
+  "rule": "Nhiều khi **/t/ không được bật hơi** mà chỉ “chặn” lại trong cổ họng, như một khoảng ngắt rất ngắn. Hay gặp ở hai chỗ: **-tten, -tain** (*button, certain*) và **t cuối từ trước phụ âm** (*that car, not now*).",
+  "formula": [{"l": "t + n", "t": "bu[tt]on"}, "→", {"l": "nghe như", "t": "buh·'n", "res": 1}],
+  "formula_say": "button",
+  "facts": [
+    {"h": "Âm này là gì?", "p": "Giống lúc bạn nói “ừ ừ” (không) trong tiếng Việt: cổ họng đóng lại một chút rồi mở ra. Trong IPA viết là {ʔ}. *button* {ˈbʌʔn}, *mountain* {ˈmaʊʔn}."},
+    {"h": "Tiếng Việt có sẵn", "p": "Âm cuối trong “mát, hát, tốt” cũng không bật hơi. Vậy nên *that car* nói như “thát car” là rất gần với người Mỹ, chỉ cần **đừng bật** “thát-tờ car”."},
+    {"h": "Khi nào t vẫn bật?", "p": "Đầu từ (*time, today*) và đầu âm tiết nhấn (*atTACK*) thì t luôn bật rõ. Còn giữa hai nguyên âm thì thành âm “d lướt” (Phần 5)."}
+  ],
+  "ex_hint": "chữ cam là t bị chặn, không bật hơi",
+  "examples": [
+    {"en": "bu[tt]on", "snd": "buh-'n", "ipa": "/ˈbʌʔn/", "vi": "cái nút"},
+    {"en": "cer[t]ain", "snd": "cer-'n", "ipa": "/ˈsɜːrʔn/", "vi": "chắc chắn"},
+    {"en": "moun[t]ain", "snd": "moun-'n", "ipa": "/ˈmaʊnʔn/", "vi": "ngọn núi"},
+    {"en": "wri[tt]en", "snd": "rit-'n", "ipa": "/ˈrɪʔn/", "vi": "được viết"},
+    {"en": "impor[t]ant", "snd": "im-por-'nt", "ipa": "/ɪmˈpɔːrʔnt/", "vi": "quan trọng"},
+    {"en": "cur[t]ain", "snd": "cur-'n", "ipa": "/ˈkɜːrʔn/", "vi": "rèm cửa"},
+    {"en": "forgo[tt]en", "snd": "for-got-'n", "ipa": "/fərˈgɑːʔn/", "vi": "bị quên"},
+    {"en": "tha[t] car", "snd": "tha' car", "ipa": "/ðæʔ kɑːr/", "vi": "chiếc xe đó"},
+    {"en": "no[t] now", "snd": "no' now", "ipa": "/nɑːʔ naʊ/", "vi": "không phải bây giờ"},
+    {"en": "wha[t] time", "snd": "wha' time", "ipa": "/wʌʔ taɪm/", "vi": "mấy giờ"}
+  ],
+  "sentences": [
+    {"en": "Press the bu[tt]on, please.", "vi": "Làm ơn bấm nút."},
+    {"en": "It is very impor[t]ant.", "vi": "Việc này rất quan trọng."},
+    {"en": "Tha[t] car is no[t] mine.", "vi": "Chiếc xe đó không phải của tôi."},
+    {"en": "Are you cer[t]ain?", "vi": "Bạn chắc chứ?"},
+    {"en": "We climbe[d]_up the moun[t]ain.", "vi": "Chúng tôi leo lên núi."}
+  ],
+  "shadow_tip": "Sau mỗi câu có một khoảng lặng để bạn nói lại. Ở chỗ chữ cam, chặn hơi lại như âm cuối “mát, hát”, đừng bật ra “tờ”.",
+  "quiz": {
+    "type": "word", "label": "bấm vào từ có t bị chặn",
+    "intro": "Bấm vào **những từ có /t/ bị chặn** (không bật hơi) khi nói tự nhiên. Gợi ý: tìm *-tten, -tain, -tant* và t cuối từ đứng trước phụ âm.",
+    "items": [
+      {"s": "Press the button.", "a": [2], "why": "<<bu[tt]on>> → “buh-'n”."},
+      {"s": "It is important.", "a": [2], "why": "<<impor[t]ant>>: *-tant* nên t bị chặn. **It is**: t đứng trước nguyên âm nên nối sang, không bị chặn."},
+      {"s": "That car is not mine.", "a": [0, 3], "why": "<<tha[t] car>> và <<no[t] mine>>: t cuối từ, sau là phụ âm."},
+      {"s": "I have written it down.", "a": [2, 3], "why": "<<wri[tt]en>> và <<i[t] down>> (t trước phụ âm d)."},
+      {"s": "We climbed the mountain.", "a": [3], "why": "<<moun[t]ain>> → “moun-'n”."}
+    ]
+  },
+  "remember": [
+    "**-tten, -tain, -tant** → t bị chặn: *button, certain, important*.",
+    "**t cuối từ + phụ âm** → chặn, không bật: *that car, not now*.",
+    "Chặn giống âm cuối tiếng Việt “mát, hát”: không bật “tờ”.",
+    "t ở **đầu từ** hoặc **đầu âm tiết nhấn** vẫn bật rõ."
+  ]
+},
+{
+  "no": 10, "part": "Phần 2 · Nuốt âm", "title": "Nuốt âm /h/", "en": "Dropping /h/ in he, him, her, have",
+  "kind": "Nuốt âm", "level": "B1",
+  "rule": "Các từ nhỏ **he, him, his, her, have, has, had** khi đứng **giữa câu và không được nhấn** thường mất âm /h/. Phần còn lại là nguyên âm, nên nó nối luôn vào phụ âm của từ trước: *tell him* → “tel-lim”.",
+  "formula": [{"l": "phụ âm", "t": "tell"}, "+", {"l": "h câm", "t": "(h)im"}, "→", {"l": "nghe như", "t": "tel·lim", "res": 1}],
+  "formula_say": "tell him",
+  "facts": [
+    {"h": "Khi nào giữ /h/?", "p": "**Đầu câu** (*He is here*, *Have you…*) và khi **nhấn mạnh** (“I told HIM, not her”) thì giữ /h/. Từ nội dung như *house, happy, hotel* thì **luôn** giữ."},
+    {"h": "Nghe nhầm hay gặp", "p": "<<as[k]_(h)er>> nghe như “ask-er”, <<di[d]_(h)e>> như “di-dee”. Nếu không biết quy luật, bạn sẽ tưởng là từ lạ."},
+    {"h": "Với have, has, had", "p": "*should have* → “should-əv” (rồi thành *should've*), *where has* → “where-əz”. Phần 3 sẽ học kỹ dạng yếu của các từ này."}
+  ],
+  "ex_hint": "chữ gạch là âm /h/ bị nuốt · ‿ là chỗ nối sau khi mất h",
+  "examples": [
+    {"en": "tel[l]_(h)im", "snd": "tel-lim", "ipa": "/tel‿ɪm/", "vi": "nói với anh ấy"},
+    {"en": "as[k]_(h)er", "snd": "ask-er", "ipa": "/æsk‿ər/", "vi": "hỏi cô ấy"},
+    {"en": "gi[v](e)_(h)im", "snd": "giv-vim", "ipa": "/gɪv‿ɪm/", "vi": "đưa cho anh ấy"},
+    {"en": "i[s]_(h)e", "snd": "iz-ee", "ipa": "/ɪz‿i/", "vi": "anh ấy có… không"},
+    {"en": "doe[s]_(h)e", "snd": "duz-ee", "ipa": "/dʌz‿i/", "vi": "anh ấy có… không"},
+    {"en": "di[d]_(h)e", "snd": "di-dee", "ipa": "/dɪd‿i/", "vi": "anh ấy đã… chưa"},
+    {"en": "lo[v](e)_(h)er", "snd": "luv-ver", "ipa": "/lʌv‿ər/", "vi": "yêu cô ấy"},
+    {"en": "shoul[d]_(h)ave", "snd": "shoul-dəv", "ipa": "/ʃʊd‿əv/", "vi": "lẽ ra nên"},
+    {"en": "wha[t]_(h)as", "snd": "wha-dəz", "ipa": "/wʌt‿əz/", "vi": "cái gì đã"},
+    {"en": "mee[t]_(h)is wife", "snd": "mee-tiz wife", "ipa": "/miːt‿ɪz waɪf/", "vi": "gặp vợ anh ấy"}
+  ],
+  "sentences": [
+    {"en": "Tel[l]_(h)im to call me.", "vi": "Bảo anh ấy gọi cho tôi."},
+    {"en": "Di[d]_(h)e tel[l]_(h)er?", "vi": "Anh ấy đã nói với cô ấy chưa?"},
+    {"en": "Have you seen_(h)is car?", "vi": "Bạn thấy xe của anh ấy chưa?"},
+    {"en": "I shoul[d]_(h)ave_asked_(h)er.", "vi": "Lẽ ra tôi nên hỏi cô ấy."},
+    {"en": "Gi[v](e)_(h)im_(h)is book back.", "vi": "Trả lại sách cho anh ấy."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ bị mất âm /h/",
+    "intro": "Bấm vào **những từ bị mất âm /h/** khi nói tự nhiên. Nhớ: đầu câu và từ nội dung (danh từ, tính từ…) thì **giữ** /h/.",
+    "items": [
+      {"s": "Tell him to call me.", "a": [1], "why": "<<Tel[l]_(h)im>> → “tel-lim”."},
+      {"s": "Did he tell her?", "a": [1, 3], "why": "<<Di[d]_(h)e>> và <<tel[l]_(h)er>>: cả hai đều là đại từ nhỏ giữa câu."},
+      {"s": "Have you seen his car?", "a": [3], "why": "<<seen_(h)is>> → “see-niz”. Bẫy là **Have** ở đầu câu: giữ /h/."},
+      {"s": "I should have asked her.", "a": [2, 4], "why": "<<shoul[d]_(h)ave>> → “shoul-dəv” và <<aske[d]_(h)er>> → “ask-ter”."},
+      {"s": "Give him his book back.", "a": [1, 2], "why": "<<Gi[v](e)_(h)im_(h)is>> → “gi-vi-miz”: hai chữ h liền nhau đều mất."}
+    ]
+  },
+  "remember": [
+    "*he, him, his, her, have, has, had* **giữa câu, không nhấn** → mất /h/.",
+    "Mất h rồi thì **nối** vào phụ âm trước: *tell him* → “tel-lim”.",
+    "**Đầu câu** hoặc **nhấn mạnh** thì giữ /h/.",
+    "Từ nội dung (*hotel, happy, house*) không bao giờ mất h."
+  ]
+},
+{
+  "no": 11, "part": "Phần 2 · Nuốt âm", "title": "them thành ’em, and thành ’n", "en": "Reducing them and and",
+  "kind": "Nuốt âm", "level": "B1",
+  "rule": "Hai từ cực kỳ hay gặp bị rút gọn khi nói nhanh: **them** mất âm /ð/ chỉ còn **’em** {əm}, và **and** mất /d/, nguyên âm yếu đi chỉ còn **’n** {ən} hoặc {n}.",
+  "formula": [{"l": "them", "t": "tell (th)em"}, "→", {"l": "nghe như", "t": "tel·ləm", "res": 1}, "·", {"l": "and", "t": "fish (a)n(d) chips"}, "→", {"l": "nghe như", "t": "fish·n·chips", "res": 1}],
+  "formula_say": "tell them, fish and chips",
+  "facts": [
+    {"h": "’em hay gặp sau động từ", "p": "*tell them, call them, ask them, let them, get them*. Phim, bài hát viết luôn là *’em*: “Let ’em go”."},
+    {"h": "’n trong cụm quen thuộc", "p": "*rock ’n’ roll, fish ’n’ chips, salt ’n’ pepper, black ’n’ white*. Những cụm “A and B” quen thuộc gần như luôn đọc ’n."},
+    {"h": "Đừng nhầm ’em với him", "p": "*Call ’em* {kɔːləm} (gọi họ) và *call him* → “call-im” {kɔːlɪm} (Bài 10) nghe rất gần. Nghe nguyên âm: ’em là {ə}, him là {ɪ}."}
+  ],
+  "ex_hint": "chữ gạch là âm bị bỏ khi nói nhanh",
+  "examples": [
+    {"en": "tell_(th)em", "snd": "tel-ləm", "ipa": "/tel‿əm/", "vi": "nói với họ"},
+    {"en": "call_(th)em", "snd": "call-əm", "ipa": "/kɔːl‿əm/", "vi": "gọi cho họ"},
+    {"en": "ask_(th)em", "snd": "ask-əm", "ipa": "/æsk‿əm/", "vi": "hỏi họ"},
+    {"en": "let_(th)em go", "snd": "let-əm go", "ipa": "/let‿əm goʊ/", "vi": "để họ đi"},
+    {"en": "give_(th)em", "snd": "giv-vəm", "ipa": "/gɪv‿əm/", "vi": "đưa cho họ"},
+    {"en": "fish (a)n(d) chips", "snd": "fish-n-chips", "ipa": "/fɪʃ n tʃɪps/", "vi": "cá và khoai tây chiên"},
+    {"en": "rock (a)n(d) roll", "snd": "rock-n-roll", "ipa": "/rɑːk n roʊl/", "vi": "nhạc rock"},
+    {"en": "salt (a)n(d) pepper", "snd": "salt-n-pepper", "ipa": "/sɔːlt n pepər/", "vi": "muối tiêu"},
+    {"en": "black (a)n(d) white", "snd": "black-n-white", "ipa": "/blæk n waɪt/", "vi": "đen trắng"},
+    {"en": "you (a)n(d) me", "snd": "you-n-me", "ipa": "/juː ən mi/", "vi": "bạn và tôi"}
+  ],
+  "sentences": [
+    {"en": "I will call_(th)em later.", "vi": "Lát nữa tôi sẽ gọi cho họ."},
+    {"en": "Salt (a)n(d) pepper, please.", "vi": "Cho xin muối tiêu."},
+    {"en": "Tell_(th)em to wait for you (a)n(d) me.", "vi": "Bảo họ đợi bạn và tôi."},
+    {"en": "Let_(th)em_in (a)n(d) close the door.", "vi": "Cho họ vào rồi đóng cửa lại."},
+    {"en": "Bread (a)n(d) butter is_enough.", "vi": "Bánh mì bơ là đủ rồi."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ bị rút gọn",
+    "intro": "Bấm vào **những từ *them* hoặc *and* bị rút gọn** thành ’em, ’n khi nói nhanh.",
+    "items": [
+      {"s": "I will call them later.", "a": [3], "why": "<<call_(th)em>> → “call-əm”."},
+      {"s": "Salt and pepper, please.", "a": [1], "why": "<<Salt (a)n(d) pepper>> → “salt-n-pepper”."},
+      {"s": "Tell them to wait for you and me.", "a": [1, 6], "why": "<<Tell_(th)em>> và <<you (a)n(d) me>>. (*for* cũng đọc yếu, nhưng bài này chỉ tính *them* và *and*.)"},
+      {"s": "Bread and butter is enough.", "a": [1], "why": "<<Bread (a)n(d) butter>>: cụm quen thuộc A ’n’ B."},
+      {"s": "Let them in and close the door.", "a": [1, 3], "why": "<<Let_(th)em_in>> → “le-də-min” và *and* → ’n."}
+    ]
+  },
+  "remember": [
+    "**them** → ’em {əm}, nối vào động từ trước: *tell ’em, call ’em*.",
+    "**and** → ’n {ən}/{n}, nhất là trong cụm A and B quen thuộc.",
+    "’em {əm} khác him “im” {ɪm} ở nguyên âm.",
+    "Viết thì vẫn viết *them, and*. ’em, ’n chỉ dùng trong văn nói, lời bài hát."
+  ]
+},
+{
+  "no": 12, "part": "Phần 2 · Nuốt âm", "title": "Nuốt nguyên âm trong từ", "en": "Silent syllables inside words",
+  "kind": "Nuốt âm", "level": "A2–B1",
+  "rule": "Nhiều từ dài có một **nguyên âm yếu** đứng ngay sau âm tiết nhấn. Người bản xứ thường **bỏ hẳn** nguyên âm đó, nên từ bị mất một âm tiết: *chocolate* 3 âm tiết trên giấy, nói thành 2: “CHOC-lit”.",
+  "formula": [{"l": "viết", "t": "choc(o)late"}, "→", {"l": "nghe như", "t": "choc·lit", "res": 1}],
+  "formula_say": "chocolate",
+  "facts": [
+    {"h": "Dấu hiệu nhận ra", "p": "Âm tiết **nhấn** + nguyên âm yếu + **r, l, n**: *ev(e)ry, fam(i)ly, diff(e)rent, cam(e)ra*. Nguyên âm yếu đó gần như luôn bị nuốt."},
+    {"h": "Đếm âm tiết khi học từ", "p": "*comfortable* là “COMF-tə-bəl” (3), không phải “com-for-ta-ble” (4). Học sai số âm tiết là lý do nghe người bản xứ nói “không giống từ điển”."},
+    {"h": "Không phải lười", "p": "Đây là cách đọc **chuẩn**, từ điển Cambridge, Oxford đều ghi. Bạn nói “CHOC-lit” là đúng, nói “cho-co-late” mới là lạ tai."}
+  ],
+  "ex_hint": "chữ gạch là nguyên âm bị nuốt",
+  "ex_unit": "từ",
+  "tip": "Mỗi từ có nút **Nối** (nói tự nhiên) và **Chậm**. Vừa nghe vừa đếm số âm tiết",
+  "step2": "Nghe và đếm số âm tiết",
+  "examples": [
+    {"en": "choc(o)late", "snd": "chok-lit", "ipa": "/ˈtʃɑːklət/", "vi": "sô-cô-la"},
+    {"en": "cam(e)ra", "snd": "cam-ra", "ipa": "/ˈkæmrə/", "vi": "máy ảnh"},
+    {"en": "fam(i)ly", "snd": "fam-ly", "ipa": "/ˈfæmli/", "vi": "gia đình"},
+    {"en": "ev(e)ry", "snd": "ev-ry", "ipa": "/ˈevri/", "vi": "mỗi, mọi"},
+    {"en": "diff(e)rent", "snd": "dif-rənt", "ipa": "/ˈdɪfrənt/", "vi": "khác"},
+    {"en": "int(e)resting", "snd": "in-tres-ting", "ipa": "/ˈɪntrəstɪŋ/", "vi": "thú vị"},
+    {"en": "comf(or)table", "snd": "kumf-tə-bəl", "ipa": "/ˈkʌmftəbəl/", "vi": "thoải mái"},
+    {"en": "veg(e)table", "snd": "vej-tə-bəl", "ipa": "/ˈvedʒtəbəl/", "vi": "rau củ"},
+    {"en": "prob(ab)ly", "snd": "prob-ly", "ipa": "/ˈprɑːbli/", "vi": "có lẽ", "note": "Nói nhanh còn rút nữa thành “prob-ly” hoặc “pra-ly”."},
+    {"en": "rest(au)rant", "snd": "res-trant", "ipa": "/ˈrestrɑːnt/", "vi": "nhà hàng"},
+    {"en": "fav(o)rite", "snd": "fay-vrit", "ipa": "/ˈfeɪvrɪt/", "vi": "yêu thích nhất"},
+    {"en": "bus(i)ness", "snd": "biz-nis", "ipa": "/ˈbɪznəs/", "vi": "kinh doanh"}
+  ],
+  "sentences": [
+    {"en": "My fam(i)ly loves choc(o)late.", "vi": "Cả nhà tôi đều thích sô-cô-la."},
+    {"en": "This chair_is very comf(or)table.", "vi": "Cái ghế này rất thoải mái."},
+    {"en": "It was_a diff(e)rent rest(au)rant.", "vi": "Đó là một nhà hàng khác."},
+    {"en": "Ev(e)ry veg(e)table_is good for you.", "vi": "Rau nào cũng tốt cho bạn."},
+    {"en": "She will prob(ab)ly buy_a cam(e)ra.", "vi": "Có lẽ cô ấy sẽ mua một chiếc máy ảnh."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ bị nuốt nguyên âm",
+    "intro": "Bấm vào **những từ có một nguyên âm bị nuốt** (nói ít âm tiết hơn cách viết).",
+    "items": [
+      {"s": "My family loves chocolate.", "a": [1, 3], "why": "<<fam(i)ly>> (2 âm tiết) và <<choc(o)late>> (2 âm tiết)."},
+      {"s": "This chair is very comfortable.", "a": [4], "why": "<<comf(or)table>> → “kumf-tə-bəl”, 3 âm tiết."},
+      {"s": "It was a different restaurant.", "a": [3, 4], "why": "<<diff(e)rent>> và <<rest(au)rant>>: mỗi từ mất một âm tiết."},
+      {"s": "Every vegetable is good for you.", "a": [0, 1], "why": "<<Ev(e)ry>> → “ev-ry” và <<veg(e)table>> → “vej-tə-bəl”."},
+      {"s": "She will probably buy a camera.", "a": [2, 5], "why": "<<prob(ab)ly>> và <<cam(e)ra>>."}
+    ]
+  },
+  "remember": [
+    "Âm tiết nhấn + **nguyên âm yếu** + r/l/n → nguyên âm đó thường mất.",
+    "Học từ mới thì **đếm âm tiết theo cách nói**, không theo cách viết.",
+    "*chocolate, family, every, different, comfortable, vegetable, restaurant*.",
+    "Đây là cách đọc chuẩn, không phải nói lười."
+  ]
+},
+{
+  "no": 13, "part": "Phần 2 · Nuốt âm", "title": "Cụm phụ âm cuối được rút gọn", "en": "Simplifying final consonant clusters",
+  "kind": "Nuốt âm", "level": "B1",
+  "rule": "Khi cuối từ có **ba phụ âm liền nhau** (*months, texts, asks*), âm ở **giữa** thường bị bỏ cho dễ nói: *texts* → “tex”, *months* → “munts”, *clothes* → “close”.",
+  "formula": [{"l": "k·s·t·s", "t": "tex(t)s"}, "→", {"l": "nghe như", "t": "tex", "res": 1}],
+  "formula_say": "texts",
+  "facts": [
+    {"h": "Âm giữa là âm yếu nhất", "p": "Trong /ksts/ của *texts*, âm /t/ kẹp giữa hai /s/ gần như không nghe được. Giống Bài 07 (t, d kẹp giữa hai phụ âm), chỉ là lần này nằm trong một từ."},
+    {"h": "Đuôi -s vẫn còn", "p": "*costs* → “coss” chứ không thành “cos”. Âm /s/ hơi dài hơn, đó là dấu hiệu của số nhiều hay ngôi ba. Đừng bỏ luôn -s khi nói."},
+    {"h": "Người Việt thì ngược lại", "p": "Người Việt hay bỏ **cả cụm** (*texts* → “tếch”). Hãy giữ âm đầu và âm cuối của cụm: “tex” có /k/ và /s/, như vậy là đủ."}
+  ],
+  "ex_hint": "chữ gạch là âm giữa bị bỏ trong cụm phụ âm",
+  "ex_unit": "từ",
+  "tip": "Mỗi từ có nút **Nối** (nói tự nhiên) và **Chậm**. Nghe kỹ âm đầu và âm cuối của cụm phụ âm",
+  "step2": "Nghe kỹ phần cuối mỗi từ",
+  "examples": [
+    {"en": "mon(th)s", "snd": "munts", "ipa": "/mʌnts/", "vi": "các tháng"},
+    {"en": "as(k)s", "snd": "ass", "ipa": "/æss/", "vi": "hỏi (ngôi ba)"},
+    {"en": "tex(t)s", "snd": "tex", "ipa": "/teks/", "vi": "tin nhắn"},
+    {"en": "clo(th)es", "snd": "close", "ipa": "/kloʊz/", "vi": "quần áo", "note": "*clothes* và *close* gần như giống nhau. Từ điển Mỹ ghi cả hai cách đọc."},
+    {"en": "tes(t)s", "snd": "tess", "ipa": "/tess/", "vi": "các bài kiểm tra"},
+    {"en": "des(k)s", "snd": "dess", "ipa": "/dess/", "vi": "những cái bàn"},
+    {"en": "fac(t)s", "snd": "facks", "ipa": "/fæks/", "vi": "sự thật"},
+    {"en": "frien(d)s", "snd": "frenz", "ipa": "/frenz/", "vi": "bạn bè"},
+    {"en": "cos(t)s", "snd": "coss", "ipa": "/kɔːss/", "vi": "chi phí, tốn"},
+    {"en": "lis(t)s", "snd": "liss", "ipa": "/lɪss/", "vi": "danh sách"}
+  ],
+  "sentences": [
+    {"en": "It cos(t)s ten dollars.", "vi": "Nó giá mười đô."},
+    {"en": "She tex(t)s_(h)er frien(d)s_every day.", "vi": "Ngày nào cô ấy cũng nhắn tin cho bạn bè."},
+    {"en": "Put your clo(th)es_on the bed.", "vi": "Để quần áo lên giường đi."},
+    {"en": "He_{y}as(k)s_a lot_of questions.", "vi": "Anh ấy hỏi rất nhiều."},
+    {"en": "We have two tes(t)s this month.", "vi": "Tháng này chúng tôi có hai bài kiểm tra."}
+  ],
+  "quiz": {
+    "type": "word", "label": "bấm vào từ có cụm phụ âm bị rút gọn",
+    "intro": "Bấm vào **những từ có cụm phụ âm cuối bị rút gọn** (mất âm ở giữa) khi nói tự nhiên.",
+    "items": [
+      {"s": "It costs ten dollars.", "a": [1], "why": "<<cos(t)s>> → “coss”."},
+      {"s": "She texts her friends every day.", "a": [1, 3], "why": "<<tex(t)s>> → “tex” và <<frien(d)s>> → “frenz”."},
+      {"s": "Put your clothes on the desks.", "a": [2, 5], "why": "<<clo(th)es>> → “close” và <<des(k)s>> → “dess”."},
+      {"s": "He asks a lot of questions.", "a": [1], "why": "<<as(k)s>> → “ass”. (*questions* có /stʃ/ nhưng đó là đầu âm tiết mới, không bị rút.)"},
+      {"s": "We have two tests this month.", "a": [3], "why": "<<tes(t)s>> → “tess”. *month* số ít chỉ có /nθ/, không bị rút."}
+    ]
+  },
+  "remember": [
+    "Ba phụ âm cuối → **âm giữa** thường mất: *texts* → “tex”.",
+    "Giữ âm đầu và âm cuối của cụm, nhất là **-s** cuối.",
+    "*clothes* ≈ *close*, *months* ≈ “munts”, *friends* ≈ “frenz”.",
+    "Đừng bỏ cả cụm như “tếch”: vẫn phải có /s/ ở cuối."
+  ]
+}
+]

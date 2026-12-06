@@ -1,0 +1,59 @@
+[
+{
+  "no": 8, "title_vi": "Sọ Dừa", "title_en": "The Coconut Boy", "age": "6+",
+  "cover": [["coconut", 20, 20, 80, 80], ["goat", 66, 60, 54, 54]],
+  "story": [
+    {
+      "text": "Ngày xưa, có một người [mother|1] nghèo sinh ra một cậu bé không chân không tay, tròn lông lốc như quả [coconut|2]. Bà đặt tên con là Sọ Dừa.",
+      "alt": "Người mẹ và cậu bé tròn như quả dừa",
+      "scene": {"bg": "land", "items": [["hut", 4, 34, 86, 86], ["woman", 96, 50, 50, 86], ["coconut", 150, 66, 76, 76]]}
+    },
+    {
+      "text": "Sọ Dừa xin mẹ cho đi chăn [goats|3|ɡoʊts] cho nhà phú ông. Cậu chăn rất giỏi, con dê nào cũng béo tròn.",
+      "alt": "Sọ Dừa chăn đàn dê",
+      "scene": {"bg": "land", "items": [["coconut", 20, 82, 52, 52], ["goat", 76, 46, 86, 86], ["goat", 160, 58, 72, 72, "flip"]]}
+    },
+    {
+      "text": "Cô út nhà phú ông mang cơm ra đồng. Cô thấy một chàng trai khôi ngô ngồi thổi [flute|4] trên võng. Cô hiểu Sọ Dừa không phải người thường, rồi về làm vợ chàng.",
+      "alt": "Chàng trai thổi sáo, cô út đứng nhìn",
+      "scene": {"bg": "land", "items": [["kid2", 30, 48, 52, 88], ["flute", 84, 52, 56, 56], ["girl", 172, 54, 48, 82]]}
+    },
+    {
+      "text": "Sọ Dừa đỗ trạng nguyên rồi đi sứ xa. Trước khi đi, chàng đưa vợ một con dao, hòn đá lửa và hai quả [eggs|5|eɡz], dặn luôn mang theo người.",
+      "alt": "Sọ Dừa đưa vợ hai quả trứng",
+      "scene": {"bg": "land", "items": [["kid2", 30, 48, 52, 88], ["egg", 100, 78, 54, 54], ["girl", 172, 54, 48, 82]]}
+    },
+    {
+      "text": "Hai cô chị ghen ghét, đẩy em út xuống biển. Cô trôi dạt vào một hòn [island|6]. Trứng nở thành gà, gà gáy vang. Sọ Dừa đi thuyền ngang qua, nghe tiếng gà, tìm thấy vợ. Hai vợ chồng sống [happy|7] bên nhau.",
+      "alt": "Cô út trên đảo với con gà, Sọ Dừa đi thuyền đến",
+      "scene": {"bg": "sea", "items": [["island", 108, 74, 130, 56], ["girl", 148, 48, 36, 62], ["chicken", 196, 68, 38, 38], ["kid2", 44, 34, 30, 52], ["boat", 10, 40, 100, 96]]}
+    }
+  ],
+  "vocab": [
+    {"w": "mother", "ipa": "*ˈmʌð*.ɚ", "pos": "n", "icon": "woman", "mean": "mẹ", "ex": "I love my **mother**.", "ex_vi": "Tớ yêu mẹ.", "tip": "Gọi thân mật là **mom**."},
+    {"w": "coconut", "ipa": "*ˈkoʊ*.kə.nʌt", "pos": "n", "icon": "coconut", "mean": "quả dừa", "ex": "The **coconut** is hard.", "ex_vi": "Quả dừa rất cứng.", "tip": "Ba âm tiết, nhấn âm đầu: CÂU-cơ-nắt."},
+    {"w": "goat", "ipa": "*ɡoʊt*", "pos": "n", "icon": "goat", "mean": "con dê", "ex": "The **goat** eats grass.", "ex_vi": "Con dê ăn cỏ.", "tip": "{oʊ} giống “âu”, nhớ bật nhẹ {t} ở cuối."},
+    {"w": "flute", "ipa": "*fluːt*", "pos": "n", "icon": "flute", "mean": "cây sáo", "ex": "He plays the **flute**.", "ex_vi": "Anh ấy thổi sáo.", "tip": "Chơi nhạc cụ: **play the** + tên nhạc cụ."},
+    {"w": "egg", "ipa": "*eɡ*", "pos": "n", "icon": "egg", "mean": "quả trứng", "ex": "I eat an **egg**.", "ex_vi": "Tớ ăn một quả trứng.", "tip": "Dùng **an** trước **egg** vì từ bắt đầu bằng nguyên âm."},
+    {"w": "island", "ipa": "*ˈaɪ*.lənd", "pos": "n", "icon": "island", "mean": "hòn đảo", "ex": "There is a tree on the **island**.", "ex_vi": "Có một cái cây trên đảo.", "tip": "Chữ **s** câm: đọc “AI-lần-đ”."},
+    {"w": "happy", "ipa": "*ˈhæp*.i", "pos": "adj", "icon": "happy", "mean": "vui, hạnh phúc", "ex": "I am **happy** today.", "ex_vi": "Hôm nay tớ rất vui.", "tip": "{æ}: mở miệng rộng, đọc giữa “a” và “e”."}
+  ],
+  "retell": [
+    {"en": "A poor **mother** has a baby. He looks like a **coconut**.", "vi": "Một người mẹ nghèo sinh một em bé. Cậu trông như quả dừa."},
+    {"en": "He takes care of the **goats**.", "vi": "Cậu chăn dê."},
+    {"en": "He plays the **flute** very well.", "vi": "Cậu thổi sáo rất hay."},
+    {"en": "A kind girl marries him. He is a handsome man.", "vi": "Một cô gái tốt bụng lấy cậu. Cậu là một chàng trai khôi ngô."},
+    {"en": "He gives his wife two **eggs**.", "vi": "Chàng đưa vợ hai quả trứng."},
+    {"en": "She is lost on an **island**. He finds her. They are **happy**.", "vi": "Cô bị lạc trên đảo. Chàng tìm thấy cô. Họ sống hạnh phúc."}
+  ],
+  "quiz": [
+    {"icon": "coconut", "options": ["coconut", "goat", "egg"], "answer": "coconut"},
+    {"icon": "goat", "options": ["flute", "goat", "island"], "answer": "goat"},
+    {"icon": "flute", "options": ["mother", "happy", "flute"], "answer": "flute"},
+    {"icon": "egg", "options": ["egg", "coconut", "mother"], "answer": "egg"},
+    {"icon": "island", "options": ["goat", "island", "flute"], "answer": "island"},
+    {"icon": "woman", "options": ["mother", "egg", "happy"], "answer": "mother"}
+  ],
+  "moral": {"vi": "Đừng đánh giá người khác qua vẻ bề ngoài.", "en": "Don’t judge people by their looks."}
+}
+]
