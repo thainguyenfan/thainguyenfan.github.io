@@ -95,6 +95,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 .five li i{display:grid;place-items:center;width:32px;height:32px;margin:0 auto 8px;border-radius:50%;background:var(--red);color:#FFF3D6;font:800 15px/1 var(--f-serif)}
 .five-title{margin-top:30px;text-align:center;font-family:var(--f-hand);font-size:24px;color:var(--gold-d)}
 
+/* ---------- Những tên gọi của Bác (tách riêng khỏi dòng lịch sử) ---------- */
+.names{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.names li{position:relative;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:12px;padding:12px 14px 13px;box-shadow:0 8px 20px -12px rgba(90,30,10,.35)}
+.names li:nth-child(even){border-top-color:var(--gold)}
+.names time{font-size:12px;font-weight:800;letter-spacing:.04em;color:var(--red-d);background:var(--gold-l);border:1px solid var(--gold);border-radius:999px;padding:1px 9px}
+.names b{display:block;margin:7px 0 3px;font-family:var(--f-serif);font-size:20px;font-weight:800;color:var(--red);line-height:1.25}
+.names span{display:block;font-size:13.5px;color:var(--ink-2);line-height:1.45}
+
 /* ---------- Danh sách thơ ---------- */
 .sec-title{margin:46px 0 6px;font-family:var(--f-serif);font-size:30px;font-weight:800;color:var(--red);display:flex;align-items:center;gap:10px}
 .sec-lead{color:var(--ink-2);font-size:15px;margin-bottom:18px}
@@ -124,6 +132,25 @@ a.pcard:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .rbtn .i-sun{display:none}
 [data-theme="dark"] .rbtn .i-sun{display:block}
 [data-theme="dark"] .rbtn .i-moon{display:none}
+#music-btn .i-note{display:none}
+#music-btn.is-on .i-note{display:block;animation:bgm-pulse 1.2s ease-in-out infinite}
+#music-btn.is-on .i-mute{display:none}
+#music-btn.is-on{background:var(--red);color:#FFF6E0;border-color:var(--red)}
+@keyframes bgm-pulse{50%{transform:scale(1.15)}}
+/* Chữ chạy ghi nguồn bài hát, hiện bên trái nút nhạc khi đang phát */
+.bgm{position:relative}
+.bgm[hidden]{display:none}
+.bgm-tick{position:absolute;right:52px;top:50%;width:min(300px,calc(100vw - 90px));height:32px;margin-top:-16px;display:flex;align-items:center;overflow:hidden;
+  border:1px solid var(--gold);border-radius:999px;background:var(--surface);color:var(--red-d);box-shadow:0 10px 24px -10px rgba(90,30,10,.5);
+  font-size:13px;font-weight:600;white-space:nowrap;opacity:0;visibility:hidden;transform:translateX(8px);transition:opacity .3s ease,transform .3s ease,visibility .3s;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 14px),transparent);mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 14px),transparent)}
+.bgm.is-on .bgm-tick{opacity:1;visibility:visible;transform:none}
+.bgm-tick__run{display:flex;flex:none;animation:bgm-run 22s linear infinite}
+.bgm-tick__run span{padding:0 28px 0 14px}
+.bgm-tick:hover .bgm-tick__run{animation-play-state:paused}
+@keyframes bgm-run{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.bgm-tick__run{animation:none}.bgm-tick__run span+span{display:none}.bgm-tick__run span{overflow:hidden;text-overflow:ellipsis}}
+@media (prefers-reduced-motion:reduce){#music-btn.is-on .i-note{animation:none}}
 
 .foot{margin-top:46px;text-align:center;font-size:12.5px;color:var(--ink-2)}
 
