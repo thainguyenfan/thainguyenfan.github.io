@@ -112,6 +112,24 @@ BG = {
                   '<use href="#a-costume" x="160" y="10" width="34" height="40"/><use href="#a-costume" x="196" y="10" width="34" height="40"/>', ''),
     'warm': ('<rect width="240" height="150" fill="#FBE3C4"/><rect y="104" width="240" height="46" fill="#D9A066"/>'
              '<path d="M0 104 H240" stroke="#92400E" stroke-width="3"/><path d="M0 120 H240 M0 136 H240" stroke="#B9824F" stroke-width="1.2"/>', ''),
+    'hill': (SKY + '<path d="M-10 150 C30 90 70 70 110 76 C150 82 190 96 250 150 Z" fill="#84CC16"/>'
+             '<path d="M-10 150 C40 112 90 104 130 112 C170 120 210 130 250 150 Z" fill="#65A30D"/>'
+             '<use href="#a-temple-hill" x="150" y="12" width="84" height="84"/>'
+             '<use href="#a-peach" x="-6" y="0" width="64" height="64"/>', ''),
+    'chieu': (SKY + '<path d="M6 58 C40 56 56 42 64 30 H176 C184 42 200 56 234 58 L226 66 H14 Z" fill="#7C2D12"/>'
+              '<path d="M58 30 C52 22 44 20 38 22 M182 30 C188 22 196 20 202 22" stroke="#7C2D12" stroke-width="5" fill="none" stroke-linecap="round"/>'
+              '<rect x="14" y="66" width="212" height="30" fill="#FDE7C3"/>'
+              '<g fill="#B91C1C"><rect x="34" y="66" width="8" height="30"/><rect x="92" y="66" width="8" height="30"/><rect x="140" y="66" width="8" height="30"/><rect x="198" y="66" width="8" height="30"/></g>'
+              '<rect y="96" width="240" height="54" fill="#D6C2A0"/>'
+              '<path d="M50 104 H190 L206 146 H34 Z" fill="#DC2626"/><path d="M56 108 H184 L198 142 H42 Z" fill="none" stroke="#FACC15" stroke-width="2"/>', ''),
+    'pond': (SKY + '<path d="M40 38 C52 36 60 28 64 20 H176 C180 28 188 36 200 38 L194 44 H46 Z" fill="#B91C1C"/>'
+             '<path d="M58 20 C54 12 48 10 44 12 M182 20 C186 12 192 10 196 12" stroke="#B91C1C" stroke-width="4" fill="none" stroke-linecap="round"/>'
+             '<path d="M26 58 C42 56 50 48 54 42 H186 C190 48 198 56 214 58 L208 64 H32 Z" fill="#991B1B"/>'
+             '<rect x="40" y="64" width="160" height="32" fill="#CA8A04"/>'
+             '<path d="M40 70 H200 M40 76 H200 M40 82 H200 M40 88 H200" stroke="#A16207" stroke-width="1.2"/>'
+             '<g fill="#B45309"><rect x="36" y="64" width="6" height="32"/><rect x="198" y="64" width="6" height="32"/></g>'
+             '<path d="M0 94 H240 V150 H0 Z" fill="#38BDF8"/>'
+             '<path d="M0 114 Q20 108 40 114 T80 114 T120 114 T160 114 T200 114 T240 114" stroke="#E0F2FE" stroke-width="2" fill="none"/>', ''),
     'clstage': ('<rect width="240" height="150" fill="#5B0F0F"/>'
                 '<rect x="10" y="10" width="220" height="104" fill="#BAE6FD"/>'
                 '<circle cx="196" cy="34" r="11" fill="#FDE68A"/>'
@@ -157,6 +175,9 @@ COVER_BG = {
     'warm': '<rect width="120" height="120" fill="#FBE3C4"/><rect y="90" width="120" height="30" fill="#C08552"/>',
     'forest': '<rect width="120" height="120" fill="#0F172A"/><circle cx="96" cy="24" r="10" fill="#FEF3C7"/><g fill="#14532D"><path d="M0 110 L16 50 L32 110 Z"/><path d="M90 110 L106 44 L122 110 Z"/></g>',
     'land': '<rect width="120" height="120" fill="#E0F2FE"/><ellipse cx="60" cy="128" rx="80" ry="26" fill="#BBF7D0"/>',
+    'hill': '<rect width="120" height="120" fill="#E0F2FE"/><path d="M-10 120 C20 80 60 70 130 120 Z" fill="#84CC16"/>',
+    'chieu': '<rect width="120" height="120" fill="#FEF3C7"/><path d="M10 120 L24 84 H96 L110 120 Z" fill="#DC2626"/>',
+    'pond': '<rect width="120" height="120" fill="#E0F2FE"/><rect y="20" width="120" height="16" fill="#B91C1C"/><path d="M0 84 Q60 76 120 84 V120 H0 Z" fill="#38BDF8"/>',
     'clstage': '<rect width="120" height="120" fill="#BAE6FD"/><path d="M0 80 Q60 70 120 82 V120 H0 Z" fill="#7DD3FC"/><path d="M0 0 H120 V10 Q110 18 100 10 Q90 18 80 10 Q70 18 60 10 Q50 18 40 10 Q30 18 20 10 Q10 18 0 10 Z" fill="#E0A526"/>',
     'river': '<rect width="120" height="120" fill="#E0F2FE"/><path d="M0 84 Q60 76 120 84 V120 H0 Z" fill="#60A5FA"/>',
 }
@@ -472,6 +493,14 @@ def build_index(forms, lessons, errs):
       </div>
     </section>''')
     soon_html = '\n'.join(f'''      <div class="soon-c"><b>{esc(s['name'])}</b> <small lang="en">{esc(s['name_en'])}</small><p>{inline(s['desc'])}</p></div>''' for s in soon)
+    if soon_html:
+        soon_html = f'''  <section class="soon">
+    <h2>Sắp có</h2>
+    <div class="soon-g">
+{soon_html}
+    </div>
+  </section>
+'''
     body = '\n'.join(groups)
     n_words = len({v['w'].lower() for L in lessons for v in L['vocab']})
     out = (tpl.replace('{{COUNT}}', str(len(lessons)))

@@ -125,7 +125,7 @@
     {"text": "Mỗi người một món [instrument|5]: đàn kìm, đàn tranh, đàn cò… Mai thích nhất cây [guitar|6] có phím khoét lõm, ngân nga như tiếng sóng.",
      "alt": "Các nhạc cụ đàn tranh, đàn kìm và guitar phím lõm",
      "scene": {"bg": "river", "items": [["instruments", 20, 18, 116, 116], ["guitar-lom", 150, 8, 70, 130]]}},
-    {"text": "Bà con lối xóm, những người [neighbor|7|ˈneɪ.bɚz] quen, kéo nhau ra bờ sông nghe. Bà bảo: “Đờn ca tài tử nay là [heritage|8] của cả nhân loại rồi đó con.”",
+    {"text": "Bà con lối xóm, những người [neighbors|7|ˈneɪ.bɚz] quen, kéo nhau ra bờ sông nghe. Bà bảo: “Đờn ca tài tử nay là [heritage|8] của cả nhân loại rồi đó con.”",
      "alt": "Hàng xóm cùng nghe đờn, bên cạnh biểu tượng di sản",
      "scene": {"bg": "river", "items": [["neighbors", 10, 30, 104, 104], ["heritage", 136, 28, 90, 90]]}}
   ],

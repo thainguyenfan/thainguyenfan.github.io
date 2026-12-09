@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Văn hoá chêm · Hát xoan 02 · Gặp phường xoan</title>
+<meta name="description" content="Văn hoá chêm: truyện tiếng Việt về văn hoá, nghệ thuật truyền thống Việt Nam chêm từ vựng tiếng Anh A2–B1, có tranh hoạt hình, phân tích chi tiết nhân vật, IPA, thẻ từ, góc văn hoá và bài tự kiểm tra.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&family=Noto+Sans:wght@400;500;600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<style>
+/* ==========================================================
+   MÀU & FONT — giống bộ "Đọc để nghe"
+   ========================================================== */
+:root{
+  /* Tông sân khấu tuồng: đỏ son + vàng kim */
+  --ink:#2B1A17; --ink-2:#5E4A44; --muted:#8F7A72; --line:#EEDFD6;
+  --p900:#3F0D0D; --p800:#7A1A14; --p700:#9F2A1E; --p600:#B9382A; --p300:#E9B8A8; --p100:#FBE7DF; --p50:#FFF7F2;
+  --o700:#A15C00; --o600:#C27C0E; --o500:#E0A526; --o300:#F5D58A; --o100:#FFF3D6;
+  --desk:#F1E7DF;
+  --f-ui:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --f-read:"Literata",Georgia,"Times New Roman",serif;
+  --f-ipa:"Noto Sans","Charis SIL","Doulos SIL","Segoe UI","Lucida Grande","Arial Unicode MS",sans-serif;
+  --px:12mm;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--desk);color:var(--ink);font-family:var(--f-ui);line-height:1.42;-webkit-font-smoothing:antialiased}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.ipa{font-family:var(--f-ipa);font-weight:400}
+
+/* ---------- Thanh điều khiển ---------- */
+.toolbar{position:sticky;top:8px;z-index:20;width:210mm;max-width:calc(100% - 24px);margin:14px auto 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:7px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgba(70,20,10,.10);font-size:13px;line-height:1}
+.tb{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 11px;border:1px solid var(--line);border-radius:9px;background:#fff;font-weight:600;color:var(--p800);white-space:nowrap}
+.tb:hover{background:var(--p50);border-color:var(--p300)}
+.tb svg{width:15px;height:15px;flex:none}
+.tb.primary{background:var(--p800);border-color:var(--p800);color:#fff;min-width:108px}
+.tb.primary:hover{background:var(--p700)}
+.tb[aria-pressed="true"]{background:var(--o100);border-color:var(--o500);color:var(--o700)}
+.field{display:inline-flex;align-items:center;gap:6px;color:var(--ink-2);font-weight:500;white-space:nowrap}
+.field select{height:32px;border:1px solid var(--line);border-radius:9px;background:#fff;padding:0 6px;max-width:180px;font-weight:600;color:var(--p800)}
+.sep{width:1px;height:22px;background:var(--line);margin:0 3px}
+.status{position:absolute;right:10px;top:calc(100% + 6px);padding:5px 10px;border-radius:999px;background:var(--o100);border:1px solid var(--o300);font-size:12px;font-weight:600;color:var(--o700);box-shadow:0 4px 14px rgba(70,20,10,.10)}
+.status:empty{display:none}
+.tip{width:210mm;max-width:calc(100% - 24px);margin:8px auto 0;font-size:12px;color:var(--ink-2);text-align:center}
+.no-tts .tts{display:none!important}
+.tts-missing{display:none;color:var(--o700);font-weight:600}
+.no-tts .tts-missing{display:inline}
+
+/* ---------- Trang A4 ---------- */
+.page{position:relative;width:210mm;min-height:297mm;margin:12px auto 48px;padding:0 var(--px) 7mm;background:#fff;border-radius:3mm;overflow:hidden;box-shadow:0 1px 2px rgba(70,20,10,.06),0 20px 50px rgba(70,20,10,.14);font-size:9pt;display:flex;flex-direction:column;gap:3mm}
+.page>*{flex:none}
+
+.hero{position:relative;margin:0 calc(-1 * var(--px));padding:5mm var(--px) 4mm;background:var(--p800) linear-gradient(135deg,#5B0F0F,#7A1A14 55%,#9F2A1E);color:#fff;display:flex;align-items:flex-end;justify-content:space-between;gap:6mm;overflow:hidden;border-bottom:.9mm solid var(--o500)}
+.hero::after{content:attr(data-no);position:absolute;right:-1mm;top:-10mm;font:800 46mm/1 var(--f-ui);letter-spacing:-.05em;color:rgba(255,255,255,.07);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.kicker{font-size:.8em;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--o300)}
+.hero h1{font-size:2.3em;line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:1.2mm 0 .6mm}
+.sub{font-size:1.08em;color:#F5D58A;font-weight:500}
+.meta{list-style:none;display:grid;grid-template-columns:repeat(4,auto);gap:1.6mm}
+.meta li{padding:1.3mm 2.5mm 1.5mm;border:1px solid rgba(255,255,255,.22);border-radius:1.8mm;background:rgba(255,255,255,.06)}
+.meta span{display:block;white-space:nowrap;font-size:.68em;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:.5mm}
+.meta b{font-size:1.02em;font-weight:700;white-space:nowrap}
+
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:1.8mm;counter-reset:st}
+.steps li{counter-increment:st;position:relative;padding:1.3mm 1.6mm 1.4mm 7.2mm;white-space:nowrap;background:var(--p50);border:1px solid var(--p100);border-radius:2mm}
+.steps li::before{content:counter(st);position:absolute;left:1.8mm;top:1.45mm;width:4.1mm;height:4.1mm;border-radius:50%;background:var(--o600);color:#fff;font-size:.8em;font-weight:800;line-height:4.1mm;text-align:center}
+.steps b{display:block;font-size:.94em;font-weight:700;color:var(--p800);line-height:1.25}
+.steps span{display:block;font-size:.78em;color:var(--ink-2);line-height:1.3;margin-top:.3mm}
+
+.sec{display:flex;align-items:center;gap:2.2mm;margin-bottom:1.8mm;font-size:.8em;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--p700);line-height:1.2}
+.sec::before{content:"";flex:none;width:2.3mm;height:2.3mm;border-radius:.6mm;background:var(--o500)}
+.sec::after{content:"";flex:1;height:.25mm;background:var(--line)}
+.sec small{font-size:.92em;font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--muted)}
+
+/* Truyện: tiếng Việt, từ tiếng Anh chêm có IPA phía trên */
+.passage{position:relative;font-family:var(--f-read);font-size:1.11em;line-height:2.15;color:var(--ink);background:var(--p50);border:1px solid var(--p100);border-radius:2.5mm;padding:1.4mm 4.6mm 2.2mm}
+.passage p+p{text-indent:1.6em}
+.passage rt{font-family:var(--f-ipa);font-size:.55em;font-weight:500;line-height:1;color:var(--p600);letter-spacing:.01em;text-indent:0}
+.kw{font-weight:600;color:var(--p800);text-decoration:underline;text-decoration-color:var(--o500);text-decoration-thickness:.11em;text-underline-offset:.24em;text-decoration-skip-ink:none;border-radius:.3em;transition:background-color .15s}
+.kw sup{font-family:var(--f-ui);font-size:.6em;font-weight:800;color:var(--o600);margin-left:.15em;text-decoration:none;display:inline-block}
+@media (hover:hover){.kw{cursor:pointer}.kw:hover{background:var(--p100)}}
+.no-tts .kw{cursor:auto}
+.kw.on{background:var(--o100)}
+
+/* Từ vựng */
+.vocab table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;font-size:.94em;line-height:1.32}
+.vocab col.c-n{width:5.5mm}.vocab col.c-w{width:36mm}.vocab col.c-m{width:62mm}
+.vocab th{padding:1.3mm 2mm;background:var(--p100);color:var(--p700);font-size:.76em;font-weight:800;letter-spacing:.1em;text-transform:uppercase;text-align:left;white-space:nowrap}
+.vocab th:first-child{border-radius:1.6mm 0 0 1.6mm;text-align:center}
+.vocab th:last-child{border-radius:0 1.6mm 1.6mm 0}
+.vocab td{padding:1.15mm 2mm;vertical-align:top;border-bottom:.25mm solid var(--line);transition:background-color .15s}
+.vocab tbody tr:last-child td{border-bottom:0}
+.vocab td.n{text-align:center;font-weight:800;color:var(--o600)}
+.w .word{font-size:1.16em;font-weight:700;color:var(--p900)}
+.w .pos{margin-left:1mm;font-size:.8em;color:var(--muted);font-weight:500}
+.w .l2{display:block;margin-top:.2mm}
+.w .ipa{color:var(--p600);font-size:1.04em}
+.w .tag{margin:.8mm 0 0;display:inline-block}
+.ipa em{font-style:normal;font-weight:600;color:var(--o700)}
+.m .mean{font-weight:600}
+.m .syn{display:block;color:var(--ink-2);margin-top:.3mm}
+.m .ex{display:block;margin-top:.6mm;padding-left:2mm;border-left:.5mm solid var(--p300);font-style:italic;color:var(--ink-2)}
+.m .ex .say{width:1.6em;height:1.6em;margin:0 0 0 .8mm;vertical-align:-.36em}
+.m .ex b{font-style:normal;color:var(--p800)}
+.h div+div{margin-top:.5mm}
+.tag{display:inline-block;min-width:8.6mm;text-align:center;padding:.55mm 1.1mm .45mm;margin-right:1.4mm;border-radius:.8mm;font-size:.7em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.2;vertical-align:.1em}
+.tag.hook{background:var(--p100);color:var(--p700)}
+.tag.trap{background:var(--o100);color:var(--o700)}
+.tag.toeic{background:var(--p800);color:#fff}
+.say{display:inline-grid;place-items:center;width:1.8em;height:1.8em;margin-left:1mm;border:0;border-radius:50%;background:var(--p100);color:var(--p700);vertical-align:-.42em;transition:background-color .15s,color .15s}
+.say svg{width:1.05em;height:1.05em}
+.say:hover{background:var(--p800);color:#fff}
+tr.on td,li.on{background:var(--o100)}
+/* Che nghĩa để tự kiểm tra */
+.hide-mean .m .mean,.hide-mean .m .syn{filter:blur(.32em);transition:filter .15s}
+.hide-mean .vocab tr:hover .m .mean,.hide-mean .vocab tr:hover .m .syn,.hide-mean .vocab tr.peek .m .mean,.hide-mean .vocab tr.peek .m .syn{filter:none}
+
+/* Phần dưới */
+.duo{display:grid;grid-template-columns:1fr 1.15fr;gap:5mm;align-items:start}
+.side{display:grid;gap:3.2mm}
+.stress ul{list-style:none;display:grid;gap:1mm;margin-bottom:1.6mm}
+.stress li{color:var(--ink-2);font-size:1.02em;letter-spacing:.01em}
+.stress li b{color:var(--o700);font-weight:800}
+.stress li i{font-style:normal;color:var(--p300);margin:0 1mm}
+.stress li small{color:var(--muted);font-size:.86em;margin-left:1mm}
+.rule{font-size:.88em;color:var(--ink-2);background:var(--p50);border-left:.8mm solid var(--p600);padding:1.1mm 2.2mm;border-radius:0 1.4mm 1.4mm 0}
+.rule+.rule{margin-top:1.4mm}
+.rule b{color:var(--p800)}
+.dict ol{list-style:none;display:grid;gap:1.2mm;counter-reset:d}
+.dict li{counter-increment:d;position:relative;padding:0 1mm 0 4.6mm;line-height:1.75;border-radius:1mm}
+.dict li::before{content:counter(d) ".";position:absolute;left:.6mm;top:0;font-weight:800;color:var(--o600)}
+.dict li .say{margin:0 1mm 0 0}
+.dict .bank{margin-bottom:1.6mm;font-size:.9em;color:var(--ink-2)}
+.dict .bank b{color:var(--p800);font-weight:700}
+.gap{display:inline-block;min-width:24mm;height:1.3em;border-bottom:.3mm dashed var(--p300);text-align:center;vertical-align:-.25em;margin:0 .5mm}
+.show-key .gap{border-bottom-style:solid;border-bottom-color:var(--o500)}
+.show-key .gap::after{content:attr(data-a);color:var(--o700);font-weight:700}
+.reveal{margin-top:1.8mm;padding:1.1mm 3mm;border:1px solid var(--p300);border-radius:1.6mm;background:#fff;color:var(--p800);font-size:.86em;font-weight:700}
+.reveal:hover{background:var(--p50)}
+
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:4mm;padding-top:2.2mm;border-top:.25mm solid var(--line);font-size:.84em;color:var(--ink-2)}
+.review{display:flex;align-items:center;flex-wrap:wrap;gap:1.4mm 2.6mm}
+.review>b{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--p700)}
+.review label{display:inline-flex;align-items:center;gap:1mm;cursor:pointer;font-weight:600}
+.review input{-webkit-appearance:none;appearance:none;flex:none;width:3.4mm;height:3.4mm;margin:0;border:.35mm solid var(--p600);border-radius:.8mm;background:#fff;display:grid;place-items:center;cursor:pointer}
+.review input:checked{background:var(--p700);border-color:var(--p700)}
+.review input:checked::after{content:"";width:1.5mm;height:.8mm;margin-top:-.3mm;border:solid #fff;border-width:0 0 .4mm .4mm;transform:rotate(-45deg)}
+.key{display:none;transform:rotate(180deg);font-size:.8em;color:var(--muted);white-space:nowrap}
+.brand{font-weight:700;color:var(--p700);letter-spacing:.04em;white-space:nowrap}
+
+@media screen and (min-width:1280px){.wrap{zoom:1.18}}
+
+@media screen and (max-width:860px){
+  :root{--px:16px}
+  .toolbar{top:6px;width:auto;max-width:none;margin:8px 8px 0;border-radius:12px}
+  .toolbar .lbl,.toolbar .sep{display:none}
+  .field select{max-width:150px}
+  .tb.primary{min-width:0}
+  .status{right:8px}
+  .tip{width:auto;max-width:none;margin:8px 16px 0;text-align:left}
+  .page{width:auto;min-height:0;margin:10px 0 0;border-radius:0;box-shadow:none;font-size:14.5px;gap:18px;padding-bottom:28px}
+  .hero{flex-direction:column;align-items:flex-start;gap:14px;padding:24px var(--px) 18px}
+  .hero::after{font-size:150px;top:-26px}
+  .meta{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:8px}
+  .meta li{padding:8px 10px}
+  .steps{grid-template-columns:1fr;gap:6px}
+  .steps li{padding:8px 10px 8px 38px}
+  .steps li::before{left:10px;top:9px;width:20px;height:20px;line-height:20px}
+  .steps b,.steps span{display:inline}
+  .steps span::before{content:" — "}
+  .sec{margin-bottom:10px;flex-wrap:wrap;row-gap:3px}
+  .sec::after{display:none}
+  .sec small{flex:1 1 100%;padding-left:calc(2.3mm + 2.2mm)}
+  .passage{padding:10px 14px 12px;line-height:2.3}
+  .vocab thead,.vocab colgroup{display:none}
+  .vocab table,.vocab tbody,.vocab tr,.vocab td{display:block;width:auto}
+  .vocab tr{position:relative;padding:12px 14px 12px 40px;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  .vocab td{border:0!important;padding:0}
+  .vocab td.n{position:absolute;left:14px;top:13px}
+  .vocab td.m,.vocab td.h{margin-top:8px}
+  .duo{grid-template-columns:1fr;gap:18px}
+  .side{gap:18px}
+  .gap{min-width:100px}
+  .foot{flex-direction:column;align-items:flex-start;gap:10px;padding-top:14px}
+  .review input{width:18px;height:18px}
+  .review input:checked::after{width:8px;height:4px;border-width:0 0 2px 2px}
+}
+
+@page{size:A4;margin:9mm 0 10mm}
+@page:first{margin-top:0}
+@media print{
+  body{background:#fff}
+  .toolbar,.tip,.say,.reveal,.screen-only{display:none!important}
+  .page{width:210mm;height:auto;min-height:0;margin:0;border-radius:0;box-shadow:none;overflow:visible;display:block}
+  .page>*+*{margin-top:3mm}
+  .vocab tr,.duo,.stress,.dict,.foot,.passage p{break-inside:avoid}
+  .sec{break-after:avoid}
+  .no-ipa .ipa{visibility:visible!important}
+  .hide-mean .m .mean,.hide-mean .m .syn{filter:none!important}
+  .kw.on,tr.on td,li.on{background:none!important}
+  .show-key .gap::after{content:none}
+  .show-key .gap{border-bottom-style:dashed;border-bottom-color:var(--p300)}
+  .key{display:block}
+  .brand{display:none}
+}
+.no-ipa .ipa{visibility:hidden}
+
+/* ---------- Sáng / tối + thanh bên ---------- */
+:root{--surface:#ffffff;--surface-glass:rgba(255,255,255,.92)}
+@media screen{
+  :root[data-theme="dark"]{
+    --desk:#140B09; --surface:#21130F; --surface-glass:rgba(33,19,15,.92);
+    --ink:#F3E9E4; --ink-2:#CDBBB3; --muted:#9C8A82; --line:#3A2620;
+    --p50:#2A1914; --p100:#3A211A; --p600:#F0A08C; --p700:#F6B6A4; --p900:#FFF0EA;
+    --o100:rgba(224,165,38,.16); --o700:#F5D58A;
+    color-scheme:dark;
+  }
+  [data-theme="dark"] .toolbar{background:var(--surface-glass)}
+  [data-theme="dark"] .tb:not(.primary),[data-theme="dark"] .field select{background:var(--surface);color:#F6C9BB}
+  [data-theme="dark"] .tb.primary:hover{background:#9F2A1E}
+  [data-theme="dark"] .page{background:var(--surface)}
+  [data-theme="dark"] .kw,[data-theme="dark"] .steps b,[data-theme="dark"] .rule b,[data-theme="dark"] .reveal,[data-theme="dark"] .m .ex b,[data-theme="dark"] .dict .bank b{color:#F6C9BB}
+  [data-theme="dark"] .reveal{background:var(--surface)}
+  
+  [data-theme="dark"] .review input{background:var(--surface)}
+  [data-theme="dark"] .review input:checked{background:#B9382A;border-color:#B9382A}
+}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,210mm) minmax(0,1fr);column-gap:14px;align-items:start}
+.row>.page{grid-column:2;grid-row:1}
+.rail{grid-column:3;grid-row:1;justify-self:start;position:sticky;top:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.home-btn,.index-btn,.nav-btn{text-decoration:none}
+.nav-btn[aria-disabled="true"]{opacity:.35;pointer-events:none}
+.theme-btn{width:40px;height:40px;display:inline-grid;place-items:center;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--p700);box-shadow:0 1px 2px rgba(70,20,10,.06),0 12px 30px -12px rgba(70,20,10,.18);cursor:pointer;transition:transform .2s ease,color .2s ease}
+.theme-btn:hover{transform:rotate(-15deg);color:var(--p600)}
+.theme-btn:focus-visible{outline:3px solid var(--o500);outline-offset:2px}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .i-sun{display:none}
+[data-theme="dark"] .theme-btn .i-sun{display:block}
+[data-theme="dark"] .theme-btn .i-moon{display:none}
+@media (max-width:860px){
+  .row{display:block}
+  .rail{position:fixed;right:12px;bottom:14px;top:auto;z-index:30}
+}
+@media print{.rail{display:none!important}}
+
+/* ==========================================================
+   VĂN HOÁ CHÊM — dựa trên Cổ tích chêm, thêm: Nhìn kỹ, Góc văn hoá, Đúng hay sai
+   ========================================================== */
+.page{font-size:9.6pt}
+.hero{align-items:center;padding-top:4mm;padding-bottom:4mm}
+.hero-txt{display:flex;flex-direction:column;gap:2.6mm}
+.hero h1{font-size:2.7em}
+.meta{grid-template-columns:repeat(4,auto);justify-content:start}
+.cover{flex:none;width:40mm;height:40mm;border-radius:50%;background:#7F1D1D;border:1mm solid rgba(255,255,255,.35);overflow:hidden;box-shadow:0 2mm 6mm rgba(0,0,0,.25)}
+.cover svg{width:100%;height:100%;display:block}
+.toolbar .field select#voice{max-width:150px}
+.hero::after{right:auto;left:62%}
+
+/* Truyện theo từng cảnh: tranh + lời */
+.scenes{display:grid;gap:2.6mm;counter-reset:sc}
+.scene{display:grid;grid-template-columns:74mm 1fr;gap:4mm;align-items:center;padding:2mm;background:var(--p50);border:1px solid var(--p100);border-radius:3mm}
+.scene:nth-child(even){grid-template-columns:1fr 74mm}
+.scene:nth-child(even) .pic{order:2}
+.pic{position:relative;border-radius:2.4mm;overflow:hidden;line-height:0;counter-increment:sc}
+.pic svg{width:100%;height:auto;display:block}
+.pic::after{content:counter(sc);position:absolute;left:1.6mm;top:1.6mm;width:5.4mm;height:5.4mm;border-radius:50%;background:var(--o600);color:#fff;font:800 3mm/5.4mm var(--f-ui);text-align:center}
+.scene p{font-family:var(--f-read);font-size:1.18em;line-height:2.25;color:var(--ink)}
+.scene rt{font-family:var(--f-ipa);font-size:.55em;font-weight:500;line-height:1;color:var(--p600)}
+
+/* Thẻ từ có hình */
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4mm}
+.card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:2mm 2mm 2.2mm;border:1px solid var(--line);border-radius:3mm;background:var(--surface);transition:background-color .15s,border-color .15s}
+.card.on{background:var(--o100);border-color:var(--o300)}
+.card .n{position:absolute;left:1.8mm;top:1.4mm;font-weight:800;color:var(--o600)}
+.card .ic{width:19mm;height:19mm;margin-bottom:.6mm}
+.card .cw{display:flex;align-items:center;gap:1mm}
+.card .word{font-size:1.5em;font-weight:800;color:var(--p900);line-height:1.15}
+.card .l2{display:block;margin-top:.3mm}
+.card .ipa{color:var(--p600);font-size:1.05em}
+.card .pos{display:inline-block;margin-left:1mm;font-size:.74em;font-weight:700;color:var(--muted)}
+.card .mean{display:block;margin-top:.6mm;font-size:1.1em;font-weight:700;color:var(--o700)}
+.card .ex{margin-top:1.2mm;font-size:.93em;color:var(--ink);line-height:1.35}
+.card .ex b{color:var(--p800)}
+.card .ex .say{width:1.6em;height:1.6em;margin-left:.6mm;vertical-align:-.4em}
+.card .exvi{font-size:.84em;color:var(--ink-2);font-style:italic;line-height:1.3;margin-top:.3mm}
+.card .hint{margin-top:auto;padding-top:1.2mm;font-size:.8em;color:var(--ink-2);line-height:1.3}
+.card .hint::before{content:"Mẹo · ";font-weight:800;color:var(--p700)}
+.card .hint b{color:var(--p800)}
+.hide-mean .card .mean,.hide-mean .card .exvi,.hide-mean .retell .vi{filter:blur(.32em);transition:filter .15s}
+.hide-mean .card:hover .mean,.hide-mean .card:hover .exvi,.hide-mean .card.peek .mean,.hide-mean .card.peek .exvi,
+.hide-mean .retell li:hover .vi,.hide-mean .retell li.peek .vi{filter:none}
+
+/* Truyện bằng tiếng Anh */
+.retell ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.6mm 4mm;counter-reset:r}
+.retell li{counter-increment:r;position:relative;padding:1.2mm 2mm 1.2mm 7mm;border-radius:2mm;background:var(--p50);border:1px solid var(--p100)}
+.retell li::before{content:counter(r);position:absolute;left:2mm;top:1.5mm;font-weight:800;color:var(--o600)}
+.retell .en{font-size:1.08em;font-weight:600;color:var(--ink);line-height:1.4}
+.retell .en b{color:var(--p800);text-decoration:underline;text-decoration-color:var(--o500);text-underline-offset:.2em}
+.retell .vi{display:block;font-size:.88em;color:var(--ink-2);font-style:italic;margin-top:.3mm}
+.retell .say{float:right;margin:0 0 0 1.4mm}
+
+/* Đố vui: nhìn hình chọn từ */
+.duo2{display:grid;grid-template-columns:1.55fr 1fr;gap:5mm;align-items:start}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2mm}
+.pick{display:flex;flex-direction:column;align-items:center;gap:1mm;padding:1.6mm 1.4mm 2mm;border:1px solid var(--line);border-radius:3mm;transition:background-color .2s,border-color .2s}
+.pick.done{background:#ECFDF3;border-color:#86EFAC}
+.pick svg{width:17mm;height:17mm}
+.pick .opts{display:flex;flex-wrap:wrap;justify-content:center;gap:1mm}
+.pick button{padding:.7mm 2.2mm;border:1px solid var(--p300);border-radius:999px;background:var(--surface);color:var(--p800);font-size:.9em;font-weight:700;transition:background-color .15s,transform .15s}
+.pick button:hover{background:var(--p50)}
+.pick button.ok{background:#22C55E;border-color:#22C55E;color:#fff}
+.pick button.no{background:#FEE2E2;border-color:#FCA5A5;color:#B91C1C;animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.score{margin-top:1.6mm;font-size:.9em;font-weight:700;color:var(--o700)}
+.moral{padding:2.6mm 3.2mm;border-radius:3mm;background:var(--o100);border:1px solid var(--o300)}
+.moral h3{font-size:.8em;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--o700);margin-bottom:1.2mm}
+.moral p{font-size:1em;line-height:1.45;color:var(--ink)}
+.moral .en{margin-top:1.4mm;font-weight:700;color:var(--p800);font-size:1.12em}
+.moral .en .say{vertical-align:-.45em}
+.parents{margin-top:2.4mm;font-size:.86em;line-height:1.45;color:var(--ink-2)}
+.parents b{color:var(--p700)}
+
+@media screen and (max-width:860px){
+  .page{font-size:15px}
+  .hero{flex-direction:column-reverse;align-items:flex-start}
+  .cover{width:120px;height:120px}
+  .scene,.scene:nth-child(even){grid-template-columns:1fr;gap:10px}
+  .scene:nth-child(even) .pic{order:0}
+  .pic::after{width:24px;height:24px;font-size:13px;line-height:24px;left:8px;top:8px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card{padding:10px}
+  .card .ic{width:76px;height:76px}
+  .retell ol{grid-template-columns:1fr;gap:8px}
+  .retell li{padding:8px 10px 8px 30px}
+  .retell li::before{left:10px;top:9px}
+  .duo2{grid-template-columns:1fr;gap:18px}
+  .picks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pick svg{width:70px;height:70px}
+  .pick button{padding:4px 12px}
+}
+@media print{
+  .card,.scene,.retell li,.pick,.moral{break-inside:avoid}
+  .hide-mean .card .mean,.hide-mean .card .exvi,.hide-mean .retell .vi{filter:none!important}
+  .card.on{background:none!important}
+  .pick.done{background:none!important}
+  .pick button.ok,.pick button.no{background:#fff!important;color:var(--p800)!important;border-color:var(--p300)!important}
+  .score{display:none}
+  .scene{grid-template-columns:64mm 1fr;padding:1.6mm}
+  .scene:nth-child(even){grid-template-columns:1fr 64mm}
+  .scene p{line-height:2.05}
+  .scenes{gap:2mm}
+  .card{padding:1.6mm 1.8mm 1.8mm}
+  .card .ic{width:15mm;height:15mm}
+  .retell li{padding:.9mm 2mm .9mm 7mm}
+  .pick svg{width:13mm;height:13mm}
+  .pick{padding:1.2mm 1.2mm 1.6mm}
+}
+
+/* Nhìn kỹ: chân dung lớn có số chú thích */
+.look-intro{font-size:1.02em;line-height:1.5;color:var(--ink-2);margin:-.4mm 0 2.6mm}
+.fig{display:grid;grid-template-columns:96mm 1fr;gap:5mm;align-items:start}
+.fig+.fig{margin-top:4mm;padding-top:4mm;border-top:.25mm dashed var(--line)}
+.portrait{position:relative;border-radius:3mm;overflow:hidden;background:radial-gradient(circle at 50% 40%,#FFF8EC 0,#FBE3C4 62%,#F3CFA4 100%);border:1px solid var(--line)}
+.portrait svg{display:block;width:100%;height:auto;max-height:118mm}
+.portrait figcaption{padding:1.4mm 3mm;background:#5B0F0F;color:#FFF3D6;font-size:.86em;font-weight:600;text-align:center}
+.pin{cursor:pointer;outline:none}
+.pin .halo{fill:rgba(224,165,38,.0);transition:fill .15s}
+.pin .dot{fill:#9F2A1E;stroke:#fff;stroke-width:1.6;transition:fill .15s}
+.pin text{fill:#fff;font-family:var(--f-ui);font-weight:800;text-anchor:middle;pointer-events:none}
+.pin:hover .halo,.pin.on .halo,.pin:focus-visible .halo{fill:rgba(224,165,38,.55)}
+.pin:hover .dot,.pin.on .dot,.pin:focus-visible .dot{fill:#E0A526}
+.legend{list-style:none;display:grid;gap:1.4mm}
+.legend li{display:grid;grid-template-columns:6mm 1fr;gap:2mm;padding:1.4mm 2mm;border-radius:2mm;border:1px solid transparent;transition:background-color .15s,border-color .15s}
+.legend li.on{background:var(--o100);border-color:var(--o300)}
+.legend .pn{width:5.4mm;height:5.4mm;border-radius:50%;background:var(--p700);color:#fff;font-weight:800;font-size:.86em;line-height:5.4mm;text-align:center}
+.lk-h{line-height:1.45}
+.lk-vi{color:var(--p800);font-size:1.06em}
+.lk-en{font-weight:700;color:var(--o700)}
+.lk-h .ipa{color:var(--p600);font-size:.94em}
+.lk-h .say{width:1.6em;height:1.6em;vertical-align:-.4em}
+.lk-note{font-size:.92em;line-height:1.45;color:var(--ink-2);margin-top:.3mm}
+.lk-note b{color:var(--p800)}
+.hide-mean .lk-vi,.hide-mean .lk-note{filter:blur(.32em);transition:filter .15s}
+.hide-mean .legend li:hover .lk-vi,.hide-mean .legend li:hover .lk-note,.hide-mean .legend li.on .lk-vi,.hide-mean .legend li.on .lk-note{filter:none}
+
+/* Góc văn hoá */
+.facts ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2.2mm 4mm}
+.facts li{position:relative;padding:2mm 3mm 2.2mm 8mm;border-radius:2.4mm;background:var(--o100);border:1px solid var(--o300)}
+.facts li::before{content:"";position:absolute;left:2.8mm;top:3mm;width:2.4mm;height:2.4mm;transform:rotate(45deg);background:var(--p700)}
+.f-vi{font-size:1em;line-height:1.5;color:var(--ink)}
+.f-vi b{color:var(--p800)}
+.f-en{margin-top:1mm;font-size:.96em;font-weight:600;color:var(--p800);line-height:1.4}
+.f-en .say{width:1.6em;height:1.6em;vertical-align:-.4em}
+
+/* Đúng hay sai */
+.tfq ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2.2mm 4mm;counter-reset:tf}
+.tf{counter-increment:tf;position:relative;padding:2mm 2.6mm 2.2mm 8mm;border:1px solid var(--line);border-radius:2.4mm;background:var(--surface)}
+.tf::before{content:counter(tf);position:absolute;left:2.6mm;top:2.1mm;font-weight:800;color:var(--o600)}
+.tf-q{font-weight:600;font-size:1.04em;line-height:1.4}
+.tf-q .say{width:1.6em;height:1.6em;vertical-align:-.4em}
+.tf-vi{font-size:.86em;color:var(--ink-2);font-style:italic;margin-top:.3mm}
+.tf-b{display:flex;gap:1.6mm;margin-top:1.4mm}
+.tf-b button{padding:.7mm 2.6mm;border:1px solid var(--p300);border-radius:999px;background:var(--surface);color:var(--p800);font-size:.88em;font-weight:700}
+.tf-b button:hover{background:var(--p50)}
+.tf-b button.ok{background:#22C55E;border-color:#22C55E;color:#fff}
+.tf-b button.no{background:#FEE2E2;border-color:#FCA5A5;color:#B91C1C;animation:shake .35s}
+.tf-why{display:none;margin-top:1.4mm;font-size:.9em;line-height:1.45;color:var(--ink-2)}
+.tf-why b{color:var(--p800)}
+.tf.done .tf-why{display:block}
+.tf.done{border-color:#86EFAC}
+
+@media screen and (max-width:860px){
+  .fig{grid-template-columns:1fr;gap:12px}
+  .portrait svg{max-height:none}
+  .legend li{grid-template-columns:24px 1fr;padding:8px 10px}
+  .legend .pn{width:22px;height:22px;line-height:22px;font-size:12px}
+  .facts ul,.tfq ol{grid-template-columns:1fr;gap:10px}
+  .facts li{padding:10px 12px 10px 30px}
+  .facts li::before{left:11px;top:15px;width:9px;height:9px}
+  .tf{padding:10px 12px 10px 30px}
+  .tf::before{left:12px;top:10px}
+  .tf-b button{padding:5px 14px}
+}
+@media print{
+  .fig,.facts li,.tf,.legend li{break-inside:avoid}
+  .fig{grid-template-columns:82mm 1fr}
+  .pin .halo{fill:none!important}
+  .legend li.on{background:none!important}
+  .hide-mean .lk-vi,.hide-mean .lk-note{filter:none!important}
+  .tf-b{display:none}
+  .tf .tf-why{display:none!important}
+}
+@media screen{
+  [data-theme="dark"] .portrait{background:radial-gradient(circle at 50% 40%,#4A2A1E 0,#33190F 70%,#26120B 100%)}
+  [data-theme="dark"] .lk-vi,[data-theme="dark"] .f-en,[data-theme="dark"] .f-vi b,[data-theme="dark"] .tf-why b,[data-theme="dark"] .lk-note b{color:#F6C9BB}
+  [data-theme="dark"] .tf.done{border-color:#166534}
+}
+@media screen{
+  [data-theme="dark"] .card .word{color:#FFF0EA}
+  [data-theme="dark"] .card .ex b,[data-theme="dark"] .retell .en b,[data-theme="dark"] .moral .en,[data-theme="dark"] .card .hint b{color:#F6C9BB}
+  [data-theme="dark"] .pick.done{background:rgba(34,197,94,.14);border-color:#166534}
+  [data-theme="dark"] .scene p{color:var(--ink)}
+}
+</style>
+<style id="rail-top">
+/* Thanh nút bên phải luôn cách mép trên 24px, giống trang profile */
+@media screen and (min-width:861px){.rail{display:block!important}.rail__in{position:fixed;top:24px;display:flex;flex-direction:column;align-items:center;gap:10px;z-index:30}}
+@media screen and (min-width:1280px){.rail__in{top:20.34px}}
+@media (max-width:860px){.rail__in{display:contents}}
+</style>
+</head>
+<body data-lesson="vh-hat-xoan-02">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-say" viewBox="0 0 24 24"><path d="M3.5 9.2v5.6h3.8l4.9 4V5.2L7.3 9.2z" fill="currentColor"/><path d="M15.6 8.6a4.8 4.8 0 0 1 0 6.8M18.4 5.8a8.8 8.8 0 0 1 0 12.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12z" fill="currentColor"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3.5h10V9M7 17H4.5V9.5h15V17H17M7 14h10v6.5H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <!-- ===== Thư viện hình minh hoạ (dùng chung cho mọi bài) ===== -->
+  <symbol id="a-drum" viewBox="0 0 120 120">
+    <ellipse cx="60" cy="106" rx="42" ry="5" fill="#000" opacity=".1"/>
+    <path d="M20 44 V90 C20 100 100 100 100 90 V44 Z" fill="#DC2626"/>
+    <path d="M20 54 C20 64 100 64 100 54 M20 84 C20 94 100 94 100 84" stroke="#FACC15" stroke-width="3" fill="none"/>
+    <ellipse cx="60" cy="44" rx="40" ry="12" fill="#FDE68A" stroke="#CA8A04" stroke-width="2.4"/>
+    <path d="M60 36 l2 5 5 1 -4 3 1 5 -4 -3 -4 3 1 -5 -4 -3 5 -1z" fill="#F59E0B"/>
+    <path d="M34 10 L52 38 M92 8 L72 38" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="34" cy="10" r="5" fill="#B45309"/><circle cx="92" cy="8" r="5" fill="#B45309"/>
+  </symbol>
+  <symbol id="a-dance" viewBox="0 0 120 120">
+    <!-- người múa, tà áo bay -->
+    <circle cx="62" cy="22" r="11" fill="#F6D0B4"/>
+    <path d="M51 18 C52 8 72 8 73 18 C66 14 58 14 51 18 Z" fill="#111827"/>
+    <path d="M50 38 C56 32 70 32 74 38 L80 80 C70 96 52 96 42 80 Z" fill="#DB2777"/>
+    <path d="M42 80 C30 92 24 104 20 112 L50 100 Z M80 80 C92 92 100 102 104 112 L72 100 Z" fill="#F472B6"/>
+    <path d="M52 40 C40 34 28 22 20 10 M72 40 C84 46 96 46 106 40" stroke="#DB2777" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="19" cy="9" r="4.4" fill="#F6D0B4"/><circle cx="107" cy="40" r="4.4" fill="#F6D0B4"/>
+    <path d="M12 26 C18 20 22 14 22 6 M98 56 C104 52 110 52 116 56" stroke="#FACC15" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="a-p-khanmoqua" viewBox="0 0 200 220">
+    <!-- khăn mỏ quạ: mép khăn nhọn giữa trán như mỏ con quạ -->
+    <path d="M44 118 C34 60 70 34 100 34 C130 34 166 60 156 118 C150 96 140 84 124 80 L100 104 L76 80 C60 84 50 96 44 118 Z" fill="#111827"/>
+    <path d="M76 80 L100 104 L124 80 C116 76 108 74 100 74 C92 74 84 76 76 80 Z" fill="#1F2937"/>
+    <path d="M62 52 C80 42 120 42 138 52 M54 66 C76 56 124 56 146 66" stroke="#374151" stroke-width="2" fill="none"/>
+    <path d="M44 118 C40 140 42 160 48 172 L56 120 Z M156 118 C160 140 158 160 152 172 L144 120 Z" fill="#111827"/>
+  </symbol>
+  <symbol id="a-h-daoxoan" viewBox="0 0 200 220">
+    <!-- áo tứ thân nâu, yếm đỏ -->
+    <path d="M40 220 C52 200 76 194 100 194 C124 194 148 200 160 220 Z" fill="#92400E"/>
+    <path d="M70 196 L100 220 L130 196 C120 192 80 192 70 196 Z" fill="#DC2626"/>
+    <path d="M70 196 L100 220 M130 196 L100 220" stroke="#78350F" stroke-width="3"/>
+    <rect x="86" y="170" width="28" height="30" fill="#F6D0B4"/>
+    <ellipse cx="50" cy="126" rx="8" ry="13" fill="#EDBE9C"/><ellipse cx="150" cy="126" rx="8" ry="13" fill="#EDBE9C"/>
+    <path d="M50 100 C50 66 150 66 150 100 L148 138 C144 176 124 196 100 196 C76 196 56 176 52 138 Z" fill="#F9D9C2"/>
+    <path d="M62 108 Q76 100 90 104 M110 104 Q124 100 138 108" stroke="#3F2A1D" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <path d="M64 124 Q77 114 90 124 Q77 128 64 124 Z" fill="#fff" stroke="#111827" stroke-width="2.2"/>
+    <path d="M136 124 Q123 114 110 124 Q123 128 136 124 Z" fill="#fff" stroke="#111827" stroke-width="2.2"/>
+    <circle cx="77" cy="122" r="4" fill="#3F2A1D"/><circle cx="123" cy="122" r="4" fill="#3F2A1D"/>
+    <circle cx="76" cy="120.6" r="1.3" fill="#fff"/><circle cx="122" cy="120.6" r="1.3" fill="#fff"/>
+    <ellipse cx="68" cy="148" rx="12" ry="7" fill="#FB7185" opacity=".35"/><ellipse cx="132" cy="148" rx="12" ry="7" fill="#FB7185" opacity=".35"/>
+    <path d="M100 128 L97 146 Q100 148 103 146" stroke="#D9A88A" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M86 162 Q100 174 114 162 Q100 168 86 162 Z" fill="#DC2626" stroke="#B91C1C" stroke-width="1.6"/>
+    <use href="#a-p-khanmoqua" width="200" height="220"/>
+    <!-- chuỗi hạt -->
+    <path d="M72 198 Q100 214 128 198" stroke="#FACC15" stroke-width="3" fill="none" stroke-dasharray="2 4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="a-h-kepxoan" viewBox="0 0 200 220">
+    <path d="M40 220 C52 200 76 194 100 194 C124 194 148 200 160 220 Z" fill="#1F2937"/>
+    <path d="M100 194 V220" stroke="#4B5563" stroke-width="2"/>
+    <ellipse cx="50" cy="126" rx="8" ry="13" fill="#E0A97F"/><ellipse cx="150" cy="126" rx="8" ry="13" fill="#E0A97F"/>
+    <path d="M50 100 C50 66 150 66 150 100 L148 138 C144 176 124 196 100 196 C76 196 56 176 52 138 Z" fill="#F0C29E"/>
+    <path d="M60 106 Q74 98 90 104 M110 104 Q126 98 140 106" stroke="#111827" stroke-width="4.4" fill="none" stroke-linecap="round"/>
+    <path d="M64 122 Q77 114 90 122 Q77 126 64 122 Z" fill="#fff" stroke="#111827" stroke-width="2.2"/>
+    <path d="M136 122 Q123 114 110 122 Q123 126 136 122 Z" fill="#fff" stroke="#111827" stroke-width="2.2"/>
+    <circle cx="77" cy="120" r="4" fill="#111827"/><circle cx="123" cy="120" r="4" fill="#111827"/>
+    <path d="M100 126 L95 146 Q100 149 105 146" stroke="#C08A63" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M84 162 Q100 176 116 162" stroke="#7F1D1D" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+    <use href="#a-p-khan" width="200" height="220"/>
+  </symbol>
+  <symbol id="a-daoxoan" viewBox="0 0 120 200">
+    <ellipse cx="60" cy="196" rx="30" ry="4" fill="#000" opacity=".12"/>
+    <!-- váy đen -->
+    <path d="M34 140 L28 192 H92 L86 140 Z" fill="#111827"/>
+    <!-- áo tứ thân: hai vạt trước buộc lại, yếm đỏ ở giữa -->
+    <path d="M28 100 C36 92 84 92 92 100 L96 160 L24 160 Z" fill="#92400E"/>
+    <path d="M48 98 L60 96 L72 98 L70 140 L50 140 Z" fill="#DC2626"/>
+    <path d="M48 98 L40 160 M72 98 L80 160" stroke="#78350F" stroke-width="2"/>
+    <!-- thắt lưng bao xanh -->
+    <path d="M26 132 Q60 142 94 132 L94 140 Q60 150 26 140 Z" fill="#16A34A"/>
+    <path d="M56 140 L50 170 L58 168 L60 146 L62 168 L70 170 L64 140 Z" fill="#22C55E"/>
+    <path d="M28 100 C18 116 16 136 20 150 L30 148 C28 136 30 120 34 110 Z M92 100 C102 116 104 136 100 150 L90 148 C92 136 90 120 86 110 Z" fill="#A16207"/>
+    <circle cx="24" cy="152" r="5.4" fill="#F6D0B4"/><circle cx="96" cy="152" r="5.4" fill="#F6D0B4"/>
+    <!-- xà tích bạc -->
+    <path d="M36 142 C34 154 36 162 40 168" stroke="#CBD5E1" stroke-width="2.4" fill="none" stroke-dasharray="2 3"/>
+    <circle cx="40" cy="170" r="3" fill="#CBD5E1"/>
+    <use href="#a-h-daoxoan" x="15" y="2" width="90" height="99"/>
+  </symbol>
+  <symbol id="a-kepxoan" viewBox="0 0 120 200">
+    <ellipse cx="60" cy="196" rx="30" ry="4" fill="#000" opacity=".12"/>
+    <rect x="40" y="168" width="14" height="24" rx="4" fill="#F9FAFB" stroke="#D1D5DB"/><rect x="66" y="168" width="14" height="24" rx="4" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <path d="M26 100 C34 90 86 90 94 100 L98 180 L22 180 Z" fill="#1F2937"/>
+    <path d="M60 96 V180" stroke="#4B5563" stroke-width="1.6"/>
+    <path d="M26 100 C16 116 14 136 18 152 L30 150 C28 136 30 120 34 110 Z M94 100 C104 116 106 136 102 152 L90 150 C92 136 90 120 86 110 Z" fill="#111827"/>
+    <circle cx="24" cy="154" r="6" fill="#F0C29E"/><circle cx="96" cy="154" r="6" fill="#F0C29E"/>
+    <path d="M36 192 h20 M64 192 h20" stroke="#78350F" stroke-width="4" stroke-linecap="round"/>
+    <!-- trống đeo trước bụng -->
+    <path d="M30 118 Q60 108 90 118" stroke="#DC2626" stroke-width="2.4" fill="none"/>
+    <use href="#a-drum" x="34" y="112" width="52" height="52"/>
+    <use href="#a-h-kepxoan" x="15" y="2" width="90" height="99"/>
+  </symbol>
+  <symbol id="a-trum" viewBox="0 0 120 200">
+    <!-- ông trùm phường xoan: áo the, khăn xếp -->
+    <use href="#a-elder" width="120" height="200"/>
+  </symbol>
+  <symbol id="a-clappers" viewBox="0 0 120 120">
+    <!-- phách: hai thanh tre gõ vào nhau -->
+    <rect x="12" y="62" width="96" height="16" rx="6" fill="#CA8A04" stroke="#854D0E" stroke-width="3" transform="rotate(-8 60 70)"/>
+    <rect x="22" y="30" width="20" height="46" rx="6" fill="#A16207" stroke="#854D0E" stroke-width="3" transform="rotate(-30 32 53)"/>
+    <rect x="74" y="28" width="20" height="46" rx="6" fill="#A16207" stroke="#854D0E" stroke-width="3" transform="rotate(26 84 51)"/>
+    <g stroke="#F59E0B" stroke-width="4" stroke-linecap="round"><path d="M60 16 V30 M44 22 l6 10 M76 22 l-6 10"/></g>
+  </symbol>
+  <symbol id="a-temple-hill" viewBox="0 0 120 120">
+    <!-- đền trên núi (đền Hùng) -->
+    <path d="M0 116 C20 60 40 34 60 30 C80 34 100 60 120 116 Z" fill="#4D7C0F"/>
+    <path d="M10 116 C30 80 46 62 60 58 C74 62 90 80 110 116 Z" fill="#65A30D"/>
+    <g fill="#15803D"><circle cx="30" cy="84" r="8"/><circle cx="92" cy="86" r="8"/><circle cx="20" cy="100" r="7"/><circle cx="102" cy="100" r="7"/></g>
+    <path d="M40 30 C48 28 54 20 56 12 L64 12 C66 20 72 28 80 30 C74 32 70 34 66 34 L54 34 C50 34 46 32 40 30 Z" fill="#7C2D12"/>
+    <rect x="46" y="34" width="28" height="20" fill="#FDE7C3"/>
+    <g fill="#B91C1C"><rect x="48" y="34" width="4" height="20"/><rect x="58" y="34" width="4" height="20"/><rect x="68" y="34" width="4" height="20"/></g>
+    <path d="M56 62 L54 116 M64 62 L66 116 M56 74 H64 M55 88 H65 M55 102 H65" stroke="#D6D3D1" stroke-width="3"/>
+  </symbol>
+  <symbol id="a-peach" viewBox="0 0 120 120">
+    <!-- cành đào mùa xuân -->
+    <path d="M10 110 C30 90 50 70 70 54 C86 42 100 26 110 10 M48 74 C42 58 44 44 50 32 M78 48 C90 50 102 56 112 66" stroke="#78350F" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <g fill="#F472B6"><circle cx="50" cy="30" r="8"/><circle cx="112" cy="68" r="8"/><circle cx="110" cy="12" r="7"/><circle cx="30" cy="92" r="7"/><circle cx="70" cy="54" r="7"/><circle cx="92" cy="36" r="7"/><circle cx="46" cy="58" r="6"/></g>
+    <g fill="#FBCFE8"><circle cx="50" cy="30" r="3"/><circle cx="112" cy="68" r="3"/><circle cx="110" cy="12" r="2.6"/><circle cx="30" cy="92" r="2.6"/><circle cx="70" cy="54" r="2.6"/><circle cx="92" cy="36" r="2.6"/></g>
+    <g fill="#65A30D"><path d="M58 64 l8 -2 -4 6 z M84 44 l8 0 -5 6 z"/></g>
+  </symbol>
+  <symbol id="a-guild" viewBox="0 0 120 120">
+    <use href="#a-h-kepxoan" x="-6" y="30" width="54" height="60"/>
+    <use href="#a-h-elder" x="33" y="18" width="54" height="60"/>
+    <use href="#a-h-daoxoan" x="72" y="30" width="54" height="60"/>
+    <path d="M10 104 H110" stroke="#B91C1C" stroke-width="6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="a-leader" viewBox="0 0 120 120">
+    <use href="#a-h-elder" x="14" y="14" width="92" height="101"/>
+    <path d="M60 2 l5 10 11 2 -8 8 2 11 -10 -5 -10 5 2 -11 -8 -8 11 -2 z" fill="#FACC15" stroke="#B45309" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="a-p-helmet" viewBox="0 0 200 220">
+    <!-- quả nhung hai bên tai -->
+    <path d="M40 92 V122 M160 92 V122" stroke="#B45309" stroke-width="2"/>
+    <circle cx="40" cy="126" r="10" fill="#DC2626"/><circle cx="37" cy="122" r="3.5" fill="#F87171"/>
+    <circle cx="160" cy="126" r="10" fill="#DC2626"/><circle cx="157" cy="122" r="3.5" fill="#F87171"/>
+    <!-- thân mão -->
+    <path d="M50 78 C50 30 150 30 150 78 Z" fill="#F59E0B" stroke="#B45309" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M62 70 C66 46 134 46 138 70" stroke="#FDE68A" stroke-width="3" fill="none"/>
+    <path d="M100 34 L112 56 L100 70 L88 56 Z" fill="#FDE68A" stroke="#B45309" stroke-width="2"/>
+    <circle cx="100" cy="54" r="6" fill="#16A34A"/>
+    <circle cx="72" cy="60" r="4" fill="#2563EB"/><circle cx="128" cy="60" r="4" fill="#2563EB"/>
+    <!-- vành trán -->
+    <path d="M42 94 C56 72 144 72 158 94 L158 82 C144 62 56 62 42 82 Z" fill="#FACC15" stroke="#B45309" stroke-width="2.4" stroke-linejoin="round"/>
+    <g fill="#DC2626"><circle cx="62" cy="80" r="3"/><circle cx="82" cy="75" r="3"/><circle cx="100" cy="74" r="3.4"/><circle cx="118" cy="75" r="3"/><circle cx="138" cy="80" r="3"/></g>
+    <!-- quả nhung trên đỉnh -->
+    <path d="M100 34 V20 M68 42 L58 30 M132 42 L142 30" stroke="#B45309" stroke-width="2.4"/>
+    <circle cx="100" cy="16" r="12" fill="#DC2626"/><circle cx="96" cy="12" r="4" fill="#F87171"/>
+    <circle cx="56" cy="26" r="9" fill="#DC2626"/><circle cx="53" cy="23" r="3" fill="#F87171"/>
+    <circle cx="144" cy="26" r="9" fill="#DC2626"/><circle cx="141" cy="23" r="3" fill="#F87171"/>
+  </symbol>
+  <symbol id="a-p-beard" viewBox="0 0 200 220">
+    <!-- râu năm chòm, dài -->
+    <path d="M60 146 C56 172 58 196 66 214 C70 192 70 170 68 150 Z" fill="#111827"/>
+    <path d="M140 146 C144 172 142 196 134 214 C130 192 130 170 132 150 Z" fill="#111827"/>
+    <path d="M78 166 C72 192 82 210 94 220 L106 220 C118 210 128 192 122 166 C112 176 88 176 78 166 Z" fill="#111827"/>
+    <path d="M92 184 C92 200 96 212 100 220 M108 184 C108 200 104 212 100 220" stroke="#374151" stroke-width="1.4" fill="none"/>
+    <!-- ria -->
+    <path d="M100 150 C88 144 72 150 62 164 C78 156 90 157 100 158 C110 157 122 156 138 164 C128 150 112 144 100 150 Z" fill="#111827"/>
+  </symbol>
+  <symbol id="a-p-hat-official" viewBox="0 0 200 220">
+    <!-- mũ cánh chuồn của quan -->
+    <path d="M58 70 C30 60 10 60 2 68 C10 78 32 78 58 76 Z" fill="#1F2937" stroke="#0B0F19" stroke-width="1.6"/>
+    <path d="M142 70 C170 60 190 60 198 68 C190 78 168 78 142 76 Z" fill="#1F2937" stroke="#0B0F19" stroke-width="1.6"/>
+    <path d="M54 88 C52 40 148 40 146 88 Z" fill="#1F2937"/>
+    <path d="M74 52 C84 40 116 40 126 52 C116 48 84 48 74 52 Z" fill="#374151"/>
+    <path d="M50 90 H150 V80 C130 74 70 74 50 80 Z" fill="#B45309"/>
+    <circle cx="100" cy="80" r="5" fill="#16A34A" stroke="#FACC15" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="a-p-khan" viewBox="0 0 200 220">
+    <!-- khăn đóng -->
+    <path d="M50 96 C46 50 154 50 150 96 C130 88 70 88 50 96 Z" fill="#111827"/>
+    <path d="M52 92 C72 82 128 82 148 92 M51 84 C72 74 128 74 149 84 M54 75 C74 66 126 66 146 75 M60 66 C78 58 122 58 140 66" stroke="#4B5563" stroke-width="2.2" fill="none"/>
+    <path d="M86 92 C92 78 108 78 114 92" stroke="#4B5563" stroke-width="2" fill="none"/>
+  </symbol>
+  <symbol id="a-h-red" viewBox="0 0 200 220">
+    <path d="M44 220 C56 200 76 194 100 194 C124 194 144 200 156 220 Z" fill="#15803D"/>
+    <path d="M76 198 L100 220 L124 198" stroke="#FACC15" stroke-width="4" fill="none"/>
+    <ellipse cx="50" cy="126" rx="8" ry="13" fill="#B91C1C"/><ellipse cx="150" cy="126" rx="8" ry="13" fill="#B91C1C"/>
+    <path d="M50 100 C50 66 150 66 150 100 L148 138 C144 176 124 196 100 196 C76 196 56 176 52 138 Z" fill="#DC2626"/>
+    <path d="M54 140 C58 172 78 192 100 194 C84 184 66 166 62 140 Z" fill="#991B1B" opacity=".45"/>
+    <!-- hoa văn giữa trán -->
+    <path d="M100 84 C93 92 94 102 100 108 C106 102 107 92 100 84 Z" fill="#111827"/>
+    <!-- lông mày xếch -->
+    <path d="M93 104 C82 96 68 92 52 84 C60 98 74 104 90 110 Z" fill="#111827"/>
+    <path d="M107 104 C118 96 132 92 148 84 C140 98 126 104 110 110 Z" fill="#111827"/>
+    <!-- mắt phượng -->
+    <path d="M60 120 Q76 108 92 120 Q76 126 60 120 Z" fill="#fff" stroke="#111827" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M140 120 Q124 108 108 120 Q124 126 140 120 Z" fill="#fff" stroke="#111827" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M61 120 L48 110 M139 120 L152 110" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="78" cy="118" r="4.6" fill="#111827"/><circle cx="122" cy="118" r="4.6" fill="#111827"/>
+    <!-- mũi -->
+    <path d="M100 118 L94 142 Q100 146 106 142 Z" fill="#B91C1C"/>
+    <path d="M93 142 Q100 148 107 142" stroke="#7F1D1D" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <use href="#a-p-beard" width="200" height="220"/>
+    <use href="#a-p-helmet" width="200" height="220"/>
+  </symbol>
+  <symbol id="a-h-white" viewBox="0 0 200 220">
+    <path d="M44 220 C56 200 76 194 100 194 C124 194 144 200 156 220 Z" fill="#6D28D9"/>
+    <path d="M78 198 L100 216 L122 198" stroke="#FACC15" stroke-width="4" fill="none"/>
+    <ellipse cx="50" cy="126" rx="8" ry="13" fill="#D6D3C8"/><ellipse cx="150" cy="126" rx="8" ry="13" fill="#D6D3C8"/>
+    <path d="M50 100 C50 66 150 66 150 100 L148 138 C144 176 124 196 100 196 C76 196 56 176 52 138 Z" fill="#F2F0E8"/>
+    <path d="M54 140 C58 172 78 192 100 194 C84 184 66 166 62 140 Z" fill="#CFCBBE" opacity=".6"/>
+    <!-- nếp nhăn -->
+    <g stroke="#6B7280" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M78 96 Q100 90 122 96"/><path d="M84 104 Q100 99 116 104"/>
+      <path d="M64 140 C68 152 70 162 68 174"/><path d="M136 140 C132 152 130 162 132 174"/>
+      <path d="M58 128 L52 124 M142 128 L148 124"/>
+    </g>
+    <!-- lông mày mảnh, xếch nhọn -->
+    <path d="M94 110 C82 104 68 104 56 98" stroke="#1F2937" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <path d="M106 110 C118 104 132 104 144 98" stroke="#1F2937" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <!-- mắt hí, liếc -->
+    <path d="M62 122 Q78 114 92 122 Q78 126 62 122 Z" fill="#fff" stroke="#1F2937" stroke-width="2.4"/>
+    <path d="M138 122 Q122 114 108 122 Q122 126 138 122 Z" fill="#fff" stroke="#1F2937" stroke-width="2.4"/>
+    <circle cx="68" cy="121" r="3.2" fill="#1F2937"/><circle cx="114" cy="121" r="3.2" fill="#1F2937"/>
+    <path d="M64 128 Q78 132 90 128 M110 128 Q122 132 136 128" stroke="#9CA3AF" stroke-width="1.6" fill="none"/>
+    <!-- mũi, miệng nhếch -->
+    <path d="M100 120 L95 144 Q100 147 105 144" stroke="#9CA3AF" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M88 162 Q100 166 114 156" stroke="#B91C1C" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+    <!-- ria mảnh, râu thưa -->
+    <path d="M98 152 C88 150 78 154 70 166 M102 152 C112 150 122 154 130 166" stroke="#1F2937" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M100 178 C96 192 102 204 96 218 M92 176 C86 190 90 200 84 212 M108 176 C114 190 110 200 116 212" stroke="#1F2937" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <use href="#a-p-hat-official" width="200" height="220"/>
+  </symbol>
+  <symbol id="a-h-black" viewBox="0 0 200 220">
+    <path d="M44 220 C56 200 76 194 100 194 C124 194 144 200 156 220 Z" fill="#1E3A8A"/>
+    <path d="M78 198 L100 216 L122 198" stroke="#FACC15" stroke-width="4" fill="none"/>
+    <ellipse cx="50" cy="126" rx="8" ry="13" fill="#27242E"/><ellipse cx="150" cy="126" rx="8" ry="13" fill="#27242E"/>
+    <path d="M50 100 C50 66 150 66 150 100 L148 138 C144 176 124 196 100 196 C76 196 56 176 52 138 Z" fill="#2E2B36"/>
+    <!-- hoa văn trắng quanh mắt và trán -->
+    <path d="M56 110 C60 96 82 94 94 106 C96 122 90 134 76 136 C62 134 54 124 56 110 Z" fill="#F8FAFC"/>
+    <path d="M144 110 C140 96 118 94 106 106 C104 122 110 134 124 136 C138 134 146 124 144 110 Z" fill="#F8FAFC"/>
+    <path d="M100 80 C90 86 88 96 96 102 Q100 98 104 102 C112 96 110 86 100 80 Z" fill="#F8FAFC"/>
+    <path d="M96 112 L92 142 Q100 148 108 142 L104 112 Z" fill="#F8FAFC" opacity=".9"/>
+    <!-- lông mày rậm -->
+    <path d="M54 98 C64 84 84 84 96 98 C84 94 70 94 58 104 Z" fill="#111827" stroke="#F8FAFC" stroke-width="1.6"/>
+    <path d="M146 98 C136 84 116 84 104 98 C116 94 130 94 142 104 Z" fill="#111827" stroke="#F8FAFC" stroke-width="1.6"/>
+    <!-- mắt tròn to -->
+    <circle cx="76" cy="116" r="11" fill="#fff" stroke="#DC2626" stroke-width="2.6"/>
+    <circle cx="124" cy="116" r="11" fill="#fff" stroke="#DC2626" stroke-width="2.6"/>
+    <circle cx="76" cy="116" r="5.6" fill="#111827"/><circle cx="124" cy="116" r="5.6" fill="#111827"/>
+    <circle cx="74" cy="114" r="1.6" fill="#fff"/><circle cx="122" cy="114" r="1.6" fill="#fff"/>
+    <!-- râu xồm -->
+    <path d="M56 142 C52 170 62 200 78 214 C84 220 116 220 122 214 C138 200 148 170 144 142 C134 156 120 160 100 160 C80 160 66 156 56 142 Z" fill="#111827"/>
+    <g stroke="#6B7280" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M66 160 C68 180 74 196 82 208"/><path d="M82 168 C82 186 86 200 90 214"/><path d="M100 170 V216"/>
+      <path d="M118 168 C118 186 114 200 110 214"/><path d="M134 160 C132 180 126 196 118 208"/>
+    </g>
+    <path d="M86 156 Q100 166 114 156 Q100 160 86 156 Z" fill="#DC2626"/>
+    <!-- mũ đen viền vàng, một quả nhung đỏ -->
+    <path d="M52 86 C50 36 150 36 148 86 Z" fill="#111827"/>
+    <path d="M60 74 C66 50 134 50 140 74" stroke="#FACC15" stroke-width="3" fill="none"/>
+    <path d="M86 48 L100 30 L114 48" fill="#FACC15"/>
+    <path d="M46 96 C58 76 142 76 154 96 L154 86 C142 66 58 66 46 86 Z" fill="#FACC15" stroke="#B45309" stroke-width="2"/>
+    <circle cx="100" cy="22" r="12" fill="#DC2626"/><circle cx="96" cy="18" r="4" fill="#F87171"/>
+  </symbol>
+  <symbol id="a-h-elder" viewBox="0 0 200 220">
+    <path d="M40 220 C52 198 76 192 100 192 C124 192 148 198 160 220 Z" fill="#111827"/>
+    <path d="M86 194 V220 M114 194 V220" stroke="#374151" stroke-width="2"/>
+    <ellipse cx="50" cy="126" rx="8" ry="13" fill="#E8B48A"/><ellipse cx="150" cy="126" rx="8" ry="13" fill="#E8B48A"/>
+    <path d="M50 100 C50 66 150 66 150 100 L148 138 C144 176 124 196 100 196 C76 196 56 176 52 138 Z" fill="#F2C9A0"/>
+    <path d="M52 104 C48 116 50 128 52 136 L58 118 Z M148 104 C152 116 150 128 148 136 L142 118 Z" fill="#E5E7EB"/>
+    <!-- nếp nhăn -->
+    <g stroke="#C2875A" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M80 98 Q100 94 120 98"/><path d="M60 126 L54 122 M140 126 L146 122"/><path d="M64 134 L56 132 M136 134 L144 132"/>
+    </g>
+    <!-- mày bạc -->
+    <path d="M58 108 C66 98 84 98 92 106 C82 104 70 106 60 114 Z" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2"/>
+    <path d="M142 108 C134 98 116 98 108 106 C118 104 130 106 140 114 Z" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2"/>
+    <!-- mắt cười -->
+    <path d="M66 122 Q76 114 88 122" stroke="#3F2A1D" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <path d="M112 122 Q124 114 134 122" stroke="#3F2A1D" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="66" cy="142" rx="8" ry="5" fill="#F59E8B" opacity=".5"/><ellipse cx="134" cy="142" rx="8" ry="5" fill="#F59E8B" opacity=".5"/>
+    <path d="M100 120 L94 144 Q100 148 106 144" stroke="#C2875A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- râu bạc -->
+    <path d="M78 166 C72 190 84 208 100 220 C116 208 128 190 122 166 C112 174 88 174 78 166 Z" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.4"/>
+    <path d="M100 150 C88 146 74 152 66 162 C80 158 90 158 100 160 C110 158 120 158 134 162 C126 152 112 146 100 150 Z" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.2"/>
+    <path d="M92 180 C92 196 96 208 100 216 M108 180 C108 196 104 208 100 216" stroke="#D1D5DB" stroke-width="1.4" fill="none"/>
+    <use href="#a-p-khan" width="200" height="220"/>
+  </symbol>
+  <symbol id="a-elder" viewBox="0 0 120 200">
+    <ellipse cx="60" cy="196" rx="30" ry="4" fill="#000" opacity=".12"/>
+    <rect x="40" y="168" width="14" height="24" rx="4" fill="#F9FAFB" stroke="#D1D5DB"/><rect x="66" y="168" width="14" height="24" rx="4" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <path d="M26 100 C34 90 86 90 94 100 L98 180 L22 180 Z" fill="#111827"/>
+    <path d="M60 96 V180" stroke="#374151" stroke-width="1.6"/>
+    <path d="M26 100 C16 116 14 136 18 152 L30 150 C28 136 30 120 34 110 Z M94 100 C104 116 106 136 102 152 L90 150 C92 136 90 120 86 110 Z" fill="#1F2937"/>
+    <circle cx="24" cy="154" r="6" fill="#F2C9A0"/><circle cx="96" cy="154" r="6" fill="#F2C9A0"/>
+    <path d="M36 192 h20 M64 192 h20" stroke="#78350F" stroke-width="4" stroke-linecap="round"/>
+    <use href="#a-h-elder" x="15" y="2" width="90" height="99"/>
+  </symbol>
+  <symbol id="a-troupe" viewBox="0 0 120 120">
+    <use href="#a-h-white" x="-6" y="24" width="64" height="70"/>
+    <use href="#a-h-black" x="62" y="24" width="64" height="70"/>
+    <use href="#a-h-red" x="22" y="40" width="76" height="84"/>
+  </symbol>
+</svg>
+
+<div class="wrap">
+
+  <div class="toolbar" role="toolbar" aria-label="Điều khiển">
+    <button class="tb primary tts" id="play" type="button"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Nghe các từ</span></button>
+    <button class="tb primary tts" id="play-story" type="button"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Truyện tiếng Anh</span></button>
+    <label class="field tts" title="Tốc độ đọc">
+      <select id="rate" aria-label="Tốc độ đọc">
+        <option value="0.5">0.5×</option>
+        <option value="0.6">0.6×</option>
+        <option value="0.75" selected>0.75×</option>
+        <option value="0.9">0.9×</option>
+      </select>
+    </label>
+    <label class="field tts" title="Giọng đọc">
+      <select id="voice" aria-label="Giọng đọc"><option value="">Mặc định</option></select>
+    </label>
+    <span class="sep tts"></span>
+    <button class="tb" id="t-ipa" type="button" aria-pressed="false" title="Ẩn IPA để tự kiểm tra">Ẩn IPA</button>
+    <button class="tb" id="t-mean" type="button" aria-pressed="false" title="Che nghĩa tiếng Việt, rê chuột / chạm vào thẻ để xem">Che nghĩa</button>
+    <button class="tb" id="print" type="button" title="In hoặc lưu thành PDF (A4)"><svg aria-hidden="true"><use href="#i-print"/></svg><span class="lbl">In / PDF</span></button>
+    <span class="status" id="status" aria-live="polite"></span>
+  </div>
+  <p class="tip"><span class="tts">Bấm vào từ tiếng Anh trong truyện để nghe và xem thẻ từ · <b>Esc</b> để dừng.</span><span class="tts-missing">Trình duyệt này chưa hỗ trợ đọc to — hãy mở bằng Chrome, Edge hoặc Safari.</span></p>
+
+  <div class="row">
+  <article class="page">
+
+    <header class="hero" data-no="02">
+      <div class="hero-txt">
+        <div>
+          <p class="kicker">Văn hoá chêm · Hát xoan · Bài 02</p>
+          <h1>Gặp phường xoan</h1>
+          <p class="sub" lang="en">Meet the Xoan Guild</p>
+        </div>
+        <ul class="meta">
+          <li><span>Trình độ</span><b>A2–B1</b></li>
+          <li><span>Từ mới</span><b>8 từ</b></li>
+          <li><span>Loại hình</span><b>Hát xoan</b></li>
+          <li><span>Chủ đề</span><b>Phường xoan</b></li>
+        </ul>
+      </div>
+      <figure class="cover"><svg viewBox="0 0 120 120" role="img" aria-label="Gặp phường xoan"><rect width="120" height="120" fill="#E0F2FE"/><path d="M-10 120 C20 80 60 70 130 120 Z" fill="#84CC16"/><use href="#a-h-daoxoan" x="12" y="14" width="96" height="106"/></svg></figure>
+    </header>
+
+    <ol class="steps" aria-label="Cách học">
+      <li><b>Đọc truyện</b><span>Xem tranh, đoán nghĩa</span></li>
+      <li><b>Nhìn kỹ</b><span>Phân tích từng chi tiết</span></li>
+      <li><b>Thẻ từ</b><span>Nghe, đọc to theo</span></li>
+      <li><b>Góc văn hoá</b><span>Hiểu thêm, nói được</span></li>
+      <li><b>Tự kiểm tra</b><span>Đố vui, đúng hay sai</span></li>
+    </ol>
+
+    <section class="reading">
+      <h2 class="sec">Truyện <small>IPA in trên từ chêm<span class="screen-only tts"> · bấm vào từ để nghe</span></small></h2>
+      <div class="scenes">
+        <div class="scene">
+          <figure class="pic"><svg viewBox="0 0 240 150" role="img" aria-label="Phường xoan gồm ông trùm, kép và đào"><rect width="240" height="150" fill="#E0F2FE"/><circle cx="212" cy="26" r="13" fill="#FDE68A"/><g fill="#fff" opacity=".9"><ellipse cx="44" cy="24" rx="16" ry="6"/><ellipse cx="56" cy="20" rx="10" ry="6"/><ellipse cx="150" cy="16" rx="13" ry="5"/></g><path d="M-10 150 C30 90 70 70 110 76 C150 82 190 96 250 150 Z" fill="#84CC16"/><path d="M-10 150 C40 112 90 104 130 112 C170 120 210 130 250 150 Z" fill="#65A30D"/><use href="#a-temple-hill" x="150" y="12" width="84" height="84"/><use href="#a-peach" x="-6" y="0" width="64" height="64"/><use href="#a-guild" x="50" y="14" width="130" height="130"/></svg></figure>
+          <p>Dưới gốc cây đa, một <ruby><span class="kw" lang="en" data-i="1">group<sup>1</sup></span><rt class="ipa">ɡruːp</rt></ruby> người đang hát. Bà nói: “Đó là phường xoan, như một gia đình cùng hát với nhau.”</p>
+        </div>
+        <div class="scene">
+          <figure class="pic"><svg viewBox="0 0 240 150" role="img" aria-label="Ông trùm và các thành viên phường xoan"><rect width="240" height="150" fill="#E0F2FE"/><circle cx="212" cy="26" r="13" fill="#FDE68A"/><g fill="#fff" opacity=".9"><ellipse cx="44" cy="24" rx="16" ry="6"/><ellipse cx="56" cy="20" rx="10" ry="6"/><ellipse cx="150" cy="16" rx="13" ry="5"/></g><path d="M-10 150 C30 90 70 70 110 76 C150 82 190 96 250 150 Z" fill="#84CC16"/><path d="M-10 150 C40 112 90 104 130 112 C170 120 210 130 250 150 Z" fill="#65A30D"/><use href="#a-temple-hill" x="150" y="12" width="84" height="84"/><use href="#a-peach" x="-6" y="0" width="64" height="64"/><use href="#a-trum" x="30" y="30" width="70" height="116"/><use href="#a-kepxoan" x="106" y="40" width="62" height="104"/><use href="#a-daoxoan" x="162" y="40" width="62" height="104"/></svg></figure>
+          <p>Cụ già râu bạc đứng giữa là ông trùm, <ruby><span class="kw" lang="en" data-i="2">leader<sup>2</sup></span><rt class="ipa">ˈliːdɚ</rt></ruby> của cả phường. Mỗi <ruby><span class="kw" lang="en" data-i="3">member<sup>3</sup></span><rt class="ipa">ˈmembɚ</rt></ruby> đều nghe lời trùm và học hát từ trùm.</p>
+        </div>
+        <div class="scene">
+          <figure class="pic"><svg viewBox="0 0 240 150" role="img" aria-label="Các cô đào xoan múa hát"><rect width="240" height="150" fill="#E0F2FE"/><circle cx="212" cy="26" r="13" fill="#FDE68A"/><g fill="#fff" opacity=".9"><ellipse cx="44" cy="24" rx="16" ry="6"/><ellipse cx="56" cy="20" rx="10" ry="6"/><ellipse cx="150" cy="16" rx="13" ry="5"/></g><path d="M-10 150 C30 90 70 70 110 76 C150 82 190 96 250 150 Z" fill="#84CC16"/><path d="M-10 150 C40 112 90 104 130 112 C170 120 210 130 250 150 Z" fill="#65A30D"/><use href="#a-temple-hill" x="150" y="12" width="84" height="84"/><use href="#a-peach" x="-6" y="0" width="64" height="64"/><use href="#a-daoxoan" x="40" y="36" width="64" height="108"/><g transform="translate(336 0) scale(-1 1)"><use href="#a-daoxoan" x="136" y="36" width="64" height="108"/></g></svg></figure>
+          <p>Các cô đào là thành viên <ruby><span class="kw" lang="en" data-i="4">female<sup>4</sup></span><rt class="ipa">ˈfiːmeɪl</rt></ruby> trong phường. Họ vừa hát vừa <ruby><span class="kw" lang="en" data-i="5">dance<sup>5</sup></span><rt class="ipa">dæns</rt></ruby>, tay đưa ra, chân bước nhịp nhàng.</p>
+        </div>
+        <div class="scene">
+          <figure class="pic"><svg viewBox="0 0 240 150" role="img" aria-label="Anh kép đeo trống, bên cạnh cặp phách"><rect width="240" height="150" fill="#E0F2FE"/><circle cx="212" cy="26" r="13" fill="#FDE68A"/><g fill="#fff" opacity=".9"><ellipse cx="44" cy="24" rx="16" ry="6"/><ellipse cx="56" cy="20" rx="10" ry="6"/><ellipse cx="150" cy="16" rx="13" ry="5"/></g><path d="M-10 150 C30 90 70 70 110 76 C150 82 190 96 250 150 Z" fill="#84CC16"/><path d="M-10 150 C40 112 90 104 130 112 C170 120 210 130 250 150 Z" fill="#65A30D"/><use href="#a-temple-hill" x="150" y="12" width="84" height="84"/><use href="#a-peach" x="-6" y="0" width="64" height="64"/><use href="#a-kepxoan" x="50" y="30" width="70" height="116"/><use href="#a-clappers" x="136" y="54" width="80" height="80"/></svg></figure>
+          <p>Các anh kép là thành viên <ruby><span class="kw" lang="en" data-i="6">male<sup>6</sup></span><rt class="ipa">meɪl</rt></ruby>. Kép đánh <ruby><span class="kw" lang="en" data-i="7">drum<sup>7</sup></span><rt class="ipa">drʌm</rt></ruby> và gõ <ruby><span class="kw" lang="en" data-i="8">clappers<sup>8</sup></span><rt class="ipa">ˈklæp.ɚz</rt></ruby> để giữ nhịp cho đào hát múa.</p>
+        </div>
+        <div class="scene">
+          <figure class="pic"><svg viewBox="0 0 240 150" role="img" aria-label="Chân dung cô đào xoan đội khăn mỏ quạ"><rect width="240" height="150" fill="#E0F2FE"/><circle cx="212" cy="26" r="13" fill="#FDE68A"/><g fill="#fff" opacity=".9"><ellipse cx="44" cy="24" rx="16" ry="6"/><ellipse cx="56" cy="20" rx="10" ry="6"/><ellipse cx="150" cy="16" rx="13" ry="5"/></g><path d="M-10 150 C30 90 70 70 110 76 C150 82 190 96 250 150 Z" fill="#84CC16"/><path d="M-10 150 C40 112 90 104 130 112 C170 120 210 130 250 150 Z" fill="#65A30D"/><use href="#a-temple-hill" x="150" y="12" width="84" height="84"/><use href="#a-peach" x="-6" y="0" width="64" height="64"/><use href="#a-h-daoxoan" x="70" y="20" width="104" height="114"/></svg></figure>
+          <p>Bin thích nhất chiếc khăn mỏ quạ của các cô đào: hai đầu khăn chụm lại nhọn giữa trán, trông như mỏ con quạ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="look">
+      <h2 class="sec">Nhìn kỹ <small>gương mặt và trang phục cô đào xoan<span class="screen-only"> · bấm số trên hình để xem</span></small></h2>
+      <p class="look-intro">Trang phục của đào xoan là trang phục của người phụ nữ Bắc Bộ ngày xưa: khăn mỏ quạ, áo tứ thân, yếm đỏ. Hoá trang rất nhẹ, gần như gương mặt thật.</p>
+        <div class="fig">
+          <figure class="portrait">
+            <svg viewBox="0 0 200 220" role="img" aria-label="Cô đào xoan"><use href="#a-h-daoxoan" x="0" y="0" width="200" height="220"/><g class="pin" data-k="1" tabindex="0" role="button" aria-label="1. Khăn mỏ quạ"><circle cx="100" cy="86" r="15.2" class="halo"/><circle cx="100" cy="86" r="8" class="dot"/><text x="100" y="86" font-size="10" dy=".36em">1</text></g><g class="pin" data-k="2" tabindex="0" role="button" aria-label="2. Nếp khăn"><circle cx="100" cy="50" r="15.2" class="halo"/><circle cx="100" cy="50" r="8" class="dot"/><text x="100" y="50" font-size="10" dy=".36em">2</text></g><g class="pin" data-k="3" tabindex="0" role="button" aria-label="3. Lông mày"><circle cx="126" cy="100" r="15.2" class="halo"/><circle cx="126" cy="100" r="8" class="dot"/><text x="126" y="100" font-size="10" dy=".36em">3</text></g><g class="pin" data-k="4" tabindex="0" role="button" aria-label="4. Ánh mắt hiền"><circle cx="77" cy="122" r="15.2" class="halo"/><circle cx="77" cy="122" r="8" class="dot"/><text x="77" y="122" font-size="10" dy=".36em">4</text></g><g class="pin" data-k="5" tabindex="0" role="button" aria-label="5. Má hồng"><circle cx="134" cy="148" r="15.2" class="halo"/><circle cx="134" cy="148" r="8" class="dot"/><text x="134" y="148" font-size="10" dy=".36em">5</text></g><g class="pin" data-k="6" tabindex="0" role="button" aria-label="6. Môi đỏ"><circle cx="100" cy="166" r="15.2" class="halo"/><circle cx="100" cy="166" r="8" class="dot"/><text x="100" y="166" font-size="10" dy=".36em">6</text></g><g class="pin" data-k="7" tabindex="0" role="button" aria-label="7. Chuỗi hạt"><circle cx="126" cy="199" r="15.2" class="halo"/><circle cx="126" cy="199" r="8" class="dot"/><text x="126" y="199" font-size="10" dy=".36em">7</text></g><g class="pin" data-k="8" tabindex="0" role="button" aria-label="8. Yếm đỏ"><circle cx="100" cy="214" r="15.2" class="halo"/><circle cx="100" cy="214" r="8" class="dot"/><text x="100" y="214" font-size="10" dy=".36em">8</text></g><g class="pin" data-k="9" tabindex="0" role="button" aria-label="9. Áo tứ thân"><circle cx="54" cy="212" r="15.2" class="halo"/><circle cx="54" cy="212" r="8" class="dot"/><text x="54" y="212" font-size="10" dy=".36em">9</text></g></svg>
+            <figcaption>Cô đào xoan</figcaption>
+          </figure>
+          <ol class="legend">
+            <li data-k="1"><span class="pn">1</span><div>
+              <p class="lk-h"><b class="lk-vi">Khăn mỏ quạ</b> · <span class="lk-en" lang="en">crow&#x27;s beak scarf</span> <span class="ipa">/kroʊz biːk skɑːrf/</span><button class="say tts" type="button" data-say="crow&#x27;s beak scarf" aria-label="Nghe: crow&#x27;s beak scarf"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Hai đầu khăn chụm lại, nhọn ở giữa trán như mỏ con quạ. Đây là kiểu khăn quen thuộc của phụ nữ Bắc Bộ xưa.</p>
+            </div></li>
+            <li data-k="2"><span class="pn">2</span><div>
+              <p class="lk-h"><b class="lk-vi">Nếp khăn</b> · <span class="lk-en" lang="en">folds</span> <span class="ipa">/foʊldz/</span><button class="say tts" type="button" data-say="folds" aria-label="Nghe: folds"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Khăn vuông màu đen, gấp chéo, chít ôm lấy đầu.</p>
+            </div></li>
+            <li data-k="3"><span class="pn">3</span><div>
+              <p class="lk-h"><b class="lk-vi">Lông mày</b> · <span class="lk-en" lang="en">eyebrows</span> <span class="ipa">/ˈaɪ.braʊz/</span><button class="say tts" type="button" data-say="eyebrows" aria-label="Nghe: eyebrows"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Mày tự nhiên, không kẻ đậm như tuồng.</p>
+            </div></li>
+            <li data-k="4"><span class="pn">4</span><div>
+              <p class="lk-h"><b class="lk-vi">Ánh mắt hiền</b> · <span class="lk-en" lang="en">gentle eyes</span> <span class="ipa">/ˈdʒen.t̬əl aɪz/</span><button class="say tts" type="button" data-say="gentle eyes" aria-label="Nghe: gentle eyes"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Đào xoan hát với nét mặt tươi tắn, hiền hoà.</p>
+            </div></li>
+            <li data-k="5"><span class="pn">5</span><div>
+              <p class="lk-h"><b class="lk-vi">Má hồng</b> · <span class="lk-en" lang="en">rosy cheeks</span> <span class="ipa">/ˈroʊ.zi tʃiːks/</span><button class="say tts" type="button" data-say="rosy cheeks" aria-label="Nghe: rosy cheeks"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Chỉ thoa chút phấn hồng, không vẽ mặt.</p>
+            </div></li>
+            <li data-k="6"><span class="pn">6</span><div>
+              <p class="lk-h"><b class="lk-vi">Môi đỏ</b> · <span class="lk-en" lang="en">red lips</span> <span class="ipa">/red lɪps/</span><button class="say tts" type="button" data-say="red lips" aria-label="Nghe: red lips"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Ngày xưa phụ nữ hay ăn trầu, môi đỏ thắm.</p>
+            </div></li>
+            <li data-k="7"><span class="pn">7</span><div>
+              <p class="lk-h"><b class="lk-vi">Chuỗi hạt</b> · <span class="lk-en" lang="en">bead necklace</span> <span class="ipa">/biːd ˈnek.ləs/</span><button class="say tts" type="button" data-say="bead necklace" aria-label="Nghe: bead necklace"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Chuỗi hạt vàng điểm xuyết cho bộ áo.</p>
+            </div></li>
+            <li data-k="8"><span class="pn">8</span><div>
+              <p class="lk-h"><b class="lk-vi">Yếm đỏ</b> · <span class="lk-en" lang="en">red bodice</span> <span class="ipa">/red ˈbɑː.dɪs/</span><button class="say tts" type="button" data-say="red bodice" aria-label="Nghe: red bodice"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Yếm mặc bên trong, lộ ra ở cổ áo tứ thân.</p>
+            </div></li>
+            <li data-k="9"><span class="pn">9</span><div>
+              <p class="lk-h"><b class="lk-vi">Áo tứ thân</b> · <span class="lk-en" lang="en">four-panel dress</span> <span class="ipa">/fɔːr ˈpæn.əl dres/</span><button class="say tts" type="button" data-say="four-panel dress" aria-label="Nghe: four-panel dress"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+              <p class="lk-note">Áo có bốn vạt, màu nâu, mặc trong lễ hội của làng quê Bắc Bộ.</p>
+            </div></li>
+          </ol>
+        </div>
+    </section>
+
+    <section class="vocab-cards">
+      <h2 class="sec">Thẻ từ <small>8 từ · âm màu cam là trọng âm</small></h2>
+      <div class="cards">
+        <article class="card" id="v1">
+          <span class="n">1</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-guild" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">group</span><button class="say tts" type="button" data-say="group" aria-label="Nghe: group"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>ɡruːp</em>/</span><span class="pos">danh từ</span></span>
+          <span class="mean">nhóm</span>
+          <p class="ex" lang="en">We sing in a <b lang="en">group</b>.<button class="say tts" type="button" data-say="We sing in a group." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Chúng tôi hát theo nhóm.</p>
+          <p class="hint"><b lang="en">in groups of four</b> = theo nhóm bốn người.</p>
+        </article>
+        <article class="card" id="v2">
+          <span class="n">2</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-leader" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">leader</span><button class="say tts" type="button" data-say="leader" aria-label="Nghe: leader"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>ˈliː</em>.dɚ/</span><span class="pos">danh từ</span></span>
+          <span class="mean">người đứng đầu, thủ lĩnh</span>
+          <p class="ex" lang="en">The <b lang="en">leader</b> teaches the songs.<button class="say tts" type="button" data-say="The leader teaches the songs." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Người đứng đầu dạy các bài hát.</p>
+          <p class="hint">Động từ: <b lang="en">lead</b> = dẫn dắt. <b lang="en">team leader</b> = trưởng nhóm.</p>
+        </article>
+        <article class="card" id="v3">
+          <span class="n">3</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-troupe" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">member</span><button class="say tts" type="button" data-say="member" aria-label="Nghe: member"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>ˈmem</em>.bɚ/</span><span class="pos">danh từ</span></span>
+          <span class="mean">thành viên</span>
+          <p class="ex" lang="en">Every <b lang="en">member</b> must practice.<button class="say tts" type="button" data-say="Every member must practice." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Thành viên nào cũng phải luyện tập.</p>
+          <p class="hint"><b lang="en">family member</b> = thành viên gia đình.</p>
+        </article>
+        <article class="card" id="v4">
+          <span class="n">4</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-daoxoan" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">female</span><button class="say tts" type="button" data-say="female" aria-label="Nghe: female"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>ˈfiː</em>.meɪl/</span><span class="pos">tính từ · danh từ</span></span>
+          <span class="mean">nữ, giống cái</span>
+          <p class="ex" lang="en">The <b lang="en">female</b> singers are called đào.<button class="say tts" type="button" data-say="The female singers are called đào." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Các ca sĩ nữ được gọi là đào.</p>
+          <p class="hint">Cặp đôi: <b lang="en">female / male</b>.</p>
+        </article>
+        <article class="card" id="v5">
+          <span class="n">5</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-dance" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">dance</span><button class="say tts" type="button" data-say="dance" aria-label="Nghe: dance"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>dæns</em>/</span><span class="pos">động từ · danh từ</span></span>
+          <span class="mean">múa, nhảy</span>
+          <p class="ex" lang="en">They sing and <b lang="en">dance</b> at the same time.<button class="say tts" type="button" data-say="They sing and dance at the same time." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Họ vừa hát vừa múa.</p>
+          <p class="hint">Người múa: <b lang="en">dancer</b>.</p>
+        </article>
+        <article class="card" id="v6">
+          <span class="n">6</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-kepxoan" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">male</span><button class="say tts" type="button" data-say="male" aria-label="Nghe: male"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>meɪl</em>/</span><span class="pos">tính từ · danh từ</span></span>
+          <span class="mean">nam, giống đực</span>
+          <p class="ex" lang="en">The <b lang="en">male</b> members play the drum.<button class="say tts" type="button" data-say="The male members play the drum." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Các thành viên nam đánh trống.</p>
+          <p class="hint">Đọc giống <b lang="en">mail</b> (thư).</p>
+        </article>
+        <article class="card" id="v7">
+          <span class="n">7</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-drum" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">drum</span><button class="say tts" type="button" data-say="drum" aria-label="Nghe: drum"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>drʌm</em>/</span><span class="pos">danh từ</span></span>
+          <span class="mean">cái trống</span>
+          <p class="ex" lang="en">He beats the <b lang="en">drum</b>.<button class="say tts" type="button" data-say="He beats the drum." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Anh ấy đánh trống.</p>
+          <p class="hint"><b lang="en">beat / play the drum</b> = đánh trống. Người đánh trống: <b lang="en">drummer</b>.</p>
+        </article>
+        <article class="card" id="v8">
+          <span class="n">8</span>
+          <svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-clappers" width="120" height="120"/></svg>
+          <div class="cw"><span class="word" lang="en">clapper</span><button class="say tts" type="button" data-say="clapper" aria-label="Nghe: clapper"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+          <span class="l2"><span class="ipa">/<em>ˈklæp</em>.ɚ/</span><span class="pos">danh từ</span></span>
+          <span class="mean">cái phách (thanh gỗ, tre gõ nhịp)</span>
+          <p class="ex" lang="en">Tap the <b lang="en">clappers</b> to keep the beat.<button class="say tts" type="button" data-say="Tap the clappers to keep the beat." aria-label="Nghe câu ví dụ"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+          <p class="exvi">Gõ phách để giữ nhịp.</p>
+          <p class="hint">Gốc <b lang="en">clap</b> = vỗ tay. Thường dùng số nhiều: <b lang="en">clappers</b>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="facts">
+      <h2 class="sec">Góc văn hoá <small>đọc tiếng Việt để hiểu, đọc to câu tiếng Anh để nói được</small></h2>
+      <ul>
+        <li><p class="f-vi">Ngày xưa có <b lang="en">4 phường xoan gốc</b>: An Thái, Phù Đức, Kim Đới và Thét, nay thuộc thành phố Việt Trì, Phú Thọ.</p><p class="f-en" lang="en">There were four original Xoan guilds.<button class="say tts" type="button" data-say="There were four original Xoan guilds." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p></li>
+        <li><p class="f-vi">Đứng đầu phường là <b lang="en">ông trùm</b>: người dạy hát, giữ bài bản và dẫn phường đi hát.</p><p class="f-en" lang="en">The guild leader is called the trùm.<button class="say tts" type="button" data-say="The guild leader is called the trùm." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p></li>
+        <li><p class="f-vi">Nữ gọi là <b lang="en">đào</b>, nam gọi là <b lang="en">kép</b>. Đào hát chính và múa; kép đánh trống, gõ phách và hát đệm.</p><p class="f-en" lang="en">Women sing and dance; men play the drum and clappers.<button class="say tts" type="button" data-say="Women sing and dance; men play the drum and clappers." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p></li>
+        <li><p class="f-vi">Nhạc cụ của hát xoan rất giản dị: chủ yếu là <b lang="en">trống</b> và <b lang="en">phách</b>.</p><p class="f-en" lang="en">The main instruments are a drum and clappers.<button class="say tts" type="button" data-say="The main instruments are a drum and clappers." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p></li>
+      </ul>
+    </section>
+
+    <section class="retell">
+      <h2 class="sec">Kể lại bằng tiếng Anh <small>đọc to theo từng câu</small></h2>
+      <ol>
+          <li data-say="Bin sees a group of singers."><button class="say tts" type="button" data-say="Bin sees a group of singers." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">Bin sees a <b lang="en">group</b> of singers.</span><span class="vi">Bin thấy một nhóm người đang hát.</span></li>
+          <li data-say="They are a Xoan guild."><button class="say tts" type="button" data-say="They are a Xoan guild." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">They are a Xoan guild.</span><span class="vi">Họ là một phường xoan.</span></li>
+          <li data-say="The old man is their leader."><button class="say tts" type="button" data-say="The old man is their leader." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">The old man is their <b lang="en">leader</b>.</span><span class="vi">Cụ già là người đứng đầu.</span></li>
+          <li data-say="Every member learns from him."><button class="say tts" type="button" data-say="Every member learns from him." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">Every <b lang="en">member</b> learns from him.</span><span class="vi">Mọi thành viên đều học từ cụ.</span></li>
+          <li data-say="The female singers sing and dance."><button class="say tts" type="button" data-say="The female singers sing and dance." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">The <b lang="en">female</b> singers sing and <b lang="en">dance</b>.</span><span class="vi">Các cô đào vừa hát vừa múa.</span></li>
+          <li data-say="The male singers play the drum."><button class="say tts" type="button" data-say="The male singers play the drum." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">The <b lang="en">male</b> singers play the <b lang="en">drum</b>.</span><span class="vi">Các anh kép đánh trống.</span></li>
+          <li data-say="They also tap the clappers."><button class="say tts" type="button" data-say="They also tap the clappers." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">They also tap the <b lang="en">clappers</b>.</span><span class="vi">Họ còn gõ phách.</span></li>
+          <li data-say="Bin loves the crow&#x27;s beak scarf."><button class="say tts" type="button" data-say="Bin loves the crow&#x27;s beak scarf." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button><span class="en" lang="en">Bin loves the crow&#x27;s beak scarf.</span><span class="vi">Bin thích chiếc khăn mỏ quạ.</span></li>
+      </ol>
+    </section>
+
+    <div class="duo2">
+      <section class="quiz">
+        <h2 class="sec">Đố vui <small>nhìn hình, chọn đúng từ</small></h2>
+        <div class="picks">
+          <div class="pick"><svg class="pi" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-drum" width="120" height="120"/></svg><div class="opts"><button type="button" lang="en" data-ok="1">drum</button><button type="button" lang="en">group</button><button type="button" lang="en">dance</button></div></div>
+          <div class="pick"><svg class="pi" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-leader" width="120" height="120"/></svg><div class="opts"><button type="button" lang="en">member</button><button type="button" lang="en" data-ok="1">leader</button><button type="button" lang="en">male</button></div></div>
+          <div class="pick"><svg class="pi" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-clappers" width="120" height="120"/></svg><div class="opts"><button type="button" lang="en">female</button><button type="button" lang="en">dance</button><button type="button" lang="en" data-ok="1">clapper</button></div></div>
+          <div class="pick"><svg class="pi" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-dance" width="120" height="120"/></svg><div class="opts"><button type="button" lang="en" data-ok="1">dance</button><button type="button" lang="en">drum</button><button type="button" lang="en">leader</button></div></div>
+          <div class="pick"><svg class="pi" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-daoxoan" width="120" height="120"/></svg><div class="opts"><button type="button" lang="en">male</button><button type="button" lang="en" data-ok="1">female</button><button type="button" lang="en">group</button></div></div>
+          <div class="pick"><svg class="pi" viewBox="0 0 120 120" aria-hidden="true"><use href="#a-guild" width="120" height="120"/></svg><div class="opts"><button type="button" lang="en">clapper</button><button type="button" lang="en">member</button><button type="button" lang="en" data-ok="1">group</button></div></div>
+        </div>
+        <p class="score" id="score" aria-live="polite"></p>
+      </section>
+      <section>
+        <h2 class="sec">Ghi nhớ</h2>
+        <div class="moral">
+          <h3>Một câu để nhớ</h3>
+          <p>Phường xoan là một gia đình: trùm dẫn dắt, kép giữ nhịp, đào hát múa.</p>
+          <p class="en" lang="en">A Xoan guild is like a family. <button class="say tts" type="button" data-say="A Xoan guild is like a family." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+        </div>
+      </section>
+    </div>
+
+    <section class="tfq">
+      <h2 class="sec">Đúng hay sai? <small>đọc câu tiếng Anh, chọn đáp án rồi xem giải thích</small></h2>
+      <ol>
+          <li class="tf" data-a="true">
+            <p class="tf-q" lang="en">The leader of a Xoan guild is called the trùm.<button class="say tts" type="button" data-say="The leader of a Xoan guild is called the trùm." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+            <p class="tf-vi">Người đứng đầu phường xoan gọi là ông trùm.</p>
+            <div class="tf-b"><button type="button" data-v="true">Đúng · True</button><button type="button" data-v="false">Sai · False</button></div>
+            <p class="tf-why"><b>Đúng.</b> Trùm dạy hát và dẫn dắt cả phường.</p>
+          </li>
+          <li class="tf" data-a="false">
+            <p class="tf-q" lang="en">Only men can sing Xoan.<button class="say tts" type="button" data-say="Only men can sing Xoan." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+            <p class="tf-vi">Chỉ đàn ông mới được hát xoan.</p>
+            <div class="tf-b"><button type="button" data-v="true">Đúng · True</button><button type="button" data-v="false">Sai · False</button></div>
+            <p class="tf-why"><b>Sai.</b> Cả <b lang="en">đào</b> (nữ) và <b lang="en">kép</b> (nam) đều tham gia; đào hát chính.</p>
+          </li>
+          <li class="tf" data-a="true">
+            <p class="tf-q" lang="en">There were four original Xoan guilds.<button class="say tts" type="button" data-say="There were four original Xoan guilds." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+            <p class="tf-vi">Có bốn phường xoan gốc.</p>
+            <div class="tf-b"><button type="button" data-v="true">Đúng · True</button><button type="button" data-v="false">Sai · False</button></div>
+            <p class="tf-why"><b>Đúng.</b> An Thái, Phù Đức, Kim Đới và Thét.</p>
+          </li>
+          <li class="tf" data-a="false">
+            <p class="tf-q" lang="en">Xoan uses many big instruments, like a piano.<button class="say tts" type="button" data-say="Xoan uses many big instruments, like a piano." aria-label="Nghe câu này"><svg aria-hidden="true"><use href="#i-say"/></svg></button></p>
+            <p class="tf-vi">Hát xoan dùng nhiều nhạc cụ lớn như đàn piano.</p>
+            <div class="tf-b"><button type="button" data-v="true">Đúng · True</button><button type="button" data-v="false">Sai · False</button></div>
+            <p class="tf-why"><b>Sai.</b> Nhạc cụ rất giản dị: chủ yếu là <b lang="en">trống và phách</b>.</p>
+          </li>
+      </ol>
+    </section>
+
+    <footer class="foot">
+      <div class="review"><b>Ôn lại vào ngày</b>
+        <label><input type="checkbox" value="d1" aria-label="Ngày 1"> 1</label>
+        <label><input type="checkbox" value="d3" aria-label="Ngày 3"> 3</label>
+        <label><input type="checkbox" value="d7" aria-label="Ngày 7"> 7</label>
+        <label><input type="checkbox" value="d14" aria-label="Ngày 14"> 14</label>
+        <label><input type="checkbox" value="d30" aria-label="Ngày 30"> 30</label>
+      </div>
+      <div class="key" aria-hidden="true">Đáp án: drum · leader · clapper · dance · female · group | Đ · S · Đ · S</div>
+      <div class="brand">Văn hoá chêm · Hát xoan 02</div>
+    </footer>
+
+  </article>
+
+  <aside class="rail" aria-label="Giao diện"><div class="rail__in">
+    <a class="theme-btn home-btn" href="../../" aria-label="Về trang profile" title="Về trang profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7V20a.5.5 0 0 1-.5.5h-5v-6h-6v6H4a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+    <a class="theme-btn share-btn" href="../" aria-label="Về trang Chia sẻ" title="Về trang Chia sẻ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <a class="theme-btn index-btn" href="index.html" aria-label="Danh sách bài" title="Danh sách bài"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
+    <a class="theme-btn nav-btn" href="hat-xoan-01-mua-xuan-ve-dat-to.html" aria-label="Bài trước: Hát xoan 01 · Mùa xuân về đất Tổ" title="Bài trước: Hát xoan 01 · Mùa xuân về đất Tổ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="theme-btn nav-btn" href="hat-xoan-03-hat-tho-truoc-cua-dinh.html" aria-label="Bài sau: Hát xoan 03 · Hát thờ trước cửa đình" title="Bài sau: Hát xoan 03 · Hát thờ trước cửa đình"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+
+    <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div></aside>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const d = document, root = d.documentElement;
+  const $ = (s, el = d) => el.querySelector(s);
+  const $$ = (s, el = d) => Array.from(el.querySelectorAll(s));
+  const lesson = d.body.dataset.lesson || 'lesson';
+  const store = {
+    get(k, def) { try { const v = localStorage.getItem('ddn:' + k); return v === null ? def : JSON.parse(v); } catch (e) { return def; } },
+    set(k, v) { try { localStorage.setItem('ddn:' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+
+  $$('.review input').forEach(cb => {
+    const k = lesson + ':review:' + cb.value;
+    cb.checked = !!store.get(k, false);
+    cb.addEventListener('change', () => store.set(k, cb.checked));
+  });
+
+  const bindToggle = (sel, cls) => {
+    const btn = $(sel); if (!btn) return;
+    btn.addEventListener('click', () => { const on = root.classList.toggle(cls); btn.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  };
+  bindToggle('#t-ipa', 'no-ipa');
+  bindToggle('#t-mean', 'hide-mean');
+  $$('.card, .retell li').forEach(el => el.addEventListener('click', e => { if (!e.target.closest('.say')) el.classList.toggle('peek'); }));
+
+  const themeBtn = $('#theme-btn');
+  const setTheme = dark => { root.setAttribute('data-theme', dark ? 'dark' : 'light'); themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false'); };
+  setTheme(store.get('theme', 'light') === 'dark');
+  themeBtn.addEventListener('click', () => { const dark = root.getAttribute('data-theme') !== 'dark'; setTheme(dark); store.set('theme', dark ? 'dark' : 'light'); });
+  $('#print').addEventListener('click', () => window.print());
+
+  const cardOf = kw => d.getElementById('v' + kw.dataset.i);
+  const wordOf = kw => kw.firstChild.textContent.trim();
+
+  // ---------- Đọc to ----------
+  const synth = window.speechSynthesis;
+  const hasTTS = !!synth && typeof SpeechSynthesisUtterance !== 'undefined';
+  if (!hasTTS) root.classList.add('no-tts');
+
+  let voices = [], voice = null, run = 0, timer = 0, lit = [], mode = null;
+  const rateSel = $('#rate'), voiceSel = $('#voice'), statusEl = $('#status');
+  const btnWords = $('#play'), btnStory = $('#play-story');
+
+  if (hasTTS) {
+    const savedRate = String(store.get('rate-kids', '0.75'));
+    if (Array.from(rateSel.options).some(o => o.value === savedRate)) rateSel.value = savedRate;
+    rateSel.addEventListener('change', () => store.set('rate-kids', rateSel.value));
+    const NOVELTY = /\b(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i;
+    const score = v => {
+      let s = /^en[-_]us/i.test(v.lang) ? 40 : /^en[-_]gb/i.test(v.lang) ? 30 : 10;
+      if (/natural|neural/i.test(v.name)) s += 40;
+      if (/premium|enhanced/i.test(v.name)) s += 35;
+      if (/google/i.test(v.name)) s += 20;
+      if (/\b(ava|aria|jenny|emma|andrew|brian|michelle|samantha|allison|zoe|evan|nathan|joelle|serena|daniel)\b/i.test(v.name)) s += 10;
+      return s;
+    };
+    const nice = v => v.name.replace(/^(microsoft|google|apple)\s+/i, '').replace(/\s+online/i, '').replace(/\s*[-–]\s*english.*$/i, '').trim() + ' · ' + v.lang.replace('_', '-');
+    const loadVoices = () => {
+      const list = synth.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang) && !NOVELTY.test(v.name));
+      if (!list.length || list.length === voices.length) return;
+      voices = list.sort((a, b) => score(b) - score(a));
+      const saved = store.get('voice', '');
+      voiceSel.innerHTML = '';
+      voices.forEach(v => voiceSel.add(new Option(nice(v), v.name)));
+      voice = voices.find(v => v.name === saved) || voices[0];
+      voiceSel.value = voice.name;
+    };
+    loadVoices();
+    if ('onvoiceschanged' in synth) synth.onvoiceschanged = loadVoices;
+    setTimeout(loadVoices, 400);
+    voiceSel.addEventListener('change', () => { voice = voices.find(v => v.name === voiceSel.value) || null; store.set('voice', voiceSel.value); });
+  }
+
+  const light = (...els) => { lit.forEach(e => e.classList.remove('on')); lit = els.filter(Boolean); lit.forEach(e => e.classList.add('on')); };
+  const setBtn = (btn, playing, label) => {
+    btn.querySelector('span').textContent = playing ? 'Dừng' : label;
+    btn.querySelector('use').setAttribute('href', playing ? '#i-stop' : '#i-play');
+  };
+  const status = msg => {
+    statusEl.textContent = msg || '';
+    setBtn(btnWords, mode === 'words', 'Nghe các từ');
+    setBtn(btnStory, mode === 'story', 'Truyện tiếng Anh');
+  };
+  const speak = (text, done) => {
+    const id = run;
+    const u = new SpeechSynthesisUtterance(text);
+    if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = 'en-US';
+    u.rate = parseFloat(rateSel.value) || 0.75;
+    u.onend = () => { if (id === run) done(); };
+    u.onerror = e => { if (id === run && e.error !== 'interrupted' && e.error !== 'canceled') done(); };
+    speak.keep = u;
+    synth.speak(u);
+  };
+  const stop = () => {
+    if (!hasTTS) return false;
+    run++; mode = null; clearTimeout(timer);
+    const busy = synth.speaking || synth.pending;
+    synth.cancel(); light(); status('');
+    return busy;
+  };
+  const after = (busy, fn) => { if (busy) timer = setTimeout(fn, 90); else fn(); };
+  const sayOne = (text, ...els) => {
+    if (!hasTTS) return;
+    const busy = stop(), id = run;
+    after(busy, () => { if (id !== run) return; light(...els); speak(text, () => light()); });
+  };
+
+  // Nghe các từ: mỗi từ 2 lần rồi câu ví dụ
+  const playWords = () => {
+    const busy = stop(), id = run; mode = 'words';
+    const cards = $$('.card'); let i = 0;
+    const next = () => {
+      if (id !== run) return;
+      if (i >= cards.length) { mode = null; light(); status('Xong ✓'); return; }
+      const c = cards[i++];
+      const w = $('.cw .say', c).dataset.say, ex = $('.ex .say', c).dataset.say;
+      light(c, $('.kw[data-i="' + i + '"]'));
+      c.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      status('Từ ' + i + '/' + cards.length);
+      speak(w, () => { timer = setTimeout(() => speak(w, () => { timer = setTimeout(() => speak(ex, () => { timer = setTimeout(next, 800); }), 600); }), 600); });
+    };
+    status(''); after(busy, next);
+  };
+  // Nghe truyện tiếng Anh: từng câu, có tô sáng
+  const playStory = () => {
+    const busy = stop(), id = run; mode = 'story';
+    const lines = $$('.retell li'); let i = 0;
+    const next = () => {
+      if (id !== run) return;
+      if (i >= lines.length) { mode = null; light(); status('Xong ✓'); return; }
+      const li = lines[i++];
+      light(li); status('Câu ' + i + '/' + lines.length);
+      li.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      speak(li.dataset.say, () => { timer = setTimeout(next, 900); });
+    };
+    status(''); after(busy, next);
+  };
+  if (hasTTS) {
+    btnWords.addEventListener('click', () => { if (mode === 'words') stop(); else playWords(); });
+    btnStory.addEventListener('click', () => { if (mode === 'story') stop(); else playStory(); });
+    $$('.say').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); sayOne(b.dataset.say, b.closest('.card, li, .moral')); }));
+    d.addEventListener('keydown', e => { if (e.key === 'Escape') stop(); });
+    window.addEventListener('pagehide', () => synth.cancel());
+  }
+  $$('.scene .kw').forEach(kw => kw.addEventListener('click', () => {
+    const c = cardOf(kw);
+    if (hasTTS) sayOne(wordOf(kw), kw, c); else light(kw, c);
+    c.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }));
+
+  // ---------- Đố vui: nhìn hình chọn từ ----------
+  const scoreEl = $('#score'), picks = $$('.pick');
+  const updateScore = () => {
+    const n = picks.filter(p => p.classList.contains('done')).length;
+    scoreEl.textContent = n ? (n === picks.length ? 'Tuyệt! Đúng hết ' + n + '/' + n + ' 🎉' : 'Đúng ' + n + '/' + picks.length) : '';
+  };
+  picks.forEach(p => $$('button', p).forEach(b => b.addEventListener('click', () => {
+    if (p.classList.contains('done')) { sayOne(b.textContent.trim()); return; }
+    if (b.dataset.ok) {
+      p.classList.add('done'); b.classList.add('ok');
+      sayOne(b.textContent.trim());
+      updateScore();
+    } else {
+      b.classList.remove('no'); void b.offsetWidth; b.classList.add('no');
+      setTimeout(() => b.classList.remove('no'), 700);
+    }
+  })));
+  // ---------- Nhìn kỹ: số trên hình <-> chú thích ----------
+  const lookItem = k => $('.legend li[data-k="' + k + '"]'), lookPin = k => $('.pin[data-k="' + k + '"]');
+  const lookOn = k => { $$('.pin.on, .legend li.on').forEach(e => e.classList.remove('on')); if (k) { lookPin(k)?.classList.add('on'); lookItem(k)?.classList.add('on'); } };
+  $$('.pin').forEach(p => {
+    const go = () => {
+      const k = p.dataset.k, li = lookItem(k);
+      lookOn(k);
+      li.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      const b = $('.say', li); if (hasTTS && b) sayOne(b.dataset.say);
+    };
+    p.addEventListener('click', go);
+    p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  });
+  $$('.legend li').forEach(li => {
+    li.addEventListener('mouseenter', () => lookOn(li.dataset.k));
+    li.addEventListener('click', e => { if (!e.target.closest('.say')) lookOn(li.dataset.k); });
+  });
+
+  // ---------- Đúng hay sai ----------
+  $$('.tf').forEach(t => $$('.tf-b button', t).forEach(b => b.addEventListener('click', () => {
+    if (t.classList.contains('done')) return;
+    if (b.dataset.v === t.dataset.a) { b.classList.add('ok'); t.classList.add('done'); }
+    else { b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 700); }
+  })));
+})();
+</script>
+</body>
+</html>
