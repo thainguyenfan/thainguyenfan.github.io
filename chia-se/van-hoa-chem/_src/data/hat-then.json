@@ -1,0 +1,459 @@
+{
+"form": {
+  "id": "hat-then", "order": 10, "icon": "h-then",
+  "name": "Hát then", "short": "Hát then", "name_en": "Then singing of the Tày, Nùng and Thái",
+  "intro": "Lời hát, tiếng đàn tính và chùm xóc nhạc của người Tày, Nùng, Thái vùng núi phía Bắc. Theo Bin lên Cao Bằng: ngủ nhà sàn, ngắm đàn tính làm từ quả bầu, nghe xóc nhạc như vó ngựa, theo câu hát lên trời, dự lễ mừng nhà mới và gặp các bạn trẻ đang giữ lửa then."
+},
+"lessons": [
+{
+  "no": 1, "topic": "Bản làng",
+  "title_vi": "Lên bản người Tày",
+  "title_en": "Visiting a Tày Village",
+  "cover": [["nhasan", 6, 10, 108, 104]], "cover_bg": "banlang",
+  "story": [
+    {"text": "Mùa thu, mẹ đưa Bin lên Cao Bằng. Xe chạy giữa núi non trùng điệp, mỗi [mountain|1] phủ một lớp sương [misty|5].",
+     "alt": "Núi non phủ sương",
+     "scene": {"bg": "banlang", "items": [["cloud", 40, 20, 80, 50], ["cloud", 120, 34, 70, 44]]}},
+    {"text": "Hai mẹ con [climb|4] con dốc nhỏ để vào bản. Bên đường có một con [stream|6] trong vắt.",
+     "alt": "Hai mẹ con leo dốc bên suối",
+     "scene": {"bg": "banlang", "items": [["woman", 30, 44, 54, 94], ["kid", 84, 84, 36, 58], ["water", 120, 100, 70, 46]]}},
+    {"text": "Người Tày là một [ethnic|3] lâu đời ở vùng núi phía Bắc. Họ sống trong những ngôi [stilt house|2] bằng gỗ.",
+     "alt": "Nhà sàn của người Tày",
+     "scene": {"bg": "banlang", "items": [["nhasan", 40, 20, 120, 120], ["h-then", 160, 50, 70, 78]]}},
+    {"text": "Bà Lan, chủ nhà, mặc áo màu [indigo|7] sẫm, ra đón khách rất [warmly|8].",
+     "alt": "Bà Lan áo chàm đón khách",
+     "scene": {"bg": "banlang", "items": [["then", 30, 20, 80, 130], ["kid", 130, 84, 36, 58], ["woman", 170, 44, 54, 94]]}},
+    {"text": "Mẹ thì thầm: “Bà Lan là một bà then. Tối nay bà sẽ đàn tính, hát then cho mình nghe đấy.”",
+     "alt": "Đàn tính treo trên vách",
+     "scene": {"bg": "warm", "items": [["dan-tinh", 80, 20, 100, 100], ["kid", 30, 84, 36, 58]]}}
+  ],
+  "look": {
+    "title": "nhà sàn người Tày",
+    "intro": "Nhà sàn là nơi ở truyền thống của người Tày, Nùng, Thái. Sàn nhà cao giúp tránh ẩm, tránh thú dữ, bên dưới để nông cụ.",
+    "figures": [{"art": "nhasan", "label": "Nhà sàn (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 34, "en": "thatched roof", "ipa": "θætʃt ruːf", "vi": "Mái lá, mái ngói", "note": "Mái dốc cho nước mưa chảy nhanh. Xưa lợp lá cọ, nay nhiều nhà lợp ngói."},
+      {"x": 32, "y": 70, "en": "window", "ipa": "ˈwɪn.doʊ", "vi": "Cửa sổ", "note": "Cửa sổ nhỏ nhìn ra núi, ra ruộng."},
+      {"x": 60, "y": 76, "en": "main door", "ipa": "meɪn dɔːr", "vi": "Cửa chính", "note": "Cửa chính mở vào gian giữa, nơi đặt bàn thờ và tiếp khách."},
+      {"x": 44, "y": 102, "en": "stilts", "ipa": "stɪlts", "vi": "Cột sàn", "note": "Những cột gỗ to đỡ cả ngôi nhà lên cao khỏi mặt đất."},
+      {"x": 80, "y": 104, "en": "ladder", "ipa": "ˈlæd.ɚ", "vi": "Cầu thang", "note": "Cầu thang gỗ dẫn lên sàn. Khách lên nhà phải cởi giày dép."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "mountain", "ipa": "*ˈmaʊn*.tən", "pos": "n", "icon": "mountain", "mean": "núi", "ex": "Cao Bằng has many **mountains**.", "ex_vi": "Cao Bằng có rất nhiều núi.", "tip": "Tính từ: **mountainous** = nhiều núi."},
+    {"w": "stilt house", "ipa": "*ˈstɪlt* haʊs", "pos": "n", "icon": "nhasan", "mean": "nhà sàn", "ex": "They live in a wooden **stilt house**.", "ex_vi": "Họ sống trong nhà sàn bằng gỗ.", "tip": "**stilts** = cột cao, cũng là cà kheo."},
+    {"w": "ethnic", "ipa": "*ˈeθ*.nɪk", "pos": "adj", "icon": "h-then", "mean": "thuộc dân tộc", "ex": "The Tày are an **ethnic** group in Vietnam.", "ex_vi": "Người Tày là một dân tộc ở Việt Nam.", "tip": "**ethnic group** = dân tộc; **ethnic minority** = dân tộc thiểu số."},
+    {"w": "climb", "ipa": "*klaɪm*", "pos": "v", "icon": "leg", "mean": "leo, trèo", "ex": "We **climb** the hill to the village.", "ex_vi": "Chúng tôi leo dốc vào bản.", "tip": "Chữ **b** câm: /klaɪm/."},
+    {"w": "misty", "ipa": "*ˈmɪs*.ti", "pos": "adj", "icon": "cloud", "mean": "có sương mù", "ex": "The mountains are **misty** in the morning.", "ex_vi": "Buổi sáng núi phủ sương.", "tip": "Danh từ: **mist** = sương mù nhẹ; **fog** = sương mù dày."},
+    {"w": "stream", "ipa": "*striːm*", "pos": "n", "icon": "water", "mean": "con suối", "ex": "A clear **stream** runs by the road.", "ex_vi": "Một con suối trong chảy bên đường.", "tip": "**live stream** = phát trực tiếp."},
+    {"w": "indigo", "ipa": "*ˈɪn*.dɪ.ɡoʊ", "pos": "n", "icon": "aocham", "mean": "màu chàm", "ex": "Her clothes are dyed with **indigo**.", "ex_vi": "Quần áo của bà được nhuộm chàm.", "tip": "Màu chàm: xanh đậm gần tím, một trong bảy màu cầu vồng."},
+    {"w": "warmly", "ipa": "*ˈwɔːrm*.li", "pos": "adv", "icon": "fire", "mean": "nồng hậu, ấm áp", "ex": "She welcomes us **warmly**.", "ex_vi": "Bà đón chúng tôi nồng hậu.", "tip": "Tính từ: **warm**."}
+  ],
+  "facts": [
+    {"vi": "**Then** là loại hình nghi lễ và âm nhạc của người **Tày, Nùng, Thái** ở miền núi phía Bắc. “Then” có nghĩa là **trời**.", "en": "Then is the music and ritual of the Tày, Nùng and Thái."},
+    {"vi": "Người Tày là một trong những dân tộc đông dân nhất Việt Nam, sống nhiều ở **Cao Bằng, Lạng Sơn, Bắc Kạn, Tuyên Quang, Hà Giang**…", "en": "The Tày live in the northern mountains."},
+    {"vi": "Người hát then (thầy then, bà then) vừa **đàn tính**, vừa **hát**, vừa **rung xóc nhạc**.", "en": "A Then singer plays the lute, sings and shakes bells."},
+    {"vi": "Trang phục truyền thống của người Tày là áo **nhuộm chàm**, màu xanh sẫm, đơn giản mà đẹp.", "en": "The Tày wear indigo-dyed clothes."}
+  ],
+  "retell": [
+    {"en": "Bin sees many **mountains**.", "vi": "Bin thấy rất nhiều núi."},
+    {"en": "The mountains are **misty**.", "vi": "Núi phủ sương."},
+    {"en": "They **climb** a small hill.", "vi": "Hai mẹ con leo một con dốc nhỏ."},
+    {"en": "There is a clear **stream**.", "vi": "Có một con suối trong."},
+    {"en": "The Tày are an **ethnic** group.", "vi": "Người Tày là một dân tộc."},
+    {"en": "They live in **stilt houses**.", "vi": "Họ sống trong nhà sàn."},
+    {"en": "Bà Lan wears **indigo** clothes.", "vi": "Bà Lan mặc áo chàm."},
+    {"en": "She welcomes them **warmly**.", "vi": "Bà đón khách nồng hậu."}
+  ],
+  "quiz": [
+    {"icon": "nhasan", "options": ["stilt house", "stream", "climb"], "answer": "stilt house"},
+    {"icon": "mountain", "options": ["indigo", "mountain", "warmly"], "answer": "mountain"},
+    {"icon": "cloud", "options": ["misty", "ethnic", "stream"], "answer": "misty"},
+    {"icon": "water", "options": ["climb", "stream", "mountain"], "answer": "stream"},
+    {"icon": "aocham", "options": ["indigo", "misty", "stilt house"], "answer": "indigo"},
+    {"icon": "fire", "options": ["ethnic", "warmly", "climb"], "answer": "warmly"}
+  ],
+  "tf": [
+    {"en": "“Then” means “heaven” or “sky”.", "vi": "“Then” nghĩa là trời.", "answer": true, "why": "Trong tiếng Tày, **then** là trời."},
+    {"en": "Then belongs to people in the Mekong Delta.", "vi": "Then là của người miền Tây Nam Bộ.", "answer": false, "why": "Then của người **Tày, Nùng, Thái** miền núi phía Bắc."},
+    {"en": "Many Tày people live in stilt houses.", "vi": "Nhiều người Tày sống trong nhà sàn.", "answer": true, "why": "Nhà sàn là nơi ở truyền thống."},
+    {"en": "A Then singer only sings and never plays music.", "vi": "Người hát then chỉ hát, không chơi nhạc.", "answer": false, "why": "Họ còn **đàn tính** và **rung xóc nhạc**."}
+  ],
+  "remember": {"vi": "Then nghĩa là trời: tiếng hát của người Tày, Nùng, Thái vùng núi.", "en": "In the **misty** **mountains**, people sing Then."}
+},
+{
+  "no": 2, "topic": "Nhạc cụ",
+  "title_vi": "Cây đàn tính quả bầu",
+  "title_en": "The Gourd Lute",
+  "cover": [["dan-tinh", 10, 10, 100, 100]], "cover_bg": "warm",
+  "story": [
+    {"text": "Tối đến, bà Lan lấy cây đàn tính trên vách xuống. Bà nói cây đàn là người [companion|8] của bà mấy chục năm rồi.",
+     "alt": "Bà Lan ôm đàn tính",
+     "scene": {"bg": "warm", "items": [["then", 70, 14, 86, 136]]}},
+    {"text": "Bầu đàn làm từ quả bầu [dry|1], cắt ngang rồi bịt mặt bằng một tấm [soundboard|4] gỗ mỏng.",
+     "alt": "Quả bầu khô",
+     "scene": {"bg": "warm", "items": [["gourd", 40, 30, 80, 90], ["wood", 140, 40, 70, 70]]}},
+    {"text": "Cần đàn dài được [carve|2] từ gỗ. Cây đàn hoàn toàn [handmade|3], không có cây nào giống cây nào.",
+     "alt": "Đẽo cần đàn",
+     "scene": {"bg": "warm", "items": [["knife", 40, 40, 70, 70], ["hand", 130, 40, 70, 70]]}},
+    {"text": "Bà [strum|5] nhẹ dây đàn. Tiếng tính tưng tưng, [sweet|6] và trong như nước suối.",
+     "alt": "Bà gảy đàn",
+     "scene": {"bg": "night", "items": [["dan-tinh", 40, 30, 90, 90], ["sound", 140, 40, 70, 70]]}},
+    {"text": "“Với người Tày, đàn tính rất [precious|7]. Đàn để trên cao, không ai được bước qua.”",
+     "alt": "Đàn tính treo trên cao",
+     "scene": {"bg": "warm", "items": [["dan-tinh", 90, 10, 80, 80], ["gold", 30, 70, 60, 60]]}}
+  ],
+  "look": {
+    "title": "đàn tính",
+    "intro": "Đàn tính (tính tẩu) là nhạc cụ chính của then. “Tính” là đàn, “tẩu” là quả bầu. Đàn thường có hai hoặc ba dây.",
+    "figures": [{"art": "dan-tinh", "label": "Đàn tính (hình minh hoạ)", "notes": [
+      {"x": 92, "y": 90, "en": "gourd body", "ipa": "ɡɔːrd ˈbɑː.di", "vi": "Bầu đàn", "note": "Làm từ quả bầu khô, già, cắt bỏ một phần làm hộp cộng hưởng."},
+      {"x": 82, "y": 86, "en": "soundboard", "ipa": "ˈsaʊnd.bɔːrd", "vi": "Mặt đàn", "note": "Mặt đàn bằng gỗ mỏng, giúp tiếng đàn vang."},
+      {"x": 46, "y": 46, "en": "long neck", "ipa": "lɔːŋ nek", "vi": "Cần đàn", "note": "Cần đàn dài, không có phím, người chơi bấm thẳng lên cần."},
+      {"x": 54, "y": 58, "en": "strings", "ipa": "strɪŋz", "vi": "Dây đàn", "note": "Hai hoặc ba dây, xưa làm bằng tơ, nay thường bằng nilon."},
+      {"x": 20, "y": 22, "en": "red tassel", "ipa": "red ˈtæs.əl", "vi": "Tua đỏ", "note": "Nhiều cây đàn có buộc dải vải đỏ hoặc tua ở đầu đàn."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "dry", "ipa": "*draɪ*", "pos": "adj", "icon": "gourd", "mean": "khô", "ex": "The body is made from a **dry** gourd.", "ex_vi": "Bầu đàn làm từ quả bầu khô.", "tip": "Trái nghĩa: **wet**. **dry season** = mùa khô."},
+    {"w": "carve", "ipa": "*kɑːrv*", "pos": "v", "icon": "knife", "mean": "chạm, đẽo, khắc", "ex": "He **carves** the neck from wood.", "ex_vi": "Ông đẽo cần đàn từ gỗ.", "tip": "**wood carving** = chạm khắc gỗ."},
+    {"w": "handmade", "ipa": "ˌhænd.*ˈmeɪd*", "pos": "adj", "icon": "hand", "mean": "làm bằng tay", "ex": "Every lute is **handmade**.", "ex_vi": "Mỗi cây đàn đều làm bằng tay.", "tip": "Trái nghĩa: **machine-made**."},
+    {"w": "soundboard", "ipa": "*ˈsaʊnd*.bɔːrd", "pos": "n", "icon": "wood", "mean": "mặt đàn", "ex": "A thin **soundboard** covers the gourd.", "ex_vi": "Một tấm mặt đàn mỏng bịt quả bầu.", "tip": "**sound** + **board** (tấm ván)."},
+    {"w": "strum", "ipa": "*strʌm*", "pos": "v", "icon": "guitar", "mean": "gảy, quạt (dây đàn)", "ex": "She **strums** the strings softly.", "ex_vi": "Bà gảy dây đàn nhẹ nhàng.", "tip": "**strum a guitar** = quạt đàn guitar."},
+    {"w": "sweet", "ipa": "*swiːt*", "pos": "adj", "icon": "bee", "mean": "ngọt ngào, êm tai", "ex": "The lute has a **sweet** sound.", "ex_vi": "Cây đàn có tiếng ngọt ngào.", "tip": "**sweet** còn là ngọt (vị): **sweet cake**."},
+    {"w": "precious", "ipa": "*ˈpreʃ*.əs", "pos": "adj", "icon": "gold", "mean": "quý giá", "ex": "The lute is very **precious** to her.", "ex_vi": "Cây đàn rất quý với bà.", "tip": "**precious stone** = đá quý."},
+    {"w": "companion", "ipa": "kəm.*ˈpæn*.jən", "pos": "n", "icon": "friends", "mean": "người bạn đồng hành", "ex": "The lute is her lifelong **companion**.", "ex_vi": "Cây đàn là bạn đồng hành cả đời của bà.", "tip": "Nhấn âm giữa: com-**PAN**-ion."}
+  ],
+  "facts": [
+    {"vi": "**Đàn tính** (tính tẩu) có bầu đàn làm từ **quả bầu khô**, cần đàn dài bằng gỗ, không có phím.", "en": "The tính lute has a dry gourd body."},
+    {"vi": "Đàn tính thường có **hai hoặc ba dây**. Tiếng đàn trong, vui, hợp với giọng hát then.", "en": "It usually has two or three strings."},
+    {"vi": "Người Tày quý đàn tính: đàn được **treo nơi cao, sạch sẽ**, không ai được bước qua.", "en": "People keep the lute in a high, clean place."},
+    {"vi": "Ở Lạng Sơn, Cao Bằng vẫn có những **nghệ nhân làm đàn tính** thủ công, chọn từng quả bầu, từng khúc gỗ.", "en": "Some artisans still make the lute by hand."}
+  ],
+  "retell": [
+    {"en": "The lute is bà Lan's **companion**.", "vi": "Cây đàn là bạn đồng hành của bà Lan."},
+    {"en": "It is made from a **dry** gourd.", "vi": "Đàn làm từ quả bầu khô."},
+    {"en": "A thin **soundboard** covers it.", "vi": "Một mặt đàn mỏng bịt lại."},
+    {"en": "The neck is **carved** from wood.", "vi": "Cần đàn đẽo từ gỗ."},
+    {"en": "It is **handmade**.", "vi": "Đàn làm bằng tay."},
+    {"en": "She **strums** the strings.", "vi": "Bà gảy dây đàn."},
+    {"en": "The sound is **sweet**.", "vi": "Tiếng đàn ngọt ngào."},
+    {"en": "The lute is **precious**.", "vi": "Cây đàn rất quý."}
+  ],
+  "quiz": [
+    {"icon": "gourd", "options": ["dry", "sweet", "carve"], "answer": "dry"},
+    {"icon": "knife", "options": ["strum", "carve", "precious"], "answer": "carve"},
+    {"icon": "gold", "options": ["precious", "handmade", "companion"], "answer": "precious"},
+    {"icon": "guitar", "options": ["soundboard", "strum", "dry"], "answer": "strum"},
+    {"icon": "friends", "options": ["sweet", "companion", "carve"], "answer": "companion"},
+    {"icon": "hand", "options": ["handmade", "precious", "strum"], "answer": "handmade"}
+  ],
+  "tf": [
+    {"en": "The body of the tính lute is made from a gourd.", "vi": "Bầu đàn tính làm từ quả bầu.", "answer": true, "why": "“Tẩu” nghĩa là **quả bầu**."},
+    {"en": "The tính lute has twelve strings.", "vi": "Đàn tính có mười hai dây.", "answer": false, "why": "Đàn tính thường có **hai hoặc ba dây**."},
+    {"en": "People should not step over the lute.", "vi": "Không được bước qua đàn tính.", "answer": true, "why": "Đàn tính được coi là vật **quý, linh thiêng**."},
+    {"en": "The tính lute has many frets.", "vi": "Đàn tính có nhiều phím.", "answer": false, "why": "Cần đàn tính **không có phím**."}
+  ],
+  "remember": {"vi": "Quả bầu khô thành cây đàn quý: đàn tính là bạn của người hát then.", "en": "A **dry** gourd becomes a **precious** lute."}
+},
+{
+  "no": 3, "topic": "Nhạc cụ",
+  "title_vi": "Chùm xóc nhạc",
+  "title_en": "The Bell Cluster",
+  "cover": [["xocnhac", 10, 10, 100, 100]], "cover_bg": "warm",
+  "story": [
+    {"text": "Bên cạnh đàn tính, bà Lan còn có một chùm [bell|1] nhỏ bằng [brass|8] vàng óng, gọi là xóc nhạc.",
+     "alt": "Chùm xóc nhạc",
+     "scene": {"bg": "warm", "items": [["xocnhac", 70, 20, 100, 100]]}},
+    {"text": "Bà [tie|3] chùm xóc nhạc vào một sợi dây, có khi đeo vào [wrist|4], có khi buộc vào ngón chân.",
+     "alt": "Buộc xóc nhạc vào dây",
+     "scene": {"bg": "warm", "items": [["rope", 30, 40, 70, 70], ["hand", 130, 40, 70, 70]]}},
+    {"text": "Bà rung nhẹ, chùm nhạc [jingle|2] “xóc xóc, xóc xóc” nghe vui tai.",
+     "alt": "Xóc nhạc kêu leng keng",
+     "scene": {"bg": "night", "items": [["xocnhac", 40, 30, 90, 90], ["sound", 140, 40, 70, 70]]}},
+    {"text": "Tiếng xóc nhạc giúp bà [keep time|5] cho câu hát. Nghe kỹ, nó giống như tiếng vó ngựa đang [gallop|6] trên đường xa.",
+     "alt": "Ngựa phi nước đại",
+     "scene": {"bg": "land", "items": [["horse", 70, 30, 100, 100]]}},
+    {"text": "Bin thử rung xóc nhạc theo bà. Tiếng đàn, tiếng hát, tiếng xóc nhạc hoà vào nhau thật [lively|7].",
+     "alt": "Bin rung xóc nhạc",
+     "scene": {"bg": "night", "items": [["then", 30, 14, 80, 130], ["kid", 140, 80, 42, 66], ["xocnhac", 186, 50, 46, 46]]}}
+  ],
+  "look": {
+    "title": "chùm xóc nhạc",
+    "intro": "Xóc nhạc là chùm nhạc nhỏ bằng đồng. Người hát then rung xóc nhạc để giữ nhịp, có khi buộc vào ngón chân để tay rảnh mà đàn.",
+    "figures": [{"art": "xocnhac", "label": "Chùm xóc nhạc (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 20, "en": "red cord", "ipa": "red kɔːrd", "vi": "Dây đỏ", "note": "Dây vải đỏ để cầm hoặc buộc chùm nhạc."},
+      {"x": 60, "y": 52, "en": "strings", "ipa": "strɪŋz", "vi": "Dây chùm", "note": "Các sợi dây nhỏ nối từng quả nhạc với nhau."},
+      {"x": 46, "y": 80, "en": "brass bells", "ipa": "bræs belz", "vi": "Quả nhạc đồng", "note": "Mỗi quả nhạc là một quả cầu đồng nhỏ có hạt bên trong, rung lên thì kêu."},
+      {"x": 60, "y": 99, "en": "slit", "ipa": "slɪt", "vi": "Khe nhạc", "note": "Khe nhỏ trên quả nhạc giúp tiếng kêu vang và giòn."},
+      {"x": 108, "y": 72, "en": "jingling sound", "ipa": "ˈdʒɪŋ.ɡlɪŋ saʊnd", "vi": "Tiếng xóc", "note": "Tiếng “xóc xóc” đều đặn, như vó ngựa trên đường lên trời."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "bell", "ipa": "*bel*", "pos": "n", "icon": "bell", "mean": "cái chuông, quả nhạc", "ex": "There are many small **bells**.", "ex_vi": "Có nhiều quả nhạc nhỏ.", "tip": "**doorbell** = chuông cửa."},
+    {"w": "jingle", "ipa": "*ˈdʒɪŋ*.ɡəl", "pos": "v", "icon": "xocnhac", "mean": "kêu leng keng", "ex": "The bells **jingle** when she shakes them.", "ex_vi": "Chùm nhạc kêu leng keng khi bà rung.", "tip": "Bài hát quen thuộc: **Jingle Bells**."},
+    {"w": "tie", "ipa": "*taɪ*", "pos": "v", "icon": "rope", "mean": "buộc, cột", "ex": "She **ties** the bells to a cord.", "ex_vi": "Bà buộc chùm nhạc vào sợi dây.", "tip": "Danh từ **tie** = cà vạt."},
+    {"w": "wrist", "ipa": "*rɪst*", "pos": "n", "icon": "hand", "mean": "cổ tay", "ex": "She wears the bells on her **wrist**.", "ex_vi": "Bà đeo chùm nhạc ở cổ tay.", "tip": "Chữ **w** câm. **wristwatch** = đồng hồ đeo tay."},
+    {"w": "keep time", "ipa": "*kiːp* taɪm", "pos": "phr", "icon": "tempo", "mean": "giữ nhịp", "ex": "The bells help her **keep time**.", "ex_vi": "Chùm nhạc giúp bà giữ nhịp.", "tip": "Gần nghĩa: **keep the beat**."},
+    {"w": "gallop", "ipa": "*ˈɡæl*.əp", "pos": "v", "icon": "horse", "mean": "phi nước đại", "ex": "It sounds like a horse **galloping**.", "ex_vi": "Nghe như tiếng ngựa phi.", "tip": "Ngựa đi chậm: **walk**, chạy nhỏ: **trot**, phi nhanh: **gallop**."},
+    {"w": "lively", "ipa": "*ˈlaɪv*.li", "pos": "adj", "icon": "festival", "mean": "sôi nổi, rộn ràng", "ex": "The music is **lively**.", "ex_vi": "Âm nhạc thật rộn ràng.", "tip": "Đuôi **-ly** nhưng là tính từ, không phải trạng từ."},
+    {"w": "brass", "ipa": "*bræs*", "pos": "n", "icon": "gold", "mean": "đồng thau", "ex": "The bells are made of **brass**.", "ex_vi": "Quả nhạc làm bằng đồng thau.", "tip": "**brass band** = ban nhạc kèn đồng."}
+  ],
+  "facts": [
+    {"vi": "**Xóc nhạc** là chùm quả nhạc nhỏ bằng đồng, mỗi quả có hạt bên trong. Rung lên kêu “xóc xóc”.", "en": "The bell cluster is made of small brass bells."},
+    {"vi": "Người hát then có thể **cầm tay**, hoặc **buộc vào ngón chân** để vừa rung nhạc, vừa đàn tính.", "en": "Singers can tie the bells to their toe."},
+    {"vi": "Trong lời then, tiếng xóc nhạc được ví như **tiếng vó ngựa** đưa đoàn quân của thầy then lên trời.", "en": "The bells sound like horses going to heaven."},
+    {"vi": "Đàn tính, xóc nhạc và giọng hát là **bộ ba** không thể thiếu trong một buổi then.", "en": "Lute, bells and voice go together in Then."}
+  ],
+  "retell": [
+    {"en": "Bà Lan has many small **bells**.", "vi": "Bà Lan có nhiều quả nhạc nhỏ."},
+    {"en": "They are made of **brass**.", "vi": "Chúng làm bằng đồng thau."},
+    {"en": "She **ties** them to a cord.", "vi": "Bà buộc chúng vào sợi dây."},
+    {"en": "Sometimes she wears them on her **wrist**.", "vi": "Có khi bà đeo ở cổ tay."},
+    {"en": "The bells **jingle**.", "vi": "Chùm nhạc kêu leng keng."},
+    {"en": "They help her **keep time**.", "vi": "Chúng giúp bà giữ nhịp."},
+    {"en": "They sound like a horse **galloping**.", "vi": "Nghe như tiếng ngựa phi."},
+    {"en": "The music is **lively**.", "vi": "Âm nhạc rộn ràng."}
+  ],
+  "quiz": [
+    {"icon": "xocnhac", "options": ["jingle", "tie", "wrist"], "answer": "jingle"},
+    {"icon": "horse", "options": ["gallop", "brass", "lively"], "answer": "gallop"},
+    {"icon": "rope", "options": ["bell", "tie", "keep time"], "answer": "tie"},
+    {"icon": "bell", "options": ["bell", "wrist", "gallop"], "answer": "bell"},
+    {"icon": "tempo", "options": ["lively", "keep time", "jingle"], "answer": "keep time"},
+    {"icon": "gold", "options": ["brass", "tie", "bell"], "answer": "brass"}
+  ],
+  "tf": [
+    {"en": "Xóc nhạc is a cluster of small brass bells.", "vi": "Xóc nhạc là chùm quả nhạc đồng nhỏ.", "answer": true, "why": "Mỗi quả có hạt bên trong, rung lên thì kêu."},
+    {"en": "The bells can never be tied to the foot.", "vi": "Không bao giờ buộc xóc nhạc vào chân.", "answer": false, "why": "Có thể **buộc vào ngón chân** để tay rảnh đàn."},
+    {"en": "The bell sound is compared to horses' hooves.", "vi": "Tiếng xóc nhạc được ví như tiếng vó ngựa.", "answer": true, "why": "Như vó ngựa đưa đoàn quân then lên trời."},
+    {"en": "Then is sung with a big drum and a horn.", "vi": "Then hát cùng trống lớn và kèn.", "answer": false, "why": "Then dùng **đàn tính** và **xóc nhạc**."}
+  ],
+  "remember": {"vi": "Xóc xóc, xóc xóc: tiếng nhạc như vó ngựa trên đường lên trời.", "en": "The **bells** **jingle** like horses **galloping**."}
+},
+{
+  "no": 4, "topic": "Lời then",
+  "title_vi": "Theo câu hát lên trời",
+  "title_en": "A Song Journey to the Sky",
+  "cover": [["skyroad", 6, 6, 108, 108]], "cover_bg": "night",
+  "story": [
+    {"text": "Bà Lan bắt đầu hát. Mẹ giải thích: lời then kể về một [journey|1] tưởng tượng lên [sky|2].",
+     "alt": "Con đường mây lên trời",
+     "scene": {"bg": "night", "items": [["skyroad", 70, 20, 100, 100]]}},
+    {"text": "Trong lời hát, bà then dẫn một [army|3] âm binh, cưỡi ngựa đi qua núi cao, rừng sâu.",
+     "alt": "Đoàn quân cưỡi ngựa",
+     "scene": {"bg": "forest", "items": [["horse", 30, 50, 80, 80], ["general", 120, 20, 70, 120], ["horse", 170, 60, 70, 70]]}},
+    {"text": "Đoàn phải [cross|4] sông lớn, rồi nhờ chim làm [messenger|5] báo tin lên trời.",
+     "alt": "Chim bay qua sông",
+     "scene": {"bg": "river", "items": [["bird", 90, 20, 70, 70], ["boat", 40, 90, 90, 56]]}},
+    {"text": "Đến nơi, bà then dâng lễ, xin các vị thần [spirit|6] ban [blessing|7]: mùa màng tươi tốt, người nhà mạnh khoẻ.",
+     "alt": "Thần linh trên trời",
+     "scene": {"bg": "land", "items": [["yang", 80, 10, 80, 80], ["offering", 40, 80, 70, 70], ["harvest", 140, 80, 70, 70]]}},
+    {"text": "Mẹ nói: “Đó là [belief|8] xưa của người Tày. Dù tin hay không, lời then vẫn rất đẹp, như một câu chuyện cổ tích bằng thơ.”",
+     "alt": "Mẹ và Bin trò chuyện",
+     "scene": {"bg": "night", "items": [["woman", 40, 30, 62, 108], ["kid", 116, 76, 42, 68], ["moon", 180, 10, 50, 50]]}}
+  ],
+  "look": {
+    "title": "bà then ôm đàn tính",
+    "intro": "Trong buổi then, người hát ngồi trên chiếu, ôm đàn tính, tay hoặc chân rung xóc nhạc, cất lời hát kể chuyện đường lên trời.",
+    "figures": [{"art": "then", "label": "Bà then (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 22, "en": "indigo headscarf", "ipa": "ˈɪn.dɪ.ɡoʊ ˈhed.skɑːrf", "vi": "Khăn chàm", "note": "Khăn chàm vấn đầu, đuôi khăn buông bên tai."},
+      {"x": 60, "y": 96, "en": "silver necklace", "ipa": "ˈsɪl.vɚ ˈnek.ləs", "vi": "Vòng cổ bạc", "note": "Vòng bạc là trang sức quen thuộc của phụ nữ Tày."},
+      {"x": 70, "y": 156, "en": "tính lute", "ipa": "tɪn luːt", "vi": "Đàn tính", "note": "Đàn tính ôm trước ngực, tay phải gảy, tay trái bấm."},
+      {"x": 28, "y": 174, "en": "bell cluster", "ipa": "bel ˈklʌs.tɚ", "vi": "Xóc nhạc", "note": "Chùm nhạc nhỏ rung theo nhịp hát."},
+      {"x": 40, "y": 130, "en": "indigo dress", "ipa": "ˈɪn.dɪ.ɡoʊ dres", "vi": "Áo chàm", "note": "Áo dài chàm cài khuy bên nách phải, kiểu áo truyền thống của phụ nữ Tày."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "journey", "ipa": "*ˈdʒɝː*.ni", "pos": "n", "icon": "skyroad", "mean": "chuyến đi, hành trình", "ex": "The song tells of a **journey** to the sky.", "ex_vi": "Bài hát kể về hành trình lên trời.", "tip": "**journey** thường là chuyến đi dài; **trip** ngắn hơn."},
+    {"w": "sky", "ipa": "*skaɪ*", "pos": "n", "icon": "sky", "mean": "bầu trời", "ex": "They travel up to the **sky**.", "ex_vi": "Họ đi lên trời.", "tip": "**skyscraper** = nhà chọc trời."},
+    {"w": "army", "ipa": "*ˈɑːr*.mi", "pos": "n", "icon": "general", "mean": "đoàn quân, quân đội", "ex": "She leads an **army** in the song.", "ex_vi": "Trong bài hát, bà dẫn một đoàn quân.", "tip": "Số nhiều: **armies**."},
+    {"w": "cross", "ipa": "*krɑːs*", "pos": "v", "icon": "river", "mean": "băng qua, vượt qua", "ex": "They **cross** a wide river.", "ex_vi": "Họ vượt qua một con sông rộng.", "tip": "**cross the road** = băng qua đường."},
+    {"w": "messenger", "ipa": "*ˈmes*.ən.dʒɚ", "pos": "n", "icon": "bird", "mean": "người đưa tin", "ex": "A bird is the **messenger**.", "ex_vi": "Con chim là người đưa tin.", "tip": "Từ gốc: **message** = tin nhắn."},
+    {"w": "spirit", "ipa": "*ˈspɪr*.ɪt", "pos": "n", "icon": "yang", "mean": "thần linh, linh hồn", "ex": "People pray to the **spirits** of the sky.", "ex_vi": "Người ta cầu các vị thần trên trời.", "tip": "**team spirit** = tinh thần đồng đội."},
+    {"w": "blessing", "ipa": "*ˈbles*.ɪŋ", "pos": "n", "icon": "wish", "mean": "phước lành, lời chúc phúc", "ex": "They ask for a good **blessing**.", "ex_vi": "Họ cầu xin phước lành.", "tip": "Động từ: **bless**. **Bless you!** = nói khi ai hắt hơi."},
+    {"w": "belief", "ipa": "bɪ.*ˈliːf*", "pos": "n", "icon": "incense", "mean": "niềm tin, tín ngưỡng", "ex": "This is an old **belief** of the Tày.", "ex_vi": "Đây là tín ngưỡng xưa của người Tày.", "tip": "Động từ: **believe** (đuôi **-ve**)."}
+  ],
+  "facts": [
+    {"vi": "Lời then thường kể về **hành trình lên trời** của thầy then cùng đoàn âm binh, vượt núi, qua sông để dâng lễ và cầu xin.", "en": "Then songs tell of a journey to heaven."},
+    {"vi": "Then được thực hành trong các lễ **cầu an, cầu mùa, mừng thọ, mừng nhà mới**… với mong ước bình an, no đủ.", "en": "Then is performed to pray for peace and good harvests."},
+    {"vi": "Lời then rất giàu hình ảnh: núi, sông, rừng, chim, ngựa… như một **trường ca** của người Tày.", "en": "Then lyrics are full of beautiful images."},
+    {"vi": "Ngày nay ngoài **then nghi lễ**, còn có **then văn nghệ** được biểu diễn trên sân khấu, trong các liên hoan.", "en": "Today, Then is also performed on stage."}
+  ],
+  "retell": [
+    {"en": "The song tells of a **journey**.", "vi": "Bài hát kể về một hành trình."},
+    {"en": "The journey goes up to the **sky**.", "vi": "Hành trình đi lên trời."},
+    {"en": "Bà then leads an **army**.", "vi": "Bà then dẫn một đoàn quân."},
+    {"en": "They **cross** a big river.", "vi": "Họ vượt qua sông lớn."},
+    {"en": "A bird is the **messenger**.", "vi": "Con chim là người đưa tin."},
+    {"en": "They pray to the **spirits**.", "vi": "Họ cầu các vị thần."},
+    {"en": "They ask for a **blessing**.", "vi": "Họ xin phước lành."},
+    {"en": "It is an old **belief**.", "vi": "Đó là một tín ngưỡng xưa."}
+  ],
+  "quiz": [
+    {"icon": "skyroad", "options": ["journey", "army", "belief"], "answer": "journey"},
+    {"icon": "bird", "options": ["cross", "messenger", "spirit"], "answer": "messenger"},
+    {"icon": "yang", "options": ["spirit", "sky", "blessing"], "answer": "spirit"},
+    {"icon": "general", "options": ["army", "journey", "cross"], "answer": "army"},
+    {"icon": "wish", "options": ["belief", "blessing", "messenger"], "answer": "blessing"},
+    {"icon": "river", "options": ["sky", "cross", "army"], "answer": "cross"}
+  ],
+  "tf": [
+    {"en": "Then songs often tell of a journey to heaven.", "vi": "Lời then thường kể về hành trình lên trời.", "answer": true, "why": "Thầy then cùng âm binh vượt núi qua sông lên trời."},
+    {"en": "Then is only sung at funerals.", "vi": "Then chỉ hát trong đám tang.", "answer": false, "why": "Then hát trong lễ **cầu an, cầu mùa, mừng thọ, mừng nhà mới**…"},
+    {"en": "Today Then is also performed on stage.", "vi": "Ngày nay then cũng được biểu diễn trên sân khấu.", "answer": true, "why": "Có **then văn nghệ** bên cạnh then nghi lễ."},
+    {"en": "Then lyrics have no images of nature.", "vi": "Lời then không có hình ảnh thiên nhiên.", "answer": false, "why": "Lời then rất giàu hình ảnh **núi, sông, chim, ngựa**."}
+  ],
+  "remember": {"vi": "Lời then là chuyến đi bằng câu hát, vượt núi qua sông lên tận trời.", "en": "Then is a **journey** to the **sky** in song."}
+},
+{
+  "no": 5, "topic": "Then vui",
+  "title_vi": "Then mừng nhà mới",
+  "title_en": "Then for a New Home",
+  "cover": [["h-then", 10, 8, 100, 110]], "cover_bg": "banlang",
+  "story": [
+    {"text": "Hôm sau, nhà anh Pác trong bản vừa làm xong nhà sàn mới. Cả nhà sắp [move in|4]. Bà Lan được mời đến hát then.",
+     "alt": "Nhà sàn mới",
+     "scene": {"bg": "banlang", "items": [["nhasan", 30, 20, 120, 120], ["then", 160, 20, 70, 120]]}},
+    {"text": "Cả bản kéo đến [celebrate|5]. Ai cũng [congratulate|6] chủ nhà, chúc nhà mới ấm êm.",
+     "alt": "Cả bản đến mừng",
+     "scene": {"bg": "banlang", "items": [["audience", 10, 84, 130, 66], ["clap", 150, 50, 60, 60]]}},
+    {"text": "Bà Lan hát then chúc [happiness|7]: lúa đầy bồ, lợn gà đầy chuồng, con cháu sum vầy.",
+     "alt": "Bà then hát chúc",
+     "scene": {"bg": "warm", "items": [["then", 30, 14, 80, 130], ["happy", 130, 30, 60, 60], ["harvest", 170, 80, 60, 60]]}},
+    {"text": "Bà kể: then còn hát trong [wedding|1], chúc cô [bride|2] và chàng [groom|3] trăm năm hạnh phúc.",
+     "alt": "Cô dâu chú rể",
+     "scene": {"bg": "warm", "items": [["wedding", 90, 10, 60, 60], ["h-then", 40, 60, 80, 88], ["h-kepxoan", 120, 60, 80, 88]]}},
+    {"text": "“Cả khi mừng thọ cho người [elderly|8], bà cũng hát then. Then vui thì ai cũng thích nghe.” Bin cười, vỗ tay theo nhịp xóc nhạc.",
+     "alt": "Mừng thọ ông bà",
+     "scene": {"bg": "warm", "items": [["grandma", 30, 40, 58, 98], ["oldman", 90, 40, 58, 98], ["kid", 160, 80, 40, 64]]}}
+  ],
+  "look": {
+    "title": "bà then",
+    "intro": "Người hát then được cả bản quý trọng. Họ thuộc rất nhiều lời then, biết đàn, biết hát, biết nghi lễ.",
+    "figures": [{"art": "h-then", "label": "Bà then (hình minh hoạ)", "notes": [
+      {"x": 100, "y": 66, "en": "indigo turban", "ipa": "ˈɪn.dɪ.ɡoʊ ˈtɝː.bən", "vi": "Khăn chàm vấn", "note": "Khăn chàm quấn nhiều vòng quanh đầu, gọn gàng."},
+      {"x": 162, "y": 100, "en": "scarf tail", "ipa": "skɑːrf teɪl", "vi": "Đuôi khăn", "note": "Đuôi khăn buông xuống một bên tai."},
+      {"x": 100, "y": 208, "en": "silver rings", "ipa": "ˈsɪl.vɚ rɪŋz", "vi": "Vòng cổ bạc", "note": "Hai vòng bạc trên cổ, vừa đẹp vừa được tin là mang may mắn."},
+      {"x": 120, "y": 212, "en": "side buttons", "ipa": "saɪd ˈbʌt.ənz", "vi": "Vạt áo cài bên", "note": "Áo chàm cài khuy lệch sang bên phải."},
+      {"x": 100, "y": 160, "en": "smiling face", "ipa": "ˈsmaɪ.lɪŋ feɪs", "vi": "Gương mặt hiền", "note": "Trong then vui, người hát tươi cười, giọng hát ấm áp."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "wedding", "ipa": "*ˈwed*.ɪŋ", "pos": "n", "icon": "wedding", "mean": "đám cưới", "ex": "Then is sung at a **wedding**.", "ex_vi": "Then được hát trong đám cưới.", "tip": "**get married** = kết hôn."},
+    {"w": "bride", "ipa": "*braɪd*", "pos": "n", "icon": "h-then", "mean": "cô dâu", "ex": "The **bride** wears a new dress.", "ex_vi": "Cô dâu mặc áo mới.", "tip": "Phù dâu: **bridesmaid**."},
+    {"w": "groom", "ipa": "*ɡruːm*", "pos": "n", "icon": "h-kepxoan", "mean": "chú rể", "ex": "The **groom** smiles happily.", "ex_vi": "Chú rể cười hạnh phúc.", "tip": "Đầy đủ: **bridegroom**."},
+    {"w": "move in", "ipa": "*ˈmuːv* ɪn", "pos": "phr", "icon": "nhasan", "mean": "dọn vào ở", "ex": "They **move in** to their new house.", "ex_vi": "Họ dọn vào nhà mới.", "tip": "Trái nghĩa: **move out** = dọn đi."},
+    {"w": "celebrate", "ipa": "*ˈsel*.ə.breɪt", "pos": "v", "icon": "festival", "mean": "ăn mừng, chúc mừng", "ex": "The whole village comes to **celebrate**.", "ex_vi": "Cả bản đến ăn mừng.", "tip": "Danh từ: **celebration**."},
+    {"w": "congratulate", "ipa": "kən.*ˈɡrætʃ*.ə.leɪt", "pos": "v", "icon": "clap", "mean": "chúc mừng", "ex": "Everyone **congratulates** the family.", "ex_vi": "Mọi người chúc mừng gia đình.", "tip": "Câu chúc: **Congratulations!**"},
+    {"w": "happiness", "ipa": "*ˈhæp*.i.nəs", "pos": "n", "icon": "happy", "mean": "hạnh phúc", "ex": "She sings to wish them **happiness**.", "ex_vi": "Bà hát chúc họ hạnh phúc.", "tip": "Tính từ: **happy**. Đuôi **-ness** tạo danh từ."},
+    {"w": "elderly", "ipa": "*ˈel*.dɚ.li", "pos": "adj", "icon": "grandma", "mean": "cao tuổi", "ex": "Then is sung for **elderly** people's birthdays.", "ex_vi": "Then được hát mừng thọ người cao tuổi.", "tip": "Lịch sự hơn **old**. **the elderly** = người cao tuổi."}
+  ],
+  "facts": [
+    {"vi": "Ngoài nghi lễ cầu cúng, có nhiều **then vui**: mừng nhà mới, mừng thọ, cưới hỏi, mừng em bé đầy tháng.", "en": "Happy Then songs are sung at celebrations."},
+    {"vi": "Lời then chúc thường mong **mùa màng bội thu**, gia súc đầy chuồng, con cháu đông vui.", "en": "The songs wish for good harvests and big families."},
+    {"vi": "Buổi then là dịp **cả bản quây quần**, cùng nghe hát, ăn uống, trò chuyện.", "en": "A Then evening brings the whole village together."},
+    {"vi": "Nhiều làn điệu then vui được đưa lên sân khấu và trở thành bài hát quen thuộc của vùng Việt Bắc.", "en": "Many Then tunes became popular songs."}
+  ],
+  "retell": [
+    {"en": "Anh Pác's family will **move in**.", "vi": "Gia đình anh Pác sắp dọn vào nhà mới."},
+    {"en": "The village comes to **celebrate**.", "vi": "Cả bản đến ăn mừng."},
+    {"en": "Everyone **congratulates** them.", "vi": "Mọi người chúc mừng họ."},
+    {"en": "Bà Lan sings to wish them **happiness**.", "vi": "Bà Lan hát chúc họ hạnh phúc."},
+    {"en": "Then is also sung at a **wedding**.", "vi": "Then cũng được hát trong đám cưới."},
+    {"en": "It wishes the **bride** good luck.", "vi": "Lời hát chúc cô dâu may mắn."},
+    {"en": "It wishes the **groom** good luck too.", "vi": "Và chúc chú rể may mắn nữa."},
+    {"en": "Then is sung for **elderly** people.", "vi": "Then được hát mừng thọ người cao tuổi."}
+  ],
+  "quiz": [
+    {"icon": "wedding", "options": ["wedding", "celebrate", "bride"], "answer": "wedding"},
+    {"icon": "nhasan", "options": ["groom", "move in", "happiness"], "answer": "move in"},
+    {"icon": "clap", "options": ["congratulate", "elderly", "wedding"], "answer": "congratulate"},
+    {"icon": "happy", "options": ["bride", "happiness", "move in"], "answer": "happiness"},
+    {"icon": "grandma", "options": ["elderly", "groom", "celebrate"], "answer": "elderly"},
+    {"icon": "festival", "options": ["congratulate", "celebrate", "bride"], "answer": "celebrate"}
+  ],
+  "tf": [
+    {"en": "Then can be sung to celebrate a new house.", "vi": "Then có thể hát mừng nhà mới.", "answer": true, "why": "Mừng nhà mới là một dịp **then vui**."},
+    {"en": "Then is never sung at weddings.", "vi": "Then không bao giờ hát trong đám cưới.", "answer": false, "why": "Then được hát cả trong **cưới hỏi**."},
+    {"en": "A Then evening brings the village together.", "vi": "Buổi then giúp cả bản quây quần.", "answer": true, "why": "Mọi người cùng nghe hát, ăn uống, trò chuyện."},
+    {"en": "Then songs wish for bad harvests.", "vi": "Lời then chúc mất mùa.", "answer": false, "why": "Lời then chúc **mùa màng bội thu**."}
+  ],
+  "remember": {"vi": "Có then là có vui: mừng nhà mới, mừng đám cưới, mừng thọ.", "en": "Then songs **celebrate** life and wish **happiness**."}
+},
+{
+  "no": 6, "topic": "Di sản",
+  "title_vi": "Các bạn trẻ giữ lửa then",
+  "title_en": "Young People Keep Then Alive",
+  "cover": [["aocham", 10, 10, 100, 100]], "cover_bg": "banlang",
+  "story": [
+    {"text": "Chiều cuối, Bin gặp chị Thảo, một [teenager|1] trong bản, đang tập đàn tính dưới gốc cây.",
+     "alt": "Chị Thảo tập đàn",
+     "scene": {"bg": "banlang", "items": [["then", 40, 20, 80, 130], ["kid", 140, 80, 42, 66]]}},
+    {"text": "Chị học đàn từ bà Lan. Chị nói mình [inherit|2] tiếng đàn từ bà, như bà đã học từ bà của bà.",
+     "alt": "Truyền nghề qua các thế hệ",
+     "scene": {"bg": "warm", "items": [["generations", 60, 20, 110, 110]]}},
+    {"text": "Năm ngoái chị đi thi một [contest|3] hát then đàn tính và đoạt giải. Bin thấy chị giỏi quá!",
+     "alt": "Chị Thảo nhận giải",
+     "scene": {"bg": "stage", "items": [["reward", 80, 30, 80, 80]]}},
+    {"text": "Năm 2019, then được UNESCO đưa vào [list|4] di sản văn hoá phi vật thể đại diện của nhân loại.",
+     "alt": "Bằng di sản",
+     "scene": {"bg": "warm", "items": [["certificate", 70, 20, 100, 100]]}},
+    {"text": "Chị Thảo nói: “Tiếng then [connect|5] người với người, đi thẳng vào [heart|6]. Chị muốn [share|7] nó với các bạn trẻ, để then mãi [alive|8].”",
+     "alt": "Tiếng then nối những trái tim",
+     "scene": {"bg": "banlang", "items": [["heart", 40, 40, 70, 70], ["handshake", 120, 40, 70, 70], ["friends", 176, 40, 60, 60]]}}
+  ],
+  "look": {
+    "title": "áo chàm người Tày",
+    "intro": "Áo chàm là trang phục quen thuộc của người Tày, cũng là trang phục khi hát then. Vải được nhuộm bằng lá chàm nhiều lần cho đến khi xanh sẫm.",
+    "figures": [{"art": "aocham", "label": "Áo chàm (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 70, "en": "indigo cloth", "ipa": "ˈɪn.dɪ.ɡoʊ klɑːθ", "vi": "Vải chàm", "note": "Vải bông nhuộm chàm, càng nhuộm nhiều lần màu càng đậm và bền."},
+      {"x": 72, "y": 36, "en": "side opening", "ipa": "saɪd ˈoʊ.pən.ɪŋ", "vi": "Vạt áo xẻ bên", "note": "Vạt áo chéo từ cổ sang nách phải."},
+      {"x": 84, "y": 56, "en": "silver buttons", "ipa": "ˈsɪl.vɚ ˈbʌt.ənz", "vi": "Khuy bạc", "note": "Hàng khuy nhỏ bằng bạc hoặc vải, cài dọc bên sườn."},
+      {"x": 18, "y": 40, "en": "long sleeves", "ipa": "lɔːŋ sliːvz", "vi": "Tay áo dài", "note": "Tay áo dài, ôm vừa, tiện cho việc đồng áng."},
+      {"x": 60, "y": 100, "en": "red trim", "ipa": "red trɪm", "vi": "Viền đỏ", "note": "Có áo viền một đường màu ở gấu, điểm xuyết cho áo chàm."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "teenager", "ipa": "*ˈtiːn*.eɪ.dʒɚ", "pos": "n", "icon": "kid", "mean": "thiếu niên (13–19 tuổi)", "ex": "Thảo is a **teenager** from the village.", "ex_vi": "Thảo là một thiếu niên trong bản.", "tip": "Từ 13 (**thirteen**) đến 19 (**nineteen**) đều có đuôi **-teen**."},
+    {"w": "inherit", "ipa": "ɪn.*ˈher*.ɪt", "pos": "v", "icon": "generations", "mean": "thừa hưởng, kế thừa", "ex": "She **inherited** the music from her grandma.", "ex_vi": "Chị kế thừa tiếng đàn từ bà.", "tip": "Danh từ: **inheritance**. Gần với **heritage** (di sản)."},
+    {"w": "contest", "ipa": "*ˈkɑːn*.test", "pos": "n", "icon": "reward", "mean": "cuộc thi", "ex": "She won a singing **contest**.", "ex_vi": "Chị đoạt giải một cuộc thi hát.", "tip": "Gần nghĩa: **competition**."},
+    {"w": "list", "ipa": "*lɪst*", "pos": "n", "icon": "scroll", "mean": "danh sách", "ex": "Then is on UNESCO's heritage **list**.", "ex_vi": "Then có trong danh sách di sản của UNESCO.", "tip": "**shopping list** = danh sách mua sắm."},
+    {"w": "connect", "ipa": "kə.*ˈnekt*", "pos": "v", "icon": "handshake", "mean": "kết nối", "ex": "Music **connects** people.", "ex_vi": "Âm nhạc kết nối con người.", "tip": "Danh từ: **connection**."},
+    {"w": "heart", "ipa": "*hɑːrt*", "pos": "n", "icon": "heart", "mean": "trái tim, tấm lòng", "ex": "Then songs touch the **heart**.", "ex_vi": "Lời then chạm đến trái tim.", "tip": "**learn by heart** = học thuộc lòng."},
+    {"w": "share", "ipa": "*ʃer*", "pos": "v", "icon": "friends", "mean": "chia sẻ", "ex": "She wants to **share** Then with young people.", "ex_vi": "Chị muốn chia sẻ then với các bạn trẻ.", "tip": "**share** cũng là chia sẻ bài trên mạng xã hội."},
+    {"w": "alive", "ipa": "ə.*ˈlaɪv*", "pos": "adj", "icon": "flower", "mean": "còn sống, sống động", "ex": "Young people keep Then **alive**.", "ex_vi": "Các bạn trẻ giữ cho then sống mãi.", "tip": "**keep something alive** = giữ cho điều gì còn sống."}
+  ],
+  "facts": [
+    {"vi": "Tháng 12 năm **2019**, UNESCO ghi danh **Thực hành Then của người Tày, Nùng, Thái ở Việt Nam** là di sản văn hoá phi vật thể đại diện của nhân loại.", "en": "Then became world heritage in 2019."},
+    {"vi": "Nhiều địa phương như **Lạng Sơn, Cao Bằng, Bắc Kạn, Tuyên Quang** mở lớp dạy hát then, đàn tính cho thiếu nhi.", "en": "Many provinces teach Then to children."},
+    {"vi": "Các **liên hoan, hội thi hát then đàn tính** được tổ chức để người hát các vùng gặp nhau, học hỏi nhau.", "en": "There are festivals and contests for Then singers."},
+    {"vi": "Nhiều bạn trẻ đưa then lên **mạng xã hội**, kết hợp với nhạc mới, giúp then đến với nhiều người hơn.", "en": "Young people share Then online."}
+  ],
+  "retell": [
+    {"en": "Thảo is a **teenager**.", "vi": "Thảo là một thiếu niên."},
+    {"en": "She **inherited** the music from bà Lan.", "vi": "Chị kế thừa tiếng đàn từ bà Lan."},
+    {"en": "She won a **contest**.", "vi": "Chị đoạt giải một cuộc thi."},
+    {"en": "Then is on the UNESCO **list**.", "vi": "Then có trong danh sách của UNESCO."},
+    {"en": "Then **connects** people.", "vi": "Then kết nối con người."},
+    {"en": "It touches the **heart**.", "vi": "Then chạm đến trái tim."},
+    {"en": "Thảo wants to **share** it.", "vi": "Thảo muốn chia sẻ nó."},
+    {"en": "She wants to keep Then **alive**.", "vi": "Chị muốn giữ cho then sống mãi."}
+  ],
+  "quiz": [
+    {"icon": "reward", "options": ["contest", "list", "share"], "answer": "contest"},
+    {"icon": "generations", "options": ["alive", "inherit", "heart"], "answer": "inherit"},
+    {"icon": "heart", "options": ["heart", "teenager", "connect"], "answer": "heart"},
+    {"icon": "scroll", "options": ["share", "list", "inherit"], "answer": "list"},
+    {"icon": "handshake", "options": ["connect", "contest", "alive"], "answer": "connect"},
+    {"icon": "flower", "options": ["teenager", "alive", "list"], "answer": "alive"}
+  ],
+  "tf": [
+    {"en": "UNESCO recognized Then in 2019.", "vi": "UNESCO ghi danh then năm 2019.", "answer": true, "why": "Tháng 12 năm **2019**."},
+    {"en": "Then only belongs to the Kinh people.", "vi": "Then chỉ là của người Kinh.", "answer": false, "why": "Then là của người **Tày, Nùng, Thái**."},
+    {"en": "Children can learn Then in local classes.", "vi": "Trẻ em có thể học then ở các lớp địa phương.", "answer": true, "why": "Nhiều tỉnh mở **lớp dạy then** cho thiếu nhi."},
+    {"en": "Young people have no interest in Then.", "vi": "Người trẻ không quan tâm đến then.", "answer": false, "why": "Nhiều bạn trẻ học then và **chia sẻ lên mạng**."}
+  ],
+  "remember": {"vi": "Then còn khi người trẻ còn hát.", "en": "Young people keep Then **alive**."}
+}
+]
+}

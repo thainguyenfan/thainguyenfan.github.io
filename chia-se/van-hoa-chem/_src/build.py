@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Dựng các trang "Văn hoá chêm" — truyện chêm tiếng Anh về văn hoá Việt Nam
-(tuồng / hát bội, sau này: hát xoan, cải lương, chèo…).
+(tuồng, cải lương, hát xoan, chèo, rối nước, quan họ, ca trù, nhã nhạc, đờn ca tài tử, hát then, cồng chiêng).
 
 Chạy:  python3 chia-se/van-hoa-chem/_src/build.py
 
@@ -15,7 +15,7 @@ Cú pháp gọn trong lời truyện (giống Cổ tích chêm):
   **word**        chữ in đậm
   {ipa}           IPA trong mẹo: <span class="ipa">/ipa/</span>
 
-Tranh: mỗi cảnh {"bg": "stage" | "dinh" | "backstage" | "forest" | "land" | "night", "items": [[tên, x, y, rộng, cao, tuỳ chọn], ...]}
+Tranh: mỗi cảnh {"bg": "stage" | "dinh" | "backstage" | "forest" | "land" | "night" | "lake" | "citadel" | "hall" | "banlang" | "rong" | …, "items": [[tên, x, y, rộng, cao, tuỳ chọn], ...]}
   trong khung 240×150. tên = id hình (bỏ tiền tố "a-") trong _src/art*.svg (mỗi loại hình một file) hoặc co-tich/_src/art.svg.
   tuỳ chọn: "flip", "rot:-15", "flip rot:10".
 
@@ -143,6 +143,26 @@ BG = {
               '<path d="M0 100 Q60 92 120 98 T240 96 V150 H0 Z" fill="#60A5FA"/>'
               '<path d="M0 104 Q60 96 120 102 T240 100" stroke="#65A30D" stroke-width="8" fill="none"/>'
               '<path d="M30 126 q6 -3 12 0 M120 132 q6 -3 12 0 M200 124 q6 -3 12 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>', ''),
+    'lake': (SKY + '<path d="M-10 92 C30 70 70 66 110 78 C150 64 200 66 250 90 V150 H-10 Z" fill="#84CC16"/>'
+             '<use href="#a-village-gate" x="150" y="40" width="70" height="70"/>'
+             '<path d="M0 100 Q60 92 120 98 T240 96 V150 H0 Z" fill="#7DD3FC"/>'
+             '<path d="M20 120 q8 -4 16 0 M110 130 q8 -4 16 0 M190 118 q8 -4 16 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>', ''),
+    'citadel': (SKY + '<rect y="96" width="240" height="54" fill="#D6D3D1"/><path d="M0 96 H240" stroke="#A8A29E" stroke-width="3"/>'
+                '<use href="#a-ngomon" x="60" y="6" width="120" height="96"/>'
+                '<path d="M0 124 H240 M0 138 H240" stroke="#E7E5E4" stroke-width="1.4"/>', ''),
+    'hall': ('<rect width="240" height="150" fill="#7F1D1D"/>'
+             + ''.join(f'<rect x="{x}" y="0" width="12" height="112" fill="#991B1B"/><path d="M{x} 0 V112 M{x + 12} 0 V112" stroke="#CA8A04" stroke-width="1.4"/>' for x in (16, 112, 212))
+             + '<path d="M0 22 H240" stroke="#CA8A04" stroke-width="5"/>'
+             '<rect y="112" width="240" height="38" fill="#57351F"/><path d="M40 118 H200 L214 146 H26 Z" fill="#DC2626"/>'
+             '<path d="M46 122 H194 L204 142 H36 Z" fill="none" stroke="#FACC15" stroke-width="1.6"/>', LANTERNS),
+    'banlang': (SKY + '<path d="M-10 110 L40 40 L80 90 L130 30 L190 96 L220 60 L250 110 Z" fill="#4D7C0F"/>'
+                '<path d="M-10 120 C40 100 100 98 250 116 V150 H-10 Z" fill="#65A30D"/>'
+                '<path d="M0 132 C60 122 140 124 240 134" stroke="#A3E635" stroke-width="3" fill="none"/>'
+                '<use href="#a-nhasan" x="164" y="58" width="70" height="70"/>', ''),
+    'rong': ('<rect width="240" height="150" fill="#1E1B4B"/>' + STARS +
+             '<path d="M-10 110 C30 90 60 88 100 98 C140 84 190 86 250 104 V150 H-10 Z" fill="#14532D"/>'
+             '<use href="#a-nharong" x="150" y="12" width="84" height="100"/>'
+             '<rect y="118" width="240" height="32" fill="#78350F"/>', ''),
     'forest': ('<rect width="240" height="150" fill="#0F172A"/>' + STARS +
                '<circle cx="196" cy="30" r="14" fill="#FEF3C7"/><circle cx="190" cy="26" r="14" fill="#0F172A"/>'
                '<g fill="#14532D"><path d="M0 120 L20 50 L40 120 Z"/><path d="M28 120 L54 30 L80 120 Z"/><path d="M170 120 L196 40 L222 120 Z"/><path d="M206 120 L226 60 L246 120 Z"/></g>'
@@ -180,6 +200,11 @@ COVER_BG = {
     'pond': '<rect width="120" height="120" fill="#E0F2FE"/><rect y="20" width="120" height="16" fill="#B91C1C"/><path d="M0 84 Q60 76 120 84 V120 H0 Z" fill="#38BDF8"/>',
     'clstage': '<rect width="120" height="120" fill="#BAE6FD"/><path d="M0 80 Q60 70 120 82 V120 H0 Z" fill="#7DD3FC"/><path d="M0 0 H120 V10 Q110 18 100 10 Q90 18 80 10 Q70 18 60 10 Q50 18 40 10 Q30 18 20 10 Q10 18 0 10 Z" fill="#E0A526"/>',
     'river': '<rect width="120" height="120" fill="#E0F2FE"/><path d="M0 84 Q60 76 120 84 V120 H0 Z" fill="#60A5FA"/>',
+    'lake': '<rect width="120" height="120" fill="#E0F2FE"/><path d="M0 70 C30 56 80 56 120 68 V120 H0 Z" fill="#84CC16"/><path d="M0 88 Q60 80 120 88 V120 H0 Z" fill="#7DD3FC"/>',
+    'citadel': '<rect width="120" height="120" fill="#E0F2FE"/><rect y="88" width="120" height="32" fill="#D6D3D1"/>',
+    'hall': '<rect width="120" height="120" fill="#7F1D1D"/><path d="M0 14 H120" stroke="#CA8A04" stroke-width="4"/><rect y="92" width="120" height="28" fill="#57351F"/>',
+    'banlang': '<rect width="120" height="120" fill="#E0F2FE"/><path d="M-10 100 L30 50 L60 84 L90 40 L130 100 Z" fill="#4D7C0F"/><rect y="96" width="120" height="24" fill="#65A30D"/>',
+    'rong': '<rect width="120" height="120" fill="#1E1B4B"/><g fill="#FDE68A"><circle cx="20" cy="22" r="1.4"/><circle cx="96" cy="16" r="1.4"/></g><rect y="96" width="120" height="24" fill="#78350F"/>',
 }
 
 def cover_svg(items, errs, where, label, bg='stage'):

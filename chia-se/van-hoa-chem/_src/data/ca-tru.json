@@ -1,0 +1,460 @@
+{
+"form": {
+  "id": "ca-tru", "order": 7, "icon": "h-daonuong",
+  "name": "Ca trù", "short": "Ca trù", "name_en": "Ca trù chamber singing",
+  "intro": "Lối hát thính phòng tinh tế của người Việt xưa: một đào nương gõ phách, một kép đàn đáy, một quan viên cầm chầu. Theo Bin đi nghe ca trù ở phố cổ Hà Nội: ngắm cỗ phách, cây đàn đáy không đáy, tiếng trống chầu khen chê, những bài hát nói và câu chuyện cứu ca trù."
+},
+"lessons": [
+{
+  "no": 1, "topic": "Không gian",
+  "title_vi": "Đêm ca trù ở phố cổ",
+  "title_en": "A Ca trù Night in the Old Quarter",
+  "cover": [["oldhouse", 6, 16, 108, 96]], "cover_bg": "night",
+  "story": [
+    {"text": "Một [evening|1] mùa thu, mẹ dẫn Bin đến một ngôi nhà cổ ở phố cổ Hà Nội. Trước cửa treo hai chiếc [lantern|2] đỏ.",
+     "alt": "Ngôi nhà cổ có đèn lồng",
+     "scene": {"bg": "night", "items": [["oldhouse", 50, 20, 140, 120], ["woman", 4, 52, 52, 88], ["kid", 196, 86, 36, 58]]}},
+    {"text": "Bên trong có cột [wooden|3] sẫm màu, chiếu hoa trải giữa nhà. Mọi người [gather|4] quanh chiếu, ngồi rất [quiet|5].",
+     "alt": "Khách ngồi quanh chiếu hoa",
+     "scene": {"bg": "hall", "items": [["audience", 10, 90, 100, 60], ["audience", 130, 90, 100, 60]]}},
+    {"text": "Trên chiếu có một [trio|6]: một cô đào nương, một ông kép đàn và một ông quan viên ngồi cạnh trống chầu.",
+     "alt": "Ba người của chiếu ca trù",
+     "scene": {"bg": "hall", "items": [["catru-trio", 50, 10, 140, 140]]}},
+    {"text": "Cô đào nương mặc áo dài, ngồi thẳng lưng, dáng vẻ thật [elegant|7]. Tiếng phách vang lên: chát, chát, tom…",
+     "alt": "Đào nương ngồi gõ phách",
+     "scene": {"bg": "hall", "items": [["daonuong", 76, 10, 88, 140]]}},
+    {"text": "Mẹ thì thầm: “Đây là ca trù, một [art|8] hát rất xưa của người Việt. Nghe ca trù phải lắng lòng con ạ.”",
+     "alt": "Mẹ thì thầm với Bin",
+     "scene": {"bg": "hall", "items": [["woman", 40, 30, 62, 108], ["kid", 116, 76, 42, 68], ["melody", 170, 30, 50, 50]]}}
+  ],
+  "look": {
+    "title": "ngôi nhà nghe ca trù",
+    "intro": "Ca trù xưa được hát ở đình làng, ở nhà riêng hay nhà hát nhỏ, gọi chung là hát nhà tơ, hát cô đầu. Không gian nhỏ, ấm cúng để người nghe thưởng thức từng tiếng hát.",
+    "figures": [{"art": "oldhouse", "label": "Nhà cổ phố cũ (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 44, "en": "tiled roof", "ipa": "taɪld ruːf", "vi": "Mái ngói", "note": "Mái ngói âm dương, hai đầu hồi cong lên."},
+      {"x": 30, "y": 84, "en": "wooden doors", "ipa": "ˈwʊd.ən dɔːrz", "vi": "Cửa bức bàn", "note": "Cửa gỗ nhiều cánh, có thể tháo ra để mở rộng gian nhà khi có khách."},
+      {"x": 10, "y": 66, "en": "lantern", "ipa": "ˈlæn.tɚn", "vi": "Đèn lồng", "note": "Đèn lồng đỏ treo hiên, ánh sáng ấm áp cho đêm hát."},
+      {"x": 60, "y": 104, "en": "doorstep", "ipa": "ˈdɔːr.step", "vi": "Thềm nhà", "note": "Khách bỏ dép ở thềm trước khi bước vào ngồi chiếu."},
+      {"x": 94, "y": 66, "en": "pillar", "ipa": "ˈpɪl.ɚ", "vi": "Cột gỗ", "note": "Cột gỗ lim chắc chắn, càng lâu năm càng sẫm màu."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "evening", "ipa": "*ˈiːv*.nɪŋ", "pos": "n", "icon": "moon", "mean": "buổi tối", "ex": "We listen to Ca trù in the **evening**.", "ex_vi": "Chúng tôi nghe ca trù vào buổi tối.", "tip": "Chỉ có hai âm tiết: **EVE**-ning. **Good evening!** = Chào buổi tối!"},
+    {"w": "lantern", "ipa": "*ˈlæn*.tɚn", "pos": "n", "icon": "lantern", "mean": "đèn lồng", "ex": "Two red **lanterns** hang by the door.", "ex_vi": "Hai chiếc đèn lồng đỏ treo bên cửa.", "tip": "Hội An nổi tiếng với **lanterns**."},
+    {"w": "wooden", "ipa": "*ˈwʊd*.ən", "pos": "adj", "icon": "wood", "mean": "bằng gỗ", "ex": "The house has dark **wooden** pillars.", "ex_vi": "Ngôi nhà có cột gỗ sẫm màu.", "tip": "Danh từ: **wood** = gỗ. Âm /ʊ/ ngắn."},
+    {"w": "gather", "ipa": "*ˈɡæð*.ɚ", "pos": "v", "icon": "friends", "mean": "tụ họp, quây quần", "ex": "People **gather** around the mat.", "ex_vi": "Mọi người quây quần quanh chiếu.", "tip": "**th** đọc /ð/ như **this**. Danh từ: **gathering** = buổi họp mặt."},
+    {"w": "quiet", "ipa": "*ˈkwaɪ*.ət", "pos": "adj", "icon": "ear", "mean": "yên lặng", "ex": "Please be **quiet** and listen.", "ex_vi": "Hãy yên lặng và lắng nghe.", "tip": "Đừng nhầm với **quite** /kwaɪt/ = khá là."},
+    {"w": "trio", "ipa": "*ˈtriː*.oʊ", "pos": "n", "icon": "catru-trio", "mean": "nhóm ba người", "ex": "A Ca trù group is a **trio**.", "ex_vi": "Một nhóm ca trù có ba người.", "tip": "Hai người: **duo**. Bốn người: **quartet**."},
+    {"w": "elegant", "ipa": "*ˈel*.ə.ɡənt", "pos": "adj", "icon": "daonuong", "mean": "thanh lịch, trang nhã", "ex": "The singer looks calm and **elegant**.", "ex_vi": "Cô đào nương trông điềm tĩnh và trang nhã.", "tip": "Nhấn âm đầu: **EL**-e-gant."},
+    {"w": "art", "ipa": "*ɑːrt*", "pos": "n", "icon": "paint", "mean": "nghệ thuật", "ex": "Ca trù is an old **art** of singing.", "ex_vi": "Ca trù là một nghệ thuật hát lâu đời.", "tip": "**artist** = nghệ sĩ. **work of art** = tác phẩm nghệ thuật."}
+  ],
+  "facts": [
+    {"vi": "Ca trù còn có nhiều tên gọi: **hát ả đào**, **hát cô đầu**, **hát nhà tơ**, **hát nhà trò**. Tên “ca trù” gắn với chuyện người nghe thưởng thẻ (trù) cho đào nương hát hay.", "en": "Ca trù has many names, like hát ả đào."},
+    {"vi": "Một chiếu ca trù cơ bản có **ba người**: đào nương (người hát), kép đàn (người chơi đàn đáy) và quan viên (người nghe cầm trống chầu).", "en": "A Ca trù group has three people."},
+    {"vi": "Ca trù có lịch sử nhiều thế kỷ, từng được hát trong cung đình, ở đình làng và nhà riêng ở miền Bắc và Bắc Trung Bộ.", "en": "Ca trù is centuries old."},
+    {"vi": "Ca trù là **hát thính phòng**: không gian nhỏ, người nghe ngồi gần, lắng nghe từng tiếng phách, tiếng đàn.", "en": "Ca trù is chamber music for a small room."}
+  ],
+  "retell": [
+    {"en": "One **evening**, Bin goes to an old house.", "vi": "Một buổi tối, Bin đến một ngôi nhà cổ."},
+    {"en": "Red **lanterns** hang by the door.", "vi": "Đèn lồng đỏ treo bên cửa."},
+    {"en": "Inside, there are **wooden** pillars.", "vi": "Bên trong có cột gỗ."},
+    {"en": "People **gather** around a mat.", "vi": "Mọi người ngồi quanh chiếu."},
+    {"en": "Everyone is **quiet**.", "vi": "Ai cũng yên lặng."},
+    {"en": "A **trio** sits on the mat.", "vi": "Ba người ngồi trên chiếu."},
+    {"en": "The singer is **elegant**.", "vi": "Cô đào nương trang nhã."},
+    {"en": "Ca trù is an old **art**.", "vi": "Ca trù là một nghệ thuật xưa."}
+  ],
+  "quiz": [
+    {"icon": "lantern", "options": ["lantern", "trio", "art"], "answer": "lantern"},
+    {"icon": "catru-trio", "options": ["gather", "trio", "evening"], "answer": "trio"},
+    {"icon": "moon", "options": ["wooden", "quiet", "evening"], "answer": "evening"},
+    {"icon": "wood", "options": ["wooden", "elegant", "lantern"], "answer": "wooden"},
+    {"icon": "paint", "options": ["art", "gather", "quiet"], "answer": "art"},
+    {"icon": "friends", "options": ["elegant", "gather", "trio"], "answer": "gather"}
+  ],
+  "tf": [
+    {"en": "A basic Ca trù group has three people.", "vi": "Một chiếu ca trù cơ bản có ba người.", "answer": true, "why": "Đào nương, kép đàn và quan viên."},
+    {"en": "Ca trù is usually sung in a big stadium.", "vi": "Ca trù thường hát ở sân vận động lớn.", "answer": false, "why": "Ca trù là hát **thính phòng**, hợp với không gian nhỏ."},
+    {"en": "Ca trù is also called hát ả đào.", "vi": "Ca trù còn gọi là hát ả đào.", "answer": true, "why": "Ngoài ra còn có tên hát cô đầu, hát nhà tơ."},
+    {"en": "Ca trù is a new kind of music.", "vi": "Ca trù là một loại nhạc mới.", "answer": false, "why": "Ca trù có lịch sử **nhiều thế kỷ**."}
+  ],
+  "remember": {"vi": "Nghe ca trù phải ngồi gần, lắng lòng, nghe từng tiếng phách.", "en": "Be **quiet** and listen to the **art** of Ca trù."}
+},
+{
+  "no": 2, "topic": "Đào nương",
+  "title_vi": "Đào nương và cỗ phách",
+  "title_en": "The Singer and Her Clapper Block",
+  "cover": [["h-daonuong", 10, 8, 100, 110]], "cover_bg": "hall",
+  "story": [
+    {"text": "Cô đào nương tên Hương. Cô [kneel|1] trên chiếu, lưng thẳng, hai tay để trên một cỗ phách.",
+     "alt": "Cô Hương ngồi trên chiếu",
+     "scene": {"bg": "hall", "items": [["daonuong", 76, 10, 88, 140]]}},
+    {"text": "Phách là một [block|2] bằng tre hay gỗ. Cô cầm hai chiếc [stick|3] nhỏ để gõ.",
+     "alt": "Bàn phách và hai dùi",
+     "scene": {"bg": "warm", "items": [["phach", 70, 20, 100, 100]]}},
+    {"text": "Tay cô [strike|4] phách đều đặn: chát… chát… tom. Tiếng phách giữ nhịp cho câu hát.",
+     "alt": "Tiếng phách vang lên",
+     "scene": {"bg": "hall", "items": [["phach", 30, 40, 80, 80], ["tap", 130, 40, 70, 70]]}},
+    {"text": "Rồi cô cất tiếng hát. Tiếng hát như phát ra từ sâu trong [throat|5], tròn và [smooth|6], có lúc ngân rất lâu.",
+     "alt": "Đào nương cất tiếng hát",
+     "scene": {"bg": "hall", "items": [["h-daonuong", 60, 10, 110, 120], ["sound", 170, 40, 60, 60]]}},
+    {"text": "Mẹ nói: “Vừa hát vừa gõ phách cho khớp là một [skill|7] rất khó. Dáng ngồi phải [graceful|8], không được rung lắc.”",
+     "alt": "Mẹ giải thích cho Bin",
+     "scene": {"bg": "hall", "items": [["woman", 40, 30, 62, 108], ["kid", 120, 76, 42, 68], ["practice", 172, 40, 60, 60]]}}
+  ],
+  "look": {
+    "title": "đào nương",
+    "intro": "Đào nương là người hát chính của ca trù. Cô vừa hát vừa gõ phách, nên phải tập luyện rất lâu năm.",
+    "figures": [{"art": "h-daonuong", "label": "Đào nương (hình minh hoạ)", "notes": [
+      {"x": 100, "y": 64, "en": "headscarf", "ipa": "ˈhed.skɑːrf", "vi": "Khăn vấn", "note": "Tóc vấn gọn trong khăn nhung đen quấn quanh đầu."},
+      {"x": 50, "y": 142, "en": "earrings", "ipa": "ˈɪr.ɪŋz", "vi": "Hoa tai", "note": "Đôi hoa tai nhỏ, trang sức giản dị mà duyên dáng."},
+      {"x": 100, "y": 200, "en": "high collar", "ipa": "haɪ ˈkɑː.lɚ", "vi": "Cổ áo đứng", "note": "Áo dài ngũ thân cổ đứng, kín đáo, trang nghiêm."},
+      {"x": 60, "y": 212, "en": "long dress", "ipa": "lɔːŋ dres", "vi": "Áo dài ngũ thân", "note": "Áo dài năm thân màu trầm hoặc lam, đúng lối trang phục xưa."},
+      {"x": 100, "y": 166, "en": "lips", "ipa": "lɪps", "vi": "Môi", "note": "Đào nương hát có lúc hé môi rất ít, tiếng hát nén trong cổ họng mà vẫn vang."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "kneel", "ipa": "*niːl*", "pos": "v", "icon": "daonuong", "mean": "quỳ, ngồi quỳ", "ex": "The singer **kneels** on the mat.", "ex_vi": "Cô đào nương ngồi quỳ trên chiếu.", "tip": "Chữ **k** câm: đọc /niːl/. Quá khứ: **knelt**."},
+    {"w": "block", "ipa": "*blɑːk*", "pos": "n", "icon": "phach", "mean": "khối, thanh (gỗ, tre)", "ex": "She taps on a bamboo **block**.", "ex_vi": "Cô gõ lên một thanh tre.", "tip": "**block** còn nghĩa là dãy phố: **walk two blocks**."},
+    {"w": "stick", "ipa": "*stɪk*", "pos": "n", "icon": "drumstick", "mean": "que, dùi", "ex": "She holds two small **sticks**.", "ex_vi": "Cô cầm hai chiếc dùi nhỏ.", "tip": "**chopsticks** = đôi đũa. **drumstick** = dùi trống."},
+    {"w": "strike", "ipa": "*straɪk*", "pos": "v", "icon": "tap", "mean": "gõ, đánh", "ex": "She **strikes** the block in rhythm.", "ex_vi": "Cô gõ phách theo nhịp.", "tip": "Quá khứ: **struck**. Nhẹ hơn: **tap**, **knock**."},
+    {"w": "throat", "ipa": "*θroʊt*", "pos": "n", "icon": "voice", "mean": "cổ họng", "ex": "Her voice comes from deep in her **throat**.", "ex_vi": "Tiếng hát phát ra từ sâu trong cổ họng.", "tip": "**th** đọc /θ/: đặt lưỡi giữa hai răng. **sore throat** = đau họng."},
+    {"w": "smooth", "ipa": "*smuːð*", "pos": "adj", "icon": "sound", "mean": "mượt, êm", "ex": "Her singing is soft and **smooth**.", "ex_vi": "Tiếng hát của cô êm và mượt.", "tip": "Đuôi **th** đọc /ð/. **smoothie** = sinh tố."},
+    {"w": "skill", "ipa": "*skɪl*", "pos": "n", "icon": "practice", "mean": "kỹ năng, tài nghệ", "ex": "Singing and tapping together is a hard **skill**.", "ex_vi": "Vừa hát vừa gõ phách là kỹ năng khó.", "tip": "Tính từ: **skilled**, **skillful** = khéo léo."},
+    {"w": "graceful", "ipa": "*ˈɡreɪs*.fəl", "pos": "adj", "icon": "h-daonuong", "mean": "duyên dáng, uyển chuyển", "ex": "She sits in a **graceful** way.", "ex_vi": "Cô ngồi rất duyên dáng.", "tip": "Danh từ: **grace**. Gần nghĩa: **elegant**."}
+  ],
+  "facts": [
+    {"vi": "**Đào nương** (ả đào, cô đầu) là người hát. Đào nương ngồi trên chiếu, vừa hát vừa tự gõ **phách** để giữ nhịp.", "en": "The singer taps the clapper block while singing."},
+    {"vi": "Cỗ phách gồm **bàn phách** (thanh tre hoặc gỗ) và **hai dùi**. Tiếng phách có nhiều kiểu gõ, khớp với từng câu hát.", "en": "The clapper set has one block and two sticks."},
+    {"vi": "Giọng ca trù có lối **nhả chữ**, **ém hơi** rất riêng: tiếng hát tròn, nén trong cổ họng, có khi ngân rất dài.", "en": "Ca trù singers use a special throat technique."},
+    {"vi": "Ngày xưa, các bé gái theo học hát ca trù từ khi còn nhỏ và phải luyện **nhiều năm** mới thành đào nương.", "en": "Singers start learning when they are young."}
+  ],
+  "retell": [
+    {"en": "Cô Hương **kneels** on the mat.", "vi": "Cô Hương ngồi quỳ trên chiếu."},
+    {"en": "In front of her is a bamboo **block**.", "vi": "Trước mặt cô là bàn phách tre."},
+    {"en": "She holds two **sticks**.", "vi": "Cô cầm hai chiếc dùi."},
+    {"en": "She **strikes** the block in rhythm.", "vi": "Cô gõ phách theo nhịp."},
+    {"en": "Her voice comes from her **throat**.", "vi": "Tiếng hát phát ra từ cổ họng."},
+    {"en": "It is round and **smooth**.", "vi": "Tiếng hát tròn và mượt."},
+    {"en": "Singing and tapping is a hard **skill**.", "vi": "Vừa hát vừa gõ là kỹ năng khó."},
+    {"en": "She sits in a **graceful** way.", "vi": "Cô ngồi duyên dáng."}
+  ],
+  "quiz": [
+    {"icon": "phach", "options": ["block", "throat", "skill"], "answer": "block"},
+    {"icon": "drumstick", "options": ["smooth", "stick", "kneel"], "answer": "stick"},
+    {"icon": "voice", "options": ["throat", "graceful", "strike"], "answer": "throat"},
+    {"icon": "practice", "options": ["block", "skill", "smooth"], "answer": "skill"},
+    {"icon": "tap", "options": ["strike", "kneel", "stick"], "answer": "strike"},
+    {"icon": "daonuong", "options": ["throat", "skill", "kneel"], "answer": "kneel"}
+  ],
+  "tf": [
+    {"en": "The Ca trù singer also plays the clapper block.", "vi": "Đào nương cũng là người gõ phách.", "answer": true, "why": "Đào nương **vừa hát vừa gõ phách**."},
+    {"en": "The clapper set has only one stick.", "vi": "Cỗ phách chỉ có một dùi.", "answer": false, "why": "Cỗ phách có **hai dùi** và một bàn phách."},
+    {"en": "Ca trù singers use a special way of holding their breath.", "vi": "Đào nương có lối giữ hơi rất riêng.", "answer": true, "why": "Lối **ém hơi, nhả chữ** là nét riêng của giọng ca trù."},
+    {"en": "Anyone can become a Ca trù singer in one week.", "vi": "Ai cũng có thể thành đào nương trong một tuần.", "answer": false, "why": "Phải luyện **nhiều năm**."}
+  ],
+  "remember": {"vi": "Tay gõ phách, miệng ca: đào nương là linh hồn của chiếu ca trù.", "en": "She **strikes** the **block** and sings."}
+},
+{
+  "no": 3, "topic": "Nhạc cụ",
+  "title_vi": "Cây đàn đáy không đáy",
+  "title_en": "The Lute with No Bottom",
+  "cover": [["dan-day", 10, 10, 100, 100]], "cover_bg": "hall",
+  "story": [
+    {"text": "Ngồi cạnh cô Hương là ông Tư, kép đàn. Ông ôm một cây [lute|1] lạ, cần đàn rất dài.",
+     "alt": "Kép đàn ôm đàn đáy",
+     "scene": {"bg": "hall", "items": [["h-kepdan", 30, 20, 100, 110], ["dan-day", 130, 30, 100, 100]]}},
+    {"text": "Ông chỉ cho Bin: cái [neck|2] dài này có những [fret|3] cao. Đàn có ba dây tơ.",
+     "alt": "Cần đàn và phím đàn",
+     "scene": {"bg": "warm", "items": [["dan-day", 50, 10, 130, 130]]}},
+    {"text": "“Sao gọi là đàn đáy hả ông?” Ông cười, lật đàn lên: thùng đàn hình thang, mặt sau không có [bottom|4]! “Đàn không đáy, nên gọi là đàn đáy đấy cháu.”",
+     "alt": "Ông lật đàn cho Bin xem",
+     "scene": {"bg": "warm", "items": [["h-kepdan", 20, 20, 100, 110], ["dan-day", 110, 40, 90, 90, "flip"], ["kid", 196, 84, 36, 58]]}},
+    {"text": "Ông dùng ngón tay [pluck|5] dây đàn. Tiếng đàn [deep|6], trầm ấm như tiếng thở dài.",
+     "alt": "Ông gảy đàn",
+     "scene": {"bg": "hall", "items": [["hand", 40, 40, 70, 70], ["sound", 130, 40, 70, 70]]}},
+    {"text": "Ông nói: “Kép đàn phải [accompany|7] đào nương, nghe cô hát mà đàn theo, không được lấn át. Đàn với hát cùng một [tune|8].”",
+     "alt": "Đào nương và kép đàn cùng biểu diễn",
+     "scene": {"bg": "hall", "items": [["daonuong", 30, 14, 80, 128], ["h-kepdan", 120, 30, 90, 100]]}}
+  ],
+  "look": {
+    "title": "đàn đáy",
+    "intro": "Đàn đáy là nhạc cụ riêng của ca trù, do kép đàn (nam) chơi. Đàn có cần dài, thùng đàn hình thang và mặt sau để hở.",
+    "figures": [{"art": "dan-day", "label": "Đàn đáy (hình minh hoạ)", "notes": [
+      {"x": 34, "y": 26, "en": "long neck", "ipa": "lɔːŋ nek", "vi": "Cần đàn dài", "note": "Cần đàn rất dài so với thùng đàn, là nét dễ nhận ra nhất của đàn đáy."},
+      {"x": 50, "y": 42, "en": "high frets", "ipa": "haɪ frets", "vi": "Phím cao", "note": "Phím đàn gắn cao trên cần, khoảng mười phím, giúp đàn nắn được nhiều cao độ."},
+      {"x": 60, "y": 56, "en": "three strings", "ipa": "θriː strɪŋz", "vi": "Ba dây tơ", "note": "Ngày xưa dây làm bằng tơ, nay có khi dùng dây nilon."},
+      {"x": 86, "y": 86, "en": "trapezoid body", "ipa": "ˈtræp.ə.zɔɪd ˈbɑː.di", "vi": "Thùng đàn hình thang", "note": "Thùng đàn bằng gỗ, hình thang, mặt sau không bịt kín: “đàn không đáy”."},
+      {"x": 16, "y": 12, "en": "tuning pegs", "ipa": "ˈtuː.nɪŋ peɡz", "vi": "Trục lên dây", "note": "Vặn trục để chỉnh dây cao hay thấp cho hợp giọng đào nương."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "lute", "ipa": "*luːt*", "pos": "n", "icon": "dan-day", "mean": "đàn (loại đàn gảy có cần)", "ex": "The đàn đáy is a long-necked **lute**.", "ex_vi": "Đàn đáy là một loại đàn cần dài.", "tip": "Đọc giống **loot** /luːt/."},
+    {"w": "neck", "ipa": "*nek*", "pos": "n", "icon": "guitar-lom", "mean": "cần đàn; cái cổ", "ex": "The **neck** of this lute is very long.", "ex_vi": "Cần của cây đàn này rất dài.", "tip": "**neck** cũng là cái cổ: **a long neck** = cổ dài."},
+    {"w": "fret", "ipa": "*fret*", "pos": "n", "icon": "dan-kim", "mean": "phím đàn", "ex": "Press the string above the **fret**.", "ex_vi": "Bấm dây trên phím đàn.", "tip": "Phím đàn piano lại gọi là **key**."},
+    {"w": "bottom", "ipa": "*ˈbɑː*.t̬əm", "pos": "n", "icon": "pot", "mean": "đáy", "ex": "This lute has no **bottom**.", "ex_vi": "Cây đàn này không có đáy.", "tip": "Trái nghĩa: **top**. **at the bottom** = ở dưới đáy."},
+    {"w": "pluck", "ipa": "*plʌk*", "pos": "v", "icon": "hand", "mean": "gảy (đàn)", "ex": "He **plucks** the strings with his fingers.", "ex_vi": "Ông gảy dây bằng ngón tay.", "tip": "**pluck** còn nghĩa là hái, nhổ: **pluck a flower**."},
+    {"w": "deep", "ipa": "*diːp*", "pos": "adj", "icon": "sound", "mean": "trầm (âm thanh); sâu", "ex": "The lute has a **deep** sound.", "ex_vi": "Cây đàn có tiếng trầm.", "tip": "Trái nghĩa: **high** (cao), **shallow** (nông)."},
+    {"w": "accompany", "ipa": "ə.*ˈkʌm*.pə.ni", "pos": "v", "icon": "follow", "mean": "đệm đàn; đi cùng", "ex": "He **accompanies** the singer.", "ex_vi": "Ông đệm đàn cho đào nương.", "tip": "Danh từ: **accompaniment** = phần đệm."},
+    {"w": "tune", "ipa": "*tuːn*", "pos": "n", "icon": "melody", "mean": "giai điệu, làn điệu", "ex": "The lute and the voice follow one **tune**.", "ex_vi": "Đàn và giọng hát theo cùng một giai điệu.", "tip": "**in tune** = đúng tông; **out of tune** = lạc tông."}
+  ],
+  "facts": [
+    {"vi": "**Đàn đáy** là nhạc cụ riêng của ca trù, do **kép đàn** chơi. Đàn có ba dây, cần đàn dài và phím cao.", "en": "The đàn đáy has three strings and a long neck."},
+    {"vi": "Tên “đàn đáy” được cho là từ chữ “đàn không đáy”, vì mặt sau thùng đàn để hở.", "en": "Its name means “the lute with no bottom”."},
+    {"vi": "Kép đàn phải **đàn theo** đào nương: nghe giọng hát mà nắn tiếng đàn, khi nâng đỡ, khi đối đáp với câu hát.", "en": "The lute player follows the singer."},
+    {"vi": "Ngoài đàn đáy và phách, ca trù có **trống chầu** do quan viên đánh. Đây là bộ ba nhạc cụ chính của ca trù.", "en": "The three instruments are the lute, the clapper block and the drum."}
+  ],
+  "retell": [
+    {"en": "Ông Tư plays a strange **lute**.", "vi": "Ông Tư chơi một cây đàn lạ."},
+    {"en": "It has a very long **neck**.", "vi": "Đàn có cần rất dài."},
+    {"en": "It has high **frets**.", "vi": "Đàn có phím cao."},
+    {"en": "It has no **bottom**.", "vi": "Đàn không có đáy."},
+    {"en": "He **plucks** the strings.", "vi": "Ông gảy dây đàn."},
+    {"en": "The sound is **deep** and warm.", "vi": "Tiếng đàn trầm ấm."},
+    {"en": "He **accompanies** the singer.", "vi": "Ông đệm đàn cho đào nương."},
+    {"en": "They follow the same **tune**.", "vi": "Họ theo cùng một giai điệu."}
+  ],
+  "quiz": [
+    {"icon": "dan-day", "options": ["lute", "fret", "tune"], "answer": "lute"},
+    {"icon": "hand", "options": ["deep", "pluck", "neck"], "answer": "pluck"},
+    {"icon": "melody", "options": ["bottom", "accompany", "tune"], "answer": "tune"},
+    {"icon": "pot", "options": ["bottom", "lute", "pluck"], "answer": "bottom"},
+    {"icon": "follow", "options": ["neck", "accompany", "deep"], "answer": "accompany"},
+    {"icon": "sound", "options": ["fret", "tune", "deep"], "answer": "deep"}
+  ],
+  "tf": [
+    {"en": "The đàn đáy has three strings.", "vi": "Đàn đáy có ba dây.", "answer": true, "why": "Đàn đáy có **ba dây**, xưa làm bằng tơ."},
+    {"en": "The singer plays the đàn đáy.", "vi": "Đào nương chơi đàn đáy.", "answer": false, "why": "Đàn đáy do **kép đàn** chơi; đào nương gõ phách."},
+    {"en": "The back of the đàn đáy is open.", "vi": "Mặt sau của đàn đáy để hở.", "answer": true, "why": "Vì thế người ta gọi là “đàn không đáy”."},
+    {"en": "The lute player should play louder than the singer.", "vi": "Kép đàn nên đàn to át tiếng hát.", "answer": false, "why": "Kép đàn phải **đàn theo**, nâng đỡ giọng hát."}
+  ],
+  "remember": {"vi": "Đàn đáy không đáy mà tiếng đàn sâu lắng.", "en": "No **bottom**, but a **deep** sound."}
+},
+{
+  "no": 4, "topic": "Quan viên",
+  "title_vi": "Tiếng trống chầu khen chê",
+  "title_en": "The Drum That Praises and Criticizes",
+  "cover": [["drum-chau", 10, 10, 100, 100]], "cover_bg": "hall",
+  "story": [
+    {"text": "Người thứ ba trên chiếu là ông Bảy, một [listener|1] sành ca trù. Người ta gọi ông là quan viên.",
+     "alt": "Ông quan viên bên trống chầu",
+     "scene": {"bg": "hall", "items": [["chau", 30, 10, 200, 140]]}},
+    {"text": "Ông là một [expert|2]: nghe là biết câu nào hay, câu nào dở. Trước mặt ông là chiếc trống chầu nhỏ.",
+     "alt": "Ông Bảy lắng nghe",
+     "scene": {"bg": "hall", "items": [["master", 30, 30, 90, 90], ["drum-chau", 130, 40, 90, 90]]}},
+    {"text": "Khi cô Hương hát một câu thật hay, ông [hit|3] trống “tom” một tiếng [loud|4]. Đó là lời khen, để [encourage|5] người hát.",
+     "alt": "Tiếng trống khen vang lên",
+     "scene": {"bg": "hall", "items": [["drumstick", 40, 40, 60, 60], ["drum-chau", 100, 40, 90, 90], ["cheer", 186, 30, 50, 50]]}},
+    {"text": "Tiếng trống còn là một [signal|6]: báo mở đầu, báo kết thúc, chấm câu cho bài hát.",
+     "alt": "Trống chầu báo hiệu",
+     "scene": {"bg": "hall", "items": [["catru-trio", 60, 10, 120, 120], ["bell", 186, 20, 46, 46]]}},
+    {"text": "Có khi đào nương hát chưa tròn, ông gõ khác đi để [criticize|7] nhẹ nhàng. Mẹ nói: “Tiếng trống chầu là một lời [comment|8] không cần nói.”",
+     "alt": "Mẹ giải thích tiếng trống",
+     "scene": {"bg": "hall", "items": [["woman", 40, 30, 62, 108], ["kid", 120, 76, 42, 68], ["dialogue", 172, 40, 56, 56]]}}
+  ],
+  "look": {
+    "title": "quan viên cầm chầu",
+    "intro": "Quan viên là người nghe sành, ngồi cùng chiếu và đánh trống chầu. Tiếng trống vừa giữ nhịp, vừa khen, vừa chê, như lời bình của người thưởng thức.",
+    "figures": [{"art": "chau", "label": "Người cầm chầu bên trống (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 42, "en": "turban", "ipa": "ˈtɝː.bən", "vi": "Khăn đóng", "note": "Quan viên ăn mặc chỉnh tề, khăn đóng áo dài, như đi dự một buổi lễ."},
+      {"x": 60, "y": 104, "en": "white beard", "ipa": "waɪt bɪrd", "vi": "Râu bạc", "note": "Người cầm chầu thường là người lớn tuổi, nghe nhiều, hiểu sâu."},
+      {"x": 162, "y": 110, "en": "drumstick", "ipa": "ˈdrʌm.stɪk", "vi": "Dùi chầu", "note": "Dùi chầu bằng gỗ, cầm chắc tay để đánh đúng lúc."},
+      {"x": 148, "y": 136, "en": "drumhead", "ipa": "ˈdrʌm.hed", "vi": "Mặt trống", "note": "Đánh vào mặt trống ra tiếng “tom” trầm; đánh vào tang trống ra tiếng “chát” đanh."},
+      {"x": 114, "y": 192, "en": "drum stand", "ipa": "drʌm stænd", "vi": "Giá trống", "note": "Trống chầu nhỏ, đặt ngay trước chỗ ngồi của quan viên."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "listener", "ipa": "*ˈlɪs*.ən.ɚ", "pos": "n", "icon": "ear", "mean": "người nghe", "ex": "He is a very good **listener**.", "ex_vi": "Ông là người nghe rất sành.", "tip": "Chữ **t** câm: **LIS**-en-er."},
+    {"w": "expert", "ipa": "*ˈek*.spɝːt", "pos": "n", "icon": "master", "mean": "chuyên gia, người sành", "ex": "He is an **expert** in Ca trù.", "ex_vi": "Ông là người sành ca trù.", "tip": "**an expert in/on something**."},
+    {"w": "hit", "ipa": "*hɪt*", "pos": "v", "icon": "drumstick", "mean": "đánh", "ex": "He **hits** the drum once.", "ex_vi": "Ông đánh trống một tiếng.", "tip": "Quá khứ vẫn là **hit**. **a hit song** = bài hát ăn khách."},
+    {"w": "loud", "ipa": "*laʊd*", "pos": "adj", "icon": "bigdrum", "mean": "to, vang", "ex": "The drum makes a **loud** sound.", "ex_vi": "Trống kêu một tiếng to.", "tip": "Trái nghĩa: **quiet**, **soft**. **out loud** = thành tiếng."},
+    {"w": "encourage", "ipa": "ɪn.*ˈkɝː*.ɪdʒ", "pos": "v", "icon": "cheer", "mean": "khích lệ, động viên", "ex": "The drum **encourages** the singer.", "ex_vi": "Tiếng trống khích lệ người hát.", "tip": "Danh từ: **encouragement**. Trái nghĩa: **discourage**."},
+    {"w": "signal", "ipa": "*ˈsɪɡ*.nəl", "pos": "n", "icon": "bell", "mean": "tín hiệu, hiệu lệnh", "ex": "One drum beat is a **signal** to start.", "ex_vi": "Một tiếng trống là hiệu lệnh bắt đầu.", "tip": "**traffic signal** = đèn tín hiệu giao thông."},
+    {"w": "criticize", "ipa": "*ˈkrɪt̬*.ə.saɪz", "pos": "v", "icon": "angry", "mean": "phê bình, chê", "ex": "He can **criticize** with his drum.", "ex_vi": "Ông có thể chê bằng tiếng trống.", "tip": "Danh từ: **criticism**; người phê bình: **critic**."},
+    {"w": "comment", "ipa": "*ˈkɑː*.ment", "pos": "n", "icon": "dialogue", "mean": "lời bình, nhận xét", "ex": "Each drum beat is a **comment**.", "ex_vi": "Mỗi tiếng trống là một lời bình.", "tip": "**No comment.** = Miễn bình luận."}
+  ],
+  "facts": [
+    {"vi": "**Quan viên** là người nghe sành ca trù, ngồi cùng chiếu và đánh **trống chầu**. Ngày xưa, quan viên thường là nho sĩ, người am hiểu văn chương.", "en": "The drummer is an expert listener."},
+    {"vi": "Trống chầu có nhiều lối đánh để **khen**: khen câu hát hay, khen tiếng đàn khéo. Cũng có lối đánh để nhắc khi hát chưa đạt.", "en": "The drum can praise or criticize."},
+    {"vi": "Tiếng trống chầu còn dùng để **mở đầu**, **chấm câu** và **kết thúc** bài hát.", "en": "The drum also marks the start and the end."},
+    {"vi": "Ngày xưa, quan viên thưởng cho đào nương hát hay bằng những thẻ tre gọi là **trù**. Đó là một cách giải thích tên gọi “ca trù”.", "en": "Listeners gave bamboo cards to good singers."}
+  ],
+  "retell": [
+    {"en": "Ông Bảy is a good **listener**.", "vi": "Ông Bảy là người nghe sành."},
+    {"en": "He is a Ca trù **expert**.", "vi": "Ông là người sành ca trù."},
+    {"en": "He **hits** the small drum.", "vi": "Ông đánh chiếc trống nhỏ."},
+    {"en": "The sound is **loud**.", "vi": "Tiếng trống to."},
+    {"en": "It **encourages** the singer.", "vi": "Tiếng trống khích lệ người hát."},
+    {"en": "It is also a **signal** to start or stop.", "vi": "Đó cũng là hiệu lệnh bắt đầu hay kết thúc."},
+    {"en": "Sometimes he **criticizes** gently.", "vi": "Có khi ông chê nhẹ nhàng."},
+    {"en": "Each beat is a **comment**.", "vi": "Mỗi tiếng trống là một lời bình."}
+  ],
+  "quiz": [
+    {"icon": "ear", "options": ["listener", "signal", "hit"], "answer": "listener"},
+    {"icon": "cheer", "options": ["loud", "encourage", "expert"], "answer": "encourage"},
+    {"icon": "bell", "options": ["signal", "comment", "criticize"], "answer": "signal"},
+    {"icon": "master", "options": ["hit", "expert", "listener"], "answer": "expert"},
+    {"icon": "angry", "options": ["criticize", "loud", "signal"], "answer": "criticize"},
+    {"icon": "drumstick", "options": ["comment", "encourage", "hit"], "answer": "hit"}
+  ],
+  "tf": [
+    {"en": "The drummer in Ca trù is called quan viên.", "vi": "Người đánh trống chầu là quan viên.", "answer": true, "why": "**Quan viên** là người nghe sành, cầm chầu."},
+    {"en": "The drum is only used to make noise.", "vi": "Trống chầu chỉ để làm ồn.", "answer": false, "why": "Trống chầu dùng để **khen, chê, mở đầu, chấm câu, kết thúc**."},
+    {"en": "“Trù” were bamboo cards given to good singers.", "vi": "“Trù” là thẻ tre thưởng cho người hát hay.", "answer": true, "why": "Đây là một cách giải thích tên gọi “ca trù”."},
+    {"en": "The quan viên sits far away from the singer.", "vi": "Quan viên ngồi rất xa đào nương.", "answer": false, "why": "Quan viên **ngồi cùng chiếu** với đào nương và kép đàn."}
+  ],
+  "remember": {"vi": "Một tiếng trống chầu đúng lúc hơn trăm lời khen.", "en": "One **loud** beat can **encourage** the singer."}
+},
+{
+  "no": 5, "topic": "Hát nói",
+  "title_vi": "Hát nói: thơ thành tiếng hát",
+  "title_en": "Hát nói: When Poems Become Songs",
+  "cover": [["scroll", 14, 10, 92, 100]], "cover_bg": "warm",
+  "story": [
+    {"text": "Giờ nghỉ, ông Bảy mở một cuộn giấy cũ. Trên đó là một bài [poem|1] viết bằng chữ Nôm.",
+     "alt": "Cuộn giấy thơ",
+     "scene": {"bg": "warm", "items": [["scroll", 80, 20, 90, 110], ["master", 10, 40, 70, 70]]}},
+    {"text": "“Bài này của Nguyễn Công Trứ, một [poet|2] rất nổi tiếng. Ông [write|3] nhiều bài để hát ca trù lắm.”",
+     "alt": "Nhà thơ xưa",
+     "scene": {"bg": "warm", "items": [["scholar", 60, 10, 80, 136], ["compose", 150, 40, 70, 70]]}},
+    {"text": "Ông giảng: thể thơ này gọi là hát nói. Mỗi [line|4] dài ngắn khác nhau, các chữ cuối có [rhyme|5] với nhau.",
+     "alt": "Các câu thơ có vần",
+     "scene": {"bg": "warm", "items": [["verse", 50, 30, 80, 80], ["melody", 140, 30, 80, 80]]}},
+    {"text": "Bin hỏi bài thơ có [meaning|6] gì. Ông kể: nhà thơ muốn sống [free|7] như cánh chim, không lo danh lợi.",
+     "alt": "Cánh chim bay tự do",
+     "scene": {"bg": "land", "items": [["bird", 80, 20, 70, 70], ["bird", 150, 40, 40, 40], ["kid", 30, 84, 36, 60]]}},
+    {"text": "Cô Hương hát bài thơ ấy. Bin nhắm mắt nghe, thấy như đang theo một [dream|8] xa xưa.",
+     "alt": "Bin nhắm mắt nghe hát",
+     "scene": {"bg": "night", "items": [["daonuong", 40, 14, 80, 128], ["kid", 140, 80, 40, 64], ["moon", 180, 10, 50, 50]]}}
+  ],
+  "look": {
+    "title": "cuộn thơ hát nói",
+    "intro": "Hát nói là thể thơ, cũng là thể hát quan trọng nhất của ca trù. Nhiều nhà thơ lớn đã viết hát nói để đào nương hát.",
+    "figures": [{"art": "scroll", "label": "Cuộn giấy thơ (hình minh hoạ)", "notes": [
+      {"x": 80, "y": 44, "en": "characters", "ipa": "ˈker.ək.tɚz", "vi": "Chữ Nôm", "note": "Thơ xưa viết bằng chữ Hán hoặc chữ Nôm, đọc từ trên xuống, từ phải sang trái."},
+      {"x": 60, "y": 13, "en": "roller", "ipa": "ˈroʊ.lɚ", "vi": "Trục cuộn", "note": "Trục gỗ hai đầu để cuộn giấy lại cho gọn và bền."},
+      {"x": 76, "y": 92, "en": "red seal", "ipa": "red siːl", "vi": "Con dấu đỏ", "note": "Con dấu son ghi tên hay hiệu của người viết."},
+      {"x": 38, "y": 60, "en": "column", "ipa": "ˈkɑː.ləm", "vi": "Cột chữ", "note": "Mỗi cột chữ là một câu thơ. Câu hát nói có câu dài, câu ngắn."},
+      {"x": 30, "y": 100, "en": "paper", "ipa": "ˈpeɪ.pɚ", "vi": "Giấy dó", "note": "Giấy làm từ vỏ cây dó, mỏng mà dai."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "poem", "ipa": "*ˈpoʊ*.əm", "pos": "n", "icon": "scroll", "mean": "bài thơ", "ex": "This **poem** is very old.", "ex_vi": "Bài thơ này rất xưa.", "tip": "**poetry** = thơ ca (nói chung)."},
+    {"w": "poet", "ipa": "*ˈpoʊ*.ət", "pos": "n", "icon": "scholar", "mean": "nhà thơ", "ex": "Nguyễn Công Trứ was a famous **poet**.", "ex_vi": "Nguyễn Công Trứ là nhà thơ nổi tiếng.", "tip": "Hai âm tiết: **PO**-et."},
+    {"w": "write", "ipa": "*raɪt*", "pos": "v", "icon": "compose", "mean": "viết", "ex": "He **wrote** many songs for Ca trù.", "ex_vi": "Ông viết nhiều bài cho ca trù.", "tip": "Chữ **w** câm. Quá khứ: **wrote**, **written**."},
+    {"w": "line", "ipa": "*laɪn*", "pos": "n", "icon": "verse", "mean": "câu thơ; dòng", "ex": "Each **line** has a different length.", "ex_vi": "Mỗi câu thơ dài ngắn khác nhau.", "tip": "**line** còn là hàng người: **stand in line** = xếp hàng."},
+    {"w": "rhyme", "ipa": "*raɪm*", "pos": "v", "icon": "melody", "mean": "hiệp vần", "ex": "“Cat” and “hat” **rhyme**.", "ex_vi": "“Cat” và “hat” cùng vần.", "tip": "Đọc /raɪm/, chữ **h** câm. Danh từ cũng là **rhyme**."},
+    {"w": "meaning", "ipa": "*ˈmiː*.nɪŋ", "pos": "n", "icon": "idea", "mean": "ý nghĩa", "ex": "What is the **meaning** of this poem?", "ex_vi": "Bài thơ này có ý nghĩa gì?", "tip": "Động từ: **mean**. **meaningful** = có ý nghĩa."},
+    {"w": "free", "ipa": "*friː*", "pos": "adj", "icon": "bird", "mean": "tự do; miễn phí", "ex": "He wanted to live **free** like a bird.", "ex_vi": "Ông muốn sống tự do như chim.", "tip": "**free** cũng là miễn phí: **free ticket** = vé miễn phí."},
+    {"w": "dream", "ipa": "*driːm*", "pos": "n", "icon": "moon", "mean": "giấc mơ", "ex": "The song feels like a **dream**.", "ex_vi": "Bài hát như một giấc mơ.", "tip": "Động từ: **dream of** = mơ về."}
+  ],
+  "facts": [
+    {"vi": "**Hát nói** là thể thơ và thể hát tiêu biểu của ca trù. Bài hát nói thường có 11 câu, câu dài câu ngắn xen nhau, có vần.", "en": "Hát nói is the main poem form of Ca trù."},
+    {"vi": "**Nguyễn Công Trứ** (1778–1858) là nhà thơ viết nhiều bài hát nói nổi tiếng, như “Bài ca ngất ngưởng”.", "en": "Nguyễn Công Trứ wrote many famous hát nói poems."},
+    {"vi": "Nhiều nhà thơ khác cũng viết cho ca trù, như **Cao Bá Quát**, **Dương Khuê**, **Tản Đà**.", "en": "Many great poets wrote for Ca trù."},
+    {"vi": "Vì gắn với thơ văn, ca trù được xem là nơi gặp nhau của **văn chương và âm nhạc**.", "en": "Ca trù brings poetry and music together."}
+  ],
+  "retell": [
+    {"en": "Ông Bảy opens an old **poem**.", "vi": "Ông Bảy mở một bài thơ cũ."},
+    {"en": "It is by a famous **poet**.", "vi": "Bài thơ của một nhà thơ nổi tiếng."},
+    {"en": "He **wrote** many songs for Ca trù.", "vi": "Ông viết nhiều bài cho ca trù."},
+    {"en": "Each **line** is long or short.", "vi": "Mỗi câu dài hoặc ngắn."},
+    {"en": "The last words **rhyme**.", "vi": "Các chữ cuối hiệp vần."},
+    {"en": "Bin asks about the **meaning**.", "vi": "Bin hỏi về ý nghĩa."},
+    {"en": "The poet wanted to be **free**.", "vi": "Nhà thơ muốn được tự do."},
+    {"en": "The song is like a **dream**.", "vi": "Bài hát như một giấc mơ."}
+  ],
+  "quiz": [
+    {"icon": "scroll", "options": ["poem", "dream", "rhyme"], "answer": "poem"},
+    {"icon": "bird", "options": ["line", "free", "poet"], "answer": "free"},
+    {"icon": "idea", "options": ["meaning", "write", "poem"], "answer": "meaning"},
+    {"icon": "scholar", "options": ["dream", "rhyme", "poet"], "answer": "poet"},
+    {"icon": "moon", "options": ["dream", "line", "free"], "answer": "dream"},
+    {"icon": "verse", "options": ["write", "line", "meaning"], "answer": "line"}
+  ],
+  "tf": [
+    {"en": "Hát nói is a poem form used in Ca trù.", "vi": "Hát nói là thể thơ dùng trong ca trù.", "answer": true, "why": "Hát nói là thể thơ và thể hát tiêu biểu của ca trù."},
+    {"en": "Nguyễn Công Trứ was a painter.", "vi": "Nguyễn Công Trứ là hoạ sĩ.", "answer": false, "why": "Ông là **nhà thơ**, viết nhiều bài hát nói."},
+    {"en": "A hát nói poem often has 11 lines.", "vi": "Bài hát nói thường có 11 câu.", "answer": true, "why": "Thể hát nói “đủ khổ” có **11 câu**."},
+    {"en": "Ca trù has nothing to do with poetry.", "vi": "Ca trù không liên quan đến thơ.", "answer": false, "why": "Ca trù gắn chặt với **thơ văn**."}
+  ],
+  "remember": {"vi": "Ca trù là nơi thơ gặp nhạc.", "en": "In Ca trù, a **poem** becomes a song."}
+},
+{
+  "no": 6, "topic": "Bảo tồn",
+  "title_vi": "Cứu lấy ca trù",
+  "title_en": "Saving Ca trù",
+  "cover": [["hourglass", 14, 10, 92, 100]], "cover_bg": "warm",
+  "story": [
+    {"text": "Cuối buổi, cô Hương kể: có thời gian dài ca trù gần như [disappear|2]. Rất ít người còn biết hát.",
+     "alt": "Cô Hương kể chuyện",
+     "scene": {"bg": "hall", "items": [["daonuong", 30, 14, 80, 128], ["cloud", 130, 30, 90, 70]]}},
+    {"text": "Năm 2009, UNESCO đưa ca trù vào danh sách di sản cần bảo vệ [urgent|1]. Ca trù đang gặp [danger|3].",
+     "alt": "Đồng hồ cát và dấu cảnh báo",
+     "scene": {"bg": "warm", "items": [["hourglass", 60, 20, 90, 100], ["danger", 150, 40, 70, 70]]}},
+    {"text": "Các nghệ nhân già như bà Quách Thị Hồ là những [artist|4] lớn. Nhờ băng đĩa [record|5] giọng hát của họ, người sau còn được nghe.",
+     "alt": "Nghệ nhân và chiếc micro",
+     "scene": {"bg": "hall", "items": [["h-daonuong", 30, 20, 100, 110], ["mic", 140, 40, 70, 70]]}},
+    {"text": "Ngày nay có nhiều [club|6] ca trù. Các bạn [student|7] trẻ tìm đến học gõ phách, học hát.",
+     "alt": "Các bạn trẻ học ca trù",
+     "scene": {"bg": "warm", "items": [["team", 20, 30, 90, 90], ["phach", 130, 50, 80, 80]]}},
+    {"text": "Bin vui lắm. Cô Hương nói: “Ca trù đang được [revive|8] từng chút một. Cô có [hope|9] là các con sẽ yêu ca trù.”",
+     "alt": "Bông hoa nở lại",
+     "scene": {"bg": "warm", "items": [["flower", 40, 40, 70, 70], ["kid", 120, 78, 42, 68], ["wish", 170, 30, 60, 60]]}}
+  ],
+  "look": {
+    "title": "đào nương bên chiếu hát",
+    "intro": "Hình ảnh đào nương ngồi gõ phách đã thành biểu tượng của ca trù. Mỗi chi tiết đều có ý nghĩa riêng.",
+    "figures": [{"art": "daonuong", "label": "Đào nương ngồi gõ phách (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 22, "en": "headscarf", "ipa": "ˈhed.skɑːrf", "vi": "Khăn vấn", "note": "Khăn vấn gọn gàng, nét đẹp trang nghiêm của phụ nữ xưa."},
+      {"x": 60, "y": 157, "en": "clapper block", "ipa": "ˈklæp.ɚ blɑːk", "vi": "Bàn phách", "note": "Bàn phách đặt trước mặt, gõ theo từng câu hát."},
+      {"x": 38, "y": 146, "en": "single stick", "ipa": "ˈsɪŋ.ɡəl stɪk", "vi": "Dùi phách", "note": "Đào nương cầm dùi phách ở hai tay, mỗi tay gõ một kiểu."},
+      {"x": 30, "y": 130, "en": "long sleeves", "ipa": "lɔːŋ sliːvz", "vi": "Tay áo dài", "note": "Áo dài ngũ thân tay dài, kín đáo."},
+      {"x": 100, "y": 188, "en": "flower mat", "ipa": "ˈflaʊ.ɚ mæt", "vi": "Chiếu hoa", "note": "Ca trù hát trên chiếu, nên người ta nói “chiếu ca trù”."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "urgent", "ipa": "*ˈɝː*.dʒənt", "pos": "adj", "icon": "hourglass", "mean": "khẩn cấp, cấp bách", "ex": "Ca trù needs **urgent** help.", "ex_vi": "Ca trù cần được giúp đỡ khẩn cấp.", "tip": "Danh từ: **urgency**. **urgently** = gấp."},
+    {"w": "disappear", "ipa": "ˌdɪs.ə.*ˈpɪr*", "pos": "v", "icon": "cloud", "mean": "biến mất", "ex": "Ca trù almost **disappeared**.", "ex_vi": "Ca trù gần như biến mất.", "tip": "**dis-** + **appear** (xuất hiện). Nhấn âm cuối."},
+    {"w": "danger", "ipa": "*ˈdeɪn*.dʒɚ", "pos": "n", "icon": "danger", "mean": "mối nguy", "ex": "The art is in **danger**.", "ex_vi": "Môn nghệ thuật này đang gặp nguy.", "tip": "Tính từ: **dangerous**. **in danger** = đang gặp nguy hiểm."},
+    {"w": "artist", "ipa": "*ˈɑːr*.t̬ɪst", "pos": "n", "icon": "daonuong", "mean": "nghệ sĩ, nghệ nhân", "ex": "Quách Thị Hồ was a great **artist**.", "ex_vi": "Quách Thị Hồ là một nghệ sĩ lớn.", "tip": "Từ gốc: **art**. Nghệ nhân dân gian: **folk artist**."},
+    {"w": "record", "ipa": "rɪ.*ˈkɔːrd*", "pos": "v", "icon": "mic", "mean": "ghi âm, thu lại", "ex": "They **recorded** her voice.", "ex_vi": "Họ đã ghi âm giọng hát của bà.", "tip": "Động từ nhấn sau: re-**CORD**; danh từ nhấn trước: **REC**-ord."},
+    {"w": "club", "ipa": "*klʌb*", "pos": "n", "icon": "team", "mean": "câu lạc bộ", "ex": "She teaches at a Ca trù **club**.", "ex_vi": "Cô dạy ở một câu lạc bộ ca trù.", "tip": "**join a club** = tham gia câu lạc bộ."},
+    {"w": "student", "ipa": "*ˈstuː*.dənt", "pos": "n", "icon": "study", "mean": "học sinh, học trò", "ex": "Young **students** learn to sing.", "ex_vi": "Các học trò trẻ học hát.", "tip": "Âm /uː/ dài: **STU**-dent."},
+    {"w": "revive", "ipa": "rɪ.*ˈvaɪv*", "pos": "v", "icon": "flower", "mean": "làm sống lại, phục hồi", "ex": "People work to **revive** Ca trù.", "ex_vi": "Mọi người cùng làm sống lại ca trù.", "tip": "Danh từ: **revival** = sự hồi sinh."},
+    {"w": "hope", "ipa": "*hoʊp*", "pos": "n", "icon": "wish", "mean": "niềm hy vọng", "ex": "Young singers bring **hope**.", "ex_vi": "Các ca sĩ trẻ mang lại hy vọng.", "tip": "Động từ: **I hope so** = mong là vậy."}
+  ],
+  "facts": [
+    {"vi": "Năm **2009**, UNESCO đưa ca trù vào **Danh sách di sản văn hoá phi vật thể cần được bảo vệ khẩn cấp**.", "en": "In 2009, Ca trù was put on UNESCO's urgent list."},
+    {"vi": "Nghệ sĩ nhân dân **Quách Thị Hồ** (1909–2001) là một trong những giọng ca trù xuất sắc nhất. Băng ghi âm của bà là tài liệu quý cho người học.", "en": "Quách Thị Hồ was a great Ca trù singer."},
+    {"vi": "Có thời gian dài ca trù vắng bóng. Khi được tìm lại, chỉ còn ít nghệ nhân lớn tuổi biết hát và biết đàn.", "en": "For a long time, very few people could sing Ca trù."},
+    {"vi": "Ngày nay có nhiều **câu lạc bộ, giáo phường ca trù** ở Hà Nội và các tỉnh, dạy cho người trẻ.", "en": "Today, many clubs teach Ca trù to young people."}
+  ],
+  "retell": [
+    {"en": "Ca trù almost **disappeared**.", "vi": "Ca trù gần như biến mất."},
+    {"en": "It needed **urgent** help.", "vi": "Ca trù cần được giúp đỡ khẩn cấp."},
+    {"en": "It was in **danger**.", "vi": "Ca trù gặp nguy."},
+    {"en": "Old **artists** kept the songs.", "vi": "Các nghệ nhân già giữ lại những bài hát."},
+    {"en": "People **recorded** their voices.", "vi": "Người ta ghi âm giọng hát của họ."},
+    {"en": "Now there are many Ca trù **clubs**.", "vi": "Nay có nhiều câu lạc bộ ca trù."},
+    {"en": "Young **students** come to learn.", "vi": "Các học trò trẻ đến học."},
+    {"en": "Ca trù is being **revived**. There is **hope**.", "vi": "Ca trù đang hồi sinh. Có hy vọng."}
+  ],
+  "quiz": [
+    {"icon": "hourglass", "options": ["urgent", "club", "hope"], "answer": "urgent"},
+    {"icon": "mic", "options": ["revive", "record", "artist"], "answer": "record"},
+    {"icon": "cloud", "options": ["disappear", "student", "danger"], "answer": "disappear"},
+    {"icon": "team", "options": ["club", "urgent", "record"], "answer": "club"},
+    {"icon": "flower", "options": ["hope", "revive", "artist"], "answer": "revive"},
+    {"icon": "danger", "options": ["student", "danger", "disappear"], "answer": "danger"}
+  ],
+  "tf": [
+    {"en": "Ca trù is on UNESCO's list of heritage in need of urgent safeguarding.", "vi": "Ca trù thuộc danh sách di sản cần bảo vệ khẩn cấp.", "answer": true, "why": "UNESCO ghi danh năm **2009**."},
+    {"en": "Ca trù was always very popular and never in danger.", "vi": "Ca trù luôn phổ biến, chưa bao giờ gặp nguy.", "answer": false, "why": "Có thời gian dài ca trù **gần như biến mất**."},
+    {"en": "Quách Thị Hồ was a famous Ca trù singer.", "vi": "Quách Thị Hồ là giọng ca trù nổi tiếng.", "answer": true, "why": "Bà là Nghệ sĩ nhân dân, giọng ca trù xuất sắc."},
+    {"en": "Young people today cannot join Ca trù clubs.", "vi": "Người trẻ ngày nay không thể vào câu lạc bộ ca trù.", "answer": false, "why": "Có nhiều **câu lạc bộ** mở cửa cho người trẻ."}
+  ],
+  "remember": {"vi": "Di sản chỉ sống khi còn người hát, người nghe.", "en": "Young **students** bring **hope** to Ca trù."}
+}
+]
+}

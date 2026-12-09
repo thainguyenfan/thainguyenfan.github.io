@@ -1,0 +1,458 @@
+{
+"form": {
+  "id": "nha-nhac", "order": 8, "icon": "h-nhaccong",
+  "name": "Nhã nhạc cung đình Huế", "short": "Nhã nhạc", "name_en": "Huế royal court music",
+  "intro": "Âm nhạc trang nghiêm của triều Nguyễn, vang lên trong các lễ lớn ở kinh thành Huế. Theo Bin ra Huế: qua cổng Ngọ Môn, gặp các nhạc công áo đỏ, nghe đại nhạc và tiểu nhạc, xem múa đèn hoa, tìm hiểu lễ tế Nam Giao và di sản đầu tiên của Việt Nam được UNESCO vinh danh."
+},
+"lessons": [
+{
+  "no": 1, "topic": "Kinh thành",
+  "title_vi": "Qua cổng Ngọ Môn",
+  "title_en": "Through the Noon Gate",
+  "cover": [["ngomon", 6, 10, 108, 100]], "cover_bg": "citadel",
+  "story": [
+    {"text": "Hè này, bố mẹ đưa Bin ra Huế. Bố kể: Huế từng là [capital|1] của Việt Nam hơn một trăm năm.",
+     "alt": "Cả nhà đến Huế",
+     "scene": {"bg": "land", "items": [["man", 20, 44, 58, 98], ["woman", 76, 46, 54, 94], ["kid", 128, 86, 36, 58], ["crown", 176, 30, 56, 56]]}},
+    {"text": "Trước mặt là [citadel|2] Huế với cổng Ngọ Môn cao sừng sững, mái vàng rực rỡ.",
+     "alt": "Cổng Ngọ Môn",
+     "scene": {"bg": "citadel", "items": [["kid", 196, 92, 32, 52]]}},
+    {"text": "Cô [guide|7] dẫn đoàn [visitor|8] đi vào trong, vừa đi vừa kể chuyện.",
+     "alt": "Hướng dẫn viên dẫn đoàn khách",
+     "scene": {"bg": "citadel", "items": [["woman", 20, 50, 54, 92], ["audience", 90, 90, 140, 60]]}},
+    {"text": "“Ngày xưa, [emperor|3] nhà Nguyễn sống ở đây. Triều đại này, hay [dynasty|4] Nguyễn, có mười ba đời vua.”",
+     "alt": "Vua triều Nguyễn",
+     "scene": {"bg": "hall", "items": [["emperor", 80, 10, 80, 136]]}},
+    {"text": "“Trong cung có một dàn nhạc [royal|5] chuyên chơi trong các lễ lớn. Đó là nhã nhạc, một phần quan trọng trong [history|6] Huế.”",
+     "alt": "Dàn nhạc cung đình",
+     "scene": {"bg": "hall", "items": [["orchestra", 50, 10, 140, 140]]}}
+  ],
+  "look": {
+    "title": "cổng Ngọ Môn",
+    "intro": "Ngọ Môn là cổng chính phía nam của Hoàng thành Huế, xây năm 1833 dưới thời vua Minh Mạng. Trên cổng là lầu Ngũ Phụng.",
+    "figures": [{"art": "ngomon", "label": "Ngọ Môn (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 20, "en": "golden roof", "ipa": "ˈɡoʊl.dən ruːf", "vi": "Mái ngói vàng", "note": "Ngói lưu ly màu vàng, màu dành cho vua."},
+      {"x": 32, "y": 58, "en": "red pillars", "ipa": "red ˈpɪl.ɚz", "vi": "Cột sơn son", "note": "Lầu trên cổng có nhiều cột gỗ sơn son thếp vàng."},
+      {"x": 60, "y": 98, "en": "central gate", "ipa": "ˈsen.trəl ɡeɪt", "vi": "Cửa giữa", "note": "Cửa giữa ngày xưa chỉ dành cho vua đi."},
+      {"x": 24, "y": 103, "en": "side gate", "ipa": "saɪd ɡeɪt", "vi": "Cửa bên", "note": "Các cửa hai bên dành cho quan lại, quân lính."},
+      {"x": 100, "y": 80, "en": "stone base", "ipa": "stoʊn beɪs", "vi": "Đài cổng bằng đá", "note": "Phần đế cổng xây bằng gạch đá, rất dày và chắc chắn."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "capital", "ipa": "*ˈkæp*.ə.t̬əl", "pos": "n", "icon": "crown", "mean": "thủ đô, kinh đô", "ex": "Huế was the **capital** of Vietnam.", "ex_vi": "Huế từng là kinh đô của Việt Nam.", "tip": "**capital letter** = chữ in hoa."},
+    {"w": "citadel", "ipa": "*ˈsɪt̬*.ə.del", "pos": "n", "icon": "ngomon", "mean": "kinh thành, thành luỹ", "ex": "The Huế **Citadel** is very big.", "ex_vi": "Kinh thành Huế rất rộng.", "tip": "Chữ **c** đầu đọc /s/: **SIT**-a-del."},
+    {"w": "emperor", "ipa": "*ˈem*.pɚ.ɚ", "pos": "n", "icon": "emperor", "mean": "hoàng đế, vua", "ex": "The **emperor** lived in the palace.", "ex_vi": "Hoàng đế sống trong cung.", "tip": "Hoàng hậu: **empress**. Đế quốc: **empire**."},
+    {"w": "dynasty", "ipa": "*ˈdaɪ*.nə.sti", "pos": "n", "icon": "generations", "mean": "triều đại", "ex": "The Nguyễn **dynasty** had thirteen kings.", "ex_vi": "Triều Nguyễn có mười ba đời vua.", "tip": "Nhấn âm đầu: **DY**-nas-ty."},
+    {"w": "royal", "ipa": "*ˈrɔɪ*.əl", "pos": "adj", "icon": "h-emperor", "mean": "thuộc về hoàng gia", "ex": "This is **royal** music.", "ex_vi": "Đây là âm nhạc hoàng gia.", "tip": "**royal family** = hoàng gia."},
+    {"w": "history", "ipa": "*ˈhɪs*.t̬ɚ.i", "pos": "n", "icon": "scroll", "mean": "lịch sử", "ex": "Huế has a long **history**.", "ex_vi": "Huế có lịch sử lâu đời.", "tip": "Tính từ: **historic** (có ý nghĩa lịch sử), **historical**."},
+    {"w": "guide", "ipa": "*ɡaɪd*", "pos": "n", "icon": "introduce", "mean": "hướng dẫn viên", "ex": "Our **guide** tells many stories.", "ex_vi": "Hướng dẫn viên kể nhiều chuyện.", "tip": "**tour guide**. Chữ **u** câm: /ɡaɪd/."},
+    {"w": "visitor", "ipa": "*ˈvɪz*.ɪ.t̬ɚ", "pos": "n", "icon": "ticket", "mean": "du khách, khách tham quan", "ex": "Many **visitors** come to Huế.", "ex_vi": "Nhiều du khách đến Huế.", "tip": "Từ gốc: **visit**. Gần nghĩa: **tourist**."}
+  ],
+  "facts": [
+    {"vi": "Huế là **kinh đô** của triều Nguyễn từ năm 1802 đến 1945. Triều Nguyễn có **13 đời vua**, là triều đại phong kiến cuối cùng của Việt Nam.", "en": "Huế was the capital of the Nguyễn dynasty."},
+    {"vi": "**Ngọ Môn** là cổng chính của Hoàng thành, xây năm 1833. Cửa giữa chỉ dành cho vua.", "en": "The Noon Gate is the main gate of the Imperial City."},
+    {"vi": "Quần thể di tích **Cố đô Huế** được UNESCO ghi danh là di sản văn hoá thế giới năm **1993**.", "en": "The Huế monuments became world heritage in 1993."},
+    {"vi": "**Nhã nhạc** nghĩa là “âm nhạc thanh nhã”, là nhạc chính thức của triều đình, dùng trong các lễ lớn.", "en": "Nhã nhạc means “elegant music”."}
+  ],
+  "retell": [
+    {"en": "Huế was once the **capital**.", "vi": "Huế từng là kinh đô."},
+    {"en": "Bin sees the Huế **Citadel**.", "vi": "Bin thấy kinh thành Huế."},
+    {"en": "A **guide** leads the group.", "vi": "Một hướng dẫn viên dẫn đoàn."},
+    {"en": "There are many **visitors**.", "vi": "Có rất nhiều du khách."},
+    {"en": "The **emperor** lived here.", "vi": "Hoàng đế từng sống ở đây."},
+    {"en": "The Nguyễn **dynasty** had 13 kings.", "vi": "Triều Nguyễn có 13 đời vua."},
+    {"en": "There was a **royal** orchestra.", "vi": "Có một dàn nhạc hoàng gia."},
+    {"en": "Nhã nhạc is part of Huế's **history**.", "vi": "Nhã nhạc là một phần lịch sử Huế."}
+  ],
+  "quiz": [
+    {"icon": "ngomon", "options": ["citadel", "guide", "royal"], "answer": "citadel"},
+    {"icon": "emperor", "options": ["visitor", "emperor", "history"], "answer": "emperor"},
+    {"icon": "scroll", "options": ["capital", "dynasty", "history"], "answer": "history"},
+    {"icon": "crown", "options": ["capital", "guide", "citadel"], "answer": "capital"},
+    {"icon": "ticket", "options": ["royal", "visitor", "emperor"], "answer": "visitor"},
+    {"icon": "introduce", "options": ["guide", "history", "dynasty"], "answer": "guide"}
+  ],
+  "tf": [
+    {"en": "Huế was the capital of the Nguyễn dynasty.", "vi": "Huế là kinh đô triều Nguyễn.", "answer": true, "why": "Từ năm **1802 đến 1945**."},
+    {"en": "The Nguyễn dynasty had 30 kings.", "vi": "Triều Nguyễn có 30 đời vua.", "answer": false, "why": "Triều Nguyễn có **13** đời vua."},
+    {"en": "The middle door of the Noon Gate was for the king.", "vi": "Cửa giữa Ngọ Môn dành cho vua.", "answer": true, "why": "Quan lại và quân lính đi các cửa bên."},
+    {"en": "Nhã nhạc was music for the markets.", "vi": "Nhã nhạc là nhạc ở chợ.", "answer": false, "why": "Nhã nhạc là nhạc **triều đình**, dùng trong các lễ lớn."}
+  ],
+  "remember": {"vi": "Huế là kinh đô xưa, nơi nhã nhạc vang lên trong cung đình.", "en": "Nhã nhạc is the **royal** music of Huế."}
+},
+{
+  "no": 2, "topic": "Nhạc công",
+  "title_vi": "Âm nhạc của triều đình",
+  "title_en": "Music of the Royal Court",
+  "cover": [["h-nhaccong", 10, 8, 100, 110]], "cover_bg": "hall",
+  "story": [
+    {"text": "Ở nhà hát Duyệt Thị Đường, Bin được xem nhã nhạc. Cô hướng dẫn nói đây là nhạc của [court|1], tức triều đình.",
+     "alt": "Nhà hát trong cung",
+     "scene": {"bg": "hall", "items": [["kid", 100, 86, 40, 64]]}},
+    {"text": "Trên sân khấu, cả một [orchestra|2] ngồi thành hàng, mỗi người cầm một nhạc cụ.",
+     "alt": "Dàn nhạc cung đình",
+     "scene": {"bg": "hall", "items": [["orchestra", 50, 10, 140, 140]]}},
+    {"text": "Các nhạc công mặc [uniform|7] giống nhau: áo đỏ, mũ đen. Trông rất [formal|3].",
+     "alt": "Nhạc công áo đỏ mũ đen",
+     "scene": {"bg": "hall", "items": [["nhaccong", 30, 10, 80, 136], ["nhaccong", 130, 10, 80, 136]]}},
+    {"text": "Ngày xưa, nhã nhạc chỉ chơi trong các [ritual|4] lớn: lễ đăng quang, lễ tế trời đất, ngày vua thiết triều. Không khí rất [solemn|5].",
+     "alt": "Lễ lớn trong cung",
+     "scene": {"bg": "hall", "items": [["emperor", 90, 10, 70, 120], ["bow", 10, 60, 80, 80], ["bow", 160, 60, 80, 80, "flip"]]}},
+    {"text": "Tiếng nhạc [refined|6], chậm rãi, tôn nghiêm. Bin thấy mình như lạc vào thế giới của các bậc [noble|8] ngày xưa.",
+     "alt": "Bin nghe nhạc",
+     "scene": {"bg": "hall", "items": [["kid", 60, 70, 46, 74], ["melody", 130, 30, 70, 70], ["crown", 180, 80, 50, 50]]}}
+  ],
+  "look": {
+    "title": "nhạc công cung đình",
+    "intro": "Nhạc công nhã nhạc mặc trang phục theo quy định của triều đình: áo đỏ thêu hoa văn, mũ đen có cánh, mỗi người đều chỉnh tề như nhau.",
+    "figures": [{"art": "h-nhaccong", "label": "Nhạc công (hình minh hoạ)", "notes": [
+      {"x": 100, "y": 52, "en": "black hat", "ipa": "blæk hæt", "vi": "Mũ đen", "note": "Mũ đen có hai cánh nhỏ hai bên, đánh dấu người làm việc trong cung."},
+      {"x": 100, "y": 74, "en": "ornament", "ipa": "ˈɔːr.nə.mənt", "vi": "Hạt trang trí", "note": "Hạt vàng đính trên mũ, làm trang phục thêm trang trọng."},
+      {"x": 38, "y": 66, "en": "hat wings", "ipa": "hæt wɪŋz", "vi": "Cánh mũ", "note": "Hai cánh mũ chìa ra hai bên, kiểu mũ quen thuộc của triều đình xưa."},
+      {"x": 100, "y": 202, "en": "embroidered collar", "ipa": "ɪmˈbrɔɪ.dɚd ˈkɑː.lɚ", "vi": "Cổ áo thêu", "note": "Cổ áo viền vàng, áo đỏ thêu hoa văn."},
+      {"x": 54, "y": 214, "en": "red robe", "ipa": "red roʊb", "vi": "Áo đỏ", "note": "Màu đỏ tượng trưng cho sự trang trọng, vui mừng."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "court", "ipa": "*kɔːrt*", "pos": "n", "icon": "palace", "mean": "triều đình", "ex": "Nhã nhạc is the music of the royal **court**.", "ex_vi": "Nhã nhạc là âm nhạc của triều đình.", "tip": "**court** còn nghĩa là toà án, sân (tennis court)."},
+    {"w": "orchestra", "ipa": "*ˈɔːr*.kə.strə", "pos": "n", "icon": "orchestra", "mean": "dàn nhạc", "ex": "The **orchestra** has many instruments.", "ex_vi": "Dàn nhạc có nhiều nhạc cụ.", "tip": "**ch** đọc /k/: **OR**-kes-tra."},
+    {"w": "formal", "ipa": "*ˈfɔːr*.məl", "pos": "adj", "icon": "h-nhaccong", "mean": "trang trọng, nghi thức", "ex": "The musicians look very **formal**.", "ex_vi": "Các nhạc công trông rất trang trọng.", "tip": "Trái nghĩa: **informal**, **casual**."},
+    {"w": "ritual", "ipa": "*ˈrɪtʃ*.u.əl", "pos": "n", "icon": "offering", "mean": "nghi lễ", "ex": "The music is played at important **rituals**.", "ex_vi": "Nhạc được chơi trong các nghi lễ quan trọng.", "tip": "Gần nghĩa: **ceremony**."},
+    {"w": "solemn", "ipa": "*ˈsɑː*.ləm", "pos": "adj", "icon": "bow", "mean": "trang nghiêm", "ex": "The ceremony is quiet and **solemn**.", "ex_vi": "Buổi lễ yên lặng và trang nghiêm.", "tip": "Chữ **n** cuối câm: /ˈsɑː.ləm/."},
+    {"w": "refined", "ipa": "rɪ.*ˈfaɪnd*", "pos": "adj", "icon": "melody", "mean": "tinh tế, tao nhã", "ex": "The court music is slow and **refined**.", "ex_vi": "Nhạc cung đình chậm rãi và tao nhã.", "tip": "Động từ **refine** = tinh lọc, trau chuốt."},
+    {"w": "uniform", "ipa": "*ˈjuː*.nə.fɔːrm", "pos": "n", "icon": "nhaccong", "mean": "đồng phục", "ex": "They all wear the same red **uniform**.", "ex_vi": "Họ cùng mặc đồng phục đỏ.", "tip": "**school uniform** = đồng phục học sinh."},
+    {"w": "noble", "ipa": "*ˈnoʊ*.bəl", "pos": "n", "icon": "crown", "mean": "quý tộc; cao quý", "ex": "**Nobles** listened to this music long ago.", "ex_vi": "Ngày xưa, các bậc quý tộc nghe loại nhạc này.", "tip": "Tính từ **noble** = cao quý: **a noble heart**."}
+  ],
+  "facts": [
+    {"vi": "Nhã nhạc có từ trước thời Nguyễn, nhưng phát triển rực rỡ nhất dưới **triều Nguyễn** (1802–1945).", "en": "Nhã nhạc grew strongest under the Nguyễn dynasty."},
+    {"vi": "Nhã nhạc chỉ được chơi trong các dịp quan trọng: **lễ tế**, **lễ đăng quang**, **lễ mừng thọ**, tiếp sứ thần…", "en": "It was played at important court rituals."},
+    {"vi": "**Duyệt Thị Đường** trong Đại Nội Huế, xây năm 1826, được xem là nhà hát cổ nhất còn lại của Việt Nam. Nay khách có thể xem nhã nhạc ở đây.", "en": "Duyệt Thị Đường is the oldest theater in Vietnam."},
+    {"vi": "Nhạc công cung đình ngày xưa là người được tuyển chọn và đào tạo kỹ, có quy định chặt chẽ về trang phục và cách chơi.", "en": "Court musicians were chosen and trained carefully."}
+  ],
+  "retell": [
+    {"en": "Nhã nhạc is music of the **court**.", "vi": "Nhã nhạc là nhạc triều đình."},
+    {"en": "A big **orchestra** plays on stage.", "vi": "Một dàn nhạc lớn chơi trên sân khấu."},
+    {"en": "The musicians look **formal**.", "vi": "Các nhạc công trông trang trọng."},
+    {"en": "They wear a red **uniform**.", "vi": "Họ mặc đồng phục đỏ."},
+    {"en": "The music was played at **rituals**.", "vi": "Nhạc được chơi trong các nghi lễ."},
+    {"en": "The mood was **solemn**.", "vi": "Không khí trang nghiêm."},
+    {"en": "The music is slow and **refined**.", "vi": "Âm nhạc chậm rãi, tao nhã."},
+    {"en": "Kings and **nobles** listened to it.", "vi": "Vua và quý tộc nghe loại nhạc này."}
+  ],
+  "quiz": [
+    {"icon": "orchestra", "options": ["orchestra", "noble", "solemn"], "answer": "orchestra"},
+    {"icon": "nhaccong", "options": ["court", "uniform", "refined"], "answer": "uniform"},
+    {"icon": "offering", "options": ["ritual", "formal", "orchestra"], "answer": "ritual"},
+    {"icon": "palace", "options": ["solemn", "noble", "court"], "answer": "court"},
+    {"icon": "bow", "options": ["solemn", "uniform", "ritual"], "answer": "solemn"},
+    {"icon": "crown", "options": ["refined", "noble", "court"], "answer": "noble"}
+  ],
+  "tf": [
+    {"en": "Nhã nhạc was played at important court rituals.", "vi": "Nhã nhạc được chơi trong các nghi lễ quan trọng của triều đình.", "answer": true, "why": "Như lễ tế, lễ đăng quang, lễ mừng thọ."},
+    {"en": "Court musicians could wear anything they liked.", "vi": "Nhạc công cung đình mặc tuỳ thích.", "answer": false, "why": "Trang phục có **quy định chặt chẽ**."},
+    {"en": "Duyệt Thị Đường is an old royal theater in Huế.", "vi": "Duyệt Thị Đường là nhà hát cổ trong cung Huế.", "answer": true, "why": "Xây năm **1826**, nhà hát cổ nhất còn lại."},
+    {"en": "Nhã nhạc only started in the 20th century.", "vi": "Nhã nhạc chỉ bắt đầu từ thế kỷ 20.", "answer": false, "why": "Nhã nhạc có từ **trước thời Nguyễn**."}
+  ],
+  "remember": {"vi": "Nhã nhạc: âm nhạc thanh nhã, trang nghiêm của triều đình.", "en": "The **court** music is **solemn** and **refined**."}
+},
+{
+  "no": 3, "topic": "Nhạc cụ",
+  "title_vi": "Đại nhạc và tiểu nhạc",
+  "title_en": "The Big Band and the Small Band",
+  "cover": [["bigdrum", 6, 14, 60, 60], ["ken-bau", 54, 14, 60, 60], ["dan-nguyet", 30, 56, 60, 60]], "cover_bg": "hall",
+  "story": [
+    {"text": "Chú nhạc công tên Phong cho Bin xem các nhạc cụ. Chú nói nhã nhạc có hai dàn: đại nhạc và tiểu nhạc.",
+     "alt": "Chú nhạc công giới thiệu",
+     "scene": {"bg": "warm", "items": [["nhaccong", 30, 10, 80, 136], ["kid", 130, 80, 42, 66]]}},
+    {"text": "Đại nhạc có kèn bầu, một loại [horn|1] kêu rất to, cùng trống lớn và chiêng. Tiếng nhạc [powerful|2], hợp chơi [outdoor|3].",
+     "alt": "Kèn bầu và trống lớn ngoài trời",
+     "scene": {"bg": "citadel", "items": [["ken-bau", 20, 50, 80, 80], ["bigdrum", 140, 50, 80, 80]]}},
+    {"text": "Bin bịt tai vì trống to quá. Chú cười: “Trống lớn có [volume|4] to để cả kinh thành nghe thấy đấy.”",
+     "alt": "Bin bịt tai bên trống lớn",
+     "scene": {"bg": "citadel", "items": [["bigdrum", 40, 30, 100, 100], ["kid", 150, 84, 40, 64]]}},
+    {"text": "Tiểu nhạc thì khác: đàn nguyệt, hay [moon lute|5], đàn nhị, sáo… chơi [indoor|6], tiếng nhạc [gentle|7] và nhỏ nhẹ.",
+     "alt": "Đàn nguyệt trong cung",
+     "scene": {"bg": "hall", "items": [["dan-nguyet", 30, 30, 90, 90], ["flute", 140, 40, 70, 70]]}},
+    {"text": "Chú lắc một cặp sênh tiền. Những đồng [coin|8] nhỏ trên thanh gỗ kêu “xủng xoảng” nghe vui tai.",
+     "alt": "Sênh tiền có đồng xu",
+     "scene": {"bg": "hall", "items": [["sanhtien", 70, 20, 100, 100]]}}
+  ],
+  "look": {
+    "title": "kèn bầu",
+    "intro": "Kèn bầu là nhạc cụ hơi chính của đại nhạc. Tiếng kèn vang, chói, dẫn giai điệu cho cả dàn nhạc ngoài trời.",
+    "figures": [{"art": "ken-bau", "label": "Kèn bầu (hình minh hoạ)", "notes": [
+      {"x": 32, "y": 22, "en": "reed", "ipa": "riːd", "vi": "Dăm kèn", "note": "Dăm kèn nhỏ ở đầu kèn, rung lên khi thổi để tạo tiếng."},
+      {"x": 46, "y": 48, "en": "wooden body", "ipa": "ˈwʊd.ən ˈbɑː.di", "vi": "Thân kèn", "note": "Thân kèn bằng gỗ, hình ống thuôn dần."},
+      {"x": 52, "y": 56, "en": "finger holes", "ipa": "ˈfɪŋ.ɡɚ hoʊlz", "vi": "Lỗ bấm", "note": "Bịt mở các lỗ bấm để đổi cao độ của tiếng kèn."},
+      {"x": 82, "y": 86, "en": "bell", "ipa": "bel", "vi": "Loa kèn", "note": "Loa kèn hình bầu loe ra, làm tiếng kèn to và vang xa. Tên “kèn bầu” có lẽ từ hình dáng này."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "horn", "ipa": "*hɔːrn*", "pos": "n", "icon": "ken-bau", "mean": "kèn; sừng", "ex": "The **horn** is very loud.", "ex_vi": "Cây kèn kêu rất to.", "tip": "**horn** còn là sừng (trâu, bò) và còi xe."},
+    {"w": "powerful", "ipa": "*ˈpaʊ*.ɚ.fəl", "pos": "adj", "icon": "power", "mean": "mạnh mẽ", "ex": "The big band sounds **powerful**.", "ex_vi": "Đại nhạc nghe rất mạnh mẽ.", "tip": "Danh từ: **power** = sức mạnh."},
+    {"w": "outdoor", "ipa": "*ˈaʊt*.dɔːr", "pos": "adj", "icon": "sky", "mean": "ngoài trời", "ex": "They play at **outdoor** ceremonies.", "ex_vi": "Họ chơi trong các lễ ngoài trời.", "tip": "Trạng từ: **outdoors** (có s): **play outdoors**."},
+    {"w": "volume", "ipa": "*ˈvɑːl*.juːm", "pos": "n", "icon": "bigdrum", "mean": "âm lượng", "ex": "The big drum has a huge **volume**.", "ex_vi": "Trống lớn có âm lượng rất to.", "tip": "**Turn up the volume** = vặn to lên."},
+    {"w": "moon lute", "ipa": "*ˈmuːn* luːt", "pos": "n", "icon": "dan-nguyet", "mean": "đàn nguyệt", "ex": "The **moon lute** has a round body.", "ex_vi": "Đàn nguyệt có thùng đàn tròn.", "tip": "Thùng đàn tròn như mặt trăng: **moon** = trăng."},
+    {"w": "indoor", "ipa": "*ˈɪn*.dɔːr", "pos": "adj", "icon": "oldhouse", "mean": "trong nhà", "ex": "The small band plays **indoor** music.", "ex_vi": "Tiểu nhạc chơi nhạc trong nhà.", "tip": "Trái nghĩa: **outdoor**."},
+    {"w": "gentle", "ipa": "*ˈdʒen*.t̬əl", "pos": "adj", "icon": "flower", "mean": "nhẹ nhàng, êm dịu", "ex": "The flute has a **gentle** sound.", "ex_vi": "Tiếng sáo nhẹ nhàng.", "tip": "Trạng từ: **gently**. Khác **gentleman** chỉ người."},
+    {"w": "coin", "ipa": "*kɔɪn*", "pos": "n", "icon": "sanhtien", "mean": "đồng xu", "ex": "Small **coins** jingle on the wooden bars.", "ex_vi": "Những đồng xu nhỏ kêu leng keng trên thanh gỗ.", "tip": "Tiền giấy: **note** (Anh) / **bill** (Mỹ)."}
+  ],
+  "facts": [
+    {"vi": "Nhã nhạc có hai dàn chính: **Đại nhạc** (kèn, trống, chiêng: tiếng to, chơi ngoài trời) và **Tiểu nhạc** (đàn, sáo: tiếng nhẹ, chơi trong cung).", "en": "There is a big band and a small band."},
+    {"vi": "**Kèn bầu** dẫn giai điệu trong đại nhạc. Trống lớn giữ nhịp và tạo khí thế trang nghiêm.", "en": "The horn leads the big band."},
+    {"vi": "Tiểu nhạc có **đàn nguyệt**, **đàn tỳ bà**, **đàn nhị**, **sáo**, **sênh tiền**… tiếng nhạc thanh và mềm.", "en": "The small band has lutes, fiddles and flutes."},
+    {"vi": "**Sênh tiền** là nhạc cụ gõ gồm thanh gỗ có gắn đồng xu, vừa gõ vừa lắc, tạo tiếng xủng xoảng.", "en": "The sênh tiền has coins on wooden bars."}
+  ],
+  "retell": [
+    {"en": "The big band has a loud **horn**.", "vi": "Đại nhạc có cây kèn to tiếng."},
+    {"en": "Its sound is **powerful**.", "vi": "Tiếng nhạc mạnh mẽ."},
+    {"en": "It plays at **outdoor** ceremonies.", "vi": "Đại nhạc chơi trong các lễ ngoài trời."},
+    {"en": "The big drum has a huge **volume**.", "vi": "Trống lớn có âm lượng rất to."},
+    {"en": "The small band has a **moon lute**.", "vi": "Tiểu nhạc có đàn nguyệt."},
+    {"en": "It plays **indoor** music.", "vi": "Tiểu nhạc chơi nhạc trong cung."},
+    {"en": "Its sound is **gentle**.", "vi": "Tiếng nhạc nhẹ nhàng."},
+    {"en": "The sênh tiền has small **coins**.", "vi": "Sênh tiền có những đồng xu nhỏ."}
+  ],
+  "quiz": [
+    {"icon": "ken-bau", "options": ["horn", "coin", "indoor"], "answer": "horn"},
+    {"icon": "dan-nguyet", "options": ["volume", "moon lute", "gentle"], "answer": "moon lute"},
+    {"icon": "sanhtien", "options": ["coin", "powerful", "outdoor"], "answer": "coin"},
+    {"icon": "sky", "options": ["indoor", "outdoor", "horn"], "answer": "outdoor"},
+    {"icon": "power", "options": ["gentle", "coin", "powerful"], "answer": "powerful"},
+    {"icon": "bigdrum", "options": ["volume", "moon lute", "indoor"], "answer": "volume"}
+  ],
+  "tf": [
+    {"en": "The big band plays loud music outdoors.", "vi": "Đại nhạc chơi nhạc to ngoài trời.", "answer": true, "why": "Đại nhạc gồm kèn, trống, chiêng, tiếng to."},
+    {"en": "The moon lute has a square body.", "vi": "Đàn nguyệt có thùng đàn vuông.", "answer": false, "why": "Thùng đàn nguyệt **tròn** như mặt trăng."},
+    {"en": "The small band has gentle instruments like flutes.", "vi": "Tiểu nhạc có nhạc cụ nhẹ như sáo.", "answer": true, "why": "Tiểu nhạc có đàn, sáo, sênh tiền."},
+    {"en": "The sênh tiền is a kind of drum.", "vi": "Sênh tiền là một loại trống.", "answer": false, "why": "Sênh tiền là **thanh gỗ gắn đồng xu**."}
+  ],
+  "remember": {"vi": "Đại nhạc mạnh mẽ ngoài trời, tiểu nhạc êm dịu trong cung.", "en": "**Powerful** outside, **gentle** inside."}
+},
+{
+  "no": 4, "topic": "Múa cung đình",
+  "title_vi": "Múa đèn hoa",
+  "title_en": "The Flower Lantern Dance",
+  "cover": [["vunu", 20, 4, 80, 116]], "cover_bg": "hall",
+  "story": [
+    {"text": "Tối đó, nhạc nổi lên và các [dancer|1] áo vàng bước ra, tay cầm những chiếc đèn hình [flower|2] sen.",
+     "alt": "Vũ nữ cầm đèn hoa",
+     "scene": {"bg": "hall", "items": [["vunu", 30, 14, 76, 126], ["vunu", 134, 14, 76, 126]]}},
+    {"text": "Trong mỗi chiếc đèn có một ngọn [candle|3] nhỏ, ánh sáng [bright|4] lung linh.",
+     "alt": "Đèn hoa sen sáng lung linh",
+     "scene": {"bg": "night", "items": [["hoadang", 50, 30, 70, 70], ["hoadang", 120, 40, 70, 70]]}},
+    {"text": "Các cô bước từng [step|5] nhỏ, di chuyển thật [slowly|6], theo tiếng nhạc chậm rãi.",
+     "alt": "Bước chân nhẹ nhàng",
+     "scene": {"bg": "hall", "items": [["vunu", 20, 14, 70, 116], ["vunu", 85, 14, 70, 116], ["vunu", 150, 14, 70, 116]]}},
+    {"text": "Rồi họ xếp thành [circle|7], rồi thành hàng, tạo nên những [pattern|8] đẹp như tranh.",
+     "alt": "Vũ nữ xếp thành vòng tròn",
+     "scene": {"bg": "hall", "items": [["around", 60, 10, 120, 120]]}},
+    {"text": "Cô hướng dẫn nói: “Có lúc các cô xếp thành chữ Hán, như chữ ‘thiên hạ thái bình’, nghĩa là thiên hạ yên vui.” Bin vỗ tay mãi.",
+     "alt": "Bin vỗ tay",
+     "scene": {"bg": "hall", "items": [["kid", 60, 70, 46, 74], ["clap", 120, 40, 60, 60], ["peace", 180, 40, 50, 50]]}}
+  ],
+  "look": {
+    "title": "vũ nữ múa đèn hoa",
+    "intro": "Múa “Lục cúng hoa đăng” là điệu múa cung đình nổi tiếng: các vũ nữ cầm đèn hoa, đi theo đội hình, dâng lên sáu thứ lễ vật.",
+    "figures": [{"art": "vunu", "label": "Vũ nữ cung đình (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 20, "en": "golden headdress", "ipa": "ˈɡoʊl.dən ˈhed.dres", "vi": "Mấn vàng", "note": "Mấn vàng đính hạt đỏ, đội trên khăn vấn."},
+      {"x": 18, "y": 62, "en": "flower lantern", "ipa": "ˈflaʊ.ɚ ˈlæn.tɚn", "vi": "Đèn hoa", "note": "Đèn hình hoa sen, bên trong có nến sáng."},
+      {"x": 60, "y": 112, "en": "collar trim", "ipa": "ˈkɑː.lɚ trɪm", "vi": "Viền cổ áo", "note": "Viền đỏ nổi bật trên nền áo vàng."},
+      {"x": 60, "y": 150, "en": "yellow dress", "ipa": "ˈjel.oʊ dres", "vi": "Áo vàng", "note": "Màu vàng là màu của hoàng gia, rất được dùng trong cung đình."},
+      {"x": 60, "y": 186, "en": "red hem", "ipa": "red hem", "vi": "Gấu áo đỏ", "note": "Gấu áo viền đỏ, uyển chuyển theo từng bước múa."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "dancer", "ipa": "*ˈdæn*.sɚ", "pos": "n", "icon": "vunu", "mean": "vũ công, người múa", "ex": "The **dancers** wear yellow dresses.", "ex_vi": "Các vũ nữ mặc áo vàng.", "tip": "Từ gốc: **dance**. Người hát: **singer**."},
+    {"w": "flower", "ipa": "*ˈflaʊ*.ɚ", "pos": "n", "icon": "flower", "mean": "bông hoa", "ex": "The lantern looks like a lotus **flower**.", "ex_vi": "Chiếc đèn trông như bông hoa sen.", "tip": "**lotus** = hoa sen. Đọc **flower** giống **flour** (bột)."},
+    {"w": "candle", "ipa": "*ˈkæn*.dəl", "pos": "n", "icon": "hoadang", "mean": "cây nến", "ex": "There is a **candle** in each lantern.", "ex_vi": "Trong mỗi đèn có một ngọn nến.", "tip": "**light a candle** = thắp nến."},
+    {"w": "bright", "ipa": "*braɪt*", "pos": "adj", "icon": "lantern", "mean": "sáng, rực rỡ", "ex": "The lanterns are **bright** in the dark.", "ex_vi": "Những chiếc đèn sáng rực trong bóng tối.", "tip": "**gh** câm. Trái nghĩa: **dark**."},
+    {"w": "step", "ipa": "*step*", "pos": "n", "icon": "foot", "mean": "bước chân", "ex": "They take small **steps**.", "ex_vi": "Họ bước những bước nhỏ.", "tip": "**step by step** = từng bước một."},
+    {"w": "slowly", "ipa": "*ˈsloʊ*.li", "pos": "adv", "icon": "slow", "mean": "chậm rãi", "ex": "The dancers move **slowly**.", "ex_vi": "Các vũ nữ di chuyển chậm rãi.", "tip": "Tính từ: **slow**. Trái nghĩa: **quickly**."},
+    {"w": "circle", "ipa": "*ˈsɝː*.kəl", "pos": "n", "icon": "around", "mean": "vòng tròn", "ex": "They dance in a **circle**.", "ex_vi": "Họ múa thành vòng tròn.", "tip": "Chữ **c** đầu đọc /s/, chữ **c** sau đọc /k/."},
+    {"w": "pattern", "ipa": "*ˈpæt̬*.ɚn", "pos": "n", "icon": "wedding", "mean": "hình mẫu, đội hình, hoa văn", "ex": "The dancers make beautiful **patterns**.", "ex_vi": "Các vũ nữ tạo nên những đội hình đẹp.", "tip": "**pattern** còn là hoa văn trên vải."}
+  ],
+  "facts": [
+    {"vi": "**Múa cung đình** Huế có nhiều điệu, như Lục cúng hoa đăng, Bát dật, Tam tinh chúc thọ… thường đi cùng nhã nhạc.", "en": "Huế court dances go with court music."},
+    {"vi": "Trong **Lục cúng hoa đăng**, vũ nữ dâng sáu thứ: hương, đèn, hoa, trà, quả, thực phẩm. “Hoa đăng” nghĩa là đèn hoa.", "en": "The dancers offer six gifts, including flowers and lanterns."},
+    {"vi": "Các vũ nữ di chuyển theo đội hình, có lúc xếp thành chữ Hán như **“Thiên hạ thái bình”** (thiên hạ yên vui).", "en": "The dancers can form Chinese characters meaning “peace”."},
+    {"vi": "Múa cung đình chú trọng sự **chậm rãi, đều đặn, trang nhã**, khác với múa dân gian sôi động.", "en": "Court dances are slow and graceful."}
+  ],
+  "retell": [
+    {"en": "The **dancers** come out.", "vi": "Các vũ nữ bước ra."},
+    {"en": "Each holds a lotus **flower** lantern.", "vi": "Mỗi người cầm đèn hoa sen."},
+    {"en": "There is a **candle** inside.", "vi": "Bên trong có ngọn nến."},
+    {"en": "The light is **bright**.", "vi": "Ánh đèn sáng rực."},
+    {"en": "They take small **steps**.", "vi": "Họ bước những bước nhỏ."},
+    {"en": "They move **slowly**.", "vi": "Họ di chuyển chậm rãi."},
+    {"en": "They dance in a **circle**.", "vi": "Họ múa thành vòng tròn."},
+    {"en": "They make beautiful **patterns**.", "vi": "Họ tạo nên những đội hình đẹp."}
+  ],
+  "quiz": [
+    {"icon": "vunu", "options": ["dancer", "candle", "step"], "answer": "dancer"},
+    {"icon": "hoadang", "options": ["circle", "candle", "slowly"], "answer": "candle"},
+    {"icon": "foot", "options": ["step", "bright", "pattern"], "answer": "step"},
+    {"icon": "around", "options": ["flower", "dancer", "circle"], "answer": "circle"},
+    {"icon": "slow", "options": ["slowly", "bright", "candle"], "answer": "slowly"},
+    {"icon": "lantern", "options": ["pattern", "bright", "step"], "answer": "bright"}
+  ],
+  "tf": [
+    {"en": "In the lantern dance, dancers hold flower lanterns.", "vi": "Trong điệu múa, vũ nữ cầm đèn hoa.", "answer": true, "why": "“Hoa đăng” nghĩa là **đèn hoa**."},
+    {"en": "Court dances are very fast and wild.", "vi": "Múa cung đình rất nhanh và sôi động.", "answer": false, "why": "Múa cung đình **chậm rãi, trang nhã**."},
+    {"en": "The dancers can form Chinese characters.", "vi": "Vũ nữ có thể xếp thành chữ Hán.", "answer": true, "why": "Như chữ **“Thiên hạ thái bình”**."},
+    {"en": "Lục cúng means offering ten gifts.", "vi": "Lục cúng là dâng mười lễ vật.", "answer": false, "why": "**Lục** là **sáu**: dâng sáu lễ vật."}
+  ],
+  "remember": {"vi": "Đèn hoa lung linh, bước múa chậm rãi: vẻ đẹp trang nhã của cung đình.", "en": "The **dancers** move **slowly** with **bright** lanterns."}
+},
+{
+  "no": 5, "topic": "Nghi lễ",
+  "title_vi": "Lễ tế Nam Giao",
+  "title_en": "The Nam Giao Ceremony",
+  "cover": [["namgiao", 8, 14, 104, 100]], "cover_bg": "land",
+  "story": [
+    {"text": "Bố đưa Bin đến đàn Nam Giao, nơi vua nhà Nguyễn tế trời đất. Ngày xưa, vua [worship|5] trời, cầu cho mưa thuận gió hoà.",
+     "alt": "Đàn Nam Giao",
+     "scene": {"bg": "land", "items": [["namgiao", 50, 20, 140, 120], ["kid", 196, 92, 32, 52]]}},
+    {"text": "Đàn có ba tầng. Tầng trên cùng [round|3], tượng trưng cho [heaven|1]. Tầng dưới [square|4], tượng trưng cho [earth|2].",
+     "alt": "Ba tầng đàn tế",
+     "scene": {"bg": "land", "items": [["namgiao", 60, 20, 120, 120], ["sky", 180, 10, 56, 56]]}},
+    {"text": "Bố kể: ngày tế lễ, một đoàn [procession|6] dài đi từ kinh thành tới đây. Có vua, quan và dàn nhã nhạc đi theo.",
+     "alt": "Đoàn rước có vua và nhạc công",
+     "scene": {"bg": "land", "items": [["nhaccong", 10, 30, 60, 100], ["emperor", 76, 20, 66, 112], ["nhaccong", 150, 30, 60, 100], ["flag", 200, 20, 40, 40]]}},
+    {"text": "Lễ tế cầu cho cả [nation|7] được bình an, mùa màng tươi tốt.",
+     "alt": "Ruộng lúa tốt tươi",
+     "scene": {"bg": "land", "items": [["ricefield", 40, 40, 160, 100]]}},
+    {"text": "Ngày nay, trong Festival Huế, người ta [reenact|8] lễ tế Nam Giao. Nhã nhạc lại vang lên trên đàn tế.",
+     "alt": "Tái hiện lễ tế",
+     "scene": {"bg": "land", "items": [["namgiao", 30, 40, 110, 100], ["orchestra", 140, 40, 96, 96]]}}
+  ],
+  "look": {
+    "title": "đàn Nam Giao",
+    "intro": "Đàn Nam Giao được xây năm 1806 ở phía nam kinh thành Huế. Đây là nơi vua nhà Nguyễn làm lễ tế trời đất.",
+    "figures": [{"art": "namgiao", "label": "Đàn Nam Giao (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 58, "en": "round terrace", "ipa": "raʊnd ˈter.əs", "vi": "Tầng tròn (Viên đàn)", "note": "Tầng trên cùng hình tròn, tượng trưng cho trời."},
+      {"x": 26, "y": 78, "en": "square terrace", "ipa": "skwer ˈter.əs", "vi": "Tầng vuông (Phương đàn)", "note": "Tầng giữa hình vuông, tượng trưng cho đất."},
+      {"x": 10, "y": 98, "en": "base", "ipa": "beɪs", "vi": "Tầng nền", "note": "Tầng dưới cùng làm nền rộng, có nhiều bậc lên."},
+      {"x": 60, "y": 104, "en": "stairs", "ipa": "sterz", "vi": "Bậc lên", "note": "Bậc đá dẫn lên các tầng đàn, vua đi lên trong buổi lễ."},
+      {"x": 60, "y": 34, "en": "incense smoke", "ipa": "ˈɪn.sens smoʊk", "vi": "Khói hương", "note": "Khói hương bay lên trời, như mang lời cầu nguyện lên cao."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "heaven", "ipa": "*ˈhev*.ən", "pos": "n", "icon": "sky", "mean": "trời, thiên đường", "ex": "The king prayed to **heaven**.", "ex_vi": "Nhà vua cầu trời.", "tip": "**ea** đọc /e/ ngắn: **HEV**-en."},
+    {"w": "earth", "ipa": "*ɝːθ*", "pos": "n", "icon": "ricefield", "mean": "đất; trái đất", "ex": "The square terrace stands for the **earth**.", "ex_vi": "Tầng vuông tượng trưng cho đất.", "tip": "**the Earth** = Trái Đất. **th** cuối đọc /θ/."},
+    {"w": "round", "ipa": "*raʊnd*", "pos": "adj", "icon": "moon", "mean": "tròn", "ex": "The top terrace is **round**.", "ex_vi": "Tầng trên cùng hình tròn.", "tip": "**all year round** = quanh năm."},
+    {"w": "square", "ipa": "*skwer*", "pos": "adj", "icon": "namgiao", "mean": "vuông", "ex": "The middle terrace is **square**.", "ex_vi": "Tầng giữa hình vuông.", "tip": "Danh từ **square** còn là quảng trường."},
+    {"w": "worship", "ipa": "*ˈwɝː*.ʃɪp", "pos": "v", "icon": "incense", "mean": "thờ cúng, tôn thờ", "ex": "The kings **worshipped** heaven and earth.", "ex_vi": "Các vua tế trời đất.", "tip": "Danh từ cũng là **worship**: **ancestor worship** = thờ cúng tổ tiên."},
+    {"w": "procession", "ipa": "prə.*ˈseʃ*.ən", "pos": "n", "icon": "emperor", "mean": "đoàn rước", "ex": "A long **procession** walked to the altar.", "ex_vi": "Một đoàn rước dài đi đến đàn tế.", "tip": "Nhấn âm giữa: pro-**CES**-sion."},
+    {"w": "nation", "ipa": "*ˈneɪ*.ʃən", "pos": "n", "icon": "flag", "mean": "quốc gia, đất nước", "ex": "They prayed for peace for the whole **nation**.", "ex_vi": "Họ cầu bình an cho cả đất nước.", "tip": "Tính từ: **national** = thuộc quốc gia."},
+    {"w": "reenact", "ipa": "ˌriː.ɪ.*ˈnækt*", "pos": "v", "icon": "stage", "mean": "tái hiện, diễn lại", "ex": "People **reenact** the ceremony at the festival.", "ex_vi": "Người ta tái hiện lễ tế trong lễ hội.", "tip": "**re-** (lại) + **enact** (diễn, thực hiện)."}
+  ],
+  "facts": [
+    {"vi": "**Đàn Nam Giao** ở Huế xây năm **1806** dưới thời vua Gia Long. Đây là đàn tế trời đất còn giữ được gần như nguyên vẹn hiếm hoi ở Việt Nam.", "en": "The Nam Giao altar was built in 1806."},
+    {"vi": "Đàn có ba tầng: tầng trên **tròn** (tượng trưng trời), tầng giữa **vuông** (tượng trưng đất), theo quan niệm “trời tròn, đất vuông”.", "en": "Heaven is round, the earth is square."},
+    {"vi": "Lễ tế Nam Giao là lễ lớn nhất của triều Nguyễn, có **đoàn rước** từ kinh thành và **nhã nhạc** cử hành suốt buổi lễ.", "en": "Court music was played at the Nam Giao ceremony."},
+    {"vi": "Ngày nay, lễ tế Nam Giao được **tái hiện** trong các kỳ **Festival Huế** để du khách hiểu thêm về văn hoá cung đình.", "en": "Today, the ceremony is reenacted at the Huế Festival."}
+  ],
+  "retell": [
+    {"en": "The kings **worshipped** heaven and earth here.", "vi": "Các vua tế trời đất ở đây."},
+    {"en": "The top terrace is **round**.", "vi": "Tầng trên cùng hình tròn."},
+    {"en": "It stands for **heaven**.", "vi": "Nó tượng trưng cho trời."},
+    {"en": "The middle terrace is **square**.", "vi": "Tầng giữa hình vuông."},
+    {"en": "It stands for the **earth**.", "vi": "Nó tượng trưng cho đất."},
+    {"en": "A long **procession** came from the citadel.", "vi": "Một đoàn rước dài đi từ kinh thành tới."},
+    {"en": "They prayed for the **nation**.", "vi": "Họ cầu cho đất nước."},
+    {"en": "Today, people **reenact** the ceremony.", "vi": "Ngày nay người ta tái hiện buổi lễ."}
+  ],
+  "quiz": [
+    {"icon": "sky", "options": ["heaven", "nation", "square"], "answer": "heaven"},
+    {"icon": "incense", "options": ["round", "worship", "earth"], "answer": "worship"},
+    {"icon": "flag", "options": ["procession", "reenact", "nation"], "answer": "nation"},
+    {"icon": "moon", "options": ["round", "square", "heaven"], "answer": "round"},
+    {"icon": "ricefield", "options": ["earth", "worship", "procession"], "answer": "earth"},
+    {"icon": "stage", "options": ["nation", "reenact", "round"], "answer": "reenact"}
+  ],
+  "tf": [
+    {"en": "The round terrace stands for heaven.", "vi": "Tầng tròn tượng trưng cho trời.", "answer": true, "why": "“Trời tròn, đất vuông”."},
+    {"en": "The Nam Giao altar is in Hà Nội.", "vi": "Đàn Nam Giao ở Hà Nội.", "answer": false, "why": "Đàn Nam Giao ở **Huế**."},
+    {"en": "Court music was played at the Nam Giao ceremony.", "vi": "Nhã nhạc được cử hành trong lễ tế Nam Giao.", "answer": true, "why": "Nhã nhạc đi cùng các nghi lễ lớn của triều đình."},
+    {"en": "Nobody can see this ceremony today.", "vi": "Ngày nay không ai được xem lễ này.", "answer": false, "why": "Lễ được **tái hiện** trong Festival Huế."}
+  ],
+  "remember": {"vi": "Trời tròn, đất vuông: lễ tế Nam Giao cầu cho đất nước bình an.", "en": "**Heaven** is **round**, the **earth** is **square**."}
+},
+{
+  "no": 6, "topic": "Di sản",
+  "title_vi": "Kiệt tác đầu tiên",
+  "title_en": "The First Masterpiece",
+  "cover": [["nhaccong", 20, 4, 80, 116]], "cover_bg": "citadel",
+  "story": [
+    {"text": "Ngày cuối ở Huế, cô hướng dẫn kể: năm 2003, UNESCO công nhận nhã nhạc là một [masterpiece|1] của nhân loại.",
+     "alt": "Bằng di sản",
+     "scene": {"bg": "citadel", "items": [["heritage", 70, 30, 100, 100]]}},
+    {"text": "Đó là di sản phi vật thể [first|2] của Việt Nam được UNESCO ghi danh. Nhã nhạc giờ là tài sản của cả [humanity|3].",
+     "alt": "Mọi người trên thế giới",
+     "scene": {"bg": "land", "items": [["reward", 30, 30, 80, 80], ["friends", 130, 30, 90, 90]]}},
+    {"text": "Có thời gian, nhã nhạc gần như bị lãng quên. Các nghệ nhân lớn tuổi đã giúp [restore|4] những bài nhạc xưa.",
+     "alt": "Nghệ nhân dạy học trò",
+     "scene": {"bg": "hall", "items": [["master", 30, 30, 90, 90], ["protect", 140, 40, 80, 80]]}},
+    {"text": "Bà Bin bảo: “Đây là [treasure|5] [national|6], mình phải giữ gìn.” Bin gật đầu.",
+     "alt": "Báu vật quốc gia",
+     "scene": {"bg": "warm", "items": [["grandma", 30, 40, 58, 98], ["gold", 120, 50, 70, 70], ["flag", 190, 40, 40, 40]]}},
+    {"text": "Nhiều [tourist|7] nước ngoài đến nghe nhã nhạc. Bin tự hào vì âm nhạc [oldest|8] của triều đình nay vẫn vang lên.",
+     "alt": "Du khách xem nhã nhạc",
+     "scene": {"bg": "hall", "items": [["orchestra", 70, 4, 100, 100], ["audience", 20, 96, 200, 54]]}}
+  ],
+  "look": {
+    "title": "nhạc công ôm đàn nguyệt",
+    "intro": "Một nhạc công tiểu nhạc trong trang phục cung đình. Hãy xem từng chi tiết trên người chú.",
+    "figures": [{"art": "nhaccong", "label": "Nhạc công cung đình (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 24, "en": "court hat", "ipa": "kɔːrt hæt", "vi": "Mũ triều", "note": "Mũ đen có cánh, dấu hiệu của người phục vụ trong cung."},
+      {"x": 52, "y": 132, "en": "moon lute", "ipa": "muːn luːt", "vi": "Đàn nguyệt", "note": "Đàn nguyệt có hai dây, thùng đàn tròn, là nhạc cụ quan trọng của tiểu nhạc."},
+      {"x": 30, "y": 120, "en": "golden belt", "ipa": "ˈɡoʊl.dən belt", "vi": "Đai vàng", "note": "Đai thắt ngang áo, viền vàng."},
+      {"x": 60, "y": 176, "en": "hem stripe", "ipa": "hem straɪp", "vi": "Viền gấu áo", "note": "Viền vàng ở gấu áo đỏ, đúng quy định trang phục."},
+      {"x": 82, "y": 122, "en": "hand", "ipa": "hænd", "vi": "Tay bấm đàn", "note": "Một tay bấm phím, một tay gảy, chơi theo bài bản có sẵn."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "masterpiece", "ipa": "*ˈmæs*.tɚ.piːs", "pos": "n", "icon": "heritage", "mean": "kiệt tác", "ex": "Nhã nhạc is a **masterpiece** of humanity.", "ex_vi": "Nhã nhạc là một kiệt tác của nhân loại.", "tip": "**master** (bậc thầy) + **piece** (tác phẩm)."},
+    {"w": "first", "ipa": "*fɝːst*", "pos": "adj", "icon": "reward", "mean": "đầu tiên, thứ nhất", "ex": "It was Vietnam's **first** intangible heritage.", "ex_vi": "Đó là di sản phi vật thể đầu tiên của Việt Nam.", "tip": "**first, second, third…** = thứ nhất, thứ hai, thứ ba…"},
+    {"w": "humanity", "ipa": "hjuː.*ˈmæn*.ə.t̬i", "pos": "n", "icon": "friends", "mean": "nhân loại", "ex": "Heritage belongs to all **humanity**.", "ex_vi": "Di sản thuộc về toàn nhân loại.", "tip": "Từ gốc: **human** = con người."},
+    {"w": "restore", "ipa": "rɪ.*ˈstɔːr*", "pos": "v", "icon": "protect", "mean": "khôi phục, phục dựng", "ex": "Old artists helped **restore** the music.", "ex_vi": "Các nghệ nhân lớn tuổi giúp khôi phục âm nhạc.", "tip": "Danh từ: **restoration** = sự phục dựng."},
+    {"w": "treasure", "ipa": "*ˈtreʒ*.ɚ", "pos": "n", "icon": "gold", "mean": "báu vật, kho báu", "ex": "Nhã nhạc is a national **treasure**.", "ex_vi": "Nhã nhạc là báu vật quốc gia.", "tip": "**s** đọc /ʒ/ như trong **measure**."},
+    {"w": "national", "ipa": "*ˈnæʃ*.ən.əl", "pos": "adj", "icon": "flag", "mean": "thuộc quốc gia", "ex": "This is a **national** heritage.", "ex_vi": "Đây là di sản quốc gia.", "tip": "Từ gốc **nation** /ˈneɪ/ nhưng **national** đọc /ˈnæ/."},
+    {"w": "tourist", "ipa": "*ˈtʊr*.ɪst", "pos": "n", "icon": "ticket", "mean": "khách du lịch", "ex": "Many **tourists** listen to court music.", "ex_vi": "Nhiều khách du lịch nghe nhã nhạc.", "tip": "Ngành du lịch: **tourism**."},
+    {"w": "oldest", "ipa": "*ˈoʊl*.dɪst", "pos": "adj", "icon": "ancient", "mean": "lâu đời nhất, già nhất", "ex": "It is one of the **oldest** kinds of music in Vietnam.", "ex_vi": "Đó là một trong những loại nhạc lâu đời nhất ở Việt Nam.", "tip": "So sánh: **old → older → oldest**."}
+  ],
+  "facts": [
+    {"vi": "Năm **2003**, UNESCO công nhận Nhã nhạc cung đình Huế là **Kiệt tác truyền khẩu và di sản phi vật thể của nhân loại**. Đây là di sản phi vật thể **đầu tiên** của Việt Nam.", "en": "In 2003, Nhã nhạc became Vietnam's first intangible heritage."},
+    {"vi": "Sau năm 1945, khi triều Nguyễn kết thúc, nhã nhạc mất chỗ đứng trong cung đình và có lúc gần như bị lãng quên.", "en": "After 1945, court music was almost forgotten."},
+    {"vi": "Các nghệ nhân lớn tuổi đã truyền lại cho lớp trẻ. Ngày nay **Nhà hát Nghệ thuật Truyền thống Cung đình Huế** biểu diễn và gìn giữ nhã nhạc.", "en": "Today, a theater in Huế keeps and performs Nhã nhạc."},
+    {"vi": "Nhã nhạc thường được biểu diễn trong **Festival Huế** và cho du khách tại Đại Nội.", "en": "Tourists can watch Nhã nhạc in Huế."}
+  ],
+  "retell": [
+    {"en": "Nhã nhạc is a **masterpiece**.", "vi": "Nhã nhạc là một kiệt tác."},
+    {"en": "It was Vietnam's **first** intangible heritage.", "vi": "Đó là di sản phi vật thể đầu tiên của Việt Nam."},
+    {"en": "It belongs to all **humanity**.", "vi": "Nó thuộc về toàn nhân loại."},
+    {"en": "Old artists helped **restore** it.", "vi": "Các nghệ nhân già giúp khôi phục nó."},
+    {"en": "It is a **treasure**.", "vi": "Đó là một báu vật."},
+    {"en": "It is a **national** heritage.", "vi": "Đó là di sản quốc gia."},
+    {"en": "Many **tourists** come to listen.", "vi": "Nhiều du khách đến nghe."},
+    {"en": "It is one of the **oldest** kinds of music.", "vi": "Đó là một trong những loại nhạc lâu đời nhất."}
+  ],
+  "quiz": [
+    {"icon": "heritage", "options": ["masterpiece", "tourist", "first"], "answer": "masterpiece"},
+    {"icon": "gold", "options": ["restore", "treasure", "humanity"], "answer": "treasure"},
+    {"icon": "ticket", "options": ["tourist", "national", "oldest"], "answer": "tourist"},
+    {"icon": "reward", "options": ["oldest", "first", "restore"], "answer": "first"},
+    {"icon": "flag", "options": ["humanity", "masterpiece", "national"], "answer": "national"},
+    {"icon": "protect", "options": ["restore", "treasure", "tourist"], "answer": "restore"}
+  ],
+  "tf": [
+    {"en": "Nhã nhạc was recognized by UNESCO in 2003.", "vi": "Nhã nhạc được UNESCO công nhận năm 2003.", "answer": true, "why": "Năm **2003**, là di sản phi vật thể đầu tiên của Việt Nam."},
+    {"en": "Nhã nhạc was never forgotten.", "vi": "Nhã nhạc chưa bao giờ bị lãng quên.", "answer": false, "why": "Sau năm 1945, nhã nhạc có lúc **gần như bị lãng quên**."},
+    {"en": "Tourists can watch Nhã nhạc in Huế today.", "vi": "Ngày nay du khách có thể xem nhã nhạc ở Huế.", "answer": true, "why": "Ở Đại Nội và trong Festival Huế."},
+    {"en": "Quan họ was Vietnam's first intangible heritage.", "vi": "Quan họ là di sản phi vật thể đầu tiên của Việt Nam.", "answer": false, "why": "Di sản phi vật thể đầu tiên là **Nhã nhạc** (2003). Quan họ được ghi danh năm 2009."}
+  ],
+  "remember": {"vi": "Nhã nhạc là di sản phi vật thể đầu tiên của Việt Nam được UNESCO vinh danh.", "en": "Nhã nhạc is Vietnam's **first** **masterpiece** of intangible heritage."}
+}
+]
+}

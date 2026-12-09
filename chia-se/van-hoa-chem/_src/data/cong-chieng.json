@@ -1,0 +1,464 @@
+{
+"form": {
+  "id": "cong-chieng", "order": 11, "icon": "h-nghenhan",
+  "name": "Cồng chiêng Tây Nguyên", "short": "Cồng chiêng", "name_en": "Gong culture of the Central Highlands",
+  "intro": "Tiếng cồng chiêng vang giữa đại ngàn, bên nhà rông và đống lửa. Theo Bin lên Tây Nguyên: dự đêm hội bên nhà rông, phân biệt cồng có núm với chiêng bằng, xem mỗi người giữ một chiếc mà cả dàn thành bài, múa xoang mừng lúa mới, gặp nghệ nhân chỉnh chiêng và hiểu vì sao cả không gian ấy là di sản của nhân loại."
+},
+"lessons": [
+{
+  "no": 1, "topic": "Nhà rông",
+  "title_vi": "Đêm hội bên nhà rông",
+  "title_en": "A Festival Night at the Communal House",
+  "cover": [["nharong", 10, 4, 100, 112]], "cover_bg": "rong",
+  "story": [
+    {"text": "Bố đưa Bin lên Kon Tum, vùng [highlands|1] với đồi núi đất đỏ và rừng [jungle|8] bạt ngàn.",
+     "alt": "Tây Nguyên đất đỏ, rừng xanh",
+     "scene": {"bg": "land", "items": [["highlands", 60, 10, 120, 120], ["kid", 190, 86, 36, 58]]}},
+    {"text": "Giữa làng sừng sững một ngôi [communal house|2] gọi là nhà rông. Cái [roof|3] cao vút như lưỡi rìu chĩa lên trời.",
+     "alt": "Nhà rông mái cao",
+     "scene": {"bg": "land", "items": [["nharong", 60, 0, 120, 150]]}},
+    {"text": "Tối đó có hội. Trong bóng [darkness|7], một đống [campfire|4] lớn được đốt lên trước nhà rông.",
+     "alt": "Đống lửa trước nhà rông",
+     "scene": {"bg": "rong", "items": [["fire", 60, 70, 70, 70]]}},
+    {"text": "Cả [community|5] trong làng tụ lại, già trẻ gái trai đều có mặt.",
+     "alt": "Dân làng tụ họp",
+     "scene": {"bg": "rong", "items": [["xoang-girl", 10, 40, 56, 96], ["nghenhan", 60, 34, 60, 104], ["xoang-girl", 116, 40, 56, 96], ["fire", 30, 110, 40, 40]]}},
+    {"text": "Rồi tiếng [gong|6] vang lên “boong… boong…”, ngân xa vào núi rừng. Bin thấy tim mình đập theo từng nhịp.",
+     "alt": "Nghệ nhân đánh cồng",
+     "scene": {"bg": "rong", "items": [["nghenhan", 40, 20, 76, 128], ["sound", 120, 40, 60, 60]]}}
+  ],
+  "look": {
+    "title": "nhà rông",
+    "intro": "Nhà rông là nhà sinh hoạt chung của làng ở Bắc Tây Nguyên (người Ba Na, Xơ Đăng, Gia Rai…). Đây là nơi họp làng, tiếp khách, tổ chức lễ hội, đánh cồng chiêng.",
+    "figures": [{"art": "nharong", "label": "Nhà rông (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 18, "en": "tall roof", "ipa": "tɔːl ruːf", "vi": "Mái cao", "note": "Mái nhà rông rất cao, dốc, hình lưỡi rìu. Nhà càng cao, làng càng tự hào."},
+      {"x": 60, "y": 40, "en": "decoration", "ipa": "ˌdek.əˈreɪ.ʃən", "vi": "Hoa văn trang trí", "note": "Đầu hồi có hoa văn, có khi là hình mặt trời, chim, thú."},
+      {"x": 38, "y": 70, "en": "thatch", "ipa": "θætʃ", "vi": "Mái tranh", "note": "Mái lợp tranh, lá dày, thoáng mát mùa nắng."},
+      {"x": 60, "y": 89, "en": "floor", "ipa": "flɔːr", "vi": "Sàn nhà", "note": "Sàn cao bằng gỗ, tre, nứa. Bếp lửa ở giữa sàn ấm áp."},
+      {"x": 46, "y": 108, "en": "ladder", "ipa": "ˈlæd.ɚ", "vi": "Cầu thang", "note": "Cầu thang gỗ lên sàn, thường có chạm khắc đơn giản."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "highlands", "ipa": "*ˈhaɪ*.ləndz", "pos": "n", "icon": "highlands", "mean": "cao nguyên, vùng cao", "ex": "Kon Tum is in the Central **Highlands**.", "ex_vi": "Kon Tum ở Tây Nguyên.", "tip": "Tây Nguyên: **the Central Highlands**. **gh** câm."},
+    {"w": "communal house", "ipa": "kə.*ˈmjuː*.nəl haʊs", "pos": "n", "icon": "nharong", "mean": "nhà sinh hoạt chung (nhà rông, đình)", "ex": "The **communal house** is in the middle of the village.", "ex_vi": "Nhà rông nằm giữa làng.", "tip": "**communal** = của chung, thuộc cộng đồng."},
+    {"w": "roof", "ipa": "*ruːf*", "pos": "n", "icon": "nhasan", "mean": "mái nhà", "ex": "The **roof** is as sharp as an axe.", "ex_vi": "Mái nhà nhọn như lưỡi rìu.", "tip": "Số nhiều: **roofs** (không phải rooves)."},
+    {"w": "campfire", "ipa": "*ˈkæmp*.faɪr", "pos": "n", "icon": "fire", "mean": "đống lửa trại", "ex": "They light a big **campfire**.", "ex_vi": "Họ đốt một đống lửa lớn.", "tip": "**camp** (cắm trại) + **fire** (lửa)."},
+    {"w": "community", "ipa": "kə.*ˈmjuː*.nə.t̬i", "pos": "n", "icon": "friends", "mean": "cộng đồng", "ex": "The whole **community** joins the festival.", "ex_vi": "Cả cộng đồng tham gia lễ hội.", "tip": "Cùng gốc với **communal**."},
+    {"w": "gong", "ipa": "*ɡɑːŋ*", "pos": "n", "icon": "cong", "mean": "cái cồng, cái chiêng", "ex": "The **gong** sounds deep and long.", "ex_vi": "Tiếng cồng trầm và ngân dài.", "tip": "Tiếng Anh dùng **gong** cho cả cồng lẫn chiêng."},
+    {"w": "darkness", "ipa": "*ˈdɑːrk*.nəs", "pos": "n", "icon": "moon", "mean": "bóng tối", "ex": "The fire glows in the **darkness**.", "ex_vi": "Ngọn lửa bừng sáng trong bóng tối.", "tip": "**dark** + **-ness**. Trái nghĩa: **light**."},
+    {"w": "jungle", "ipa": "*ˈdʒʌŋ*.ɡəl", "pos": "n", "icon": "forest", "mean": "rừng rậm, rừng già", "ex": "The **jungle** is wide and green.", "ex_vi": "Rừng già rộng lớn, xanh tươi.", "tip": "**jungle** rậm rạp hơn **forest**."}
+  ],
+  "facts": [
+    {"vi": "**Tây Nguyên** là vùng cao nguyên đất đỏ ở miền Trung Việt Nam, nơi sinh sống của nhiều dân tộc như Ba Na, Xơ Đăng, Gia Rai, Ê Đê, M'nông…", "en": "Many ethnic groups live in the Central Highlands."},
+    {"vi": "**Nhà rông** là nhà chung của làng, mái rất cao. Ở đây người ta họp làng, tiếp khách, tổ chức lễ và đánh cồng chiêng.", "en": "The communal house is the heart of the village."},
+    {"vi": "Cồng chiêng gắn với **lễ hội và đời sống**: mừng lúa mới, mừng nhà mới, đón khách quý, các lễ trong vòng đời con người.", "en": "Gongs are played at festivals and important events."},
+    {"vi": "Lễ hội Tây Nguyên thường diễn ra quanh **đống lửa**, có cồng chiêng, múa xoang và rượu cần.", "en": "Festivals happen around a campfire."}
+  ],
+  "retell": [
+    {"en": "Bin goes to the Central **Highlands**.", "vi": "Bin lên Tây Nguyên."},
+    {"en": "There is a big green **jungle**.", "vi": "Có rừng già xanh tươi."},
+    {"en": "He sees a tall **communal house**.", "vi": "Bin thấy một nhà rông cao."},
+    {"en": "Its **roof** is very high.", "vi": "Mái nhà rất cao."},
+    {"en": "In the **darkness**, people light a fire.", "vi": "Trong bóng tối, mọi người đốt lửa."},
+    {"en": "It is a big **campfire**.", "vi": "Đó là một đống lửa lớn."},
+    {"en": "The whole **community** comes.", "vi": "Cả cộng đồng kéo đến."},
+    {"en": "Then the **gong** sounds.", "vi": "Rồi tiếng cồng vang lên."}
+  ],
+  "quiz": [
+    {"icon": "nharong", "options": ["communal house", "jungle", "gong"], "answer": "communal house"},
+    {"icon": "cong", "options": ["roof", "gong", "darkness"], "answer": "gong"},
+    {"icon": "fire", "options": ["campfire", "community", "highlands"], "answer": "campfire"},
+    {"icon": "forest", "options": ["jungle", "roof", "campfire"], "answer": "jungle"},
+    {"icon": "friends", "options": ["darkness", "community", "gong"], "answer": "community"},
+    {"icon": "highlands", "options": ["highlands", "communal house", "darkness"], "answer": "highlands"}
+  ],
+  "tf": [
+    {"en": "The communal house has a very tall roof.", "vi": "Nhà rông có mái rất cao.", "answer": true, "why": "Mái nhà rông cao vút, hình lưỡi rìu."},
+    {"en": "The Central Highlands are in the far north of Vietnam.", "vi": "Tây Nguyên ở cực Bắc Việt Nam.", "answer": false, "why": "Tây Nguyên ở **miền Trung**."},
+    {"en": "Gongs are played at festivals.", "vi": "Cồng chiêng được đánh trong lễ hội.", "answer": true, "why": "Cồng chiêng gắn với lễ hội và đời sống cộng đồng."},
+    {"en": "Nobody uses the communal house.", "vi": "Không ai dùng nhà rông.", "answer": false, "why": "Nhà rông là nơi **họp làng, tiếp khách, tổ chức lễ**."}
+  ],
+  "remember": {"vi": "Nhà rông là trái tim của làng, cồng chiêng là tiếng nói của nhà rông.", "en": "The **gong** is the voice of the **communal house**."}
+},
+{
+  "no": 2, "topic": "Nhạc cụ",
+  "title_vi": "Cồng có núm, chiêng mặt bằng",
+  "title_en": "Bossed Gongs and Flat Gongs",
+  "cover": [["cong", 4, 20, 64, 64], ["chieng", 52, 40, 64, 64]], "cover_bg": "warm",
+  "story": [
+    {"text": "Sáng hôm sau, già làng Y Bơ cho Bin xem bộ chiêng của làng. Những chiếc chiêng [hang|6] thành hàng trên vách nhà rông.",
+     "alt": "Bộ chiêng treo trên vách",
+     "scene": {"bg": "warm", "items": [["gongset", 60, 10, 120, 120]]}},
+    {"text": "Có chiếc giữa mặt nhô lên một cái [knob|1] tròn. Già nói: “Cái có núm gọi là cồng.”",
+     "alt": "Cồng có núm",
+     "scene": {"bg": "warm", "items": [["cong", 60, 10, 120, 120]]}},
+    {"text": "Có chiếc mặt [flat|2], không có núm. “Còn cái mặt bằng gọi là chiêng.” Cả hai đều đúc bằng [bronze|3].",
+     "alt": "Chiêng mặt bằng",
+     "scene": {"bg": "warm", "items": [["chieng", 60, 10, 120, 120]]}},
+    {"text": "Chiêng có đủ [size|4], to như cái nong, nhỏ như cái đĩa. Chiếc to thì tiếng [low|8], chiếc nhỏ thì tiếng cao.",
+     "alt": "Chiêng to chiêng nhỏ",
+     "scene": {"bg": "warm", "items": [["cong", 20, 20, 110, 110], ["chieng", 140, 50, 70, 70], ["cong", 200, 70, 36, 36]]}},
+    {"text": "Già đưa Bin cái [mallet|7] bọc vải. Bin gõ thử: mỗi chiếc chiêng có một [pitch|5] riêng, không chiếc nào giống chiếc nào.",
+     "alt": "Bin gõ chiêng",
+     "scene": {"bg": "warm", "items": [["kid", 40, 70, 46, 74], ["drumstick", 90, 40, 50, 50], ["chieng", 140, 30, 90, 90]]}}
+  ],
+  "look": {
+    "title": "cồng và chiêng",
+    "intro": "Theo cách gọi phổ biến, cồng là loại có núm ở giữa, chiêng là loại mặt bằng. Cả hai đều làm bằng hợp kim đồng.",
+    "figures": [
+      {"art": "cong", "label": "Cồng có núm (hình minh hoạ)", "notes": [
+        {"x": 60, "y": 62, "en": "boss", "ipa": "bɑːs", "vi": "Núm cồng", "note": "Núm nhô lên ở giữa. Gõ vào núm cho tiếng ấm, rõ, ngân dài."},
+        {"x": 60, "y": 32, "en": "face", "ipa": "feɪs", "vi": "Mặt cồng", "note": "Mặt cồng có những vòng tròn đồng tâm."},
+        {"x": 106, "y": 62, "en": "rim", "ipa": "rɪm", "vi": "Vành cồng", "note": "Vành bẻ gập xuống, giúp tiếng cồng vang."},
+        {"x": 60, "y": 9, "en": "cord", "ipa": "kɔːrd", "vi": "Dây đeo", "note": "Dây để treo cồng lên giá hay đeo qua vai."}
+      ]},
+      {"art": "chieng", "label": "Chiêng mặt bằng (hình minh hoạ)", "notes": [
+        {"x": 60, "y": 62, "en": "flat face", "ipa": "flæt feɪs", "vi": "Mặt bằng", "note": "Mặt chiêng phẳng, không có núm, tiếng thường sáng và đanh hơn."},
+        {"x": 40, "y": 32, "en": "shine", "ipa": "ʃaɪn", "vi": "Ánh đồng", "note": "Chiêng làm bằng hợp kim đồng, sáng bóng khi được lau chùi."}
+      ]}
+    ]
+  },
+  "vocab": [
+    {"w": "knob", "ipa": "*nɑːb*", "pos": "n", "icon": "cong", "mean": "núm", "ex": "A bossed gong has a **knob** in the middle.", "ex_vi": "Cồng có một cái núm ở giữa.", "tip": "Chữ **k** câm: /nɑːb/. **door knob** = núm cửa."},
+    {"w": "flat", "ipa": "*flæt*", "pos": "adj", "icon": "chieng", "mean": "phẳng, bằng", "ex": "A flat gong has a **flat** face.", "ex_vi": "Chiêng có mặt phẳng.", "tip": "Danh từ **flat** (Anh-Anh) = căn hộ."},
+    {"w": "bronze", "ipa": "*brɑːnz*", "pos": "n", "icon": "gongset", "mean": "đồng thiếc, đồng", "ex": "The gongs are made of **bronze**.", "ex_vi": "Cồng chiêng làm bằng đồng.", "tip": "**bronze medal** = huy chương đồng."},
+    {"w": "size", "ipa": "*saɪz*", "pos": "n", "icon": "gongset", "mean": "kích cỡ", "ex": "The gongs come in every **size**.", "ex_vi": "Chiêng có đủ kích cỡ.", "tip": "Hỏi cỡ giày, áo: **What size are you?**"},
+    {"w": "pitch", "ipa": "*pɪtʃ*", "pos": "n", "icon": "melody", "mean": "cao độ (âm)", "ex": "Each gong has its own **pitch**.", "ex_vi": "Mỗi chiếc chiêng có cao độ riêng.", "tip": "**pitch** còn là sân bóng (Anh-Anh)."},
+    {"w": "hang", "ipa": "*hæŋ*", "pos": "v", "icon": "rope", "mean": "treo", "ex": "The gongs **hang** on the wall.", "ex_vi": "Chiêng treo trên vách.", "tip": "Quá khứ: **hung**. **hang out** = đi chơi."},
+    {"w": "mallet", "ipa": "*ˈmæl*.ɪt", "pos": "n", "icon": "drumstick", "mean": "dùi gõ (đầu bọc)", "ex": "He hits the gong with a soft **mallet**.", "ex_vi": "Ông gõ chiêng bằng dùi mềm.", "tip": "Dùi trống thường: **drumstick**."},
+    {"w": "low", "ipa": "*loʊ*", "pos": "adj", "icon": "bigdrum", "mean": "thấp, trầm", "ex": "Big gongs make a **low** sound.", "ex_vi": "Chiêng to cho tiếng trầm.", "tip": "Trái nghĩa: **high**. **low voice** = giọng trầm."}
+  ],
+  "facts": [
+    {"vi": "Theo cách gọi phổ biến, **cồng** là loại có **núm** ở giữa, **chiêng** là loại **mặt bằng**. Mỗi dân tộc có thể có tên gọi riêng.", "en": "Bossed gongs have a knob; flat gongs do not."},
+    {"vi": "Cồng chiêng làm bằng **hợp kim đồng**. Nhiều bộ chiêng quý được mua từ nơi khác và giữ gìn qua nhiều đời.", "en": "Gongs are made of bronze."},
+    {"vi": "Chiêng có nhiều cỡ: **to thì tiếng trầm, nhỏ thì tiếng cao**. Một bộ chiêng có thể từ vài chiếc đến hơn mười chiếc.", "en": "Big gongs sound low; small gongs sound high."},
+    {"vi": "Người Tây Nguyên đánh chiêng bằng **dùi bọc vải** hoặc bằng **nắm tay**, tuỳ dân tộc và tuỳ bài.", "en": "Gongs are hit with a mallet or the hand."}
+  ],
+  "retell": [
+    {"en": "The gongs **hang** on the wall.", "vi": "Chiêng treo trên vách."},
+    {"en": "A bossed gong has a **knob**.", "vi": "Cồng có núm."},
+    {"en": "A flat gong is **flat**.", "vi": "Chiêng có mặt bằng."},
+    {"en": "They are made of **bronze**.", "vi": "Chúng làm bằng đồng."},
+    {"en": "They come in every **size**.", "vi": "Chúng có đủ kích cỡ."},
+    {"en": "Big gongs sound **low**.", "vi": "Chiêng to tiếng trầm."},
+    {"en": "Bin uses a soft **mallet**.", "vi": "Bin dùng một chiếc dùi mềm."},
+    {"en": "Each gong has its own **pitch**.", "vi": "Mỗi chiếc có cao độ riêng."}
+  ],
+  "quiz": [
+    {"icon": "cong", "options": ["knob", "hang", "low"], "answer": "knob"},
+    {"icon": "chieng", "options": ["pitch", "flat", "mallet"], "answer": "flat"},
+    {"icon": "drumstick", "options": ["mallet", "size", "bronze"], "answer": "mallet"},
+    {"icon": "rope", "options": ["low", "knob", "hang"], "answer": "hang"},
+    {"icon": "melody", "options": ["pitch", "flat", "hang"], "answer": "pitch"},
+    {"icon": "bigdrum", "options": ["size", "low", "knob"], "answer": "low"}
+  ],
+  "tf": [
+    {"en": "A bossed gong has a knob in the middle.", "vi": "Cồng có núm ở giữa.", "answer": true, "why": "Theo cách gọi phổ biến, **cồng có núm**."},
+    {"en": "Gongs are made of wood.", "vi": "Cồng chiêng làm bằng gỗ.", "answer": false, "why": "Cồng chiêng làm bằng **hợp kim đồng**."},
+    {"en": "Big gongs usually make a lower sound.", "vi": "Chiêng to thường cho tiếng trầm hơn.", "answer": true, "why": "To thì trầm, nhỏ thì cao."},
+    {"en": "All gongs have exactly the same sound.", "vi": "Mọi chiếc chiêng đều cùng một tiếng.", "answer": false, "why": "Mỗi chiếc có **cao độ riêng**."}
+  ],
+  "remember": {"vi": "Có núm là cồng, mặt bằng là chiêng; to thì trầm, nhỏ thì cao.", "en": "A **knob** for a bossed gong, a **flat** face for a flat gong."}
+},
+{
+  "no": 3, "topic": "Dàn chiêng",
+  "title_vi": "Mỗi người một chiếc",
+  "title_en": "One Gong for Each Player",
+  "cover": [["nghenhan", 22, 2, 76, 118]], "cover_bg": "rong",
+  "story": [
+    {"text": "Chiều đó, các chàng trai trong làng lấy chiêng xuống. Mỗi [player|1] chỉ cầm một chiếc chiêng.",
+     "alt": "Các chàng trai cầm chiêng",
+     "scene": {"bg": "land", "items": [["nghenhan", 20, 20, 70, 120], ["nghenhan", 90, 20, 70, 120], ["nghenhan", 160, 20, 70, 120]]}},
+    {"text": "Họ đeo chiêng bằng một sợi [strap|4] qua [shoulder|3], tay kia cầm dùi.",
+     "alt": "Dây đeo chiêng qua vai",
+     "scene": {"bg": "land", "items": [["nghenhan", 70, 10, 84, 136], ["rope", 170, 40, 60, 60]]}},
+    {"text": "Bin thắc mắc: “Mỗi người một tiếng thì sao thành bài được ạ?” Già làng cười: “Mỗi người gõ theo [order|6] riêng, [take turns|7] đúng lúc.”",
+     "alt": "Già làng giải thích",
+     "scene": {"bg": "land", "items": [["h-nghenhan", 30, 20, 100, 110], ["kid", 150, 80, 42, 66]]}},
+    {"text": "Các tiếng chiêng [combine|8] lại thành giai điệu. Cả dàn là một [ensemble|2] lớn.",
+     "alt": "Dàn chiêng đầy đủ",
+     "scene": {"bg": "rong", "items": [["gongset", 70, 10, 110, 110], ["melody", 180, 30, 50, 50]]}},
+    {"text": "“Thiếu một người là bài chiêng hỏng. Đánh chiêng là [teamwork|5], không ai hơn ai cả.”",
+     "alt": "Tinh thần đồng đội",
+     "scene": {"bg": "rong", "items": [["team", 60, 20, 110, 110]]}}
+  ],
+  "look": {
+    "title": "người đánh cồng",
+    "intro": "Người đánh chiêng đeo chiêng trước người hoặc treo trên giá, vừa đánh vừa đi theo vòng tròn quanh đống lửa.",
+    "figures": [{"art": "nghenhan", "label": "Người đánh cồng (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 22, "en": "headband", "ipa": "ˈhed.bænd", "vi": "Khăn quấn đầu", "note": "Khăn đỏ quấn trán, trang phục ngày hội của đàn ông."},
+      {"x": 50, "y": 110, "en": "strap", "ipa": "stræp", "vi": "Dây đeo", "note": "Dây vải đeo cồng qua vai để vừa đi vừa đánh."},
+      {"x": 68, "y": 132, "en": "gong", "ipa": "ɡɑːŋ", "vi": "Cồng", "note": "Mỗi người chỉ giữ một chiếc, một âm."},
+      {"x": 46, "y": 128, "en": "mallet", "ipa": "ˈmæl.ɪt", "vi": "Dùi", "note": "Dùi gỗ đầu bọc vải, gõ vào núm cồng."},
+      {"x": 60, "y": 156, "en": "woven shirt", "ipa": "ˈwoʊ.vən ʃɝːt", "vi": "Áo thổ cẩm", "note": "Áo đen viền đỏ, vàng: màu sắc quen thuộc của thổ cẩm Tây Nguyên."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "player", "ipa": "*ˈpleɪ*.ɚ", "pos": "n", "icon": "nghenhan", "mean": "người chơi (nhạc)", "ex": "Each **player** holds one gong.", "ex_vi": "Mỗi người chơi giữ một chiếc chiêng.", "tip": "**football player** = cầu thủ."},
+    {"w": "ensemble", "ipa": "ɑːn.*ˈsɑːm*.bəl", "pos": "n", "icon": "gongset", "mean": "dàn nhạc, nhóm hoà tấu", "ex": "The gong **ensemble** has twelve players.", "ex_vi": "Dàn chiêng có mười hai người.", "tip": "Gốc tiếng Pháp: **en-SEM-ble**."},
+    {"w": "shoulder", "ipa": "*ˈʃoʊl*.dɚ", "pos": "n", "icon": "hand", "mean": "vai", "ex": "The strap goes over his **shoulder**.", "ex_vi": "Dây đeo vắt qua vai anh.", "tip": "**shoulder to shoulder** = vai kề vai."},
+    {"w": "strap", "ipa": "*stræp*", "pos": "n", "icon": "rope", "mean": "dây đeo", "ex": "He carries the gong with a **strap**.", "ex_vi": "Anh đeo chiêng bằng một sợi dây.", "tip": "**watch strap** = dây đồng hồ."},
+    {"w": "teamwork", "ipa": "*ˈtiːm*.wɝːk", "pos": "n", "icon": "team", "mean": "tinh thần đồng đội", "ex": "Playing gongs needs **teamwork**.", "ex_vi": "Đánh chiêng cần tinh thần đồng đội.", "tip": "**team** + **work**."},
+    {"w": "order", "ipa": "*ˈɔːr*.dɚ", "pos": "n", "icon": "notation", "mean": "thứ tự", "ex": "Each player hits in a fixed **order**.", "ex_vi": "Mỗi người gõ theo thứ tự nhất định.", "tip": "**order** còn là gọi món: **Can I order?**"},
+    {"w": "take turns", "ipa": "*teɪk* tɝːnz", "pos": "phr", "icon": "around", "mean": "lần lượt, thay phiên", "ex": "They **take turns** hitting their gongs.", "ex_vi": "Họ lần lượt gõ chiêng của mình.", "tip": "**It's your turn.** = Đến lượt bạn."},
+    {"w": "combine", "ipa": "kəm.*ˈbaɪn*", "pos": "v", "icon": "melody", "mean": "kết hợp", "ex": "The sounds **combine** into a melody.", "ex_vi": "Các tiếng kết hợp thành giai điệu.", "tip": "Danh từ: **combination**."}
+  ],
+  "facts": [
+    {"vi": "Trong dàn cồng chiêng, **mỗi người thường giữ một chiếc**, mỗi chiếc cho một âm. Nhiều âm ghép lại thành bài.", "en": "Each player holds one gong with one note."},
+    {"vi": "Người chơi phải gõ **đúng lúc, đúng thứ tự** thì bài chiêng mới hay. Vì vậy đánh chiêng rèn tinh thần **đồng đội**.", "en": "Players must hit at the right time."},
+    {"vi": "Dàn chiêng thường **đi thành vòng tròn** quanh đống lửa hay cây nêu khi biểu diễn trong lễ hội.", "en": "Players walk in a circle while playing."},
+    {"vi": "Mỗi dân tộc có **bài chiêng riêng**: bài đón khách, bài mừng lúa mới, bài tiễn biệt…", "en": "There are different gong pieces for different events."}
+  ],
+  "retell": [
+    {"en": "Each **player** holds one gong.", "vi": "Mỗi người chơi giữ một chiếc chiêng."},
+    {"en": "The gong hangs from a **strap**.", "vi": "Chiêng đeo bằng một sợi dây."},
+    {"en": "The strap goes over the **shoulder**.", "vi": "Dây vắt qua vai."},
+    {"en": "They hit in a fixed **order**.", "vi": "Họ gõ theo thứ tự nhất định."},
+    {"en": "They **take turns**.", "vi": "Họ lần lượt gõ."},
+    {"en": "The sounds **combine**.", "vi": "Các tiếng kết hợp lại."},
+    {"en": "Together they are an **ensemble**.", "vi": "Cùng nhau họ là một dàn nhạc."},
+    {"en": "It is real **teamwork**.", "vi": "Đó là tinh thần đồng đội thực sự."}
+  ],
+  "quiz": [
+    {"icon": "team", "options": ["teamwork", "order", "strap"], "answer": "teamwork"},
+    {"icon": "gongset", "options": ["shoulder", "ensemble", "combine"], "answer": "ensemble"},
+    {"icon": "rope", "options": ["strap", "player", "take turns"], "answer": "strap"},
+    {"icon": "nghenhan", "options": ["order", "player", "combine"], "answer": "player"},
+    {"icon": "around", "options": ["take turns", "shoulder", "ensemble"], "answer": "take turns"},
+    {"icon": "notation", "options": ["teamwork", "strap", "order"], "answer": "order"}
+  ],
+  "tf": [
+    {"en": "In a gong ensemble, each player usually holds one gong.", "vi": "Trong dàn chiêng, mỗi người thường giữ một chiếc.", "answer": true, "why": "Mỗi chiếc một âm, ghép lại thành bài."},
+    {"en": "One player plays all the gongs alone.", "vi": "Một người đánh hết tất cả các chiêng.", "answer": false, "why": "Dàn chiêng cần **nhiều người** cùng chơi."},
+    {"en": "Players often walk in a circle while playing.", "vi": "Người chơi thường đi vòng tròn khi đánh.", "answer": true, "why": "Quanh đống lửa hay cây nêu."},
+    {"en": "Timing is not important in gong music.", "vi": "Gõ đúng lúc không quan trọng.", "answer": false, "why": "Phải gõ **đúng lúc, đúng thứ tự**."}
+  ],
+  "remember": {"vi": "Mỗi người một tiếng, cả làng một bài.", "en": "One gong for each **player**, one song for the **ensemble**."}
+},
+{
+  "no": 4, "topic": "Lễ hội",
+  "title_vi": "Múa xoang mừng lúa mới",
+  "title_en": "The Xoang Dance for the New Rice",
+  "cover": [["xoang", 6, 6, 108, 108]], "cover_bg": "rong",
+  "story": [
+    {"text": "Mùa này làng mừng [new rice|1]. Lúa trên nương đã gặt về đầy kho.",
+     "alt": "Lúa mới đầy kho",
+     "scene": {"bg": "land", "items": [["rice", 50, 40, 80, 80], ["harvest", 130, 40, 80, 80]]}},
+    {"text": "Cả làng làm lễ cúng thần linh để bày tỏ lòng [gratitude|2] vì một năm mưa thuận gió hoà.",
+     "alt": "Lễ cúng tạ ơn",
+     "scene": {"bg": "rong", "items": [["offering", 50, 50, 80, 80], ["yang", 140, 20, 80, 80]]}},
+    {"text": "Giữa sân có những chiếc [jar|3] rượu cần, mỗi ché cắm nhiều cần [straw|4] bằng tre. Người lớn ngồi quanh mời nhau.",
+     "alt": "Ché rượu cần",
+     "scene": {"bg": "rong", "items": [["ruoucan", 60, 30, 100, 100]]}},
+    {"text": "Tiếng chiêng nổi lên. Các cô gái mặc [skirt|5] đen viền đỏ, nắm tay nhau múa [circle dance|7] quanh đống lửa.",
+     "alt": "Thiếu nữ múa xoang quanh đống lửa",
+     "scene": {"bg": "rong", "items": [["xoang", 60, 10, 120, 120]]}},
+    {"text": "Các cô [sway|6] tay nhịp nhàng theo tiếng chiêng. Không khí thật [festive|8]. Bin cũng được kéo vào vòng múa!",
+     "alt": "Bin vào vòng xoang",
+     "scene": {"bg": "rong", "items": [["xoang-girl", 30, 30, 70, 110], ["kid", 110, 80, 42, 66], ["xoang-girl", 160, 30, 70, 110]]}}
+  ],
+  "look": {
+    "title": "thiếu nữ múa xoang",
+    "intro": "Xoang là điệu múa vòng tròn của người Ba Na, Gia Rai… Các cô gái nắm tay hoặc dang tay, bước theo nhịp chiêng quanh đống lửa.",
+    "figures": [{"art": "xoang-girl", "label": "Thiếu nữ múa xoang (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 24, "en": "red headband", "ipa": "red ˈhed.bænd", "vi": "Băng đỏ trên tóc", "note": "Dải vải đỏ cài trên mái tóc đen dài."},
+      {"x": 30, "y": 70, "en": "earrings", "ipa": "ˈɪr.ɪŋz", "vi": "Khuyên tai", "note": "Khuyên tai vàng, bạc là trang sức ngày hội."},
+      {"x": 8, "y": 90, "en": "open arms", "ipa": "ˈoʊ.pən ɑːrmz", "vi": "Tay dang", "note": "Hai tay dang rộng, mềm mại như cánh chim."},
+      {"x": 60, "y": 128, "en": "woven top", "ipa": "ˈwoʊ.vən tɑːp", "vi": "Áo thổ cẩm", "note": "Áo đen dệt tay, có dải hoa văn đỏ."},
+      {"x": 60, "y": 168, "en": "striped skirt", "ipa": "straɪpt skɝːt", "vi": "Váy thổ cẩm", "note": "Váy quấn đen, có sọc đỏ, vàng ở gấu."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "new rice", "ipa": "*nuː* raɪs", "pos": "n", "icon": "rice", "mean": "lúa mới", "ex": "The village celebrates the **new rice**.", "ex_vi": "Làng mừng lúa mới.", "tip": "**rice** = lúa, gạo, cơm (một từ cho cả ba)."},
+    {"w": "gratitude", "ipa": "*ˈɡræt̬*.ə.tuːd", "pos": "n", "icon": "thank", "mean": "lòng biết ơn", "ex": "They show **gratitude** to the spirits.", "ex_vi": "Họ bày tỏ lòng biết ơn thần linh.", "tip": "Tính từ: **grateful**."},
+    {"w": "jar", "ipa": "*dʒɑːr*", "pos": "n", "icon": "ruoucan", "mean": "cái hũ, cái ché", "ex": "There are big **jars** in the yard.", "ex_vi": "Giữa sân có những chiếc ché lớn.", "tip": "**a jar of honey** = một hũ mật ong."},
+    {"w": "straw", "ipa": "*strɑː*", "pos": "n", "icon": "bamboo", "mean": "ống hút, cần hút", "ex": "People drink from long bamboo **straws**.", "ex_vi": "Người ta uống bằng những cần tre dài.", "tip": "**straw** còn là rơm: **straw hat** = mũ rơm."},
+    {"w": "skirt", "ipa": "*skɝːt*", "pos": "n", "icon": "xoang-girl", "mean": "cái váy", "ex": "The girls wear black **skirts**.", "ex_vi": "Các cô gái mặc váy đen.", "tip": "Váy liền áo: **dress**."},
+    {"w": "sway", "ipa": "*sweɪ*", "pos": "v", "icon": "wave", "mean": "đung đưa, lắc lư", "ex": "They **sway** their arms to the gongs.", "ex_vi": "Họ đung đưa tay theo tiếng chiêng.", "tip": "Cây cối đung đưa trong gió: **trees sway in the wind**."},
+    {"w": "circle dance", "ipa": "*ˈsɝː*.kəl dæns", "pos": "n", "icon": "xoang", "mean": "múa vòng tròn", "ex": "The xoang is a **circle dance**.", "ex_vi": "Xoang là điệu múa vòng tròn.", "tip": "**circle** (vòng tròn) + **dance** (điệu múa)."},
+    {"w": "festive", "ipa": "*ˈfes*.tɪv", "pos": "adj", "icon": "festival", "mean": "rộn ràng không khí lễ hội", "ex": "The mood is **festive**.", "ex_vi": "Không khí rộn ràng như ngày hội.", "tip": "Cùng gốc với **festival**."}
+  ],
+  "facts": [
+    {"vi": "**Lễ mừng lúa mới** là lễ hội quan trọng của nhiều dân tộc Tây Nguyên sau mùa gặt, để tạ ơn thần linh và chia vui.", "en": "The New Rice Festival thanks the spirits after the harvest."},
+    {"vi": "**Múa xoang** là điệu múa vòng tròn theo nhịp cồng chiêng, thường do các thiếu nữ múa quanh đống lửa.", "en": "Xoang is a circle dance to gong music."},
+    {"vi": "**Rượu cần** đựng trong ché, uống bằng cần tre trong ngày hội. Đây là nét văn hoá cộng đồng (chỉ dành cho người lớn).", "en": "Adults drink rice wine from jars with bamboo straws."},
+    {"vi": "Trong lễ hội, cồng chiêng là **phần không thể thiếu**: không có chiêng thì không thành hội.", "en": "No gongs, no festival."}
+  ],
+  "retell": [
+    {"en": "The village celebrates the **new rice**.", "vi": "Làng mừng lúa mới."},
+    {"en": "They show **gratitude** to the spirits.", "vi": "Họ tạ ơn thần linh."},
+    {"en": "There are big **jars** in the yard.", "vi": "Giữa sân có những ché lớn."},
+    {"en": "Adults drink with bamboo **straws**.", "vi": "Người lớn uống bằng cần tre."},
+    {"en": "The girls wear black **skirts**.", "vi": "Các cô gái mặc váy đen."},
+    {"en": "They do a **circle dance**.", "vi": "Họ múa vòng tròn."},
+    {"en": "They **sway** their arms.", "vi": "Họ đung đưa tay."},
+    {"en": "The mood is **festive**.", "vi": "Không khí rộn ràng."}
+  ],
+  "quiz": [
+    {"icon": "xoang", "options": ["circle dance", "jar", "gratitude"], "answer": "circle dance"},
+    {"icon": "ruoucan", "options": ["skirt", "jar", "sway"], "answer": "jar"},
+    {"icon": "rice", "options": ["new rice", "festive", "straw"], "answer": "new rice"},
+    {"icon": "thank", "options": ["gratitude", "skirt", "circle dance"], "answer": "gratitude"},
+    {"icon": "xoang-girl", "options": ["straw", "sway", "skirt"], "answer": "skirt"},
+    {"icon": "festival", "options": ["festive", "jar", "new rice"], "answer": "festive"}
+  ],
+  "tf": [
+    {"en": "The New Rice Festival happens after the harvest.", "vi": "Lễ mừng lúa mới diễn ra sau mùa gặt.", "answer": true, "why": "Để tạ ơn thần linh và chia vui."},
+    {"en": "Xoang is danced in a straight line.", "vi": "Xoang múa theo hàng thẳng.", "answer": false, "why": "Xoang là múa **vòng tròn**."},
+    {"en": "Gongs are played at the New Rice Festival.", "vi": "Cồng chiêng được đánh trong lễ mừng lúa mới.", "answer": true, "why": "Không có chiêng thì không thành hội."},
+    {"en": "Rice wine is drunk from glass bottles.", "vi": "Rượu cần được uống từ chai thuỷ tinh.", "answer": false, "why": "Rượu cần đựng trong **ché**, uống bằng **cần tre**."}
+  ],
+  "remember": {"vi": "Lúa về đầy kho, chiêng nổi, xoang quay: Tây Nguyên vào hội.", "en": "**New rice**, gongs and a **circle dance**."}
+},
+{
+  "no": 5, "topic": "Nghệ nhân",
+  "title_vi": "Chiêng có hồn",
+  "title_en": "The Gongs Have a Soul",
+  "cover": [["tuning", 6, 6, 108, 108]], "cover_bg": "warm",
+  "story": [
+    {"text": "Bin đến nhà ông A Thút, một [tuner|4] chiêng nổi tiếng. Ông đang ngồi chỉnh một chiếc chiêng cũ.",
+     "alt": "Ông A Thút chỉnh chiêng",
+     "scene": {"bg": "warm", "items": [["nghenhan", 30, 14, 80, 130], ["tuning", 130, 40, 90, 90]]}},
+    {"text": "Ông dùng một cái [hammer|3] nhỏ gõ nhẹ lên mặt chiêng, rồi áp tai nghe, rồi lại gõ để [adjust|5] tiếng.",
+     "alt": "Búa chỉnh chiêng",
+     "scene": {"bg": "warm", "items": [["tuning", 60, 20, 110, 110]]}},
+    {"text": "Tai ông rất [accurate|6]. Chỉ lệch một chút ông cũng nghe ra.",
+     "alt": "Ông lắng tai nghe",
+     "scene": {"bg": "warm", "items": [["h-nghenhan", 40, 20, 100, 110], ["ear", 150, 40, 70, 70]]}},
+    {"text": "Ông kể: người Tây Nguyên tin mỗi chiếc chiêng có một [soul|1]. Chiêng là vật [sacred|2], dùng để nói chuyện với thần linh.",
+     "alt": "Thần linh và chiêng",
+     "scene": {"bg": "rong", "items": [["yang", 30, 20, 80, 80], ["cong", 130, 30, 90, 90]]}},
+    {"text": "“Ngày xưa một bộ chiêng quý có [value|7] bằng cả đàn trâu. Chiêng là [heirloom|8], cha truyền con nối.”",
+     "alt": "Chiêng quý như vàng",
+     "scene": {"bg": "warm", "items": [["gold", 30, 40, 70, 70], ["buffalo", 100, 40, 80, 80], ["generations", 180, 50, 56, 56]]}}
+  ],
+  "look": {
+    "title": "chỉnh chiêng",
+    "intro": "Chiêng lâu ngày sẽ lệch tiếng. Nghệ nhân chỉnh chiêng dùng búa gõ nhẹ vào những chỗ nhất định trên mặt chiêng để tiếng chiêng trở lại đúng.",
+    "figures": [{"art": "tuning", "label": "Búa và chiêng (hình minh hoạ)", "notes": [
+      {"x": 42, "y": 62, "en": "gong face", "ipa": "ɡɑːŋ feɪs", "vi": "Mặt chiêng", "note": "Gõ ở vùng giữa hay vùng gần vành sẽ làm tiếng chiêng cao lên hoặc thấp xuống."},
+      {"x": 76, "y": 60, "en": "hammer head", "ipa": "ˈhæm.ɚ hed", "vi": "Đầu búa", "note": "Búa nhỏ, gõ rất nhẹ, mỗi lần một chút."},
+      {"x": 100, "y": 30, "en": "handle", "ipa": "ˈhæn.dəl", "vi": "Cán búa", "note": "Cán gỗ dài, cầm chắc tay."},
+      {"x": 58, "y": 30, "en": "sound check", "ipa": "saʊnd tʃek", "vi": "Thử tiếng", "note": "Mỗi lần gõ chỉnh xong, nghệ nhân đánh thử và lắng tai nghe."},
+      {"x": 42, "y": 102, "en": "rim", "ipa": "rɪm", "vi": "Vành chiêng", "note": "Vành chiêng giúp giữ hình dáng và độ vang."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "soul", "ipa": "*soʊl*", "pos": "n", "icon": "yang", "mean": "linh hồn", "ex": "People believe each gong has a **soul**.", "ex_vi": "Người ta tin mỗi chiếc chiêng có một linh hồn.", "tip": "Đọc giống **sole** (đế giày)."},
+    {"w": "sacred", "ipa": "*ˈseɪ*.krɪd", "pos": "adj", "icon": "incense", "mean": "linh thiêng", "ex": "The gongs are **sacred** objects.", "ex_vi": "Cồng chiêng là vật linh thiêng.", "tip": "Gần nghĩa: **holy**."},
+    {"w": "hammer", "ipa": "*ˈhæm*.ɚ", "pos": "n", "icon": "tuning", "mean": "cái búa", "ex": "He uses a small **hammer**.", "ex_vi": "Ông dùng một cái búa nhỏ.", "tip": "Động từ **hammer** = đóng, gõ bằng búa."},
+    {"w": "tuner", "ipa": "*ˈtuː*.nɚ", "pos": "n", "icon": "nghenhan", "mean": "người chỉnh âm", "ex": "He is a famous gong **tuner**.", "ex_vi": "Ông là người chỉnh chiêng nổi tiếng.", "tip": "Động từ: **tune** = chỉnh âm, lên dây."},
+    {"w": "adjust", "ipa": "ə.*ˈdʒʌst*", "pos": "v", "icon": "hand", "mean": "điều chỉnh", "ex": "He **adjusts** the sound little by little.", "ex_vi": "Ông chỉnh tiếng từng chút một.", "tip": "Danh từ: **adjustment**."},
+    {"w": "accurate", "ipa": "*ˈæk*.jɚ.ət", "pos": "adj", "icon": "ear", "mean": "chính xác", "ex": "His ears are very **accurate**.", "ex_vi": "Tai ông rất chính xác.", "tip": "Trái nghĩa: **inaccurate**."},
+    {"w": "value", "ipa": "*ˈvæl*.juː", "pos": "n", "icon": "gold", "mean": "giá trị", "ex": "An old gong had great **value**.", "ex_vi": "Một chiếc chiêng cổ có giá trị lớn.", "tip": "Tính từ: **valuable** = quý giá."},
+    {"w": "heirloom", "ipa": "*ˈer*.luːm", "pos": "n", "icon": "generations", "mean": "vật gia truyền", "ex": "The gongs are a family **heirloom**.", "ex_vi": "Bộ chiêng là vật gia truyền.", "tip": "Chữ **h** câm: /ˈer.luːm/, giống **heir** (người thừa kế)."}
+  ],
+  "facts": [
+    {"vi": "Người Tây Nguyên tin rằng mỗi chiếc chiêng có **hồn** (thần chiêng). Chiêng càng cổ, hồn càng thiêng.", "en": "People believe each gong has a soul."},
+    {"vi": "Cồng chiêng là phương tiện để con người **giao tiếp với thần linh** (Yang) trong các nghi lễ.", "en": "Gongs are used to talk to the spirits."},
+    {"vi": "Ngày xưa, một bộ chiêng quý có thể đổi bằng **nhiều con trâu**, thậm chí một con voi. Chiêng là tài sản lớn của gia đình.", "en": "An old gong set could be worth many buffaloes."},
+    {"vi": "**Nghệ nhân chỉnh chiêng** rất hiếm. Họ phải có đôi tai cực tinh và nhiều năm kinh nghiệm.", "en": "Gong tuners are rare and very skilled."}
+  ],
+  "retell": [
+    {"en": "Ông A Thút is a gong **tuner**.", "vi": "Ông A Thút là người chỉnh chiêng."},
+    {"en": "He uses a small **hammer**.", "vi": "Ông dùng một cái búa nhỏ."},
+    {"en": "He **adjusts** the sound.", "vi": "Ông chỉnh tiếng chiêng."},
+    {"en": "His ears are **accurate**.", "vi": "Tai ông rất chính xác."},
+    {"en": "Each gong has a **soul**.", "vi": "Mỗi chiếc chiêng có một linh hồn."},
+    {"en": "Gongs are **sacred**.", "vi": "Cồng chiêng linh thiêng."},
+    {"en": "An old gong has great **value**.", "vi": "Chiêng cổ có giá trị lớn."},
+    {"en": "Gongs are a family **heirloom**.", "vi": "Chiêng là vật gia truyền."}
+  ],
+  "quiz": [
+    {"icon": "tuning", "options": ["hammer", "soul", "value"], "answer": "hammer"},
+    {"icon": "yang", "options": ["accurate", "soul", "tuner"], "answer": "soul"},
+    {"icon": "ear", "options": ["accurate", "heirloom", "adjust"], "answer": "accurate"},
+    {"icon": "generations", "options": ["sacred", "hammer", "heirloom"], "answer": "heirloom"},
+    {"icon": "gold", "options": ["value", "tuner", "soul"], "answer": "value"},
+    {"icon": "incense", "options": ["adjust", "sacred", "accurate"], "answer": "sacred"}
+  ],
+  "tf": [
+    {"en": "People in the Highlands believe gongs have a soul.", "vi": "Người Tây Nguyên tin chiêng có hồn.", "answer": true, "why": "Chiêng càng cổ, hồn càng thiêng."},
+    {"en": "Old gongs had no value.", "vi": "Chiêng cổ không có giá trị.", "answer": false, "why": "Một bộ chiêng quý có thể đổi bằng **nhiều con trâu**."},
+    {"en": "A gong tuner uses a small hammer.", "vi": "Người chỉnh chiêng dùng búa nhỏ.", "answer": true, "why": "Gõ nhẹ từng chút để chỉnh tiếng."},
+    {"en": "Anyone can tune a gong without practice.", "vi": "Ai cũng chỉnh được chiêng mà không cần tập.", "answer": false, "why": "Cần đôi tai rất tinh và **nhiều năm kinh nghiệm**."}
+  ],
+  "remember": {"vi": "Chiêng có hồn, người chỉnh chiêng là người giữ hồn chiêng.", "en": "Each gong has a **soul**. It is **sacred**."}
+},
+{
+  "no": 6, "topic": "Di sản",
+  "title_vi": "Không gian văn hoá cồng chiêng",
+  "title_en": "The Space of Gong Culture",
+  "cover": [["gongset", 6, 6, 108, 108]], "cover_bg": "rong",
+  "story": [
+    {"text": "Tối cuối ở Tây Nguyên, bố kể: UNESCO công nhận cả một [space|1] văn hoá cồng chiêng, không chỉ riêng cái chiêng.",
+     "alt": "Không gian Tây Nguyên",
+     "scene": {"bg": "rong", "items": [["highlands", 60, 20, 120, 120]]}},
+    {"text": "Không gian ấy trải dài năm [province|2] Tây Nguyên, gồm người, nhà rông, lễ hội, núi rừng và tiếng chiêng.",
+     "alt": "Năm tỉnh Tây Nguyên",
+     "scene": {"bg": "land", "items": [["nharong", 20, 20, 80, 110], ["gongset", 110, 30, 90, 90], ["flag", 196, 30, 40, 40]]}},
+    {"text": "Có thời nhiều bộ chiêng bị bán đi, làng [lose|4] dần tiếng chiêng. Nay nhiều chiếc được giữ trong [museum|5].",
+     "alt": "Chiêng trong bảo tàng",
+     "scene": {"bg": "warm", "items": [["sad", 30, 40, 70, 70], ["oldhouse", 110, 20, 110, 100]]}},
+    {"text": "Mỗi khi lễ hội về, tiếng chiêng lại [unite|6] cả làng. Già trẻ cùng đánh, cùng múa.",
+     "alt": "Cả làng cùng múa",
+     "scene": {"bg": "rong", "items": [["xoang", 60, 10, 120, 120]]}},
+    {"text": "Bố nói: “Cồng chiêng là [identity|7] của người Tây Nguyên, là giá trị [cultural|3] lớn.” Bin mong tiếng chiêng sẽ vang mãi, [forever|8].",
+     "alt": "Bin và bố bên đống lửa",
+     "scene": {"bg": "rong", "items": [["man", 40, 30, 64, 108], ["kid", 116, 76, 42, 68], ["fire", 170, 80, 60, 60]]}}
+  ],
+  "look": {
+    "title": "một dàn cồng chiêng",
+    "intro": "Một dàn cồng chiêng gồm nhiều chiếc to nhỏ khác nhau, cả cồng có núm và chiêng bằng. Mỗi chiếc giữ một vai trong bài chiêng.",
+    "figures": [{"art": "gongset", "label": "Dàn cồng chiêng (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 14, "en": "wooden bar", "ipa": "ˈwʊd.ən bɑːr", "vi": "Thanh treo", "note": "Thanh gỗ để treo chiêng khi cất hay khi trưng bày."},
+      {"x": 22, "y": 32, "en": "big gong", "ipa": "bɪɡ ɡɑːŋ", "vi": "Cồng lớn", "note": "Cồng lớn tiếng trầm, giữ nhịp chính như “người mẹ” của dàn."},
+      {"x": 110, "y": 22, "en": "small gong", "ipa": "smɔːl ɡɑːŋ", "vi": "Chiêng nhỏ", "note": "Chiêng nhỏ tiếng cao, thường đánh giai điệu."},
+      {"x": 82, "y": 90, "en": "flat gong", "ipa": "flæt ɡɑːŋ", "vi": "Chiêng bằng", "note": "Chiêng không núm, tiếng đanh, sáng."},
+      {"x": 35, "y": 89, "en": "bossed gong", "ipa": "bɑːst ɡɑːŋ", "vi": "Cồng có núm", "note": "Cồng có núm, tiếng ấm và ngân."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "space", "ipa": "*speɪs*", "pos": "n", "icon": "highlands", "mean": "không gian", "ex": "UNESCO honors the cultural **space** of gongs.", "ex_vi": "UNESCO tôn vinh không gian văn hoá cồng chiêng.", "tip": "**space** còn là vũ trụ: **outer space**."},
+    {"w": "province", "ipa": "*ˈprɑː*.vɪns", "pos": "n", "icon": "flag", "mean": "tỉnh", "ex": "It covers five **provinces**.", "ex_vi": "Nó trải dài năm tỉnh.", "tip": "Tính từ: **provincial**."},
+    {"w": "cultural", "ipa": "*ˈkʌl*.tʃɚ.əl", "pos": "adj", "icon": "heritage", "mean": "thuộc văn hoá", "ex": "Gongs have great **cultural** value.", "ex_vi": "Cồng chiêng có giá trị văn hoá lớn.", "tip": "Danh từ: **culture**."},
+    {"w": "lose", "ipa": "*luːz*", "pos": "v", "icon": "sad", "mean": "mất, đánh mất", "ex": "Some villages **lost** their gongs.", "ex_vi": "Một số làng đã mất chiêng.", "tip": "Quá khứ: **lost**. Đọc /luːz/, khác **loose** /luːs/ (lỏng)."},
+    {"w": "museum", "ipa": "mjuː.*ˈziː*.əm", "pos": "n", "icon": "oldhouse", "mean": "bảo tàng", "ex": "Old gongs are kept in a **museum**.", "ex_vi": "Chiêng cổ được giữ trong bảo tàng.", "tip": "Nhấn âm giữa: mu-**SE**-um."},
+    {"w": "unite", "ipa": "juː.*ˈnaɪt*", "pos": "v", "icon": "handshake", "mean": "đoàn kết, gắn kết", "ex": "Gong music **unites** the village.", "ex_vi": "Tiếng chiêng gắn kết cả làng.", "tip": "**the United Nations** = Liên Hợp Quốc."},
+    {"w": "identity", "ipa": "aɪ.*ˈden*.t̬ə.t̬i", "pos": "n", "icon": "h-nghenhan", "mean": "bản sắc", "ex": "Gongs are part of their **identity**.", "ex_vi": "Cồng chiêng là một phần bản sắc của họ.", "tip": "**identity card (ID card)** = chứng minh thư."},
+    {"w": "forever", "ipa": "fɚ.*ˈev*.ɚ", "pos": "adv", "icon": "hourglass", "mean": "mãi mãi", "ex": "May the gongs sound **forever**.", "ex_vi": "Mong tiếng chiêng vang mãi.", "tip": "**for** + **ever**."}
+  ],
+  "facts": [
+    {"vi": "Năm **2005**, UNESCO công nhận **Không gian văn hoá Cồng chiêng Tây Nguyên** là Kiệt tác truyền khẩu và phi vật thể của nhân loại (năm 2008 đưa vào Danh sách đại diện).", "en": "UNESCO recognized the Space of Gong Culture in 2005."},
+    {"vi": "Không gian này trải trên **5 tỉnh** khi được công nhận: Kon Tum, Gia Lai, Đắk Lắk, Đắk Nông và Lâm Đồng.", "en": "It covered five provinces."},
+    {"vi": "UNESCO tôn vinh cả **không gian**: con người, nhà rông, lễ hội, núi rừng và tiếng chiêng gắn bó với nhau.", "en": "It includes the people, houses, festivals and forests."},
+    {"vi": "Nhiều bộ chiêng từng bị bán hoặc thất lạc. Ngày nay các địa phương mở lớp dạy đánh chiêng cho thanh thiếu niên và tổ chức **festival cồng chiêng**.", "en": "Today, young people learn to play gongs."}
+  ],
+  "retell": [
+    {"en": "UNESCO honors a cultural **space**.", "vi": "UNESCO tôn vinh một không gian văn hoá."},
+    {"en": "It covers five **provinces**.", "vi": "Nó trải dài năm tỉnh."},
+    {"en": "Gongs have great **cultural** value.", "vi": "Cồng chiêng có giá trị văn hoá lớn."},
+    {"en": "Some villages **lost** their gongs.", "vi": "Một số làng đã mất chiêng."},
+    {"en": "Some gongs are in a **museum**.", "vi": "Một số chiêng ở trong bảo tàng."},
+    {"en": "Gong music **unites** the village.", "vi": "Tiếng chiêng gắn kết cả làng."},
+    {"en": "It is part of their **identity**.", "vi": "Đó là một phần bản sắc của họ."},
+    {"en": "Bin hopes the gongs sound **forever**.", "vi": "Bin mong tiếng chiêng vang mãi."}
+  ],
+  "quiz": [
+    {"icon": "oldhouse", "options": ["museum", "space", "unite"], "answer": "museum"},
+    {"icon": "handshake", "options": ["lose", "unite", "province"], "answer": "unite"},
+    {"icon": "hourglass", "options": ["forever", "identity", "cultural"], "answer": "forever"},
+    {"icon": "flag", "options": ["province", "museum", "space"], "answer": "province"},
+    {"icon": "sad", "options": ["identity", "lose", "forever"], "answer": "lose"},
+    {"icon": "highlands", "options": ["unite", "cultural", "space"], "answer": "space"}
+  ],
+  "tf": [
+    {"en": "UNESCO recognized the Space of Gong Culture in 2005.", "vi": "UNESCO công nhận Không gian văn hoá cồng chiêng năm 2005.", "answer": true, "why": "Năm **2005**, đưa vào Danh sách đại diện năm 2008."},
+    {"en": "UNESCO only honors the gongs, not the people.", "vi": "UNESCO chỉ tôn vinh cái chiêng, không tính con người.", "answer": false, "why": "UNESCO tôn vinh **cả không gian**: con người, lễ hội, nhà rông, núi rừng."},
+    {"en": "Some gongs were sold or lost.", "vi": "Một số chiêng đã bị bán hoặc thất lạc.", "answer": true, "why": "Đó là lý do cần bảo tồn."},
+    {"en": "Young people today cannot learn to play gongs.", "vi": "Người trẻ ngày nay không thể học đánh chiêng.", "answer": false, "why": "Nhiều nơi mở **lớp dạy đánh chiêng** cho thanh thiếu niên."}
+  ],
+  "remember": {"vi": "Giữ tiếng chiêng là giữ cả núi rừng, lễ hội và bản sắc Tây Nguyên.", "en": "Gongs are the **identity** of the Highlands."}
+}
+]
+}

@@ -1,0 +1,465 @@
+{
+"form": {
+  "id": "quan-ho", "order": 6, "icon": "h-lienchi",
+  "name": "Quan họ Bắc Ninh", "short": "Quan họ", "name_en": "Quan họ folk songs of Bắc Ninh",
+  "intro": "Lối hát đối đáp giữa liền anh và liền chị vùng Kinh Bắc, không cần nhạc cụ mà vẫn ngọt, vẫn vang. Theo Bin về hội Lim: ngắm nón quai thao, được mời miếng trầu, nghe hát trên thuyền, học “vang, rền, nền, nảy” và hiểu vì sao người quan họ hát “Người ơi người ở đừng về”."
+},
+"lessons": [
+{
+  "no": 1, "topic": "Làng quan họ",
+  "title_vi": "Về hội Lim",
+  "title_en": "Going to the Lim Festival",
+  "cover": [["village-gate", 10, 14, 100, 100]], "cover_bg": "lake",
+  "story": [
+    {"text": "Tháng Giêng, bố đưa Bin về Bắc Ninh, [hometown|2] của ông nội. Bố bảo: “Ở đây có những làng quan họ nổi tiếng nhất nước.”",
+     "alt": "Bố và Bin đứng trước cổng làng",
+     "scene": {"bg": "lake", "items": [["man", 20, 44, 58, 98], ["kid", 76, 84, 36, 60]]}},
+    {"text": "Hai bố con đi qua cổng [village|1], hai bên là luỹ [bamboo|3] xanh rì rào trong gió xuân.",
+     "alt": "Cổng làng giữa hai luỹ tre",
+     "scene": {"bg": "land", "items": [["bamboo", 10, 20, 60, 120], ["village-gate", 70, 26, 110, 110], ["bamboo", 178, 20, 60, 120, "flip"]]}},
+    {"text": "Ngày 13 tháng Giêng là hội Lim. Đường làng [crowded|4] người, ai cũng mặc áo đẹp đi hội.",
+     "alt": "Đám đông đi hội",
+     "scene": {"bg": "hill", "items": [["audience", 10, 84, 100, 66], ["audience", 120, 84, 100, 66], ["festival", 90, 30, 64, 64]]}},
+    {"text": "Bên bờ [pond|5], một liền anh và một liền chị đang hát. Bố nói: “Đó là quan họ, một loại [folk song|6] của vùng Kinh Bắc.”",
+     "alt": "Liền anh, liền chị hát bên ao",
+     "scene": {"bg": "lake", "items": [["lienanh", 50, 16, 66, 110], ["lienchi", 116, 16, 66, 110]]}},
+    {"text": "“Ông nội ngày xưa cũng hát quan họ. Đây là [tradition|7] của làng mình, con ạ.” Bin hứa năm nào cũng về [visit|8] làng.",
+     "alt": "Bố kể chuyện, Bin lắng nghe",
+     "scene": {"bg": "warm", "items": [["man", 40, 30, 64, 108], ["kid", 120, 72, 42, 70], ["generations", 168, 40, 64, 64]]}}
+  ],
+  "look": {
+    "title": "cổng làng Kinh Bắc",
+    "intro": "Làng quê Bắc Bộ thường có cổng làng, luỹ tre bao quanh, giếng nước, cây đa và mái đình. Vùng Kinh Bắc xưa nay thuộc Bắc Ninh và Bắc Giang.",
+    "figures": [{"art": "village-gate", "label": "Cổng làng và luỹ tre (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 40, "en": "tiled roof", "ipa": "taɪld ruːf", "vi": "Mái cổng", "note": "Mái ngói cong nhỏ phía trên cổng, che mưa nắng cho người qua lại."},
+      {"x": 60, "y": 48, "en": "name board", "ipa": "neɪm bɔːrd", "vi": "Biển tên làng", "note": "Nhiều cổng làng có biển ghi tên làng, có khi kèm câu đối."},
+      {"x": 60, "y": 86, "en": "archway", "ipa": "ˈɑːrtʃ.weɪ", "vi": "Vòm cổng", "note": "Cổng có vòm để người, xe trâu đi qua. Đi qua cổng là vào làng."},
+      {"x": 20, "y": 66, "en": "bamboo hedge", "ipa": "bæmˈbuː hedʒ", "vi": "Luỹ tre", "note": "Tre trồng dày quanh làng, vừa che gió vừa giữ đất, thành hình ảnh quen thuộc của làng Việt."},
+      {"x": 104, "y": 104, "en": "village road", "ipa": "ˈvɪl.ɪdʒ roʊd", "vi": "Đường làng", "note": "Ngày hội, đường làng đông nghịt người đi xem hát."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "village", "ipa": "*ˈvɪl*.ɪdʒ", "pos": "n", "icon": "village-gate", "mean": "làng", "ex": "Her **village** is famous for Quan họ.", "ex_vi": "Làng cô ấy nổi tiếng về quan họ.", "tip": "Đọc /ˈvɪl.ɪdʒ/, đuôi -age đọc là /ɪdʒ/. **villager** = dân làng."},
+    {"w": "hometown", "ipa": "*ˈhoʊm*.taʊn", "pos": "n", "icon": "house", "mean": "quê nhà, quê hương", "ex": "Bắc Ninh is my grandfather's **hometown**.", "ex_vi": "Bắc Ninh là quê của ông nội tôi.", "tip": "Ghép từ **home** + **town**. Hỏi: **Where is your hometown?**"},
+    {"w": "bamboo", "ipa": "bæm.*ˈbuː*", "pos": "n", "icon": "bamboo", "mean": "cây tre", "ex": "Tall **bamboo** grows around the village.", "ex_vi": "Tre cao mọc quanh làng.", "tip": "Nhấn âm sau: bam-**BOO**."},
+    {"w": "crowded", "ipa": "*ˈkraʊ*.dɪd", "pos": "adj", "icon": "audience", "mean": "đông đúc", "ex": "The road is **crowded** on festival day.", "ex_vi": "Ngày hội, đường rất đông.", "tip": "Danh từ: **crowd** = đám đông. Trái nghĩa: **empty**."},
+    {"w": "pond", "ipa": "*pɑːnd*", "pos": "n", "icon": "lake", "mean": "cái ao", "ex": "They sing next to the **pond**.", "ex_vi": "Họ hát bên bờ ao.", "tip": "**pond** nhỏ hơn **lake** (hồ)."},
+    {"w": "folk song", "ipa": "*ˈfoʊk* sɔːŋ", "pos": "n", "icon": "melody", "mean": "dân ca", "ex": "Quan họ is a **folk song** of northern Vietnam.", "ex_vi": "Quan họ là một loại dân ca miền Bắc.", "tip": "Chữ **l** trong **folk** câm: đọc /foʊk/."},
+    {"w": "tradition", "ipa": "trə.*ˈdɪʃ*.ən", "pos": "n", "icon": "generations", "mean": "truyền thống", "ex": "Singing Quan họ is a village **tradition**.", "ex_vi": "Hát quan họ là truyền thống của làng.", "tip": "Tính từ: **traditional** = thuộc về truyền thống."},
+    {"w": "visit", "ipa": "*ˈvɪz*.ɪt", "pos": "v", "icon": "friends", "mean": "thăm, đến chơi", "ex": "We **visit** the village every spring.", "ex_vi": "Mùa xuân nào chúng tôi cũng về thăm làng.", "tip": "Chữ **s** đọc là /z/: **VIZ**-it."}
+  ],
+  "facts": [
+    {"vi": "**Hội Lim** diễn ra vào khoảng ngày 13 tháng Giêng âm lịch ở huyện Tiên Du, Bắc Ninh. Đây là dịp hát quan họ lớn nhất trong năm.", "en": "The Lim Festival is held in the first lunar month."},
+    {"vi": "Quan họ có ở nhiều làng của vùng **Kinh Bắc** xưa, nay là Bắc Ninh và Bắc Giang. Các làng này được gọi là làng quan họ gốc.", "en": "Quan họ comes from villages in Bắc Ninh and Bắc Giang."},
+    {"vi": "Người hát quan họ gọi nhau là **liền anh** (nam) và **liền chị** (nữ). Họ hát theo từng **bọn**: bọn nam và bọn nữ của hai làng hát đối đáp với nhau.", "en": "Male singers are liền anh, female singers are liền chị."},
+    {"vi": "Năm **2009**, UNESCO ghi danh Dân ca Quan họ Bắc Ninh là di sản văn hoá phi vật thể đại diện của nhân loại.", "en": "Quan họ became world heritage in 2009."}
+  ],
+  "retell": [
+    {"en": "Bin goes to his father's **hometown** in Bắc Ninh.", "vi": "Bin về quê của bố ở Bắc Ninh."},
+    {"en": "They walk through the **village** gate.", "vi": "Hai bố con đi qua cổng làng."},
+    {"en": "There is green **bamboo** on both sides.", "vi": "Hai bên là tre xanh."},
+    {"en": "On festival day, the road is **crowded**.", "vi": "Ngày hội, đường rất đông."},
+    {"en": "Two singers sing by the **pond**.", "vi": "Hai người hát bên bờ ao."},
+    {"en": "Quan họ is a **folk song** from Kinh Bắc.", "vi": "Quan họ là dân ca vùng Kinh Bắc."},
+    {"en": "It is a **tradition** of the village.", "vi": "Đó là truyền thống của làng."},
+    {"en": "Bin wants to **visit** every year.", "vi": "Bin muốn năm nào cũng về thăm."}
+  ],
+  "quiz": [
+    {"icon": "village-gate", "options": ["pond", "village", "visit"], "answer": "village"},
+    {"icon": "bamboo", "options": ["bamboo", "hometown", "crowded"], "answer": "bamboo"},
+    {"icon": "audience", "options": ["tradition", "crowded", "folk song"], "answer": "crowded"},
+    {"icon": "lake", "options": ["pond", "bamboo", "village"], "answer": "pond"},
+    {"icon": "melody", "options": ["visit", "hometown", "folk song"], "answer": "folk song"},
+    {"icon": "house", "options": ["hometown", "tradition", "pond"], "answer": "hometown"}
+  ],
+  "tf": [
+    {"en": "The Lim Festival is in the first lunar month.", "vi": "Hội Lim diễn ra vào tháng Giêng âm lịch.", "answer": true, "why": "Hội Lim vào khoảng **13 tháng Giêng**."},
+    {"en": "Quan họ comes from southern Vietnam.", "vi": "Quan họ có nguồn gốc ở miền Nam.", "answer": false, "why": "Quan họ là dân ca vùng **Kinh Bắc**, nay là Bắc Ninh và Bắc Giang."},
+    {"en": "Female Quan họ singers are called liền chị.", "vi": "Người hát nữ được gọi là liền chị.", "answer": true, "why": "Nam là **liền anh**, nữ là **liền chị**."},
+    {"en": "Quan họ became world heritage in 1990.", "vi": "Quan họ được UNESCO ghi danh năm 1990.", "answer": false, "why": "Quan họ được ghi danh năm **2009**."}
+  ],
+  "remember": {"vi": "Quan họ là dân ca của làng quê Kinh Bắc, hát vào mùa xuân, mùa hội.", "en": "Quan họ is the **folk song** of Kinh Bắc villages."}
+},
+{
+  "no": 2, "topic": "Trang phục",
+  "title_vi": "Liền anh, liền chị",
+  "title_en": "The Gentleman and the Lady Singers",
+  "cover": [["h-lienchi", 10, 8, 100, 110]], "cover_bg": "lake",
+  "story": [
+    {"text": "Ở sân đình, Bin gặp chị Mai, một liền chị. Chị đội chiếc nón quai thao, loại [hat|1] rộng vành, phẳng như cái mâm.",
+     "alt": "Liền chị đội nón quai thao",
+     "scene": {"bg": "dinh", "items": [["lienchi", 60, 20, 72, 118], ["kid", 140, 80, 38, 62]]}},
+    {"text": "Dưới nón là chiếc [scarf|2] đen vấn quanh đầu, mép khăn nhọn giữa trán gọi là khăn mỏ quạ.",
+     "alt": "Khăn mỏ quạ",
+     "scene": {"bg": "warm", "items": [["h-lienchi", 66, 4, 108, 118]]}},
+    {"text": "Áo của chị có nhiều [layer|3]: lớp trong, lớp giữa, lớp ngoài, mỗi lớp một màu. Trông thật [colorful|4]!",
+     "alt": "Áo mớ ba mớ bảy nhiều lớp màu",
+     "scene": {"bg": "warm", "items": [["lienchi", 80, 14, 76, 124], ["flower", 20, 80, 50, 50], ["flower", 176, 80, 50, 50]]}},
+    {"text": "Anh Tùng, một liền anh, mặc chiếc [robe|5] the đen dài, đầu đội khăn xếp, tay cầm chiếc [umbrella|6] đen.",
+     "alt": "Liền anh mặc áo the, cầm ô",
+     "scene": {"bg": "dinh", "items": [["lienanh", 80, 18, 74, 120]]}},
+    {"text": "Anh cúi chào Bin rất [polite|7]. Chị Mai cười: “Liền anh phải là một [gentleman|8], ăn nói nhẹ nhàng, lịch sự.”",
+     "alt": "Liền anh cúi chào",
+     "scene": {"bg": "dinh", "items": [["lienanh", 40, 18, 74, 120], ["lienchi", 126, 18, 74, 120]]}}
+  ],
+  "look": {
+    "title": "trang phục liền anh, liền chị",
+    "intro": "Liền chị mặc áo mớ ba mớ bảy (nhiều áo mặc chồng lên nhau), đội nón quai thao, vấn khăn mỏ quạ. Liền anh mặc áo the đen, đội khăn xếp, cầm ô.",
+    "figures": [
+      {"art": "h-lienchi", "label": "Liền chị (hình minh hoạ)", "notes": [
+        {"x": 30, "y": 62, "en": "flat palm hat", "ipa": "flæt pɑːm hæt", "vi": "Nón quai thao", "note": "Nón làm bằng lá, vành rộng và phẳng, mặt trên có những vòng tròn đồng tâm."},
+        {"x": 68, "y": 180, "en": "tassels", "ipa": "ˈtæs.əlz", "vi": "Quai nón có tua", "note": "Quai nón bằng dây tơ, buông thõng hai bên và có tua ở đầu."},
+        {"x": 100, "y": 96, "en": "crow's beak scarf", "ipa": "kroʊz biːk skɑːrf", "vi": "Khăn mỏ quạ", "note": "Khăn đen vấn quanh đầu, mép khăn nhọn ở giữa trán như mỏ con quạ."},
+        {"x": 100, "y": 210, "en": "layered collars", "ipa": "ˈleɪ.ɚd ˈkɑː.lɚz", "vi": "Cổ áo nhiều lớp", "note": "Áo mớ ba, mớ bảy: ba hoặc bảy chiếc áo mặc chồng lên nhau, lộ ra nhiều màu ở cổ."}
+      ]},
+      {"art": "h-lienanh", "label": "Liền anh (hình minh hoạ)", "notes": [
+        {"x": 100, "y": 70, "en": "turban", "ipa": "ˈtɝː.bən", "vi": "Khăn xếp", "note": "Khăn đen xếp nếp sẵn, đội như chiếc mũ, là trang phục lịch sự của đàn ông xưa."},
+        {"x": 56, "y": 210, "en": "black silk robe", "ipa": "blæk sɪlk roʊb", "vi": "Áo the đen", "note": "Áo dài năm thân may bằng vải the mỏng màu đen."},
+        {"x": 100, "y": 204, "en": "white collar", "ipa": "waɪt ˈkɑː.lɚ", "vi": "Cổ áo trắng", "note": "Bên trong là áo trắng, lộ ra ở cổ, trông gọn gàng và trang nhã."}
+      ]}
+    ]
+  },
+  "vocab": [
+    {"w": "hat", "ipa": "*hæt*", "pos": "n", "icon": "quaithao", "mean": "mũ, nón", "ex": "She wears a big flat **hat**.", "ex_vi": "Chị đội một chiếc nón to, phẳng.", "tip": "Âm /æ/ mở miệng rộng, khác **hot** /hɑːt/."},
+    {"w": "scarf", "ipa": "*skɑːrf*", "pos": "n", "icon": "p-khanmoqua", "mean": "khăn quàng, khăn vấn", "ex": "Her black **scarf** has a pointed tip.", "ex_vi": "Khăn đen của chị có mép nhọn.", "tip": "Số nhiều: **scarves** hoặc **scarfs**."},
+    {"w": "layer", "ipa": "*ˈleɪ*.ɚ", "pos": "n", "icon": "lienchi", "mean": "lớp", "ex": "Her dress has three **layers**.", "ex_vi": "Áo của chị có ba lớp.", "tip": "Tính từ: **layered** = nhiều lớp."},
+    {"w": "colorful", "ipa": "*ˈkʌl*.ɚ.fəl", "pos": "adj", "icon": "flower", "mean": "nhiều màu sắc, sặc sỡ", "ex": "The festival is bright and **colorful**.", "ex_vi": "Lễ hội rực rỡ sắc màu.", "tip": "Anh-Anh viết **colourful**."},
+    {"w": "robe", "ipa": "*roʊb*", "pos": "n", "icon": "costume", "mean": "áo dài (kiểu áo choàng)", "ex": "He wears a long black **robe**.", "ex_vi": "Anh mặc áo dài đen.", "tip": "Đừng nhầm với **rob** /rɑːb/ = cướp."},
+    {"w": "umbrella", "ipa": "ʌm.*ˈbrel*.ə", "pos": "n", "icon": "umbrella", "mean": "cái ô, cái dù", "ex": "He holds a black **umbrella**.", "ex_vi": "Anh cầm một chiếc ô đen.", "tip": "Nhấn âm giữa: um-**BREL**-la."},
+    {"w": "polite", "ipa": "pə.*ˈlaɪt*", "pos": "adj", "icon": "bow", "mean": "lịch sự, lễ phép", "ex": "Quan họ singers are very **polite**.", "ex_vi": "Người quan họ rất lịch sự.", "tip": "Trái nghĩa: **rude**. Danh từ: **politeness**."},
+    {"w": "gentleman", "ipa": "*ˈdʒen*.t̬əl.mən", "pos": "n", "icon": "lienanh", "mean": "người đàn ông lịch thiệp", "ex": "A liền anh must be a **gentleman**.", "ex_vi": "Liền anh phải là người lịch thiệp.", "tip": "Nữ tương ứng: **lady**. **Ladies and gentlemen** = thưa quý vị."}
+  ],
+  "facts": [
+    {"vi": "**Nón quai thao** là loại nón vành rộng, mặt phẳng, quai làm bằng dây tơ có tua. Liền chị thường cầm nón nghiêng che mặt khi hát.", "en": "Liền chị wear a wide flat palm hat."},
+    {"vi": "**Áo mớ ba mớ bảy** là cách mặc nhiều áo chồng lên nhau. Ở cổ áo lộ ra nhiều lớp màu: nâu, hồng, xanh lá, vàng chanh…", "en": "They wear several layers of dresses."},
+    {"vi": "Liền anh mặc **áo the** đen, đội **khăn xếp**, đi guốc và cầm **ô** đen. Chiếc ô vừa che nắng mưa, vừa làm đẹp.", "en": "Liền anh wear a black robe and a turban."},
+    {"vi": "Người quan họ coi trọng **lề lối**: chào hỏi, mời mọc, xưng hô đều phải lịch sự, nhã nhặn.", "en": "Good manners are very important in Quan họ."}
+  ],
+  "retell": [
+    {"en": "Chị Mai wears a big flat **hat**.", "vi": "Chị Mai đội nón quai thao."},
+    {"en": "She has a black **scarf** on her head.", "vi": "Chị vấn khăn đen trên đầu."},
+    {"en": "Her dress has many **layers**.", "vi": "Áo chị có nhiều lớp."},
+    {"en": "It is very **colorful**.", "vi": "Áo rất nhiều màu."},
+    {"en": "Anh Tùng wears a black **robe**.", "vi": "Anh Tùng mặc áo the đen."},
+    {"en": "He holds an **umbrella**.", "vi": "Anh cầm ô."},
+    {"en": "He is very **polite** to Bin.", "vi": "Anh rất lịch sự với Bin."},
+    {"en": "A liền anh is a **gentleman**.", "vi": "Liền anh là người lịch thiệp."}
+  ],
+  "quiz": [
+    {"icon": "quaithao", "options": ["hat", "robe", "layer"], "answer": "hat"},
+    {"icon": "umbrella", "options": ["scarf", "umbrella", "polite"], "answer": "umbrella"},
+    {"icon": "bow", "options": ["colorful", "gentleman", "polite"], "answer": "polite"},
+    {"icon": "lienanh", "options": ["gentleman", "hat", "scarf"], "answer": "gentleman"},
+    {"icon": "flower", "options": ["robe", "colorful", "umbrella"], "answer": "colorful"},
+    {"icon": "p-khanmoqua", "options": ["layer", "polite", "scarf"], "answer": "scarf"}
+  ],
+  "tf": [
+    {"en": "Liền chị wear a flat palm hat called nón quai thao.", "vi": "Liền chị đội nón quai thao.", "answer": true, "why": "Nón quai thao vành rộng, mặt phẳng, quai có tua."},
+    {"en": "Liền anh usually wear a red robe.", "vi": "Liền anh thường mặc áo đỏ.", "answer": false, "why": "Liền anh mặc **áo the đen**."},
+    {"en": "Áo mớ ba means wearing three dresses at the same time.", "vi": "Áo mớ ba là mặc ba áo cùng lúc.", "answer": true, "why": "**Mớ ba** là ba áo, **mớ bảy** là bảy áo mặc chồng lên nhau."},
+    {"en": "Manners are not important in Quan họ.", "vi": "Lề lối không quan trọng trong quan họ.", "answer": false, "why": "Người quan họ rất coi trọng **lề lối** và sự lịch sự."}
+  ],
+  "remember": {"vi": "Người quan họ đẹp từ áo mặc tới lời ăn tiếng nói.", "en": "Quan họ singers are **colorful** and **polite**."}
+},
+{
+  "no": 3, "topic": "Lề lối",
+  "title_vi": "Miếng trầu là đầu câu chuyện",
+  "title_en": "Betel Starts the Conversation",
+  "cover": [["betel", 10, 10, 100, 100]], "cover_bg": "warm",
+  "story": [
+    {"text": "Tối đó, bọn quan họ làng bên sang chơi. Họ là [guest|1] quý của làng. Chị Mai ra cổng [welcome|2] khách.",
+     "alt": "Chị Mai đón khách ở cổng",
+     "scene": {"bg": "night", "items": [["village-gate", 130, 24, 100, 100], ["lienchi", 40, 26, 66, 110], ["lienanh", 200, 40, 40, 70]]}},
+    {"text": "Chủ nhà là [host|3], mời khách vào nhà, ngồi trên chiếu hoa.",
+     "alt": "Khách ngồi chiếu trong nhà",
+     "scene": {"bg": "warm", "items": [["oldhouse", 60, 4, 120, 100], ["lienanh", 20, 50, 50, 84], ["lienchi", 170, 50, 50, 84]]}},
+    {"text": "Trên đĩa là những miếng [betel|4] têm hình cánh phượng. Chị Mai hai tay [offer|5] trầu cho khách.",
+     "alt": "Đĩa trầu têm cánh phượng",
+     "scene": {"bg": "warm", "items": [["betel", 80, 30, 90, 90], ["lienchi", 10, 20, 70, 116]]}},
+    {"text": "Rồi chủ nhà rót [tea|6] mời khách. Ai cũng cười vui. Bà bảo Bin: “Miếng trầu là đầu câu chuyện mà.”",
+     "alt": "Ấm trà và chén",
+     "scene": {"bg": "warm", "items": [["tea", 80, 30, 90, 90], ["grandma", 10, 44, 56, 94], ["kid", 180, 80, 38, 62]]}},
+    {"text": "[conversation|7] bắt đầu bằng câu hát “Mời trầu”. Bin hiểu: mời trầu trước khi hát là [custom|8] đẹp của người quan họ.",
+     "alt": "Hai bên hát đối đáp",
+     "scene": {"bg": "warm", "items": [["lienanh", 40, 24, 66, 110], ["dialogue", 100, 30, 50, 50], ["lienchi", 140, 24, 66, 110]]}}
+  ],
+  "look": {
+    "title": "miếng trầu têm cánh phượng",
+    "intro": "Trầu cau là lễ vật quen thuộc trong đời sống người Việt. Người quan họ têm trầu thật khéo để mời bạn, thể hiện lòng hiếu khách.",
+    "figures": [{"art": "betel", "label": "Đĩa trầu cau (hình minh hoạ)", "notes": [
+      {"x": 46, "y": 72, "en": "betel leaf", "ipa": "ˈbiː.t̬əl liːf", "vi": "Lá trầu", "note": "Lá trầu không xanh, cuộn lại với một chút vôi bên trong."},
+      {"x": 66, "y": 48, "en": "phoenix wing", "ipa": "ˈfiː.nɪks wɪŋ", "vi": "Cánh phượng", "note": "Miếng trầu được têm có đuôi xoè ra như cánh chim phượng. Têm khéo là niềm tự hào của liền chị."},
+      {"x": 82, "y": 78, "en": "areca nut", "ipa": "ˈær.ɪ.kə nʌt", "vi": "Quả cau", "note": "Cau bổ ra ăn cùng trầu. Trầu cau gắn với truyện cổ tích Sự tích trầu cau."},
+      {"x": 94, "y": 88, "en": "lime", "ipa": "laɪm", "vi": "Vôi", "note": "Một chút vôi trắng quệt vào lá trầu."},
+      {"x": 30, "y": 98, "en": "tray", "ipa": "treɪ", "vi": "Đĩa, khay", "note": "Trầu được bày trên đĩa hay cơi trầu để mời khách bằng hai tay."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "guest", "ipa": "*ɡest*", "pos": "n", "icon": "friends", "mean": "khách", "ex": "The **guests** come from the next village.", "ex_vi": "Khách đến từ làng bên.", "tip": "Chữ **u** câm: đọc /ɡest/, giống **guess** thêm /t/."},
+    {"w": "welcome", "ipa": "*ˈwel*.kəm", "pos": "v", "icon": "handshake", "mean": "chào đón", "ex": "We **welcome** our guests at the gate.", "ex_vi": "Chúng tôi đón khách ở cổng.", "tip": "Câu chào: **Welcome!** Đáp lời cảm ơn: **You're welcome.**"},
+    {"w": "host", "ipa": "*hoʊst*", "pos": "n", "icon": "oldhouse", "mean": "chủ nhà", "ex": "The **host** invites everyone inside.", "ex_vi": "Chủ nhà mời mọi người vào.", "tip": "Nữ: **hostess**. Động từ **host** = đứng ra tổ chức."},
+    {"w": "betel", "ipa": "*ˈbiː*.t̬əl", "pos": "n", "icon": "betel", "mean": "trầu", "ex": "She folds the **betel** leaf like a wing.", "ex_vi": "Chị têm lá trầu hình cánh chim.", "tip": "**betel and areca** = trầu cau."},
+    {"w": "offer", "ipa": "*ˈɑː*.fɚ", "pos": "v", "icon": "offering", "mean": "mời, dâng", "ex": "She **offers** betel with both hands.", "ex_vi": "Chị mời trầu bằng cả hai tay.", "tip": "Danh từ **offer** = lời mời, lời đề nghị."},
+    {"w": "tea", "ipa": "*tiː*", "pos": "n", "icon": "tea", "mean": "trà, chè", "ex": "Would you like some **tea**?", "ex_vi": "Mời bạn dùng trà nhé?", "tip": "**green tea** = trà xanh. **teapot** = ấm trà."},
+    {"w": "conversation", "ipa": "ˌkɑːn.vɚ.*ˈseɪ*.ʃən", "pos": "n", "icon": "dialogue", "mean": "cuộc trò chuyện", "ex": "Betel starts the **conversation**.", "ex_vi": "Miếng trầu mở đầu câu chuyện.", "tip": "Nhấn âm thứ ba: con-ver-**SA**-tion."},
+    {"w": "custom", "ipa": "*ˈkʌs*.təm", "pos": "n", "icon": "respect", "mean": "phong tục", "ex": "Offering betel is an old **custom**.", "ex_vi": "Mời trầu là một phong tục xưa.", "tip": "Khác **costume** /ˈkɑː.stuːm/ = trang phục."}
+  ],
+  "facts": [
+    {"vi": "Câu tục ngữ “**Miếng trầu là đầu câu chuyện**” cho thấy trầu cau mở đầu mọi cuộc gặp gỡ, từ chào hỏi đến cưới xin.", "en": "Betel starts every meeting."},
+    {"vi": "Các làng quan họ thường **kết chạ** (kết nghĩa) với nhau. Bọn quan họ làng này sang làng kia chơi, hát với nhau suốt đêm.", "en": "Quan họ villages make friends with each other."},
+    {"vi": "Hát quan họ trong nhà, kéo dài cả đêm, gọi là **hát canh**. Mở đầu thường là các câu hát mời trầu, mời nước.", "en": "Singing all night at home is called hát canh."},
+    {"vi": "Liền chị thường **têm trầu cánh phượng** rất khéo. Miếng trầu đẹp thể hiện sự quý khách.", "en": "A beautiful betel shows respect for guests."}
+  ],
+  "retell": [
+    {"en": "Singers from the next village are **guests**.", "vi": "Bọn quan họ làng bên là khách."},
+    {"en": "Chị Mai **welcomes** them at the gate.", "vi": "Chị Mai đón khách ở cổng."},
+    {"en": "The **host** invites them inside.", "vi": "Chủ nhà mời khách vào nhà."},
+    {"en": "There is **betel** on the tray.", "vi": "Có trầu trên đĩa."},
+    {"en": "She **offers** it with both hands.", "vi": "Chị mời bằng hai tay."},
+    {"en": "The host pours **tea** for them.", "vi": "Chủ nhà rót trà mời khách."},
+    {"en": "Then the singing **conversation** begins.", "vi": "Rồi cuộc hát đối đáp bắt đầu."},
+    {"en": "It is a beautiful **custom**.", "vi": "Đó là một phong tục đẹp."}
+  ],
+  "quiz": [
+    {"icon": "betel", "options": ["tea", "betel", "host"], "answer": "betel"},
+    {"icon": "tea", "options": ["tea", "guest", "custom"], "answer": "tea"},
+    {"icon": "friends", "options": ["offer", "conversation", "guest"], "answer": "guest"},
+    {"icon": "dialogue", "options": ["conversation", "welcome", "betel"], "answer": "conversation"},
+    {"icon": "offering", "options": ["host", "offer", "tea"], "answer": "offer"},
+    {"icon": "handshake", "options": ["custom", "guest", "welcome"], "answer": "welcome"}
+  ],
+  "tf": [
+    {"en": "Quan họ singers offer betel before singing.", "vi": "Người quan họ mời trầu trước khi hát.", "answer": true, "why": "Mở đầu thường là các câu hát **mời trầu**."},
+    {"en": "Hát canh is singing on a boat.", "vi": "Hát canh là hát trên thuyền.", "answer": false, "why": "**Hát canh** là hát trong nhà, kéo dài cả đêm."},
+    {"en": "Villages that are friends are called “kết chạ”.", "vi": "Các làng kết nghĩa gọi là “kết chạ”.", "answer": true, "why": "Các làng quan họ **kết chạ** để thăm nhau và hát với nhau."},
+    {"en": "Guests should be offered betel with one hand.", "vi": "Mời trầu khách bằng một tay.", "answer": false, "why": "Mời trầu bằng **hai tay** để tỏ lòng kính trọng."}
+  ],
+  "remember": {"vi": "Miếng trầu là đầu câu chuyện.", "en": "**Betel** starts the **conversation**."}
+},
+{
+  "no": 4, "topic": "Hát hội",
+  "title_vi": "Hát quan họ trên thuyền",
+  "title_en": "Singing on a Boat",
+  "cover": [["dragon-boat", 6, 20, 108, 90]], "cover_bg": "lake",
+  "story": [
+    {"text": "Ở hội Lim, giữa [lake|3] có một chiếc [boat|1] rồng sơn đỏ. Trên thuyền có hai liền chị.",
+     "alt": "Thuyền rồng trên hồ",
+     "scene": {"bg": "lake", "items": [["dragon-boat", 60, 60, 120, 90]]}},
+    {"text": "Một bác lái đò nhẹ nhàng [row|2] thuyền ra giữa hồ. Hai liền chị cất tiếng hát.",
+     "alt": "Hai liền chị trên thuyền",
+     "scene": {"bg": "lake", "items": [["lienchi", 84, 24, 46, 76], ["lienchi", 124, 24, 46, 76], ["dragon-boat", 60, 66, 120, 84]]}},
+    {"text": "Trên [shore|4], hai liền anh đứng nghe rồi hát [reply|5] lại. Người dưới thuyền, người trên bờ, hát qua hát lại.",
+     "alt": "Liền anh trên bờ hát đáp",
+     "scene": {"bg": "lake", "items": [["lienanh", 10, 24, 56, 94], ["lienanh", 50, 24, 56, 94], ["dragon-boat", 140, 80, 100, 70]]}},
+    {"text": "Tiếng hát vang trên mặt nước, có [echo|6] nhè nhẹ. Bin thấy tiếng hát như ngân dài hơn.",
+     "alt": "Sóng âm lan trên mặt nước",
+     "scene": {"bg": "lake", "items": [["sound", 80, 30, 80, 80]]}},
+    {"text": "Hát xong, cả bờ hồ [cheer|7] vang. Bin cũng [applaud|8] thật to.",
+     "alt": "Khán giả reo hò, vỗ tay",
+     "scene": {"bg": "lake", "items": [["audience", 10, 84, 110, 66], ["audience", 120, 84, 110, 66], ["clap", 100, 20, 50, 50]]}}
+  ],
+  "look": {
+    "title": "thuyền rồng ngày hội",
+    "intro": "Ở hội Lim và nhiều hội làng, quan họ không chỉ hát trên sân đình mà còn hát trên thuyền giữa ao, hồ. Nước làm tiếng hát vang và trong hơn.",
+    "figures": [{"art": "dragon-boat", "label": "Thuyền rồng (hình minh hoạ)", "notes": [
+      {"x": 108, "y": 52, "en": "dragon head", "ipa": "ˈdræɡ.ən hed", "vi": "Đầu rồng", "note": "Mũi thuyền chạm hình đầu rồng: rồng là con vật linh thiêng, mang may mắn."},
+      {"x": 8, "y": 60, "en": "dragon tail", "ipa": "ˈdræɡ.ən teɪl", "vi": "Đuôi rồng", "note": "Đuôi thuyền cong lên như đuôi rồng."},
+      {"x": 50, "y": 46, "en": "flag", "ipa": "flæɡ", "vi": "Cờ hội", "note": "Cờ ngũ sắc hay cờ vàng cắm trên thuyền ngày hội."},
+      {"x": 60, "y": 86, "en": "hull", "ipa": "hʌl", "vi": "Thân thuyền", "note": "Thân thuyền sơn đỏ, viền vàng, rực rỡ trên mặt nước."},
+      {"x": 30, "y": 102, "en": "ripples", "ipa": "ˈrɪp.əlz", "vi": "Sóng nước", "note": "Mặt nước lặng giúp tiếng hát vang xa."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "boat", "ipa": "*boʊt*", "pos": "n", "icon": "dragon-boat", "mean": "con thuyền", "ex": "Two singers sit in the **boat**.", "ex_vi": "Hai người hát ngồi trên thuyền.", "tip": "**dragon boat** = thuyền rồng. Âm /oʊ/ như “âu”."},
+    {"w": "row", "ipa": "*roʊ*", "pos": "v", "icon": "boat", "mean": "chèo (thuyền)", "ex": "He **rows** the boat to the middle of the lake.", "ex_vi": "Bác chèo thuyền ra giữa hồ.", "tip": "**row** /roʊ/ còn nghĩa là “hàng, dãy”: **in a row**."},
+    {"w": "lake", "ipa": "*leɪk*", "pos": "n", "icon": "lake", "mean": "hồ", "ex": "The **lake** is calm today.", "ex_vi": "Hôm nay mặt hồ lặng.", "tip": "Hồ Gươm: **Hoàn Kiếm Lake**."},
+    {"w": "shore", "ipa": "*ʃɔːr*", "pos": "n", "icon": "river", "mean": "bờ (hồ, biển)", "ex": "The men stand on the **shore**.", "ex_vi": "Các liền anh đứng trên bờ.", "tip": "**on the shore** = trên bờ. Đọc giống **sure** ở nhiều người."},
+    {"w": "reply", "ipa": "rɪ.*ˈplaɪ*", "pos": "v", "icon": "dialogue", "mean": "đáp lại, trả lời", "ex": "The men **reply** with a song.", "ex_vi": "Các liền anh hát đáp lại.", "tip": "Quá khứ: **replied**. Danh từ cũng là **reply**."},
+    {"w": "echo", "ipa": "*ˈek*.oʊ", "pos": "n", "icon": "sound", "mean": "tiếng vang, tiếng vọng", "ex": "Their voices make an **echo** on the water.", "ex_vi": "Tiếng hát vọng lại trên mặt nước.", "tip": "**ch** đọc là /k/. Số nhiều: **echoes**."},
+    {"w": "cheer", "ipa": "*tʃɪr*", "pos": "v", "icon": "cheer", "mean": "reo hò cổ vũ", "ex": "The crowd **cheers** loudly.", "ex_vi": "Đám đông reo hò vang dội.", "tip": "**Cheers!** = Chúc sức khoẻ! (khi nâng ly)."},
+    {"w": "applaud", "ipa": "ə.*ˈplɑːd*", "pos": "v", "icon": "clap", "mean": "vỗ tay tán thưởng", "ex": "Everyone **applauds** the singers.", "ex_vi": "Mọi người vỗ tay khen người hát.", "tip": "Danh từ: **applause** /əˈplɑːz/. Nói thường: **clap**."}
+  ],
+  "facts": [
+    {"vi": "Quan họ có nhiều không gian hát: **hát canh** trong nhà, **hát hội** ở sân đình, đồi, và **hát trên thuyền** giữa ao, hồ.", "en": "Quan họ is sung at home, in the yard and on boats."},
+    {"vi": "Ở hội Lim, các bọn quan họ hát trên thuyền ở hồ, khán giả đứng quanh bờ để nghe.", "en": "At the Lim Festival, people sing on boats on the lake."},
+    {"vi": "Quan họ là lối hát **đối đáp**: một bên hát câu nào, bên kia phải hát đáp lại bằng câu cùng giọng (cùng làn điệu), lời phải hợp ý.", "en": "One side sings, the other side replies with the same tune."},
+    {"vi": "Người hát phải thuộc rất nhiều bài để đối đáp. Quan họ có hàng trăm làn điệu khác nhau.", "en": "Quan họ has hundreds of different tunes."}
+  ],
+  "retell": [
+    {"en": "There is a red **boat** on the lake.", "vi": "Có một chiếc thuyền đỏ trên hồ."},
+    {"en": "A man **rows** it to the middle.", "vi": "Một bác chèo thuyền ra giữa hồ."},
+    {"en": "The **lake** is calm and wide.", "vi": "Mặt hồ rộng và lặng."},
+    {"en": "Two men stand on the **shore**.", "vi": "Hai liền anh đứng trên bờ."},
+    {"en": "They **reply** to the women's song.", "vi": "Họ hát đáp lại bài hát của các liền chị."},
+    {"en": "The water makes a soft **echo**.", "vi": "Mặt nước tạo tiếng vọng nhẹ."},
+    {"en": "The crowd **cheers**.", "vi": "Đám đông reo hò."},
+    {"en": "Bin **applauds** too.", "vi": "Bin cũng vỗ tay."}
+  ],
+  "quiz": [
+    {"icon": "dragon-boat", "options": ["boat", "shore", "echo"], "answer": "boat"},
+    {"icon": "clap", "options": ["reply", "applaud", "row"], "answer": "applaud"},
+    {"icon": "sound", "options": ["lake", "cheer", "echo"], "answer": "echo"},
+    {"icon": "lake", "options": ["lake", "boat", "reply"], "answer": "lake"},
+    {"icon": "dialogue", "options": ["shore", "reply", "applaud"], "answer": "reply"},
+    {"icon": "cheer", "options": ["cheer", "row", "lake"], "answer": "cheer"}
+  ],
+  "tf": [
+    {"en": "Quan họ can be sung on a boat.", "vi": "Quan họ có thể hát trên thuyền.", "answer": true, "why": "Hát trên thuyền là một không gian hát quen thuộc của quan họ."},
+    {"en": "In Quan họ, only one side sings.", "vi": "Trong quan họ, chỉ có một bên hát.", "answer": false, "why": "Quan họ là lối hát **đối đáp** giữa hai bên."},
+    {"en": "The reply must use the same tune.", "vi": "Câu đáp phải cùng làn điệu.", "answer": true, "why": "Bên đáp phải hát **cùng giọng** với câu vừa nghe."},
+    {"en": "Quan họ has only five songs.", "vi": "Quan họ chỉ có năm bài.", "answer": false, "why": "Quan họ có **hàng trăm** làn điệu."}
+  ],
+  "remember": {"vi": "Bên hát, bên đáp: quan họ là cuộc trò chuyện bằng lời ca.", "en": "One side sings, the other side **replies**."}
+},
+{
+  "no": 5, "topic": "Kỹ thuật hát",
+  "title_vi": "Vang, rền, nền, nảy",
+  "title_en": "Ringing, Rolling, Round and Bouncing",
+  "cover": [["duet", 10, 10, 100, 100]], "cover_bg": "lake",
+  "story": [
+    {"text": "Bin xin học hát. Chị Mai nói: “Quan họ thường hát theo [pair|1], hai người một đôi.”",
+     "alt": "Chị Mai dạy Bin",
+     "scene": {"bg": "warm", "items": [["lienchi", 40, 22, 70, 116], ["kid", 130, 80, 40, 64]]}},
+    {"text": "“Một người hát giọng chính, gọi là giọng dẫn, sẽ [lead|2]. Người kia hát giọng luồn, phải [follow|3] thật khéo.”",
+     "alt": "Đôi liền chị hát cùng nhau",
+     "scene": {"bg": "warm", "items": [["duet", 60, 10, 120, 120]]}},
+    {"text": "Hai giọng quyện vào nhau thành một khối [harmony|4] thật đẹp. Mà lạ chưa, không có một [instrument|5] nào đệm theo!",
+     "alt": "Không có nhạc cụ",
+     "scene": {"bg": "warm", "items": [["lienchi", 50, 20, 64, 110], ["lienchi", 110, 20, 64, 110], ["melody", 172, 20, 50, 50]]}},
+    {"text": "Chị dạy Bin cách [breathe|6] sâu, giữ hơi lâu. Chị nói tiếng hát phải [clear|7], tròn chữ.",
+     "alt": "Bin tập thở",
+     "scene": {"bg": "warm", "items": [["kid", 70, 60, 50, 84], ["breath", 130, 40, 70, 70]]}},
+    {"text": "“Người quan họ có bí quyết riêng: vang, rền, nền, nảy. Đó là [technique|8] khó nhất, phải tập nhiều năm đấy.”",
+     "alt": "Liền chị luyện giọng",
+     "scene": {"bg": "warm", "items": [["lienchi", 30, 22, 70, 116], ["practice", 120, 40, 80, 80]]}}
+  ],
+  "look": {
+    "title": "hát đôi không nhạc đệm",
+    "intro": "Quan họ cổ thường hát đôi, không dùng nhạc cụ. Người ta khen giọng hát hay bằng bốn chữ: vang, rền, nền, nảy.",
+    "figures": [{"art": "duet", "label": "Đôi liền chị hát (hình minh hoạ)", "notes": [
+      {"x": 28, "y": 70, "en": "lead voice", "ipa": "liːd vɔɪs", "vi": "Giọng dẫn", "note": "Người hát chính, dẫn câu hát đi trước."},
+      {"x": 90, "y": 70, "en": "second voice", "ipa": "ˈsek.ənd vɔɪs", "vi": "Giọng luồn", "note": "Người hát luồn theo, quấn quýt với giọng chính để hai giọng hoà làm một."},
+      {"x": 54, "y": 16, "en": "melody", "ipa": "ˈmel.ə.di", "vi": "Giai điệu", "note": "Giai điệu mềm mại, có nhiều tiếng đệm như “i hi”, “ư hư”."},
+      {"x": 82, "y": 10, "en": "ringing voice", "ipa": "ˈrɪŋ.ɪŋ vɔɪs", "vi": "Vang", "note": "Vang: tiếng hát vang xa, trong trẻo."},
+      {"x": 30, "y": 100, "en": "no instruments", "ipa": "noʊ ˈɪn.strə.mənts", "vi": "Không nhạc đệm", "note": "Quan họ cổ hát mộc, chỉ có giọng người. Quan họ mới trên sân khấu có thể có nhạc đệm."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "pair", "ipa": "*per*", "pos": "n", "icon": "duet", "mean": "đôi, cặp", "ex": "They sing in a **pair**.", "ex_vi": "Họ hát thành một đôi.", "tip": "Đọc giống **pear** (quả lê). **a pair of shoes** = một đôi giày."},
+    {"w": "lead", "ipa": "*liːd*", "pos": "v", "icon": "leader", "mean": "dẫn đầu, dẫn dắt", "ex": "One singer **leads** the song.", "ex_vi": "Một người dẫn câu hát.", "tip": "Danh từ: **leader**. Chú ý **lead** /led/ là chì."},
+    {"w": "follow", "ipa": "*ˈfɑː*.loʊ", "pos": "v", "icon": "follow", "mean": "theo sau, đi theo", "ex": "The second singer **follows** her.", "ex_vi": "Người thứ hai hát theo chị.", "tip": "**Follow me!** = Theo tôi!"},
+    {"w": "harmony", "ipa": "*ˈhɑːr*.mə.ni", "pos": "n", "icon": "melody", "mean": "sự hoà hợp, hoà âm", "ex": "Their voices are in perfect **harmony**.", "ex_vi": "Giọng họ hoà quyện hoàn hảo.", "tip": "**in harmony** = hoà hợp. Tính từ: **harmonious**."},
+    {"w": "instrument", "ipa": "*ˈɪn*.strə.mənt", "pos": "n", "icon": "instruments", "mean": "nhạc cụ", "ex": "Old Quan họ uses no **instrument**.", "ex_vi": "Quan họ cổ không dùng nhạc cụ.", "tip": "Nhấn âm đầu: **IN**-stru-ment."},
+    {"w": "breathe", "ipa": "*briːð*", "pos": "v", "icon": "breath", "mean": "thở, lấy hơi", "ex": "**Breathe** deeply before you sing.", "ex_vi": "Hãy hít thở sâu trước khi hát.", "tip": "Động từ **breathe** /briːð/; danh từ **breath** /breθ/."},
+    {"w": "clear", "ipa": "*klɪr*", "pos": "adj", "icon": "bell", "mean": "rõ ràng, trong trẻo", "ex": "Her voice is **clear** and sweet.", "ex_vi": "Giọng chị trong và ngọt.", "tip": "Trái nghĩa: **unclear**. **clearly** = một cách rõ ràng."},
+    {"w": "technique", "ipa": "tek.*ˈniːk*", "pos": "n", "icon": "practice", "mean": "kỹ thuật", "ex": "This singing **technique** takes years to learn.", "ex_vi": "Kỹ thuật hát này phải học nhiều năm.", "tip": "Nhấn âm sau: tech-**NIQUE**, đuôi -que đọc /k/."}
+  ],
+  "facts": [
+    {"vi": "Bốn chữ **vang, rền, nền, nảy** là tiêu chuẩn của giọng quan họ hay: vang xa, ngân rền, chắc giọng và nảy hạt (tiếng luyến tròn, nảy lên).", "en": "A good Quan họ voice rings, rolls, is round and bounces."},
+    {"vi": "Quan họ thường hát **đôi**: giọng dẫn (giọng chính) và **giọng luồn** hát theo, hoà làm một.", "en": "Quan họ is often sung by two people together."},
+    {"vi": "Quan họ cổ hát **không có nhạc đệm**. Ngày nay, quan họ biểu diễn trên sân khấu có thể có dàn nhạc.", "en": "Old Quan họ has no instruments."},
+    {"vi": "Lời quan họ có nhiều **tiếng đệm, tiếng láy** như “i hi”, “ư hư”, “a ha” làm câu hát mềm mại.", "en": "Quan họ songs have many soft extra sounds."}
+  ],
+  "retell": [
+    {"en": "Quan họ is often sung in a **pair**.", "vi": "Quan họ thường hát đôi."},
+    {"en": "One singer **leads**.", "vi": "Một người hát dẫn."},
+    {"en": "The other singer **follows**.", "vi": "Người kia hát theo."},
+    {"en": "Their voices are in **harmony**.", "vi": "Hai giọng hoà quyện."},
+    {"en": "There is no **instrument**.", "vi": "Không có nhạc cụ."},
+    {"en": "Bin learns to **breathe** deeply.", "vi": "Bin học thở sâu."},
+    {"en": "The voice must be **clear**.", "vi": "Giọng hát phải trong."},
+    {"en": "The **technique** takes years to learn.", "vi": "Kỹ thuật này phải học nhiều năm."}
+  ],
+  "quiz": [
+    {"icon": "duet", "options": ["pair", "lead", "clear"], "answer": "pair"},
+    {"icon": "instruments", "options": ["harmony", "instrument", "follow"], "answer": "instrument"},
+    {"icon": "breath", "options": ["breathe", "technique", "pair"], "answer": "breathe"},
+    {"icon": "leader", "options": ["clear", "follow", "lead"], "answer": "lead"},
+    {"icon": "bell", "options": ["clear", "instrument", "harmony"], "answer": "clear"},
+    {"icon": "practice", "options": ["pair", "technique", "breathe"], "answer": "technique"}
+  ],
+  "tf": [
+    {"en": "Old Quan họ is sung without instruments.", "vi": "Quan họ cổ hát không nhạc đệm.", "answer": true, "why": "Quan họ cổ hát **mộc**, chỉ có giọng người."},
+    {"en": "Quan họ is usually sung by one person alone.", "vi": "Quan họ thường do một người hát một mình.", "answer": false, "why": "Quan họ thường hát **đôi**: giọng dẫn và giọng luồn."},
+    {"en": "“Vang” means the voice rings far.", "vi": "“Vang” nghĩa là tiếng hát vang xa.", "answer": true, "why": "Vang, rền, nền, nảy là bốn tiêu chuẩn của giọng quan họ."},
+    {"en": "Singing Quan họ well is very easy.", "vi": "Hát quan họ hay rất dễ.", "answer": false, "why": "Phải luyện **nhiều năm** mới hát được vang, rền, nền, nảy."}
+  ],
+  "remember": {"vi": "Vang, rền, nền, nảy: bốn chữ vàng của giọng quan họ.", "en": "Two voices, one **harmony**."}
+},
+{
+  "no": 6, "topic": "Di sản",
+  "title_vi": "Người ơi người ở đừng về",
+  "title_en": "Please Stay, Dear Friend",
+  "cover": [["lienanh", 10, 4, 50, 112], ["lienchi", 60, 4, 50, 112]], "cover_bg": "night",
+  "story": [
+    {"text": "Đêm đã khuya, bọn quan họ làng bên phải ra về. Đến lúc nói [goodbye|1] rồi.",
+     "alt": "Đêm khuya trước cổng làng",
+     "scene": {"bg": "night", "items": [["village-gate", 70, 26, 100, 100], ["lienanh", 10, 40, 56, 96], ["lienchi", 180, 40, 56, 96]]}},
+    {"text": "Chị Mai cất tiếng hát: “Người ơi người ở đừng về…” Ý là: bạn ơi, hãy [stay|2] lại, đừng [leave|3] vội.",
+     "alt": "Liền chị hát giã bạn",
+     "scene": {"bg": "night", "items": [["lienchi", 60, 20, 70, 116], ["goodbye", 140, 40, 70, 70]]}},
+    {"text": "Bà nói: “Hát giã bạn là lúc buồn nhất. Ai cũng [miss|4] nhau.” Hai bên hẹn năm sau gặp lại, giữ trọn [friendship|5].",
+     "alt": "Hai bên hẹn gặp lại",
+     "scene": {"bg": "night", "items": [["lienanh", 40, 24, 66, 110], ["handshake", 100, 50, 50, 50], ["lienchi", 140, 24, 66, 110]]}},
+    {"text": "Bin nhớ bài hát mãi. Bố kể: quan họ đã được UNESCO công nhận là [heritage|6] của nhân loại.",
+     "alt": "Bố kể chuyện di sản",
+     "scene": {"bg": "warm", "items": [["man", 30, 30, 64, 108], ["heritage", 120, 30, 90, 90]]}},
+    {"text": "Bin muốn [learn|7] hát quan họ để [preserve|8] tiếng hát quê nội, như ông ngày xưa.",
+     "alt": "Bin học hát với liền chị",
+     "scene": {"bg": "lake", "items": [["lienchi", 60, 20, 70, 116], ["kid", 140, 80, 40, 64]]}}
+  ],
+  "look": {
+    "title": "liền anh trong ngày hội",
+    "intro": "Hình ảnh liền anh áo the, khăn xếp, tay cầm ô đã thành biểu tượng của quan họ Bắc Ninh.",
+    "figures": [{"art": "lienanh", "label": "Liền anh (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 18, "en": "turban", "ipa": "ˈtɝː.bən", "vi": "Khăn xếp", "note": "Khăn xếp đen đội đầu, lịch sự và trang trọng."},
+      {"x": 46, "y": 130, "en": "long robe", "ipa": "lɔːŋ roʊb", "vi": "Áo dài the", "note": "Áo dài the đen, dài quá gối."},
+      {"x": 50, "y": 180, "en": "white trousers", "ipa": "waɪt ˈtraʊ.zɚz", "vi": "Quần trắng", "note": "Quần trắng ống rộng bên dưới áo the."},
+      {"x": 104, "y": 176, "en": "closed umbrella", "ipa": "kloʊzd ʌmˈbrel.ə", "vi": "Ô đen", "note": "Chiếc ô đen cụp lại, chống xuống đất hay khoác trên tay."},
+      {"x": 60, "y": 66, "en": "smile", "ipa": "smaɪl", "vi": "Nụ cười", "note": "Liền anh luôn tươi cười, nhã nhặn khi gặp bạn hát."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "goodbye", "ipa": "ɡʊd.*ˈbaɪ*", "pos": "n", "icon": "goodbye", "mean": "lời tạm biệt", "ex": "It is time to say **goodbye**.", "ex_vi": "Đã đến lúc nói lời tạm biệt.", "tip": "Thân mật hơn: **bye**, **see you**."},
+    {"w": "stay", "ipa": "*steɪ*", "pos": "v", "icon": "house", "mean": "ở lại", "ex": "Please **stay** a little longer.", "ex_vi": "Xin hãy ở lại thêm chút nữa.", "tip": "**stay at home** = ở nhà."},
+    {"w": "leave", "ipa": "*liːv*", "pos": "v", "icon": "apart", "mean": "rời đi, ra về", "ex": "Don't **leave** so soon!", "ex_vi": "Đừng về vội!", "tip": "Quá khứ: **left**. Âm /iː/ dài, khác **live** /lɪv/."},
+    {"w": "miss", "ipa": "*mɪs*", "pos": "v", "icon": "miss", "mean": "nhớ (ai đó)", "ex": "I will **miss** you.", "ex_vi": "Tôi sẽ nhớ bạn.", "tip": "**miss** còn nghĩa là lỡ: **miss the bus** = lỡ xe buýt."},
+    {"w": "friendship", "ipa": "*ˈfrend*.ʃɪp", "pos": "n", "icon": "handshake", "mean": "tình bạn", "ex": "Quan họ villages keep their **friendship**.", "ex_vi": "Các làng quan họ giữ tình bạn với nhau.", "tip": "Đuôi **-ship** tạo danh từ: **leadership**, **membership**."},
+    {"w": "heritage", "ipa": "*ˈher*.ɪ.t̬ɪdʒ", "pos": "n", "icon": "heritage", "mean": "di sản", "ex": "Quan họ is a world **heritage**.", "ex_vi": "Quan họ là di sản thế giới.", "tip": "Nhấn âm đầu: **HER**-i-tage."},
+    {"w": "learn", "ipa": "*lɝːn*", "pos": "v", "icon": "study", "mean": "học", "ex": "Bin wants to **learn** Quan họ.", "ex_vi": "Bin muốn học quan họ.", "tip": "**learn by heart** = học thuộc lòng."},
+    {"w": "preserve", "ipa": "prɪ.*ˈzɝːv*", "pos": "v", "icon": "protect", "mean": "gìn giữ, bảo tồn", "ex": "We must **preserve** our folk songs.", "ex_vi": "Chúng ta phải gìn giữ dân ca.", "tip": "Danh từ: **preservation**. Gần nghĩa: **protect**, **keep**."}
+  ],
+  "facts": [
+    {"vi": "“**Người ơi người ở đừng về**” là bài hát giã bạn nổi tiếng nhất của quan họ, hát khi hai bọn quan họ chia tay nhau.", "en": "“Please stay, dear friend” is a famous farewell song."},
+    {"vi": "Cuộc hát quan họ thường có ba chặng: hát **mời** (mời trầu, mời nước), hát **đối đáp** và hát **giã bạn**.", "en": "A Quan họ evening has three parts: welcome, reply and farewell."},
+    {"vi": "Năm **2009**, Dân ca Quan họ Bắc Ninh được UNESCO ghi danh là di sản văn hoá phi vật thể đại diện của nhân loại.", "en": "Quan họ is on UNESCO's list since 2009."},
+    {"vi": "Ngày nay có nhiều **câu lạc bộ quan họ** ở các làng và trường học, giúp trẻ em được học hát từ nhỏ.", "en": "Today, many children learn Quan họ in clubs."}
+  ],
+  "retell": [
+    {"en": "Late at night, it is time to say **goodbye**.", "vi": "Đêm khuya, đã đến lúc tạm biệt."},
+    {"en": "Chị Mai sings: “Please **stay**, dear friend.”", "vi": "Chị Mai hát: “Người ơi người ở đừng về.”"},
+    {"en": "She does not want them to **leave**.", "vi": "Chị không muốn họ ra về."},
+    {"en": "Everyone will **miss** each other.", "vi": "Ai cũng sẽ nhớ nhau."},
+    {"en": "They keep their **friendship** for years.", "vi": "Họ giữ tình bạn nhiều năm."},
+    {"en": "Quan họ is a world **heritage**.", "vi": "Quan họ là di sản thế giới."},
+    {"en": "Bin wants to **learn** to sing.", "vi": "Bin muốn học hát."},
+    {"en": "He wants to **preserve** the songs.", "vi": "Bin muốn gìn giữ những bài hát."}
+  ],
+  "quiz": [
+    {"icon": "goodbye", "options": ["goodbye", "learn", "stay"], "answer": "goodbye"},
+    {"icon": "heritage", "options": ["friendship", "heritage", "miss"], "answer": "heritage"},
+    {"icon": "protect", "options": ["leave", "preserve", "goodbye"], "answer": "preserve"},
+    {"icon": "study", "options": ["learn", "stay", "heritage"], "answer": "learn"},
+    {"icon": "handshake", "options": ["miss", "friendship", "preserve"], "answer": "friendship"},
+    {"icon": "miss", "options": ["miss", "leave", "learn"], "answer": "miss"}
+  ],
+  "tf": [
+    {"en": "“Người ơi người ở đừng về” is sung when friends say goodbye.", "vi": "Bài “Người ơi người ở đừng về” hát lúc chia tay.", "answer": true, "why": "Đây là bài hát **giã bạn**."},
+    {"en": "A Quan họ evening starts with the farewell songs.", "vi": "Cuộc hát quan họ mở đầu bằng hát giã bạn.", "answer": false, "why": "Mở đầu là hát **mời**; giã bạn là chặng **cuối**."},
+    {"en": "UNESCO recognized Quan họ in 2009.", "vi": "UNESCO ghi danh quan họ năm 2009.", "answer": true, "why": "Năm **2009**, cùng năm với ca trù."},
+    {"en": "Children today cannot learn Quan họ.", "vi": "Trẻ em ngày nay không học được quan họ.", "answer": false, "why": "Có nhiều **câu lạc bộ** dạy quan họ cho trẻ em."}
+  ],
+  "remember": {"vi": "Người ơi người ở đừng về: chia tay mà vẫn mong ngày gặp lại.", "en": "Please **stay**, dear friend. We will **miss** you."}
+}
+]
+}

@@ -1,0 +1,457 @@
+{
+"form": {
+  "id": "don-ca-tai-tu", "order": 9, "icon": "h-nhacsu",
+  "name": "Đờn ca tài tử Nam Bộ", "short": "Đờn ca tài tử", "name_en": "Đờn ca tài tử music of southern Vietnam",
+  "intro": "Lối chơi nhạc của những người “tài tử” miền Nam: làm ruộng ban ngày, chiều tối ngồi dưới giàn bông giấy đờn ca cho vui. Theo Bin về quê ngoại ở miền Tây: nghe đờn bầu một dây, học “hò xự xang”, biết hai mươi bài tổ, nhớ ơn nhạc sư Ba Đợi và hiểu vì sao chơi ngẫu hứng mà vẫn ăn ý."
+},
+"lessons": [
+{
+  "no": 1, "topic": "Sân vườn",
+  "title_vi": "Đờn ca dưới giàn bông giấy",
+  "title_en": "Music Under the Bougainvillea",
+  "cover": [["bougainvillea", 6, 6, 108, 108]], "cover_bg": "land",
+  "story": [
+    {"text": "Hè này Bin về quê ngoại ở miền Tây. Nhà ngoại có [orchard|6] trái cây, trước nhà là con [canal|7] nhỏ.",
+     "alt": "Miệt vườn bên kênh",
+     "scene": {"bg": "river", "items": [["orchard", 60, 20, 120, 120], ["kid", 190, 80, 36, 58]]}},
+    {"text": "Chiều chiều, ngoài [yard|1], dưới giàn bông giấy đỏ rực, ông ngoại nằm võng [relax|2] sau buổi làm vườn.",
+     "alt": "Ông ngoại nằm võng dưới giàn bông giấy",
+     "scene": {"bg": "land", "items": [["bougainvillea", 50, 10, 140, 130], ["hammock", 80, 70, 80, 70]]}},
+    {"text": "Rồi hàng xóm mang đàn tới. Chú Tư ôm cây guitar phím lõm, cô Năm ôm đàn tranh. Đờn ca là [hobby|3] của cả xóm.",
+     "alt": "Hàng xóm mang đàn tới",
+     "scene": {"bg": "land", "items": [["guitar-lom", 30, 40, 80, 80], ["dan-tranh", 130, 40, 80, 80]]}},
+    {"text": "Ông ngoại cũng [join|4], ông đờn kìm. Cô Năm cất giọng ca. Ai cũng [talented|5], dù không phải nghệ sĩ chuyên nghiệp.",
+     "alt": "Ông ngoại và mọi người đờn ca",
+     "scene": {"bg": "land", "items": [["nhacsu", 20, 14, 76, 126], ["dan-kim", 100, 50, 70, 70], ["ba-ngoai", 160, 14, 76, 126]]}},
+    {"text": "Bin ngồi trên chiếu nghe đến tận tối. Bà ngoại nói: “Đờn ca tài tử là chơi cho vui, cho [enjoy|8] đời con à.”",
+     "alt": "Bin vui vẻ nghe nhạc",
+     "scene": {"bg": "night", "items": [["kid", 60, 70, 46, 74], ["happy", 130, 40, 70, 70]]}}
+  ],
+  "look": {
+    "title": "giàn bông giấy miệt vườn",
+    "intro": "Ở miền Tây, nhiều nhà có giàn bông giấy (hoa giấy) trước sân. Dưới bóng mát ấy, người ta trải chiếu, pha trà, đờn ca.",
+    "figures": [{"art": "bougainvillea", "label": "Giàn bông giấy (hình minh hoạ)", "notes": [
+      {"x": 40, "y": 28, "en": "paper flowers", "ipa": "ˈpeɪ.pɚ ˈflaʊ.ɚz", "vi": "Bông giấy", "note": "Hoa giấy mỏng như giấy, màu hồng, đỏ, tím, nở quanh năm ở miền Nam."},
+      {"x": 60, "y": 40, "en": "trellis", "ipa": "ˈtrel.ɪs", "vi": "Giàn", "note": "Giàn làm bằng tre hay sắt để cây leo lên, tạo bóng mát."},
+      {"x": 14, "y": 80, "en": "post", "ipa": "poʊst", "vi": "Cột giàn", "note": "Hai cột chống giàn, có khi người ta móc võng vào đây."},
+      {"x": 52, "y": 42, "en": "leaves", "ipa": "liːvz", "vi": "Lá xanh", "note": "Lá xanh xen giữa hoa, cho bóng mát cả ngày."},
+      {"x": 60, "y": 100, "en": "shade", "ipa": "ʃeɪd", "vi": "Bóng mát", "note": "Chỗ mát dưới giàn là nơi đờn ca, uống trà, trò chuyện."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "yard", "ipa": "*jɑːrd*", "pos": "n", "icon": "bougainvillea", "mean": "sân (trước, sau nhà)", "ex": "They play music in the **yard**.", "ex_vi": "Họ chơi nhạc ngoài sân.", "tip": "**front yard** = sân trước; **backyard** = sân sau."},
+    {"w": "relax", "ipa": "rɪ.*ˈlæks*", "pos": "v", "icon": "hammock", "mean": "thư giãn, nghỉ ngơi", "ex": "Grandpa **relaxes** in the hammock.", "ex_vi": "Ông ngoại nằm võng nghỉ ngơi.", "tip": "Tính từ: **relaxed**, **relaxing**."},
+    {"w": "hobby", "ipa": "*ˈhɑː*.bi", "pos": "n", "icon": "guitar-lom", "mean": "sở thích, thú vui", "ex": "Playing music is their **hobby**.", "ex_vi": "Chơi nhạc là thú vui của họ.", "tip": "Hỏi: **What are your hobbies?**"},
+    {"w": "join", "ipa": "*dʒɔɪn*", "pos": "v", "icon": "handshake", "mean": "tham gia, nhập cuộc", "ex": "Grandpa **joins** them with his lute.", "ex_vi": "Ông ngoại ôm đàn nhập cuộc.", "tip": "**Join us!** = Tham gia với chúng tôi nhé!"},
+    {"w": "talented", "ipa": "*ˈtæl*.ən.t̬ɪd", "pos": "adj", "icon": "master", "mean": "có tài, có năng khiếu", "ex": "Everyone in the village is **talented**.", "ex_vi": "Ai trong xóm cũng có tài.", "tip": "Danh từ: **talent** = tài năng."},
+    {"w": "orchard", "ipa": "*ˈɔːr*.tʃɚd", "pos": "n", "icon": "orchard", "mean": "vườn cây ăn trái", "ex": "Grandpa has a big **orchard**.", "ex_vi": "Ông có một vườn cây ăn trái lớn.", "tip": "Miệt vườn miền Tây: **orchard land**."},
+    {"w": "canal", "ipa": "kə.*ˈnæl*", "pos": "n", "icon": "river", "mean": "con kênh", "ex": "A small **canal** runs in front of the house.", "ex_vi": "Một con kênh nhỏ chảy trước nhà.", "tip": "Nhấn âm sau: ca-**NAL**."},
+    {"w": "enjoy", "ipa": "ɪn.*ˈdʒɔɪ*", "pos": "v", "icon": "happy", "mean": "tận hưởng, thưởng thức", "ex": "They play to **enjoy** life.", "ex_vi": "Họ chơi để tận hưởng cuộc sống.", "tip": "**Enjoy your meal!** = Chúc ngon miệng!"}
+  ],
+  "facts": [
+    {"vi": "**Tài tử** nghĩa là người chơi nhạc không chuyên, chơi vì yêu thích. Họ là nông dân, thợ thủ công… chơi nhạc lúc rảnh rỗi.", "en": "“Tài tử” means amateur musicians."},
+    {"vi": "Đờn ca tài tử được chơi ở **sân nhà, trên ghe, trong đám giỗ, đám cưới**, ngày hội, không cần sân khấu.", "en": "It is played at home, on boats and at family parties."},
+    {"vi": "Đờn ca tài tử hình thành vào **cuối thế kỷ 19** ở Nam Bộ, từ nhạc lễ, nhạc cung đình Huế và dân ca miền Nam.", "en": "It began in the late 19th century."},
+    {"vi": "Nhạc cụ thường gặp: **đờn kìm, đờn tranh, đờn cò, đờn bầu, đờn tỳ bà, sáo, guitar phím lõm** và **song lang** giữ nhịp.", "en": "Many string instruments are used."}
+  ],
+  "retell": [
+    {"en": "Grandpa has a big **orchard**.", "vi": "Ông ngoại có vườn cây trái lớn."},
+    {"en": "A **canal** runs in front of the house.", "vi": "Một con kênh chảy trước nhà."},
+    {"en": "In the **yard**, there is a bougainvillea.", "vi": "Ngoài sân có giàn bông giấy."},
+    {"en": "Grandpa **relaxes** in a hammock.", "vi": "Ông nằm võng nghỉ ngơi."},
+    {"en": "Music is everyone's **hobby**.", "vi": "Đờn ca là thú vui của mọi người."},
+    {"en": "Grandpa **joins** them.", "vi": "Ông cũng nhập cuộc."},
+    {"en": "They are all **talented**.", "vi": "Ai cũng có tài."},
+    {"en": "They play to **enjoy** life.", "vi": "Họ chơi để tận hưởng cuộc sống."}
+  ],
+  "quiz": [
+    {"icon": "hammock", "options": ["relax", "canal", "join"], "answer": "relax"},
+    {"icon": "orchard", "options": ["hobby", "orchard", "yard"], "answer": "orchard"},
+    {"icon": "happy", "options": ["enjoy", "talented", "canal"], "answer": "enjoy"},
+    {"icon": "bougainvillea", "options": ["join", "yard", "relax"], "answer": "yard"},
+    {"icon": "river", "options": ["canal", "orchard", "hobby"], "answer": "canal"},
+    {"icon": "guitar-lom", "options": ["talented", "enjoy", "hobby"], "answer": "hobby"}
+  ],
+  "tf": [
+    {"en": "“Tài tử” musicians are usually amateurs.", "vi": "Người chơi tài tử thường không chuyên.", "answer": true, "why": "Họ chơi vì **yêu thích**, lúc rảnh rỗi."},
+    {"en": "Đờn ca tài tử must be played in a big theater.", "vi": "Đờn ca tài tử phải chơi ở nhà hát lớn.", "answer": false, "why": "Có thể chơi ở **sân nhà, trên ghe, đám giỗ**…"},
+    {"en": "It began in southern Vietnam in the late 19th century.", "vi": "Đờn ca tài tử ra đời ở Nam Bộ cuối thế kỷ 19.", "answer": true, "why": "Từ nhạc lễ, nhạc cung đình và dân ca."},
+    {"en": "The guitar is never used in Đờn ca tài tử.", "vi": "Guitar không bao giờ được dùng trong đờn ca tài tử.", "answer": false, "why": "**Guitar phím lõm** là nhạc cụ quen thuộc."}
+  ],
+  "remember": {"vi": "Ngày làm ruộng, tối đờn ca: tài tử là chơi nhạc vì yêu.", "en": "Music is their **hobby**. They play to **enjoy** life."}
+},
+{
+  "no": 2, "topic": "Nhạc cụ",
+  "title_vi": "Đờn bầu một dây",
+  "title_en": "The One-String Monochord",
+  "cover": [["dan-bau", 6, 14, 108, 96]], "cover_bg": "warm",
+  "story": [
+    {"text": "Tối hôm sau, chú Sáu mang tới một cây đờn lạ: thân dài, chỉ có [single|1] một dây!",
+     "alt": "Cây đờn bầu",
+     "scene": {"bg": "warm", "items": [["dan-bau", 50, 30, 140, 120]]}},
+    {"text": "Ở đầu đờn có một cái [rod|2] cong, gắn với một quả [gourd|3] nhỏ. “Vì vậy người ta gọi là đờn bầu đó con.”",
+     "alt": "Cần đờn và quả bầu",
+     "scene": {"bg": "warm", "items": [["pole", 30, 30, 80, 80], ["gourd", 130, 30, 80, 80]]}},
+    {"text": "Tay phải chú khảy dây, tay trái chú [bend|4] cái cần qua lại. Tiếng đờn uốn lượn lên xuống.",
+     "alt": "Tay chú Sáu chơi đờn",
+     "scene": {"bg": "warm", "items": [["hand", 30, 40, 70, 70], ["dan-bau", 110, 40, 110, 100]]}},
+    {"text": "Dây đờn [vibrate|5] rất lâu. Tiếng đờn nghe [touching|6], như ai đang khóc, đang kể chuyện buồn.",
+     "alt": "Tiếng đờn ngân dài",
+     "scene": {"bg": "night", "items": [["sound", 40, 40, 70, 70], ["tears", 140, 40, 70, 70]]}},
+    {"text": "Chú nói: “Đờn bầu là nhạc cụ rất [unique|7] của người Việt. Chơi một mình nghe cũng đỡ [lonely|8] lắm.”",
+     "alt": "Chú Sáu ngồi một mình chơi đờn",
+     "scene": {"bg": "night", "items": [["nhacsu", 40, 14, 76, 126], ["dan-bau", 110, 60, 110, 90], ["moon", 186, 10, 46, 46]]}}
+  ],
+  "look": {
+    "title": "đờn bầu",
+    "intro": "Đờn bầu chỉ có một dây mà chơi được đủ các nốt. Người chơi vừa gảy dây, vừa uốn cần đờn để đổi cao độ.",
+    "figures": [{"art": "dan-bau", "label": "Đờn bầu (hình minh hoạ)", "notes": [
+      {"x": 60, "y": 90, "en": "sound box", "ipa": "saʊnd bɑːks", "vi": "Thân đờn", "note": "Thân đờn dài, bằng gỗ hay ống tre, giúp tiếng đờn vang."},
+      {"x": 50, "y": 82, "en": "one string", "ipa": "wʌn strɪŋ", "vi": "Một dây", "note": "Chỉ một dây kim loại căng dọc thân đờn."},
+      {"x": 92, "y": 40, "en": "flexible rod", "ipa": "ˈflek.sə.bəl rɑːd", "vi": "Cần đờn (vòi)", "note": "Cần đờn dẻo, uốn qua lại để làm tiếng đờn cao lên hay thấp xuống."},
+      {"x": 96, "y": 66, "en": "gourd", "ipa": "ɡɔːrd", "vi": "Bầu đờn", "note": "Quả bầu nhỏ (hay vật giống quả bầu) gắn ở gốc cần, tên “đờn bầu” từ đây."},
+      {"x": 38, "y": 54, "en": "palm edge", "ipa": "pɑːm edʒ", "vi": "Cạnh bàn tay", "note": "Người chơi chạm nhẹ cạnh bàn tay lên dây để tạo tiếng bồi trong trẻo."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "single", "ipa": "*ˈsɪŋ*.ɡəl", "pos": "adj", "icon": "dan-bau", "mean": "đơn, chỉ một", "ex": "The đàn bầu has a **single** string.", "ex_vi": "Đàn bầu chỉ có một dây.", "tip": "**single** còn nghĩa là độc thân: **a single man**."},
+    {"w": "rod", "ipa": "*rɑːd*", "pos": "n", "icon": "pole", "mean": "cái cần, thanh, que", "ex": "He moves the **rod** to change the note.", "ex_vi": "Chú uốn cần để đổi nốt.", "tip": "**fishing rod** = cần câu."},
+    {"w": "gourd", "ipa": "*ɡɔːrd*", "pos": "n", "icon": "gourd", "mean": "quả bầu", "ex": "A small **gourd** is tied to the rod.", "ex_vi": "Một quả bầu nhỏ gắn vào cần.", "tip": "Đọc /ɡɔːrd/, giống **guard** ở một số giọng."},
+    {"w": "bend", "ipa": "*bend*", "pos": "v", "icon": "hand", "mean": "uốn cong", "ex": "**Bend** the rod gently.", "ex_vi": "Uốn cần nhẹ nhàng.", "tip": "Quá khứ: **bent**. **bend down** = cúi xuống."},
+    {"w": "vibrate", "ipa": "*ˈvaɪ*.breɪt", "pos": "v", "icon": "sound", "mean": "rung, ngân", "ex": "The string **vibrates** for a long time.", "ex_vi": "Dây đàn rung rất lâu.", "tip": "Danh từ: **vibration**. Điện thoại để rung: **on vibrate**."},
+    {"w": "touching", "ipa": "*ˈtʌtʃ*.ɪŋ", "pos": "adj", "icon": "tears", "mean": "cảm động", "ex": "The music is sad and **touching**.", "ex_vi": "Tiếng đàn buồn và cảm động.", "tip": "Gần nghĩa: **moving**. Động từ **touch** = chạm."},
+    {"w": "unique", "ipa": "juː.*ˈniːk*", "pos": "adj", "icon": "reward", "mean": "độc đáo, có một không hai", "ex": "The đàn bầu is a **unique** instrument.", "ex_vi": "Đàn bầu là nhạc cụ độc đáo.", "tip": "Nhấn âm sau: u-**NIQUE**, đuôi -que đọc /k/."},
+    {"w": "lonely", "ipa": "*ˈloʊn*.li", "pos": "adj", "icon": "miss", "mean": "cô đơn", "ex": "Music makes him feel less **lonely**.", "ex_vi": "Âm nhạc làm chú đỡ cô đơn.", "tip": "**alone** = một mình (trung tính); **lonely** = thấy cô đơn."}
+  ],
+  "facts": [
+    {"vi": "**Đàn bầu** (miền Nam gọi là đờn bầu) là nhạc cụ một dây của người Việt. Tên gọi gắn với quả bầu gắn ở gốc cần đàn.", "en": "The đàn bầu has one string."},
+    {"vi": "Người chơi dùng **cạnh bàn tay** chạm nhẹ lên dây và gảy, tạo tiếng **bồi âm** trong vắt; tay kia uốn cần để đổi cao độ.", "en": "The player touches the string with the edge of the hand."},
+    {"vi": "Tiếng đàn bầu ngân dài, luyến láy, rất hợp diễn tả nỗi buồn, nỗi nhớ. Người xưa nói tiếng đàn bầu “mê hoặc lòng người”.", "en": "Its sound is very touching."},
+    {"vi": "Đàn bầu phổ biến ở cả ba miền và cũng có mặt trong các nhóm đờn ca tài tử Nam Bộ.", "en": "It is played all over Vietnam."}
+  ],
+  "retell": [
+    {"en": "The đàn bầu has a **single** string.", "vi": "Đàn bầu chỉ có một dây."},
+    {"en": "It has a curved **rod**.", "vi": "Đàn có một cái cần cong."},
+    {"en": "A small **gourd** is on the rod.", "vi": "Có một quả bầu nhỏ trên cần."},
+    {"en": "Chú Sáu **bends** the rod.", "vi": "Chú Sáu uốn cần đàn."},
+    {"en": "The string **vibrates**.", "vi": "Dây đàn rung."},
+    {"en": "The sound is **touching**.", "vi": "Tiếng đàn cảm động."},
+    {"en": "It is a **unique** instrument.", "vi": "Đó là một nhạc cụ độc đáo."},
+    {"en": "It makes him less **lonely**.", "vi": "Nó làm chú đỡ cô đơn."}
+  ],
+  "quiz": [
+    {"icon": "gourd", "options": ["gourd", "rod", "lonely"], "answer": "gourd"},
+    {"icon": "tears", "options": ["single", "touching", "bend"], "answer": "touching"},
+    {"icon": "pole", "options": ["rod", "unique", "vibrate"], "answer": "rod"},
+    {"icon": "sound", "options": ["lonely", "gourd", "vibrate"], "answer": "vibrate"},
+    {"icon": "miss", "options": ["lonely", "bend", "single"], "answer": "lonely"},
+    {"icon": "hand", "options": ["touching", "bend", "unique"], "answer": "bend"}
+  ],
+  "tf": [
+    {"en": "The đàn bầu has only one string.", "vi": "Đàn bầu chỉ có một dây.", "answer": true, "why": "Đàn bầu là **đàn một dây**."},
+    {"en": "The đàn bầu has no rod.", "vi": "Đàn bầu không có cần.", "answer": false, "why": "Đàn có **cần dẻo** để uốn đổi cao độ."},
+    {"en": "Players use the edge of the hand on the string.", "vi": "Người chơi dùng cạnh bàn tay chạm dây.", "answer": true, "why": "Để tạo tiếng **bồi âm** trong trẻo."},
+    {"en": "The đàn bầu is only played in Europe.", "vi": "Đàn bầu chỉ chơi ở châu Âu.", "answer": false, "why": "Đàn bầu là nhạc cụ **của người Việt**."}
+  ],
+  "remember": {"vi": "Một dây mà đủ cung bậc: tiếng đàn bầu ngân dài, cảm động.", "en": "A **single** string, a **touching** sound."}
+},
+{
+  "no": 3, "topic": "Bài bản",
+  "title_vi": "Hò, xự, xang và hai mươi bài tổ",
+  "title_en": "Hò, Xự, Xang and the Twenty Core Pieces",
+  "cover": [["notation", 10, 6, 100, 108]], "cover_bg": "warm",
+  "story": [
+    {"text": "Bin xin ông ngoại dạy đờn. Ông đưa Bin tờ giấy ghi “hò, xự, xang, xê, cống”. Mỗi chữ là một [note|3] nhạc.",
+     "alt": "Tờ chữ nhạc",
+     "scene": {"bg": "warm", "items": [["notation", 70, 20, 100, 110], ["kid", 180, 80, 40, 64]]}},
+    {"text": "“Con phải [memorize|5] các chữ nhạc trước. Người [learner|8] nào cũng bắt đầu từ đây.”",
+     "alt": "Bin học thuộc",
+     "scene": {"bg": "warm", "items": [["kid", 60, 60, 50, 80], ["idea", 130, 30, 70, 70]]}},
+    {"text": "Ông kể: đờn ca tài tử có [twenty|1] bài tổ. Đó là [foundation|7], ai muốn chơi giỏi phải học hết.",
+     "alt": "Con số hai mươi",
+     "scene": {"bg": "warm", "items": [["twenty", 70, 20, 100, 100]]}},
+    {"text": "Có những [piece|2] vui như điệu Bắc, nghe [joyful|4], rộn ràng. Có bài trang nghiêm như điệu Nam.",
+     "alt": "Bài vui, rộn ràng",
+     "scene": {"bg": "land", "items": [["happy", 40, 40, 70, 70], ["dan-kim", 130, 40, 80, 80]]}},
+    {"text": "Còn điệu Oán thì buồn, như một lời [lament|6] than thở. Bin nghe mà thấy rưng rưng.",
+     "alt": "Bài buồn, than thở",
+     "scene": {"bg": "night", "items": [["cry", 40, 40, 70, 70], ["dan-co", 130, 40, 80, 80]]}}
+  ],
+  "look": {
+    "title": "tờ chữ nhạc",
+    "intro": "Người chơi đờn ca tài tử không dùng nốt nhạc Tây (đô, rê, mi) mà dùng hệ chữ nhạc riêng: hò, xự, xang, xê, cống, liu, ú…",
+    "figures": [{"art": "notation", "label": "Tờ ghi chữ nhạc (hình minh hoạ)", "notes": [
+      {"x": 38, "y": 32, "en": "first note", "ipa": "fɝːst noʊt", "vi": "Hò", "note": "Âm thấp nhất trong năm âm chính, gần với nốt Đô (tuỳ cách lên dây)."},
+      {"x": 70, "y": 32, "en": "second note", "ipa": "ˈsek.ənd noʊt", "vi": "Xự", "note": "Âm thứ hai, gần với Rê."},
+      {"x": 42, "y": 56, "en": "third note", "ipa": "θɝːd noʊt", "vi": "Xang", "note": "Âm thứ ba, gần với Fa."},
+      {"x": 76, "y": 56, "en": "fourth note", "ipa": "fɔːrθ noʊt", "vi": "Xê", "note": "Âm thứ tư, gần với Sol."},
+      {"x": 42, "y": 80, "en": "fifth note", "ipa": "fɪfθ noʊt", "vi": "Cống", "note": "Âm thứ năm, gần với La. Lên cao nữa là liu (Đô cao)."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "twenty", "ipa": "*ˈtwen*.t̬i", "pos": "n", "icon": "twenty", "mean": "hai mươi", "ex": "There are **twenty** core pieces.", "ex_vi": "Có hai mươi bài tổ.", "tip": "Phân biệt **twenty** (20) và **twelve** (12)."},
+    {"w": "piece", "ipa": "*piːs*", "pos": "n", "icon": "scroll", "mean": "bản nhạc, bài", "ex": "This **piece** is happy and lively.", "ex_vi": "Bản nhạc này vui và sôi nổi.", "tip": "Đọc giống **peace** (hoà bình). **a piece of cake** = dễ ợt."},
+    {"w": "note", "ipa": "*noʊt*", "pos": "n", "icon": "notation", "mean": "nốt nhạc", "ex": "Each word is a musical **note**.", "ex_vi": "Mỗi chữ là một nốt nhạc.", "tip": "**note** còn là ghi chú: **take notes**."},
+    {"w": "joyful", "ipa": "*ˈdʒɔɪ*.fəl", "pos": "adj", "icon": "happy", "mean": "vui tươi", "ex": "The Bắc pieces sound **joyful**.", "ex_vi": "Các bài điệu Bắc nghe vui tươi.", "tip": "Danh từ: **joy** = niềm vui."},
+    {"w": "memorize", "ipa": "*ˈmem*.ə.raɪz", "pos": "v", "icon": "idea", "mean": "học thuộc, ghi nhớ", "ex": "You must **memorize** the notes first.", "ex_vi": "Con phải học thuộc chữ nhạc trước.", "tip": "Gần nghĩa: **learn by heart**."},
+    {"w": "lament", "ipa": "lə.*ˈment*", "pos": "n", "icon": "cry", "mean": "lời than, khúc ai oán", "ex": "The Oán pieces sound like a **lament**.", "ex_vi": "Các bài điệu Oán nghe như lời than thở.", "tip": "Nhấn âm sau: la-**MENT**."},
+    {"w": "foundation", "ipa": "faʊn.*ˈdeɪ*.ʃən", "pos": "n", "icon": "house", "mean": "nền tảng", "ex": "The twenty pieces are the **foundation**.", "ex_vi": "Hai mươi bài là nền tảng.", "tip": "**found** = thành lập; **foundation** cũng là móng nhà."},
+    {"w": "learner", "ipa": "*ˈlɝː*.nɚ", "pos": "n", "icon": "study", "mean": "người học", "ex": "Every **learner** starts with these notes.", "ex_vi": "Người học nào cũng bắt đầu từ các chữ này.", "tip": "Từ gốc: **learn**. **a fast learner** = người học nhanh."}
+  ],
+  "facts": [
+    {"vi": "Đờn ca tài tử ghi nhạc bằng **chữ nhạc**: hò, xự, xang, xê, cống, liu, ú… thay cho đô, rê, mi.", "en": "It uses its own note names: hò, xự, xang…"},
+    {"vi": "Có **20 bài tổ**: 6 bài điệu **Bắc** (vui, rộn ràng), 3 bài điệu **Nam** (trang nghiêm), 4 bài điệu **Oán** (buồn) và 7 **bài lớn**.", "en": "There are 20 core pieces in four groups."},
+    {"vi": "Mỗi điệu có **hơi** riêng: hơi Bắc vui, hơi Nam trang trọng, hơi Oán buồn thương. Người chơi phải giữ đúng hơi của bài.", "en": "Each group has its own mood."},
+    {"vi": "Ngày xưa, học trò học đờn bằng cách **nghe thầy và nhớ**, ít khi có giấy ghi chép. Ngày nay có thêm sách và băng đĩa.", "en": "Students used to learn by listening and remembering."}
+  ],
+  "retell": [
+    {"en": "Each word is a musical **note**.", "vi": "Mỗi chữ là một nốt nhạc."},
+    {"en": "Bin must **memorize** them.", "vi": "Bin phải học thuộc."},
+    {"en": "Every **learner** starts here.", "vi": "Người học nào cũng bắt đầu từ đây."},
+    {"en": "There are **twenty** core pieces.", "vi": "Có hai mươi bài tổ."},
+    {"en": "They are the **foundation**.", "vi": "Đó là nền tảng."},
+    {"en": "Some **pieces** are happy.", "vi": "Có những bài vui."},
+    {"en": "The Bắc pieces are **joyful**.", "vi": "Các bài điệu Bắc vui tươi."},
+    {"en": "The Oán pieces are like a **lament**.", "vi": "Các bài điệu Oán như lời than thở."}
+  ],
+  "quiz": [
+    {"icon": "twenty", "options": ["twenty", "piece", "note"], "answer": "twenty"},
+    {"icon": "cry", "options": ["joyful", "lament", "learner"], "answer": "lament"},
+    {"icon": "notation", "options": ["memorize", "foundation", "note"], "answer": "note"},
+    {"icon": "happy", "options": ["joyful", "twenty", "lament"], "answer": "joyful"},
+    {"icon": "idea", "options": ["piece", "memorize", "learner"], "answer": "memorize"},
+    {"icon": "study", "options": ["learner", "note", "foundation"], "answer": "learner"}
+  ],
+  "tf": [
+    {"en": "There are twenty core pieces in Đờn ca tài tử.", "vi": "Đờn ca tài tử có hai mươi bài tổ.", "answer": true, "why": "6 Bắc, 3 Nam, 4 Oán và 7 bài lớn."},
+    {"en": "The Oán pieces are happy and lively.", "vi": "Các bài điệu Oán vui và sôi nổi.", "answer": false, "why": "Điệu **Oán** buồn thương; điệu **Bắc** mới vui."},
+    {"en": "Hò, xự, xang are names of musical notes.", "vi": "Hò, xự, xang là tên chữ nhạc.", "answer": true, "why": "Đây là hệ chữ nhạc truyền thống."},
+    {"en": "In the past, students always learned from printed books.", "vi": "Ngày xưa học trò luôn học bằng sách in.", "answer": false, "why": "Ngày xưa chủ yếu **nghe thầy và nhớ**."}
+  ],
+  "remember": {"vi": "Hò, xự, xang, xê, cống: năm chữ nhạc mở cửa vào đờn ca tài tử.", "en": "**Memorize** the **notes**, then learn the **twenty** pieces."}
+},
+{
+  "no": 4, "topic": "Nhạc sư",
+  "title_vi": "Nhạc sư Ba Đợi",
+  "title_en": "Master Musician Ba Đợi",
+  "cover": [["h-nhacsu", 10, 8, 100, 110]], "cover_bg": "warm",
+  "story": [
+    {"text": "Trên bàn thờ nhà ông ngoại có tấm ảnh một ông cụ râu bạc. Ông ngoại nói: “Đó là thầy của thầy ông, một bậc [teacher|4] lớn.”",
+     "alt": "Ông ngoại bên bàn thờ",
+     "scene": {"bg": "warm", "items": [["altar", 110, 30, 110, 110], ["nhacsu", 20, 14, 76, 126]]}},
+    {"text": "Ông kể về nhạc sư Nguyễn Quang Đại, hay Ba Đợi, sống vào thế kỷ 19, tức là hơn một [century|8] trước.",
+     "alt": "Nhạc sư Ba Đợi",
+     "scene": {"bg": "warm", "items": [["h-nhacsu", 60, 10, 110, 120]]}},
+    {"text": "Ông Ba Đợi đi nhiều nơi [collect|2] các bài bản, rồi [organize|3] lại cho có hệ thống. Nhiều người xem ông như một [founder|1] của đờn ca tài tử.",
+     "alt": "Nhạc sư soạn bài",
+     "scene": {"bg": "warm", "items": [["nhacsu", 30, 14, 76, 126], ["scroll", 120, 30, 90, 100]]}},
+    {"text": "Ông dạy rất nhiều [pupil|5]. Học trò của ông lại dạy cho học trò của mình. Cứ thế, tiếng đờn được [pass down|6] qua nhiều thế hệ.",
+     "alt": "Thầy dạy trò qua nhiều thế hệ",
+     "scene": {"bg": "warm", "items": [["generations", 40, 20, 100, 100], ["teach", 140, 40, 80, 80]]}},
+    {"text": "Ông ngoại thắp hương: “Người chơi đờn phải biết [grateful|7] các bậc thầy, con nhớ nghe.”",
+     "alt": "Ông ngoại thắp hương",
+     "scene": {"bg": "warm", "items": [["incense", 120, 50, 80, 80], ["bow", 20, 50, 90, 90]]}}
+  ],
+  "look": {
+    "title": "nhạc sư thời xưa",
+    "intro": "Các nhạc sư đờn ca tài tử xưa thường mặc áo dài, đội khăn đóng. Họ vừa chơi đờn giỏi, vừa soạn bài, vừa dạy học trò.",
+    "figures": [{"art": "h-nhacsu", "label": "Nhạc sư lớn tuổi (hình minh hoạ)", "notes": [
+      {"x": 100, "y": 74, "en": "turban", "ipa": "ˈtɝː.bən", "vi": "Khăn đóng", "note": "Khăn đóng đen quấn sẵn thành nhiều nếp, đội khi ra đường, khi lễ."},
+      {"x": 66, "y": 102, "en": "white eyebrows", "ipa": "waɪt ˈaɪ.braʊz", "vi": "Lông mày bạc", "note": "Mái tóc, lông mày bạc là dấu hiệu của bậc thầy lớn tuổi."},
+      {"x": 100, "y": 188, "en": "white beard", "ipa": "waɪt bɪrd", "vi": "Râu bạc", "note": "Râu dài bạc trắng: hình ảnh quen thuộc của nhạc sư xưa."},
+      {"x": 60, "y": 212, "en": "long tunic", "ipa": "lɔːŋ ˈtuː.nɪk", "vi": "Áo dài", "note": "Áo dài màu xanh đậm, cổ đứng, trang phục lịch sự của đàn ông Nam Bộ xưa."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "founder", "ipa": "*ˈfaʊn*.dɚ", "pos": "n", "icon": "nhacsu", "mean": "người sáng lập, ông tổ", "ex": "Many people see him as a **founder**.", "ex_vi": "Nhiều người xem ông như một ông tổ.", "tip": "Động từ: **found** = thành lập (**founded in 1900**)."},
+    {"w": "collect", "ipa": "kə.*ˈlekt*", "pos": "v", "icon": "bag", "mean": "sưu tầm, thu thập", "ex": "He **collected** old songs.", "ex_vi": "Ông sưu tầm các bài bản cũ.", "tip": "Danh từ: **collection** = bộ sưu tập."},
+    {"w": "organize", "ipa": "*ˈɔːr*.ɡə.naɪz", "pos": "v", "icon": "scroll", "mean": "sắp xếp, tổ chức", "ex": "He **organized** the pieces into groups.", "ex_vi": "Ông sắp xếp các bài thành từng nhóm.", "tip": "Anh-Anh viết **organise**."},
+    {"w": "teacher", "ipa": "*ˈtiː*.tʃɚ", "pos": "n", "icon": "teach", "mean": "thầy, giáo viên", "ex": "He was a great **teacher**.", "ex_vi": "Ông là một người thầy lớn.", "tip": "Động từ: **teach**, quá khứ **taught**."},
+    {"w": "pupil", "ipa": "*ˈpjuː*.pəl", "pos": "n", "icon": "study", "mean": "học trò", "ex": "He taught many **pupils**.", "ex_vi": "Ông dạy rất nhiều học trò.", "tip": "**pupil** còn nghĩa là con ngươi mắt."},
+    {"w": "pass down", "ipa": "*ˈpæs* daʊn", "pos": "phr", "icon": "generations", "mean": "truyền lại (đời sau)", "ex": "The music was **passed down** for generations.", "ex_vi": "Tiếng đờn được truyền lại qua nhiều thế hệ.", "tip": "Gần nghĩa: **hand down**."},
+    {"w": "grateful", "ipa": "*ˈɡreɪt*.fəl", "pos": "adj", "icon": "thank", "mean": "biết ơn", "ex": "We are **grateful** to our teachers.", "ex_vi": "Chúng ta biết ơn các thầy.", "tip": "**grateful to someone for something**."},
+    {"w": "century", "ipa": "*ˈsen*.tʃɚ.i", "pos": "n", "icon": "hourglass", "mean": "thế kỷ", "ex": "He lived more than a **century** ago.", "ex_vi": "Ông sống cách đây hơn một thế kỷ.", "tip": "**the 19th century** = thế kỷ 19."}
+  ],
+  "facts": [
+    {"vi": "Nhạc sư **Nguyễn Quang Đại** (thường gọi là **Ba Đợi**) sống vào thế kỷ 19. Ông được xem là một trong những người có công lớn nhất với đờn ca tài tử.", "en": "Nguyễn Quang Đại (Ba Đợi) was a great 19th-century musician."},
+    {"vi": "Ông soạn và hệ thống lại nhiều bài bản, trong đó có các **bài Bắc** và **bài lớn** trong 20 bài tổ.", "en": "He composed and organized many core pieces."},
+    {"vi": "Giới đờn ca tài tử có truyền thống **giỗ tổ**, nhớ ơn các nhạc sư đi trước.", "en": "Musicians hold memorial days for their masters."},
+    {"vi": "Nghề đờn được truyền **thầy truyền trò**, qua nhiều thế hệ ở các vùng như Sài Gòn, Bạc Liêu, Mỹ Tho, Vĩnh Long…", "en": "The music was passed from teachers to pupils."}
+  ],
+  "retell": [
+    {"en": "Ba Đợi was a great **teacher**.", "vi": "Ba Đợi là một người thầy lớn."},
+    {"en": "He lived over a **century** ago.", "vi": "Ông sống cách đây hơn một thế kỷ."},
+    {"en": "He **collected** many old songs.", "vi": "Ông sưu tầm nhiều bài bản cũ."},
+    {"en": "He **organized** them.", "vi": "Ông sắp xếp lại chúng."},
+    {"en": "People see him as a **founder**.", "vi": "Người ta xem ông như một ông tổ."},
+    {"en": "He taught many **pupils**.", "vi": "Ông dạy nhiều học trò."},
+    {"en": "The music was **passed down**.", "vi": "Tiếng đờn được truyền lại."},
+    {"en": "We are **grateful** to him.", "vi": "Chúng ta biết ơn ông."}
+  ],
+  "quiz": [
+    {"icon": "generations", "options": ["pass down", "collect", "pupil"], "answer": "pass down"},
+    {"icon": "thank", "options": ["teacher", "grateful", "century"], "answer": "grateful"},
+    {"icon": "bag", "options": ["collect", "founder", "organize"], "answer": "collect"},
+    {"icon": "hourglass", "options": ["pupil", "grateful", "century"], "answer": "century"},
+    {"icon": "teach", "options": ["teacher", "pass down", "collect"], "answer": "teacher"},
+    {"icon": "study", "options": ["founder", "pupil", "organize"], "answer": "pupil"}
+  ],
+  "tf": [
+    {"en": "Ba Đợi lived in the 19th century.", "vi": "Ba Đợi sống vào thế kỷ 19.", "answer": true, "why": "Nhạc sư Nguyễn Quang Đại sống vào thế kỷ 19."},
+    {"en": "Ba Đợi was a famous painter.", "vi": "Ba Đợi là hoạ sĩ nổi tiếng.", "answer": false, "why": "Ông là **nhạc sư**, soạn và dạy đờn."},
+    {"en": "Musicians remember their masters on memorial days.", "vi": "Người chơi đờn nhớ ơn thầy vào ngày giỗ tổ.", "answer": true, "why": "Giới đờn ca tài tử có truyền thống **giỗ tổ**."},
+    {"en": "The music was never taught to anyone.", "vi": "Tiếng đờn không được dạy cho ai.", "answer": false, "why": "Nghề đờn được **thầy truyền trò** qua nhiều thế hệ."}
+  ],
+  "remember": {"vi": "Uống nước nhớ nguồn, chơi đờn nhớ thầy.", "en": "Be **grateful** to your **teacher**."}
+},
+{
+  "no": 5, "topic": "Ngẫu hứng",
+  "title_vi": "Ngẫu hứng mà vẫn ăn ý",
+  "title_en": "Free, Yet Perfectly Together",
+  "cover": [["ensemble", 6, 6, 108, 108]], "cover_bg": "land",
+  "story": [
+    {"text": "Tối nay có bốn người cùng đờn. Bin để ý: mỗi lần chơi, ai cũng [improvise|1] một chút, không ai đờn giống hệt lần trước.",
+     "alt": "Bốn người cùng đờn",
+     "scene": {"bg": "night", "items": [["ensemble", 60, 10, 120, 120]]}},
+    {"text": "Ông ngoại giải thích: “Bài bản là cái [frame|2], như cái khung nhà. Còn trong khung, mình đờn [freely|3].”",
+     "alt": "Khung nhà và cánh chim",
+     "scene": {"bg": "warm", "items": [["house", 40, 30, 80, 80], ["bird", 140, 30, 70, 70]]}},
+    {"text": "“Mỗi người [decorate|4] câu đờn theo ý mình, thêm chữ, thêm hoa lá. Người ta gọi là ‘lòng bản’ với ‘hoa lá’ đó con.”",
+     "alt": "Câu đờn thêm hoa lá",
+     "scene": {"bg": "warm", "items": [["flower", 40, 40, 70, 70], ["melody", 130, 40, 70, 70]]}},
+    {"text": "Cô Năm ca một câu, chú Tư liền [respond|5] bằng tiếng đờn. Cô với chú là [partner|6] chơi với nhau mấy chục năm rồi.",
+     "alt": "Ca và đờn đối đáp",
+     "scene": {"bg": "night", "items": [["ba-ngoai", 30, 14, 76, 126], ["dialogue", 110, 40, 50, 50], ["guitar-lom", 160, 40, 70, 70]]}},
+    {"text": "Các tiếng đờn [blend|7] vào nhau rất khéo. Có lúc ai đó chơi một câu lạ, làm cả nhóm [surprise|8] rồi cười vang.",
+     "alt": "Cả nhóm cười vang",
+     "scene": {"bg": "night", "items": [["magic", 40, 40, 70, 70], ["happy", 130, 40, 70, 70]]}}
+  ],
+  "look": {
+    "title": "một nhóm đờn ca",
+    "intro": "Một nhóm đờn ca tài tử thường có vài cây đờn và một người ca. Song lang giữ nhịp để mọi người ngẫu hứng mà không lạc nhau.",
+    "figures": [{"art": "ensemble", "label": "Hoà đờn (hình minh hoạ)", "notes": [
+      {"x": 30, "y": 76, "en": "zither", "ipa": "ˈzɪð.ɚ", "vi": "Đờn tranh", "note": "Đờn tranh nhiều dây, tiếng trong và lấp lánh."},
+      {"x": 90, "y": 60, "en": "scalloped guitar", "ipa": "ˈskɑː.ləpt ɡɪˈtɑːr", "vi": "Guitar phím lõm", "note": "Guitar được khoét lõm phím để luyến láy theo kiểu nhạc Việt."},
+      {"x": 58, "y": 24, "en": "wooden clapper", "ipa": "ˈwʊd.ən ˈklæp.ɚ", "vi": "Song lang", "note": "Song lang gõ bằng chân, giữ nhịp chính cho cả nhóm."},
+      {"x": 104, "y": 40, "en": "tuning pegs", "ipa": "ˈtuː.nɪŋ peɡz", "vi": "Khoá đờn", "note": "Mỗi cây đờn phải lên dây cho hợp với nhau trước khi chơi."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "improvise", "ipa": "*ˈɪm*.prə.vaɪz", "pos": "v", "icon": "idea", "mean": "ngẫu hứng, ứng tác", "ex": "Each player **improvises** a little.", "ex_vi": "Mỗi người đờn ngẫu hứng một chút.", "tip": "Danh từ: **improvisation**. Nhạc jazz cũng nổi tiếng về ngẫu hứng."},
+    {"w": "frame", "ipa": "*freɪm*", "pos": "n", "icon": "house", "mean": "cái khung", "ex": "The song is a **frame**.", "ex_vi": "Bài bản là một cái khung.", "tip": "**photo frame** = khung ảnh."},
+    {"w": "freely", "ipa": "*ˈfriː*.li", "pos": "adv", "icon": "bird", "mean": "một cách tự do", "ex": "Inside the frame, they play **freely**.", "ex_vi": "Trong khung, họ chơi tự do.", "tip": "Tính từ: **free**."},
+    {"w": "decorate", "ipa": "*ˈdek*.ə.reɪt", "pos": "v", "icon": "flower", "mean": "trang trí, tô điểm", "ex": "They **decorate** the melody with extra notes.", "ex_vi": "Họ tô điểm giai điệu bằng những nốt thêm.", "tip": "Danh từ: **decoration**."},
+    {"w": "respond", "ipa": "rɪ.*ˈspɑːnd*", "pos": "v", "icon": "dialogue", "mean": "đáp lại, hưởng ứng", "ex": "The guitar **responds** to the singer.", "ex_vi": "Tiếng đàn đáp lại người ca.", "tip": "Danh từ: **response**."},
+    {"w": "partner", "ipa": "*ˈpɑːrt*.nɚ", "pos": "n", "icon": "handshake", "mean": "bạn cùng chơi, cộng sự", "ex": "They have been music **partners** for years.", "ex_vi": "Họ là bạn đờn với nhau nhiều năm.", "tip": "**business partner** = đối tác kinh doanh."},
+    {"w": "blend", "ipa": "*blend*", "pos": "v", "icon": "melody", "mean": "hoà trộn, hoà quyện", "ex": "The sounds **blend** together.", "ex_vi": "Các tiếng đàn hoà quyện vào nhau.", "tip": "**blender** = máy xay sinh tố."},
+    {"w": "surprise", "ipa": "sɚ.*ˈpraɪz*", "pos": "v", "icon": "magic", "mean": "làm ngạc nhiên", "ex": "A new phrase **surprises** everyone.", "ex_vi": "Một câu đàn mới làm mọi người ngạc nhiên.", "tip": "Tính từ: **surprised** (thấy ngạc nhiên), **surprising** (gây ngạc nhiên)."}
+  ],
+  "facts": [
+    {"vi": "Đờn ca tài tử là lối chơi **ngẫu hứng**: mỗi lần chơi một bài, người đờn có thể thêm bớt, luyến láy khác đi.", "en": "Players improvise every time."},
+    {"vi": "Người chơi giữ phần **lòng bản** (khung giai điệu chính) và thêm **hoa lá** (nốt tô điểm) theo cảm hứng.", "en": "They keep the main frame and add decorations."},
+    {"vi": "Nhờ **song lang** giữ nhịp và nhờ nghe nhau, cả nhóm ngẫu hứng mà vẫn ăn ý.", "en": "The wooden clapper keeps everyone together."},
+    {"vi": "Vì ngẫu hứng nên **không có hai lần chơi giống hệt nhau**. Đó là cái thú của đờn ca tài tử.", "en": "No two performances are exactly the same."}
+  ],
+  "retell": [
+    {"en": "Each player **improvises**.", "vi": "Mỗi người đờn ngẫu hứng."},
+    {"en": "The song is a **frame**.", "vi": "Bài bản là cái khung."},
+    {"en": "Inside it, they play **freely**.", "vi": "Bên trong, họ chơi tự do."},
+    {"en": "They **decorate** the melody.", "vi": "Họ tô điểm giai điệu."},
+    {"en": "Chú Tư **responds** to cô Năm.", "vi": "Chú Tư đáp lại cô Năm."},
+    {"en": "They are old **partners**.", "vi": "Họ là bạn đờn lâu năm."},
+    {"en": "The sounds **blend** together.", "vi": "Các tiếng đờn hoà quyện."},
+    {"en": "A new phrase **surprises** everyone.", "vi": "Một câu đờn mới làm mọi người ngạc nhiên."}
+  ],
+  "quiz": [
+    {"icon": "idea", "options": ["improvise", "frame", "blend"], "answer": "improvise"},
+    {"icon": "bird", "options": ["partner", "freely", "respond"], "answer": "freely"},
+    {"icon": "magic", "options": ["decorate", "surprise", "frame"], "answer": "surprise"},
+    {"icon": "house", "options": ["frame", "blend", "improvise"], "answer": "frame"},
+    {"icon": "handshake", "options": ["respond", "freely", "partner"], "answer": "partner"},
+    {"icon": "flower", "options": ["decorate", "surprise", "partner"], "answer": "decorate"}
+  ],
+  "tf": [
+    {"en": "Đờn ca tài tử players often improvise.", "vi": "Người chơi đờn ca tài tử thường ngẫu hứng.", "answer": true, "why": "Ngẫu hứng là nét đặc trưng."},
+    {"en": "Every performance is exactly the same.", "vi": "Lần chơi nào cũng giống hệt nhau.", "answer": false, "why": "Vì ngẫu hứng, **không có hai lần giống nhau**."},
+    {"en": "“Lòng bản” is the main frame of the melody.", "vi": "“Lòng bản” là khung giai điệu chính.", "answer": true, "why": "Người chơi giữ lòng bản, thêm hoa lá."},
+    {"en": "Players do not need to listen to each other.", "vi": "Người chơi không cần nghe nhau.", "answer": false, "why": "Phải **nghe nhau** thì mới ăn ý."}
+  ],
+  "remember": {"vi": "Giữ lòng bản, thêm hoa lá: ngẫu hứng mà vẫn ăn ý.", "en": "Keep the **frame**, then play **freely**."}
+},
+{
+  "no": 6, "topic": "Di sản",
+  "title_vi": "Từ miệt vườn tới UNESCO",
+  "title_en": "From the Orchards to UNESCO",
+  "cover": [["orchard", 6, 6, 108, 108]], "cover_bg": "river",
+  "story": [
+    {"text": "Ngày cuối ở quê, ông ngoại chở Bin đi xuồng dọc kênh. Ông kể: đờn ca tài tử có [origin|1] từ miền Nam này.",
+     "alt": "Ông và Bin đi xuồng",
+     "scene": {"bg": "river", "items": [["boat", 70, 70, 100, 70], ["seed", 180, 30, 50, 50]]}},
+    {"text": "Đây là vùng [southern|2] với sông nước, dừa xanh, cây trái. Đờn ca tài tử là hồn của [region|3] này.",
+     "alt": "Sông nước miền Tây",
+     "scene": {"bg": "river", "items": [["palm", 90, 20, 70, 90]]}},
+    {"text": "Từ miệt vườn, tiếng đờn [spread|4] khắp các tỉnh, rồi lên tận Sài Gòn. Nó trở nên rất [popular|5].",
+     "alt": "Tiếng đờn lan xa",
+     "scene": {"bg": "land", "items": [["audience", 20, 84, 200, 66], ["guitar-lom", 90, 10, 70, 70]]}},
+    {"text": "Ông nói thêm: từ đờn ca tài tử, người ta [develop|6] thành ca ra bộ, rồi thành cải lương.",
+     "alt": "Cải lương trên sân khấu",
+     "scene": {"bg": "clstage", "items": [["dao-cl", 60, 20, 66, 112], ["kep-co", 130, 20, 66, 112]]}},
+    {"text": "Năm 2013, UNESCO trao [recognition|7] cho đờn ca tài tử là di sản của nhân loại. Ông ngoại đầy [pride|8]: “Tiếng đờn quê mình giờ cả thế giới biết rồi đó con!”",
+     "alt": "Ông ngoại tự hào",
+     "scene": {"bg": "warm", "items": [["nhacsu", 40, 14, 76, 126], ["certificate", 130, 40, 90, 90]]}}
+  ],
+  "look": {
+    "title": "miệt vườn sông nước",
+    "intro": "Miền Tây Nam Bộ có kênh rạch chằng chịt và những vườn cây trái sum suê. Chính đời sống ấy đã nuôi dưỡng tiếng đờn ca tài tử.",
+    "figures": [{"art": "orchard", "label": "Miệt vườn bên kênh (hình minh hoạ)", "notes": [
+      {"x": 25, "y": 44, "en": "fruit tree", "ipa": "fruːt triː", "vi": "Cây ăn trái", "note": "Xoài, chôm chôm, sầu riêng… vườn nào cũng trĩu quả mùa hè."},
+      {"x": 87, "y": 40, "en": "rambutan", "ipa": "ræmˈbuː.tən", "vi": "Chôm chôm", "note": "Trái đỏ trên cây: một đặc sản miệt vườn."},
+      {"x": 60, "y": 88, "en": "riverbank", "ipa": "ˈrɪv.ɚ.bæŋk", "vi": "Bờ kênh", "note": "Bờ kênh cỏ xanh, nhà cửa thường quay mặt ra kênh."},
+      {"x": 60, "y": 107, "en": "small boat", "ipa": "smɔːl boʊt", "vi": "Xuồng", "note": "Xuồng ghe là phương tiện đi lại quen thuộc, nhiều khi người ta đờn ca ngay trên ghe."},
+      {"x": 20, "y": 110, "en": "canal water", "ipa": "kəˈnæl ˈwɑː.t̬ɚ", "vi": "Nước kênh", "note": "Kênh rạch nối các vườn, các xóm với nhau."}
+    ]}]
+  },
+  "vocab": [
+    {"w": "origin", "ipa": "*ˈɔːr*.ə.dʒɪn", "pos": "n", "icon": "seed", "mean": "nguồn gốc", "ex": "The music has its **origin** in the south.", "ex_vi": "Loại nhạc này có nguồn gốc ở miền Nam.", "tip": "Tính từ: **original** = nguyên bản, đầu tiên."},
+    {"w": "southern", "ipa": "*ˈsʌð*.ɚn", "pos": "adj", "icon": "palm", "mean": "thuộc miền Nam", "ex": "It is a **southern** tradition.", "ex_vi": "Đó là truyền thống miền Nam.", "tip": "**south** /saʊθ/ nhưng **southern** /ˈsʌð/: nguyên âm đổi."},
+    {"w": "region", "ipa": "*ˈriː*.dʒən", "pos": "n", "icon": "orchard", "mean": "vùng, miền", "ex": "The Mekong Delta is a rich **region**.", "ex_vi": "Đồng bằng sông Cửu Long là vùng trù phú.", "tip": "Tính từ: **regional**."},
+    {"w": "spread", "ipa": "*spred*", "pos": "v", "icon": "river", "mean": "lan rộng, lan toả", "ex": "The music **spread** to many provinces.", "ex_vi": "Tiếng đờn lan ra nhiều tỉnh.", "tip": "Quá khứ vẫn là **spread**."},
+    {"w": "popular", "ipa": "*ˈpɑː*.pjə.lɚ", "pos": "adj", "icon": "audience", "mean": "được ưa chuộng, phổ biến", "ex": "It became very **popular**.", "ex_vi": "Nó trở nên rất được ưa chuộng.", "tip": "**pop music** viết tắt từ **popular music**."},
+    {"w": "develop", "ipa": "dɪ.*ˈvel*.əp", "pos": "v", "icon": "tree", "mean": "phát triển", "ex": "Cải lương **developed** from this music.", "ex_vi": "Cải lương phát triển từ loại nhạc này.", "tip": "Danh từ: **development**."},
+    {"w": "recognition", "ipa": "ˌrek.əɡ.*ˈnɪʃ*.ən", "pos": "n", "icon": "certificate", "mean": "sự công nhận", "ex": "It received UNESCO **recognition** in 2013.", "ex_vi": "Nó được UNESCO công nhận năm 2013.", "tip": "Động từ: **recognize**."},
+    {"w": "pride", "ipa": "*praɪd*", "pos": "n", "icon": "proud", "mean": "niềm tự hào", "ex": "Grandpa is full of **pride**.", "ex_vi": "Ông ngoại đầy tự hào.", "tip": "Tính từ: **proud**. **take pride in** = tự hào về."}
+  ],
+  "facts": [
+    {"vi": "Năm **2013**, UNESCO ghi danh **Nghệ thuật Đờn ca tài tử Nam Bộ** là di sản văn hoá phi vật thể đại diện của nhân loại.", "en": "Đờn ca tài tử became world heritage in 2013."},
+    {"vi": "Đờn ca tài tử phổ biến ở **21 tỉnh, thành phía Nam**, có hàng nghìn câu lạc bộ lớn nhỏ.", "en": "It is played in 21 southern provinces and cities."},
+    {"vi": "Đầu thế kỷ 20, từ đờn ca tài tử ra đời lối **ca ra bộ** (vừa ca vừa diễn), rồi phát triển thành **cải lương**.", "en": "Cải lương grew out of Đờn ca tài tử."},
+    {"vi": "Bạc Liêu có Khu lưu niệm nhạc sĩ **Cao Văn Lầu**, tác giả bài “Dạ cổ hoài lang”, nơi tôn vinh đờn ca tài tử.", "en": "Bạc Liêu honors the composer Cao Văn Lầu."}
+  ],
+  "retell": [
+    {"en": "Đờn ca tài tử has its **origin** in the south.", "vi": "Đờn ca tài tử có nguồn gốc ở miền Nam."},
+    {"en": "It is a **southern** tradition.", "vi": "Đó là truyền thống miền Nam."},
+    {"en": "It is the soul of the **region**.", "vi": "Nó là hồn của vùng đất này."},
+    {"en": "The music **spread** to many places.", "vi": "Tiếng đờn lan ra nhiều nơi."},
+    {"en": "It became very **popular**.", "vi": "Nó rất được ưa chuộng."},
+    {"en": "Cải lương **developed** from it.", "vi": "Cải lương phát triển từ nó."},
+    {"en": "It received UNESCO **recognition**.", "vi": "Nó được UNESCO công nhận."},
+    {"en": "Grandpa is full of **pride**.", "vi": "Ông ngoại đầy tự hào."}
+  ],
+  "quiz": [
+    {"icon": "seed", "options": ["origin", "pride", "spread"], "answer": "origin"},
+    {"icon": "certificate", "options": ["region", "recognition", "develop"], "answer": "recognition"},
+    {"icon": "proud", "options": ["popular", "southern", "pride"], "answer": "pride"},
+    {"icon": "palm", "options": ["southern", "origin", "popular"], "answer": "southern"},
+    {"icon": "audience", "options": ["spread", "popular", "region"], "answer": "popular"},
+    {"icon": "tree", "options": ["develop", "recognition", "pride"], "answer": "develop"}
+  ],
+  "tf": [
+    {"en": "Đờn ca tài tử became world heritage in 2013.", "vi": "Đờn ca tài tử được UNESCO ghi danh năm 2013.", "answer": true, "why": "Năm **2013**."},
+    {"en": "Đờn ca tài tử came from northern Vietnam.", "vi": "Đờn ca tài tử có nguồn gốc miền Bắc.", "answer": false, "why": "Đờn ca tài tử là của **Nam Bộ**."},
+    {"en": "Cải lương developed from Đờn ca tài tử.", "vi": "Cải lương phát triển từ đờn ca tài tử.", "answer": true, "why": "Qua lối **ca ra bộ** đầu thế kỷ 20."},
+    {"en": "Đờn ca tài tử is only played in one province.", "vi": "Đờn ca tài tử chỉ chơi ở một tỉnh.", "answer": false, "why": "Phổ biến ở **21 tỉnh, thành** phía Nam."}
+  ],
+  "remember": {"vi": "Từ miệt vườn sông nước, tiếng đờn tài tử đã thành di sản của nhân loại.", "en": "From the **region** of orchards to world **recognition**."}
+}
+]
+}

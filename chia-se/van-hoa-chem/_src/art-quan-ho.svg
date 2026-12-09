@@ -1,0 +1,151 @@
+<!-- Hình cho Quan họ Bắc Ninh (đầu 200×220, toàn thân 120×200, đồ vật 120×120) -->
+
+  <!-- nón quai thao: vành rộng phẳng, tua quai buông hai bên -->
+  <symbol id="a-p-quaithao" viewBox="0 0 200 220">
+    <ellipse cx="100" cy="64" rx="98" ry="22" fill="#E7C66B" stroke="#A16207" stroke-width="3"/>
+    <ellipse cx="100" cy="64" rx="70" ry="15" fill="none" stroke="#C99A2E" stroke-width="1.6"/>
+    <ellipse cx="100" cy="64" rx="40" ry="9" fill="none" stroke="#C99A2E" stroke-width="1.6"/>
+    <path d="M100 42 L106 64 L94 64 Z" fill="#B45309" opacity=".35"/>
+    <path d="M58 82 C60 120 66 150 72 172 M142 82 C140 120 134 150 128 172" stroke="#111827" stroke-width="2.4" fill="none"/>
+    <g fill="#111827"><path d="M66 168 l6 4 6 -4 -2 18 h-8 z"/><path d="M122 168 l6 4 6 -4 -2 18 h-8 z"/></g>
+  </symbol>
+
+  <!-- khăn xếp đen của liền anh -->
+  <symbol id="a-p-khanxep" viewBox="0 0 200 220">
+    <path d="M48 104 C44 70 70 50 100 50 C130 50 156 70 152 104 C140 96 120 92 100 92 C80 92 60 96 48 104 Z" fill="#111827"/>
+    <path d="M52 92 C70 80 130 80 148 92 M50 80 C70 66 130 66 150 80 M58 68 C76 56 124 56 142 68" stroke="#374151" stroke-width="3" fill="none"/>
+  </symbol>
+
+  <symbol id="a-h-lienchi" viewBox="0 0 200 220">
+    <!-- áo mớ ba mớ bảy: nhiều lớp cổ áo nhiều màu -->
+    <path d="M40 220 C52 200 76 194 100 194 C124 194 148 200 160 220 Z" fill="#7C3AED"/>
+    <path d="M62 198 L100 220 L138 198" stroke="#FACC15" stroke-width="5" fill="none"/>
+    <path d="M70 196 L100 214 L130 196" stroke="#16A34A" stroke-width="5" fill="none"/>
+    <path d="M78 195 L100 208 L122 195 Z" fill="#DC2626"/>
+    <rect x="86" y="170" width="28" height="28" fill="#F6D0B4"/>
+    <use href="#a-f-face-w" width="200" height="220"/>
+    <use href="#a-p-khanmoqua" width="200" height="220"/>
+    <use href="#a-p-quaithao" width="200" height="220"/>
+  </symbol>
+
+  <symbol id="a-h-lienanh" viewBox="0 0 200 220">
+    <!-- áo the đen, cổ áo trắng bên trong -->
+    <path d="M40 220 C52 200 76 194 100 194 C124 194 148 200 160 220 Z" fill="#111827"/>
+    <path d="M84 196 L100 214 L116 196" stroke="#F9FAFB" stroke-width="4" fill="none"/>
+    <path d="M100 214 V220" stroke="#4B5563" stroke-width="2"/>
+    <rect x="86" y="170" width="28" height="28" fill="#E8B48A"/>
+    <use href="#a-f-face-m" width="200" height="220"/>
+    <use href="#a-p-khanxep" width="200" height="220"/>
+  </symbol>
+
+  <symbol id="a-lienchi" viewBox="0 0 120 200">
+    <ellipse cx="60" cy="196" rx="30" ry="4" fill="#000" opacity=".12"/>
+    <path d="M34 140 L28 192 H92 L86 140 Z" fill="#111827"/>
+    <path d="M28 100 C36 92 84 92 92 100 L96 160 L24 160 Z" fill="#7C3AED"/>
+    <path d="M46 98 L60 112 L74 98" stroke="#FACC15" stroke-width="3" fill="none"/>
+    <path d="M50 98 L60 108 L70 98 L68 136 L52 136 Z" fill="#DC2626"/>
+    <path d="M26 132 Q60 142 94 132 L94 140 Q60 150 26 140 Z" fill="#16A34A"/>
+    <path d="M56 140 L50 170 L58 168 L60 146 L62 168 L70 170 L64 140 Z" fill="#22C55E"/>
+    <path d="M28 100 C18 116 16 136 20 150 L30 148 C28 136 30 120 34 110 Z M92 100 C102 116 104 136 100 150 L90 148 C92 136 90 120 86 110 Z" fill="#6D28D9"/>
+    <circle cx="24" cy="152" r="5.4" fill="#F6D0B4"/><circle cx="96" cy="152" r="5.4" fill="#F6D0B4"/>
+    <!-- cầm nón quai thao nghiêng trước ngực -->
+    <g transform="rotate(-18 96 150)"><ellipse cx="96" cy="150" rx="22" ry="7" fill="#E7C66B" stroke="#A16207" stroke-width="2"/></g>
+    <use href="#a-h-lienchi" x="10" y="0" width="100" height="110"/>
+  </symbol>
+
+  <symbol id="a-lienanh" viewBox="0 0 120 200">
+    <ellipse cx="60" cy="196" rx="30" ry="4" fill="#000" opacity=".12"/>
+    <rect x="42" y="166" width="14" height="26" rx="4" fill="#F9FAFB" stroke="#D1D5DB"/><rect x="64" y="166" width="14" height="26" rx="4" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <path d="M26 100 C34 90 86 90 94 100 L98 176 L22 176 Z" fill="#111827"/>
+    <path d="M60 96 V176" stroke="#4B5563" stroke-width="1.6"/>
+    <path d="M26 100 C16 116 14 136 18 152 L30 150 C28 136 30 120 34 110 Z M94 100 C104 116 106 136 102 152 L90 150 C92 136 90 120 86 110 Z" fill="#1F2937"/>
+    <circle cx="24" cy="154" r="6" fill="#F0C29E"/><circle cx="96" cy="154" r="6" fill="#F0C29E"/>
+    <path d="M38 192 h20 M64 192 h20" stroke="#111827" stroke-width="4" stroke-linecap="round"/>
+    <!-- ô đen cụp, chống xuống đất -->
+    <path d="M98 152 L110 196" stroke="#111827" stroke-width="3"/>
+    <path d="M96 150 C92 160 98 182 108 192 C112 180 108 160 100 150 Z" fill="#1F2937"/>
+    <path d="M96 150 q-4 -6 2 -8" stroke="#78350F" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <use href="#a-h-lienanh" x="10" y="0" width="100" height="110"/>
+  </symbol>
+
+  <symbol id="a-quaithao" viewBox="0 0 120 120">
+    <ellipse cx="60" cy="56" rx="56" ry="16" fill="#E7C66B" stroke="#A16207" stroke-width="3"/>
+    <ellipse cx="60" cy="56" rx="38" ry="10" fill="none" stroke="#C99A2E" stroke-width="1.6"/>
+    <ellipse cx="60" cy="56" rx="20" ry="5" fill="none" stroke="#C99A2E" stroke-width="1.6"/>
+    <path d="M34 64 C36 84 40 96 44 106 M86 64 C84 84 80 96 76 106" stroke="#111827" stroke-width="2.4" fill="none"/>
+    <g fill="#111827"><path d="M40 102 l4 3 4 -3 -1 12 h-6 z"/><path d="M72 102 l4 3 4 -3 -1 12 h-6 z"/></g>
+  </symbol>
+
+  <symbol id="a-umbrella" viewBox="0 0 120 120">
+    <path d="M14 56 C14 26 106 26 106 56 C98 50 90 50 83 56 C76 50 68 50 60 56 C52 50 44 50 37 56 C30 50 22 50 14 56 Z" fill="#111827"/>
+    <path d="M60 24 V16" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
+    <path d="M60 56 V100 C60 110 48 110 48 100" stroke="#78350F" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M37 56 C42 40 52 30 60 28 M83 56 C78 40 68 30 60 28" stroke="#374151" stroke-width="1.6" fill="none"/>
+  </symbol>
+
+  <!-- miếng trầu têm cánh phượng và quả cau -->
+  <symbol id="a-betel" viewBox="0 0 120 120">
+    <ellipse cx="60" cy="98" rx="48" ry="12" fill="#B45309"/><ellipse cx="60" cy="94" rx="48" ry="12" fill="#D97706"/>
+    <g transform="translate(36 52)">
+      <path d="M0 40 C-6 20 6 4 18 0 C14 14 18 28 26 40 Z" fill="#16A34A" stroke="#14532D" stroke-width="2"/>
+      <path d="M18 0 C24 -10 30 -12 36 -8 C30 -6 26 -2 24 4" fill="#22C55E" stroke="#14532D" stroke-width="2"/>
+      <path d="M6 36 L18 6" stroke="#14532D" stroke-width="1.4"/>
+    </g>
+    <ellipse cx="82" cy="78" rx="12" ry="14" fill="#65A30D" stroke="#3F6212" stroke-width="2"/>
+    <path d="M82 64 V60" stroke="#3F6212" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="94" cy="88" rx="8" ry="6" fill="#F5F5DC" stroke="#A16207" stroke-width="1.6"/>
+  </symbol>
+
+  <symbol id="a-tea" viewBox="0 0 120 120">
+    <ellipse cx="60" cy="104" rx="50" ry="8" fill="#000" opacity=".1"/>
+    <path d="M30 56 C26 92 40 100 56 100 C72 100 86 92 82 56 Z" fill="#E0F2FE" stroke="#1E3A8A" stroke-width="3"/>
+    <path d="M34 72 C46 78 66 78 78 72" stroke="#2563EB" stroke-width="3" fill="none"/>
+    <path d="M82 64 C96 60 100 76 86 86" stroke="#1E3A8A" stroke-width="4" fill="none"/>
+    <path d="M30 66 L12 52" stroke="#1E3A8A" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="56" cy="56" rx="26" ry="6" fill="#BFDBFE" stroke="#1E3A8A" stroke-width="3"/>
+    <circle cx="56" cy="46" r="5" fill="#1E3A8A"/>
+    <path d="M92 84 h20 v10 c0 8 -20 8 -20 0 z" fill="#E0F2FE" stroke="#1E3A8A" stroke-width="2.4"/>
+    <path d="M50 34 c-4 -6 4 -10 0 -16 M62 34 c-4 -6 4 -10 0 -16" stroke="#94A3B8" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- thuyền rồng nhỏ -->
+  <symbol id="a-dragon-boat" viewBox="0 0 120 120">
+    <path d="M8 72 H104 C100 88 88 96 70 96 H34 C20 96 12 86 8 72 Z" fill="#B91C1C" stroke="#7F1D1D" stroke-width="3"/>
+    <path d="M14 80 H100" stroke="#FACC15" stroke-width="3"/>
+    <path d="M104 72 C110 62 108 46 98 40 C106 40 116 48 116 58 C116 66 112 70 104 72 Z" fill="#16A34A" stroke="#14532D" stroke-width="2"/>
+    <circle cx="106" cy="50" r="2.4" fill="#111827"/>
+    <path d="M8 72 C2 64 4 54 10 50 C10 58 12 64 16 70 Z" fill="#16A34A" stroke="#14532D" stroke-width="2"/>
+    <path d="M36 72 V40 M36 42 C48 46 56 46 66 40" stroke="#78350F" stroke-width="3" fill="none"/>
+    <path d="M36 42 L62 44 L36 58 Z" fill="#FACC15"/>
+    <path d="M0 102 Q15 96 30 102 T60 102 T90 102 T120 102" stroke="#38BDF8" stroke-width="4" fill="none"/>
+  </symbol>
+
+  <!-- hai người hát đôi -->
+  <symbol id="a-duet" viewBox="0 0 120 120">
+    <use href="#a-h-lienchi" x="-4" y="30" width="66" height="72"/>
+    <use href="#a-h-lienchi" x="54" y="30" width="66" height="72"/>
+    <g fill="#7C3AED"><path d="M52 22 v-14 l10 -3 v14"/><circle cx="49" cy="22" r="4"/><circle cx="59" cy="19" r="4"/></g>
+    <path d="M72 14 q6 -6 12 0 M78 6 q6 -6 12 0" stroke="#F97316" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- vẫy tay chào tạm biệt -->
+  <symbol id="a-goodbye" viewBox="0 0 120 120">
+    <path d="M60 104 C52 100 40 90 40 70 L40 38 C40 32 48 32 48 38 L48 62 L50 24 C50 18 58 18 58 24 L58 60 L60 18 C60 12 68 12 68 18 L68 60 L70 26 C70 20 78 20 78 26 L78 66 L86 54 C90 48 98 52 94 60 L82 86 C78 96 70 104 60 104 Z" fill="#F9D9C2" stroke="#B4785A" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M24 30 q-8 10 0 22 M14 24 q-10 16 0 34 M100 30 q8 10 0 22 M108 24 q10 16 0 34" stroke="#F97316" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- hai bàn tay nắm nhau: kết nghĩa -->
+  <symbol id="a-handshake" viewBox="0 0 120 120">
+    <path d="M4 52 L30 40 L50 46 L36 60 C32 64 38 70 44 66 L60 54 L92 76 C98 82 90 90 84 84 C88 90 80 96 74 90 C76 96 68 100 64 94 C64 100 56 102 52 96 L30 76 L4 80 Z" fill="#F9D9C2" stroke="#B4785A" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M116 52 L92 40 L66 40 L44 60 C40 64 46 70 52 66 L70 52 L96 70 L116 76 Z" fill="#F0C29E" stroke="#B4785A" stroke-width="2.4" stroke-linejoin="round"/>
+    <rect x="0" y="44" width="10" height="42" fill="#7C3AED"/><rect x="110" y="44" width="10" height="40" fill="#111827"/>
+  </symbol>
+
+  <!-- ngôi làng có cổng làng và luỹ tre -->
+  <symbol id="a-village-gate" viewBox="0 0 120 120">
+    <path d="M10 104 C14 60 24 40 30 30 C34 46 38 70 36 104 Z M84 104 C86 66 92 44 98 32 C104 48 108 74 110 104 Z" fill="#65A30D"/>
+    <path d="M40 104 V54 H80 V104 H70 V70 C70 62 50 62 50 70 V104 Z" fill="#E5D3B3" stroke="#78350F" stroke-width="2.4"/>
+    <path d="M32 56 C44 52 52 44 56 36 H64 C68 44 76 52 88 56 Z" fill="#7C2D12"/>
+    <rect x="48" y="44" width="24" height="8" fill="#FACC15" stroke="#78350F" stroke-width="1.4"/>
+    <path d="M0 104 H120" stroke="#A16207" stroke-width="4"/>
+  </symbol>
