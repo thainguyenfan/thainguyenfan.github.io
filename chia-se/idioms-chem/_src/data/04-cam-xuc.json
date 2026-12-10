@@ -1,0 +1,307 @@
+[
+{
+ "no": 16, "topic": "Cảm xúc",
+ "title_vi": "Ngày nhận tin vui", "title_en": "The Day of Good News",
+ "story": [
+  "Sáng thứ Hai, anh Quân gọi tôi vào phòng và báo: tôi được lên nhân viên chính thức, lương tăng hai mươi phần trăm. Tôi bước ra khỏi phòng mà như đang [on cloud nine|1].",
+  "Tôi gọi ngay cho mẹ. Mẹ [over the moon|2], cứ hỏi đi hỏi lại “thật hả con?” rồi đi kể cho cả xóm.",
+  "Chiều đó, cả nhóm mua bánh kem chúc mừng. Chị Thảo bảo cả buổi tôi [grin from ear to ear|3|ˈɡrɪnɪŋ frəm ˈɪr tu ˈɪr], ai nhìn cũng biết có chuyện vui.",
+  "Về nhà, Bông nghe tin liền [jump for joy|4|ˈdʒʌmpt fɚ ˈdʒɔɪ], nhảy tưng tưng trên ghế sofa vì chị hứa lên lương sẽ dẫn đi ăn buffet. Tối đó, ba nhắn một tin ngắn: “Ba tự hào về con.” Chỉ một câu thôi mà [made my day|5|ˈmeɪd maɪ ˈdeɪ]."
+ ],
+ "vocab": [
+  {"w": "on cloud nine", "ipa": "ɑːn ˌklaʊd *ˈnaɪn*",
+   "mean": "vô cùng hạnh phúc",
+   "lit": "trên đám mây số chín",
+   "vn": "sướng như lên tiên; vui như mở cờ trong bụng",
+   "ex": "She’s been **on cloud nine** since the wedding.",
+   "hook": "đám mây cao nhất, bay lơ lửng vì sung sướng",
+   "trap": "không có **the**: **on cloud nine**, không nói “on the cloud nine”"},
+  {"w": "over the moon", "ipa": "ˌoʊvɚ ðə *ˈmuːn*",
+   "mean": "cực kỳ vui mừng",
+   "lit": "bay qua mặt trăng",
+   "vn": "mừng như bắt được vàng",
+   "ex": "My parents were **over the moon** about the baby.",
+   "hook": "trong bài đồng dao Anh, con bò nhảy qua mặt trăng",
+   "trap": "dùng sau **be**; theo sau là **about / with**: “over the moon **about** the news”"},
+  {"w": "grin from ear to ear", "ipa": "ˌɡrɪn frəm ˌɪr tu *ˈɪr*",
+   "mean": "cười toe toét",
+   "lit": "cười từ tai này tới tai kia",
+   "vn": "cười toe toét; cười không khép được miệng",
+   "ex": "He was **grinning from ear to ear** when he won.",
+   "hook": "miệng cười rộng kéo tới tận hai tai",
+   "trap": "**grin** là cười nhe răng; thường dùng thì tiếp diễn **was grinning**"},
+  {"w": "jump for joy", "ipa": "ˌdʒʌmp fɚ *ˈdʒɔɪ*",
+   "mean": "vui đến mức nhảy cẫng lên",
+   "lit": "nhảy vì vui sướng",
+   "vn": "nhảy cẫng lên vì vui",
+   "ex": "The kids **jumped for joy** when they saw the snow.",
+   "hook": "nghĩa gần như nghĩa đen, dễ hình dung",
+   "trap": "giới từ **for**, không phải “jump of joy”"},
+  {"w": "make someone’s day", "ipa": "ˌmeɪk ˌsʌmwʌnz *ˈdeɪ*",
+   "mean": "làm ai đó vui cả ngày",
+   "lit": "làm nên ngày của ai",
+   "vn": "làm ai vui cả ngày",
+   "ex": "Your kind message really **made my day**.",
+   "hook": "một chuyện nhỏ biến cả ngày thành ngày đẹp",
+   "trap": "đổi sở hữu theo người: **made my / her / their day**"}
+ ],
+ "tips": [
+  "**On cloud nine** và **over the moon** gần nghĩa nhau; **over the moon** hay đi với **about**.",
+  "**Make someone’s day** thường dùng để cảm ơn: “Thanks, you **made my day**!”"
+ ],
+ "quiz": {
+  "bank": ["on cloud nine", "over the moon", "grin from ear to ear", "jump for joy", "make someone’s day"],
+  "items": [
+   ["When she got the scholarship, she was ___.", "on cloud nine"],
+   ["The fans ___ when their team scored.", "jumped for joy"],
+   ["A smile from a stranger can ___.", "make your day"],
+   ["Dad came home ___. He had won the lottery!", "grinning from ear to ear"],
+   ["We’re ___ about our new apartment.", "over the moon"]
+  ]
+ }
+},
+{
+ "no": 17, "topic": "Cảm xúc",
+ "title_vi": "Một tuần buồn của Bông", "title_en": "Bông’s Sad Week",
+ "story": [
+  "Bông trượt vòng phỏng vấn của công ty mà con bé mơ ước. Cả tuần nó [feel blue|1|ˈfiːlɪŋ ˈbluː], đi học về là chui vào phòng đóng cửa.",
+  "Tôi hỏi gì Bông cũng chỉ ừ, à. Ai nhìn cũng biết con bé đang [down in the dumps|2]. Tối thứ Tư, tôi mang vào phòng một ly chè đậu đỏ.",
+  "Bông kể lại buổi phỏng vấn, kể tới đoạn bị hỏi mà không trả lời được thì nghẹn lại, [a lump in her throat|3|ə ˈlʌmp ɪn hɚ ˈθroʊt].",
+  "Tôi ôm em: “Trượt rồi thì thôi, [no use crying over spilled milk|4]. Tháng sau còn bao nhiêu công ty khác.” Rồi tôi kể chuyện chị từng trượt ba lần mới có việc đầu tiên. Bông lau nước mắt, cười. Tôi dặn: “[Keep your chin up|5] nhé!”"
+ ],
+ "vocab": [
+  {"w": "feel blue", "ipa": "ˌfiːl *ˈbluː*",
+   "mean": "cảm thấy buồn",
+   "lit": "cảm thấy màu xanh",
+   "vn": "buồn rười rượi; buồn thiu",
+   "ex": "Rainy days always make me **feel blue**.",
+   "hook": "nhạc **blues** của Mỹ là nhạc buồn",
+   "trap": "tiếng Việt “xanh mặt” là sợ; tiếng Anh **blue** là buồn"},
+  {"w": "down in the dumps", "ipa": "ˌdaʊn ɪn ðə *ˈdʌmps*",
+   "mean": "buồn chán, ỉu xìu",
+   "lit": "ở dưới bãi rác",
+   "vn": "buồn như chấu cắn; ủ rũ",
+   "ex": "He’s been **down in the dumps** since he lost his job.",
+   "hook": "“the dumps” xưa là tâm trạng u ám; nghe như rơi xuống bãi rác",
+   "trap": "**dumps** số nhiều; dùng sau **be / feel**"},
+  {"w": "a lump in your throat", "ipa": "ə ˌlʌmp ɪn jɚ *ˈθroʊt*",
+   "mean": "nghẹn ngào vì xúc động",
+   "lit": "một cục trong cổ họng",
+   "vn": "nghẹn ngào; nghẹn lời",
+   "ex": "I had **a lump in my throat** at my sister’s wedding.",
+   "hook": "lúc sắp khóc, cổ họng như có cục nghẹn",
+   "trap": "thường **have / get a lump in your throat**; dùng cả khi xúc động vui"},
+  {"w": "no use crying over spilled milk", "ipa": "ˌnoʊ ˌjuːs ˈkraɪɪŋ ˌoʊvɚ ˌspɪld *ˈmɪlk*",
+   "mean": "chuyện đã xảy ra rồi, tiếc nuối cũng vô ích",
+   "lit": "khóc vì sữa đổ cũng vô ích",
+   "vn": "chuyện đã rồi; ván đã đóng thuyền",
+   "ex": "You missed the bus, but it’s **no use crying over spilled milk**.",
+   "hook": "sữa đổ rồi thì không hốt lại vào ly được",
+   "trap": "đầy đủ: **It’s no use crying over spilled milk**; Anh-Anh viết **spilt**"},
+  {"w": "keep your chin up", "ipa": "ˌkiːp jɚ ˌtʃɪn *ˈʌp*",
+   "mean": "vui lên, đừng nản",
+   "lit": "giữ cằm ngẩng lên",
+   "vn": "ngẩng cao đầu lên; đừng nản",
+   "ex": "**Keep your chin up**. Things will get better.",
+   "hook": "buồn thì cúi đầu; ngẩng cằm lên là tự tin trở lại",
+   "trap": "thường dùng như lời động viên; tiếng Việt nói “đầu”, tiếng Anh nói “cằm”"}
+ ],
+ "tips": [
+  "**Feel blue** và **down in the dumps** đều là buồn; nặng hơn thì nói **depressed** (trầm cảm).",
+  "Động viên người buồn: **Keep your chin up!** · **Cheer up!** · **It’s no use crying over spilled milk.**"
+ ],
+ "quiz": {
+  "bank": ["feel blue", "down in the dumps", "a lump in your throat", "no use crying over spilled milk", "keep your chin up"],
+  "items": [
+   ["The deal is lost. It’s ___.", "no use crying over spilled milk"],
+   ["Grandpa’s speech gave everyone ___.", "a lump in their throat"],
+   ["I always ___ on Sunday evenings.", "feel blue"],
+   ["You failed once, but ___ and try again.", "keep your chin up"],
+   ["Why are you so ___ today?", "down in the dumps"]
+  ]
+ }
+},
+{
+ "no": 18, "topic": "Cảm xúc",
+ "title_vi": "Đêm trước buổi thuyết trình", "title_en": "The Night Before the Presentation",
+ "story": [
+  "Ngày mai tôi phải thuyết trình trước ban giám đốc. Cả buổi tối tôi [on pins and needles|1], cứ đi tới đi lui trong phòng.",
+  "Mười giờ đêm, tôi suýt [get cold feet|2|ɡet ˈkoʊld ˈfiːt], định nhắn chị Thảo xin để chị trình bày thay. Gõ xong tin nhắn, tôi lại xoá.",
+  "Mười một giờ, máy tính báo lỗi, file trình chiếu không mở được. Tôi [at my wits’ end|3|æt maɪ ˈwɪts ˈend], suýt khóc. May mà còn bản lưu trên mạng.",
+  "Chị Thảo gọi: “Em chuẩn bị kỹ rồi, đừng [lose sleep over|4|ˈluːz ˈsliːp ˌoʊvɚ] nó nữa. Mai cứ bình tĩnh mà nói.” Sáng hôm sau, máy chiếu lại trục trặc giữa chừng, nhưng tôi vẫn [keep my cool|5|ˈkept maɪ ˈkuːl], nói tiếp không cần slide. Anh Quân gật gù rất hài lòng."
+ ],
+ "vocab": [
+  {"w": "on pins and needles", "ipa": "ɑːn ˌpɪnz ən *ˈniː*dəlz",
+   "mean": "bồn chồn, hồi hộp chờ đợi",
+   "lit": "trên kim ghim và kim khâu",
+   "vn": "như ngồi trên đống lửa",
+   "ex": "We were **on pins and needles** waiting for the results.",
+   "hook": "ngồi trên kim thì không yên được; tiếng Việt thì “ngồi trên đống lửa”",
+   "trap": "đi sau **be**; tiếng Việt dùng “lửa”, tiếng Anh dùng “kim”"},
+  {"w": "get cold feet", "ipa": "ˌɡet ˌkoʊld *ˈfiːt*",
+   "mean": "chùn bước, sợ hãi vào phút chót",
+   "lit": "bị lạnh chân",
+   "vn": "chùn chân; nhát gan phút chót",
+   "ex": "He **got cold feet** the day before the wedding.",
+   "hook": "chân lạnh cóng thì không bước tới được",
+   "trap": "**feet** số nhiều; không nói “cold foot”"},
+  {"w": "at your wits’ end", "ipa": "æt jɚ ˌwɪts *ˈend*",
+   "mean": "hết cách, bối rối không biết làm gì",
+   "lit": "ở tận cùng trí khôn",
+   "vn": "hết đường xoay xở; bó tay",
+   "ex": "The baby won’t stop crying. I’m **at my wits’ end**.",
+   "hook": "**wits** = trí khôn; đã dùng tới tận cùng mà vẫn chưa ra",
+   "trap": "dấu sở hữu đặt sau **s**: **wits’**; đổi đại từ **my / his / their**"},
+  {"w": "lose sleep over", "ipa": "ˌluːz *ˈsliːp* ˌoʊvɚ",
+   "mean": "lo lắng nhiều về chuyện gì",
+   "lit": "mất ngủ vì",
+   "vn": "lo mất ăn mất ngủ",
+   "ex": "Don’t **lose sleep over** a small mistake.",
+   "hook": "lo tới mức thức trắng",
+   "trap": "thường phủ định: **don’t lose any sleep over it** = đừng lo"},
+  {"w": "keep your cool", "ipa": "ˌkiːp jɚ *ˈkuːl*",
+   "mean": "giữ bình tĩnh",
+   "lit": "giữ sự mát mẻ của bạn",
+   "vn": "giữ cái đầu lạnh",
+   "ex": "Good pilots **keep their cool** in an emergency.",
+   "hook": "ngược lại là “nóng đầu”: **lose your cool**",
+   "trap": "**cool** ở đây là danh từ; trái nghĩa **lose your cool**"}
+ ],
+ "tips": [
+  "**Get cold feet** là sợ trước một việc lớn (cưới, nhảy dù, phát biểu), không dùng cho cảm giác lạnh.",
+  "Cặp trái nghĩa: **keep your cool** ↔ **lose your cool**."
+ ],
+ "quiz": {
+  "bank": ["on pins and needles", "get cold feet", "at your wits’ end", "lose sleep over", "keep your cool"],
+  "items": [
+   ["The customer shouted, but the waiter ___.", "kept his cool"],
+   ["I was ___ until the doctor called.", "on pins and needles"],
+   ["She planned to sing on stage, but she ___.", "got cold feet"],
+   ["It’s just a game. Don’t ___ it.", "lose sleep over"],
+   ["After trying everything, the parents were ___.", "at their wits’ end"]
+  ]
+ }
+},
+{
+ "no": 19, "topic": "Cảm xúc",
+ "title_vi": "Người hàng xóm nóng tính", "title_en": "The Hot-Tempered Neighbor",
+ "story": [
+  "Phòng bên cạnh có anh Tư, làm bảo vệ ca đêm. Ban ngày anh ngủ, nên ai ồn là anh rất dễ [fly off the handle|1].",
+  "Chủ nhật, nhóm sinh viên phòng trên hát karaoke từ sáng. Anh Tư [saw red|2|ˈsɔː ˈred], đập cửa rầm rầm. Rồi anh [lost his temper|3|ˈlɔːst hɪz ˈtempɚ] luôn với cả cô bán hàng rong chỉ vì cô rao to.",
+  "Tôi đi ngang hỏi thăm, chưa kịp nói hết câu thì bị anh [bite my head off|4|ˈbaɪt maɪ ˈhed ˈɔːf]: “Hỏi gì mà hỏi!” Tôi lẳng lặng đi vào phòng.",
+  "Tối đó, anh Tư gõ cửa phòng tôi, mang theo một bịch xoài, xin lỗi: “Thiếu ngủ quá nên anh nóng. Tối nào anh cũng phải chạy bộ một vòng công viên để [blow off steam|5].” Từ đó, chung cư thống nhất giờ yên tĩnh buổi trưa."
+ ],
+ "vocab": [
+  {"w": "fly off the handle", "ipa": "ˌflaɪ ˌɔːf ðə *ˈhæn*dəl",
+   "mean": "nổi nóng bất ngờ",
+   "lit": "văng ra khỏi cán",
+   "vn": "nổi đoá; giận tím mặt",
+   "ex": "He **flies off the handle** over small things.",
+   "hook": "lưỡi rìu lỏng văng khỏi cán, bất ngờ và nguy hiểm",
+   "trap": "nhấn mạnh sự đột ngột; quá khứ **flew off the handle**"},
+  {"w": "see red", "ipa": "ˌsiː *ˈred*",
+   "mean": "giận điên lên",
+   "lit": "nhìn thấy màu đỏ",
+   "vn": "giận đỏ mặt; tức điên",
+   "ex": "When he insulted my mother, I **saw red**.",
+   "hook": "người ta nói con bò tót lao vào khi thấy tấm vải đỏ",
+   "trap": "quá khứ **saw red**; không dùng thì tiếp diễn"},
+  {"w": "lose your temper", "ipa": "ˌluːz jɚ *ˈtem*pɚ",
+   "mean": "mất bình tĩnh, nổi giận",
+   "lit": "đánh mất sự điềm tĩnh",
+   "vn": "mất bình tĩnh; nổi cáu",
+   "ex": "Try not to **lose your temper** with the kids.",
+   "hook": "**temper** = khí chất điềm tĩnh; mất nó là nổi nóng",
+   "trap": "**lose** {luːz}, đừng viết thành **loose** {luːs}; giận với ai dùng **with**"},
+  {"w": "bite someone’s head off", "ipa": "ˌbaɪt ˌsʌmwʌnz ˈhed *ˈɔːf*",
+   "mean": "quát nạt ai đó vô cớ",
+   "lit": "cắn đứt đầu ai",
+   "vn": "nạt nộ; quạu với người ta",
+   "ex": "I only asked a question. No need to **bite my head off**!",
+   "hook": "gắt như muốn cắn",
+   "trap": "đổi sở hữu: **bite my / his head off**; quá khứ **bit**"},
+  {"w": "blow off steam", "ipa": "ˌbloʊ ˌɔːf *ˈstiːm*",
+   "mean": "xả bớt căng thẳng, bực bội",
+   "lit": "xả hơi nước",
+   "vn": "xả stress; trút giận",
+   "ex": "I go to the gym to **blow off steam**.",
+   "hook": "nồi hơi phải xả bớt hơi để không nổ",
+   "trap": "Anh-Anh hay nói **let off steam**; là cách lành mạnh, không phải nổi giận"}
+ ],
+ "tips": [
+  "Ba cụm nổi giận: **lose your temper** (trung tính) · **fly off the handle** (đột ngột) · **see red** (giận dữ dội).",
+  "**Blow off steam** là cách giải toả lành mạnh, khác với **lose your temper**."
+ ],
+ "quiz": {
+  "bank": ["fly off the handle", "see red", "lose your temper", "bite someone’s head off", "blow off steam"],
+  "items": [
+   ["Sorry I ___ yesterday. I was tired.", "bit your head off"],
+   ["Playing football helps me ___.", "blow off steam"],
+   ["My boss never ___, even under pressure.", "loses his temper"],
+   ["People who ___ easily are hard to work with.", "fly off the handle"],
+   ["When I saw the scratch on my new car, I ___.", "saw red"]
+  ]
+ }
+},
+{
+ "no": 20, "topic": "Cảm xúc",
+ "title_vi": "Bữa tiệc bất ngờ", "title_en": "The Surprise Party",
+ "story": [
+  "Hôm sinh nhật hai mươi sáu tuổi, tôi đi làm về muộn, mở cửa phòng thì đèn bật sáng, cả chục người hét lên “Surprise!”. Tôi [jumped out of my skin|1|ˈdʒʌmpt ˌaʊt əv maɪ ˈskɪn].",
+  "Mấy giây đầu tôi [scared stiff|2], tưởng có trộm. Rồi nhìn kỹ: Khoa, Bông, chị Thảo, cả anh Quân cũng có mặt.",
+  "Tôi đứng sững, [lost for words|3]. Khoa cười: “Lần đầu thấy mày im lặng!”",
+  "Bông kể: cả nhà bí mật chuẩn bị suốt hai tuần. Với tôi, đó đúng là [a bolt from the blue|4], vì sáng nay chẳng ai chúc mừng câu nào. Rồi chị Thảo mở laptop, chiếu một đoạn video của mẹ quay từ quê, hát tặng tôi bài hát ru ngày bé. Khoảnh khắc ấy [took my breath away|5|ˈtʊk maɪ ˈbreθ əˈweɪ]."
+ ],
+ "vocab": [
+  {"w": "jump out of your skin", "ipa": "ˌdʒʌmp ˌaʊt əv jɚ *ˈskɪn*",
+   "mean": "giật bắn mình",
+   "lit": "nhảy ra khỏi da",
+   "vn": "hết hồn; giật thót tim",
+   "ex": "The thunder made me **jump out of my skin**.",
+   "hook": "giật mình mạnh tới mức như bật khỏi lớp da",
+   "trap": "đổi đại từ: **out of my / her skin**; thường đi với **nearly / almost**"},
+  {"w": "scared stiff", "ipa": "ˌskerd *ˈstɪf*",
+   "mean": "sợ cứng người",
+   "lit": "sợ đến cứng đờ",
+   "vn": "sợ chết khiếp; sợ đứng hình",
+   "ex": "I was **scared stiff** during the horror movie.",
+   "hook": "sợ quá đến mức không cử động được",
+   "trap": "đi với **be**; tương tự **scared to death**"},
+  {"w": "lost for words", "ipa": "ˌlɔːst fɚ *ˈwɝːdz*",
+   "mean": "không biết nói gì (vì xúc động, ngạc nhiên)",
+   "lit": "lạc mất lời",
+   "vn": "cứng họng; không nói nên lời",
+   "ex": "When she saw the gift, she was **lost for words**.",
+   "hook": "tìm chữ mà không ra",
+   "trap": "giới từ **for**; gần nghĩa **speechless**"},
+  {"w": "a bolt from the blue", "ipa": "ə ˌboʊlt frəm ðə *ˈbluː*",
+   "mean": "chuyện bất ngờ hoàn toàn",
+   "lit": "tia sét từ trời xanh",
+   "vn": "sét đánh ngang tai; bất ngờ như từ trên trời rơi xuống",
+   "ex": "The news of his resignation came as **a bolt from the blue**.",
+   "hook": "trời trong xanh mà có sét, ai ngờ được",
+   "trap": "tiếng Việt “sét đánh ngang tai” thường là tin xấu; tiếng Anh dùng được cả tin vui"},
+  {"w": "take your breath away", "ipa": "ˌteɪk jɚ ˈbreθ ə*ˈweɪ*",
+   "mean": "đẹp hoặc cảm động đến nghẹt thở",
+   "lit": "lấy hơi thở của bạn đi",
+   "vn": "đẹp nghẹt thở; xúc động nghẹn ngào",
+   "ex": "The view from the top **took my breath away**.",
+   "hook": "đẹp tới mức quên cả thở",
+   "trap": "chủ ngữ là cảnh/việc; tính từ **breathtaking** = đẹp ngỡ ngàng"}
+ ],
+ "tips": [
+  "Giật mình: **jump out of your skin**; sợ đứng hình: **scared stiff**.",
+  "**Breath** {breθ} là danh từ; **breathe** {briːð} là động từ."
+ ],
+ "quiz": {
+  "bank": ["jump out of your skin", "scared stiff", "lost for words", "a bolt from the blue", "take your breath away"],
+  "items": [
+   ["Her promotion came as ___.", "a bolt from the blue"],
+   ["Ha Long Bay will ___.", "take your breath away"],
+   ["The cat jumped on me and I nearly ___.", "jumped out of my skin"],
+   ["I was so moved by his letter that I was ___.", "lost for words"],
+   ["The little boy was ___ of the big dog.", "scared stiff"]
+  ]
+ }
+}
+]

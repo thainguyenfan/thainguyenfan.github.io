@@ -1,0 +1,307 @@
+[
+{
+ "no": 21, "topic": "Thời gian & học tập",
+ "title_vi": "Mùa thi của Bông", "title_en": "Bông’s Exam Season",
+ "story": [
+  "Còn hai tuần nữa là thi cuối kỳ, Bông bắt đầu [hit the books|1]. Con bé dán thời khoá biểu lên tường, tắt thông báo điện thoại.",
+  "Môn Lịch sử có cả trăm mốc năm. Bông viết từng mốc lên giấy nhớ, dán khắp nhà để [learn by heart|2|ˈlɝːn ðəm baɪ ˈhɑːrt]. Mở tủ lạnh cũng thấy “1945”.",
+  "Ngày thi Toán, có một câu Bông [drew a blank|3|ˈdruː ə ˈblæŋk], đầu óc trống trơn. Con bé [racked her brains|4|ˈrækt hɚ ˈbreɪnz] mười phút, rồi chợt nhớ ra công thức thầy dạy hồi tháng Ba.",
+  "Một tháng sau, có kết quả: Bông [passed with flying colors|5|ˈpæst wɪð ˌflaɪɪŋ ˈkʌlɚz], điểm cao nhất lớp môn Lịch sử. Mẹ thưởng một chiếc bánh tiramisu to, còn mấy tờ giấy nhớ thì vẫn dán trên tủ lạnh."
+ ],
+ "vocab": [
+  {"w": "hit the books", "ipa": "ˌhɪt ðə *ˈbʊks*",
+   "mean": "học hành chăm chỉ",
+   "lit": "đánh vào sách",
+   "vn": "dùi mài kinh sử; vùi đầu vào học",
+   "ex": "I can’t go out tonight. I have to **hit the books**.",
+   "hook": "lao vào sách như lao vào trận",
+   "trap": "thân mật; **books** số nhiều; không có nghĩa là đánh sách"},
+  {"w": "learn by heart", "ipa": "ˌlɝːn baɪ *ˈhɑːrt*",
+   "mean": "học thuộc lòng",
+   "lit": "học bằng trái tim",
+   "vn": "học thuộc lòng",
+   "ex": "We had to **learn** the poem **by heart**.",
+   "hook": "người xưa tin trí nhớ nằm ở tim; tiếng Việt cũng nói “thuộc lòng”",
+   "trap": "tân ngữ có thể đứng giữa: **learn something by heart**"},
+  {"w": "draw a blank", "ipa": "ˌdrɔː ə *ˈblæŋk*",
+   "mean": "không nhớ ra, đầu óc trống rỗng",
+   "lit": "rút phải lá phiếu trắng",
+   "vn": "đầu óc trống rỗng; quên sạch",
+   "ex": "I knew her name, but I **drew a blank**.",
+   "hook": "bốc thăm trúng tờ phiếu trống, không có gì",
+   "trap": "quá khứ **drew**; cũng dùng khi tìm kiếm mà không có kết quả"},
+  {"w": "rack your brains", "ipa": "ˌræk jɚ *ˈbreɪnz*",
+   "mean": "vắt óc suy nghĩ",
+   "lit": "căng kéo bộ óc",
+   "vn": "vắt óc; nát óc suy nghĩ",
+   "ex": "I **racked my brains**, but I couldn’t remember his number.",
+   "hook": "**rack** là giá kéo căng người thời xưa",
+   "trap": "**brains** thường số nhiều; một số người viết **wrack**"},
+  {"w": "pass with flying colors", "ipa": "ˌpæs wɪð ˌflaɪɪŋ *ˈkʌ*lɚz",
+   "mean": "đỗ với kết quả xuất sắc",
+   "lit": "qua với cờ bay phấp phới",
+   "vn": "đỗ đạt vẻ vang; đỗ cao",
+   "ex": "She **passed** her driving test **with flying colors**.",
+   "hook": "tàu chiến thắng trận trở về giương cờ (colors) bay phấp phới",
+   "trap": "Anh-Anh viết **colours**; tân ngữ chen giữa: **pass the exam with flying colors**"}
+ ],
+ "tips": [
+  "**Draw a blank** là quên lúc cần nhớ; **rack your brains** là cố nhớ, cố nghĩ.",
+  "**Learn by heart** gần nghĩa **memorize**, nhưng tự nhiên hơn trong văn nói."
+ ],
+ "quiz": {
+  "bank": ["hit the books", "learn by heart", "draw a blank", "rack your brains", "pass with flying colors"],
+  "items": [
+   ["Actors have to ___ their lines.", "learn by heart"],
+   ["She passed her driving test ___.", "with flying colors"],
+   ["When the teacher asked me, I ___.", "drew a blank"],
+   ["Exams start Monday, so it’s time to ___.", "hit the books"],
+   ["We ___ for a name for the new café.", "racked our brains"]
+  ]
+ }
+},
+{
+ "no": 22, "topic": "Thời gian & học tập",
+ "title_vi": "Chuyến xe về quê", "title_en": "The Bus Ride Home",
+ "story": [
+  "Tôi đi làm xa nhà, nên chỉ [once in a blue moon|1] mới về quê thăm ông bà. Tháng này có ba ngày nghỉ, tôi đặt vé xe đi Bến Tre.",
+  "Sáng hôm đi, kẹt xe trên đường ra bến. Tôi chạy tới nơi thì xe sắp lăn bánh, nhảy lên [in the nick of time|2].",
+  "Xe đi bốn tiếng. Tôi [kill time|3|ˈkɪl ˈtaɪm] bằng cách nghe podcast và ngắm ruộng lúa qua cửa sổ.",
+  "Ở quê ba ngày, ăn bánh xèo bà đổ, đi hái dừa với ông, [time flies|4|ˈtaɪm ˈflaɪz] lúc nào không hay. Lúc tiễn tôi ra xe, bà nắm tay dặn: “Tết đã [around the corner|5] rồi, nhớ về sớm nghe con.”"
+ ],
+ "vocab": [
+  {"w": "once in a blue moon", "ipa": "ˌwʌns ɪn ə ˌbluː *ˈmuːn*",
+   "mean": "rất hiếm khi",
+   "lit": "một lần vào lúc trăng xanh",
+   "vn": "năm thì mười hoạ",
+   "ex": "My brother calls me **once in a blue moon**.",
+   "hook": "“blue moon” là lần trăng tròn thứ hai trong một tháng, vài năm mới có",
+   "trap": "đứng cuối câu hoặc đầu câu; tiếng Việt là “năm thì mười hoạ”"},
+  {"w": "in the nick of time", "ipa": "ɪn ðə ˌnɪk əv *ˈtaɪm*",
+   "mean": "vừa kịp lúc, sát nút",
+   "lit": "trong khấc của thời gian",
+   "vn": "vừa kịp lúc; sát giờ",
+   "ex": "The ambulance arrived **in the nick of time**.",
+   "hook": "“nick” là vết khắc trên que gỗ đếm thời gian ngày xưa",
+   "trap": "nhấn ý suýt trễ; khác với **on time** (đúng giờ)"},
+  {"w": "kill time", "ipa": "ˌkɪl *ˈtaɪm*",
+   "mean": "giết thời gian khi chờ đợi",
+   "lit": "giết thời gian",
+   "vn": "giết thời gian",
+   "ex": "We played cards to **kill time** at the airport.",
+   "hook": "dịch từng chữ ra đúng như tiếng Việt",
+   "trap": "không có **the**: **kill time**, không nói “kill the time”"},
+  {"w": "time flies", "ipa": "ˌtaɪm *ˈflaɪz*",
+   "mean": "thời gian trôi rất nhanh",
+   "lit": "thời gian bay",
+   "vn": "thời gian thấm thoắt; ngày tháng thoi đưa",
+   "ex": "**Time flies** when you’re having fun.",
+   "hook": "từ câu Latin “tempus fugit”",
+   "trap": "chia **flies** vì **time** là ngôi thứ ba số ít"},
+  {"w": "around the corner", "ipa": "əˌraʊnd ðə *ˈkɔːr*nɚ",
+   "mean": "sắp tới, rất gần",
+   "lit": "ngay góc đường",
+   "vn": "đã cận kề; sắp đến nơi",
+   "ex": "Summer is just **around the corner**.",
+   "hook": "chỉ cần rẽ qua góc là tới",
+   "trap": "cũng có nghĩa đen: ở ngay góc phố; nhìn ngữ cảnh để hiểu"}
+ ],
+ "tips": [
+  "**In the nick of time** = suýt trễ; **on time** = đúng giờ; **in time** = kịp.",
+  "Câu đầy đủ hay gặp: **Time flies when you’re having fun.**"
+ ],
+ "quiz": {
+  "bank": ["once in a blue moon", "in the nick of time", "kill time", "time flies", "around the corner"],
+  "items": [
+   ["Wow, you’re already in college. ___!", "Time flies"],
+   ["I only eat fast food ___.", "once in a blue moon"],
+   ["Exams are ___, so start studying.", "around the corner"],
+   ["He caught the train ___.", "in the nick of time"],
+   ["I read magazines to ___ at the dentist’s.", "kill time"]
+  ]
+ }
+},
+{
+ "no": 23, "topic": "Thời gian & học tập",
+ "title_vi": "Khoa và bài luận học bổng", "title_en": "Khoa and the Scholarship Essay",
+ "story": [
+  "Khoa muốn xin học bổng thạc sĩ ở Úc. Hồ sơ phải nộp trước ngày 30, nhưng suốt một tháng cậu ấy cứ [drag his feet|1|ˈdræɡ hɪz ˈfiːt], nay hẹn mai, mai hẹn mốt.",
+  "Tôi nhắc: “[The early bird catches the worm|2]. Nộp sớm thì còn thời gian sửa.” Khoa chỉ cười trừ.",
+  "Đến tận đêm 29, Khoa mới ngồi viết bài luận, đúng kiểu [at the eleventh hour|3]. Cậu ấy gọi tôi lúc nửa đêm nhờ đọc giúp.",
+  "Bài luận nộp lúc 11 giờ 50 phút đêm 30. Tôi bảo: “Thôi, [better late than never|4].” Khoa hứa từ nay sẽ làm sớm, vì [in the long run|5], làm vội cứ nơm nớp lo thế này thì mệt lắm."
+ ],
+ "vocab": [
+  {"w": "drag your feet", "ipa": "ˌdræɡ jɚ *ˈfiːt*",
+   "mean": "chần chừ, làm chậm chạp vì không muốn làm",
+   "lit": "lê bàn chân",
+   "vn": "dây dưa; nước đến chân mới nhảy",
+   "ex": "The city is **dragging its feet** on fixing the road.",
+   "hook": "không muốn đi nên lê chân thật chậm",
+   "trap": "đổi sở hữu: **drag my / its feet**; thường đi với **on**"},
+  {"w": "the early bird catches the worm", "ipa": "ði ˌɝːli ˈbɝːd ˌkætʃɪz ðə *ˈwɝːm*",
+   "mean": "ai làm sớm thì được lợi",
+   "lit": "chim dậy sớm bắt được sâu",
+   "vn": "trâu chậm uống nước đục",
+   "ex": "Apply now. **The early bird catches the worm**.",
+   "hook": "con chim dậy sớm có sâu ăn trước",
+   "trap": "người hay dậy sớm gọi là **an early bird**"},
+  {"w": "at the eleventh hour", "ipa": "æt ði ɪˌlevənθ *ˈaʊɚ*",
+   "mean": "vào phút chót",
+   "lit": "vào giờ thứ mười một",
+   "vn": "phút chót; giờ thứ hai mươi lăm",
+   "ex": "They cancelled the concert **at the eleventh hour**.",
+   "hook": "trong một dụ ngôn Kinh Thánh, người thợ đến làm vào giờ thứ mười một, gần hết ngày",
+   "trap": "**hour** đọc {aʊɚ}, chữ **h** câm; tính từ **eleventh-hour** (an eleventh-hour deal)"},
+  {"w": "better late than never", "ipa": "ˌbetɚ ˌleɪt ðən *ˈne*vɚ",
+   "mean": "muộn còn hơn không",
+   "lit": "muộn tốt hơn không bao giờ",
+   "vn": "muộn còn hơn không",
+   "ex": "You finally called! Well, **better late than never**.",
+   "hook": "giống hệt tiếng Việt",
+   "trap": "dùng như câu cảm thán, đứng một mình"},
+  {"w": "in the long run", "ipa": "ɪn ðə ˌlɔːŋ *ˈrʌn*",
+   "mean": "về lâu dài",
+   "lit": "trong cuộc chạy dài",
+   "vn": "về lâu về dài",
+   "ex": "Healthy food saves money **in the long run**.",
+   "hook": "chạy đường dài mới thấy ai bền",
+   "trap": "trái nghĩa **in the short run / term**; đừng nói “in a long run”"}
+ ],
+ "tips": [
+  "**At the eleventh hour** gần nghĩa **down to the wire** (bài 2), nhưng nhấn vào thời điểm hơn.",
+  "**Drag your feet** là chậm vì không muốn làm; chậm vì bận thì nói **be behind schedule**."
+ ],
+ "quiz": {
+  "bank": ["drag your feet", "the early bird catches the worm", "at the eleventh hour", "better late than never", "in the long run"],
+  "items": [
+   ["Learning English will help your career ___.", "in the long run"],
+   ["The deal was saved ___.", "at the eleventh hour"],
+   ["Stop ___ and clean your room!", "dragging your feet"],
+   ["I go to the market at 5 a.m. ___.", "The early bird catches the worm"],
+   ["He finished school at 40. ___!", "Better late than never"]
+  ]
+ }
+},
+{
+ "no": 24, "topic": "Thời gian & học tập",
+ "title_vi": "Lớp tiếng Anh buổi tối", "title_en": "Evening English Class",
+ "story": [
+  "Tôi đăng ký một lớp tiếng Anh giao tiếp buổi tối. Buổi đầu, thầy Mike nói nhanh quá, tôi nghe mà thấy [it’s all Greek to me|1].",
+  "Có lúc tôi biết rõ một từ, nó [on the tip of my tongue|2|ɑːn ðə ˌtɪp əv maɪ ˈtʌŋ] mà không nói ra được, đành vẽ hình lên bảng.",
+  "Lần khác, tôi định nói “I’m full” sau bữa trưa thì lại thành “I’m fool”. Cả lớp cười ồ. Thầy Mike cười hiền: “Chỉ là [a slip of the tongue|3] thôi.”",
+  "Tôi hơi nản, nhưng thầy bảo: “[Rome wasn’t built in a day|4]. Mỗi ngày nghe mười lăm phút, nói với chính mình trong gương. [Practice makes perfect|5].” Ba tháng sau, tôi đã gọi được món ở quán cà phê của người nước ngoài mà không cần chỉ vào menu."
+ ],
+ "vocab": [
+  {"w": "it’s all Greek to me", "ipa": "ɪts ˌɔːl *ˈɡriːk* tə mi",
+   "mean": "tôi chẳng hiểu gì cả",
+   "lit": "với tôi toàn là tiếng Hy Lạp",
+   "vn": "như vịt nghe sấm; như nghe tiếng chim",
+   "ex": "My friend explained the rules of cricket, but **it’s all Greek to me**.",
+   "hook": "câu này nổi tiếng nhờ vở kịch Julius Caesar của Shakespeare",
+   "trap": "**Greek** viết hoa; tiếng Việt “vịt nghe sấm” gần nghĩa nhất"},
+  {"w": "on the tip of your tongue", "ipa": "ɑːn ðə ˌtɪp əv jɚ *ˈtʌŋ*",
+   "mean": "biết mà nhất thời không nhớ ra",
+   "lit": "trên đầu lưỡi",
+   "vn": "đến đầu lưỡi rồi mà không nói ra được",
+   "ex": "His name is **on the tip of my tongue**.",
+   "hook": "chữ đã lên tới đầu lưỡi nhưng chưa bật ra",
+   "trap": "**tongue** đọc {tʌŋ}, “ue” câm"},
+  {"w": "a slip of the tongue", "ipa": "ə ˌslɪp əv ðə *ˈtʌŋ*",
+   "mean": "lỡ lời, nói nhầm",
+   "lit": "một cú trượt của lưỡi",
+   "vn": "lỡ miệng; nói nhịu",
+   "ex": "Sorry, I called you by the wrong name. It was **a slip of the tongue**.",
+   "hook": "lưỡi “trượt chân” nên nói sai",
+   "trap": "đừng nhầm với **on the tip of the tongue**; viết sai thì là **a slip of the pen**"},
+  {"w": "Rome wasn’t built in a day", "ipa": "ˌroʊm ˌwʌzənt ˌbɪlt ɪn ə *ˈdeɪ*",
+   "mean": "việc lớn cần thời gian, phải kiên nhẫn",
+   "lit": "thành Rome không được xây trong một ngày",
+   "vn": "có công mài sắt, có ngày nên kim; dục tốc bất đạt",
+   "ex": "Keep practicing the piano. **Rome wasn’t built in a day**.",
+   "hook": "thành Rome xây qua hàng trăm năm",
+   "trap": "**built** đọc {bɪlt}, chữ **u** câm"},
+  {"w": "practice makes perfect", "ipa": "ˌpræktɪs ˌmeɪks *ˈpɝː*fɪkt",
+   "mean": "luyện tập nhiều sẽ giỏi",
+   "lit": "luyện tập làm nên hoàn hảo",
+   "vn": "trăm hay không bằng tay quen",
+   "ex": "Don’t give up on your accent. **Practice makes perfect**.",
+   "hook": "lặp đi lặp lại thì thành thạo",
+   "trap": "Anh-Anh: danh từ **practice**, động từ **practise**; câu này dùng danh từ"}
+ ],
+ "tips": [
+  "Đừng lẫn: **on the tip of my tongue** (sắp nhớ ra) ↔ **a slip of the tongue** (lỡ lời).",
+  "**Rome wasn’t built in a day** và **practice makes perfect** hay dùng để động viên người học."
+ ],
+ "quiz": {
+  "bank": ["it’s all Greek to me", "on the tip of your tongue", "a slip of the tongue", "Rome wasn’t built in a day", "practice makes perfect"],
+  "items": [
+   ["The answer is ___, but I can’t say it.", "on the tip of my tongue"],
+   ["Your English is improving. Remember, ___.", "practice makes perfect"],
+   ["She said “Monday” instead of “Sunday”. Just ___.", "a slip of the tongue"],
+   ["Building a business takes years. ___.", "Rome wasn’t built in a day"],
+   ["I tried to read the contract, but ___.", "it’s all Greek to me"]
+  ]
+ }
+},
+{
+ "no": 25, "topic": "Thời gian & học tập",
+ "title_vi": "Bài học từ lần mất việc", "title_en": "Lessons from Losing a Job",
+ "story": [
+  "Năm ngoái, Khoa bị công ty cũ cho nghỉ vì cắt giảm nhân sự. Cậu ấy kể: hồi đó mình không chịu học thêm kỹ năng mới, nên mới [learn the hard way|1|ˈlɝːnd ðə ˈhɑːrd ˈweɪ].",
+  "Nhìn lại, Khoa bảo: “[Hindsight is 20/20|2|ˈhaɪndsaɪt ɪz ˌtwenti ˈtwenti]. Giờ thì thấy rõ, chứ lúc đó đâu có ngờ.”",
+  "Ba tháng thất nghiệp, Khoa đi học lập trình, rồi tìm được công việc mới, lương cao hơn, gần nhà hơn. Mất việc hoá ra là [a blessing in disguise|3].",
+  "Mẹ Khoa hay nói: “[Every cloud has a silver lining|4].” Còn Khoa thì nhún vai: “[Live and learn|5] thôi mày.” Giờ mỗi năm cậu ấy đều tự học thêm một khoá mới."
+ ],
+ "vocab": [
+  {"w": "learn the hard way", "ipa": "ˌlɝːn ðə ˌhɑːrd *ˈweɪ*",
+   "mean": "rút ra bài học qua trải nghiệm đau đớn",
+   "lit": "học theo cách khó",
+   "vn": "học được bài học xương máu",
+   "ex": "I **learned the hard way** that you should always back up your files.",
+   "hook": "cách học “khó”: phải vấp ngã mới nhớ",
+   "trap": "thường + **that** + mệnh đề; Anh-Anh có thể dùng **learnt**"},
+  {"w": "hindsight is 20/20", "ipa": "ˌhaɪndsaɪt ɪz ˌtwenti *ˈtwen*ti",
+   "mean": "chuyện qua rồi mới thấy rõ phải làm gì",
+   "lit": "nhìn lại thì thị lực luôn 20/20",
+   "vn": "biết trước thì đã chẳng…; sự đã rồi mới khôn",
+   "ex": "I should have sold the stock earlier. Well, **hindsight is 20/20**.",
+   "hook": "20/20 là thị lực chuẩn ở Mỹ (tương đương 10/10)",
+   "trap": "đọc là “twenty-twenty”; **hindsight** = sự nhìn lại"},
+  {"w": "a blessing in disguise", "ipa": "ə ˌblesɪŋ ɪn dɪs*ˈɡaɪz*",
+   "mean": "chuyện tưởng xấu hoá ra tốt",
+   "lit": "một phước lành đội lốt",
+   "vn": "trong cái rủi có cái may; tái ông thất mã",
+   "ex": "Missing that flight was **a blessing in disguise**.",
+   "hook": "phước lành nhưng “cải trang” thành xui xẻo",
+   "trap": "**disguise** đọc {dɪsˈɡaɪz}, chữ **u** câm"},
+  {"w": "every cloud has a silver lining", "ipa": "ˌevri ˈklaʊd hæz ə ˌsɪlvɚ *ˈlaɪ*nɪŋ",
+   "mean": "chuyện xấu nào cũng có mặt tốt",
+   "lit": "đám mây nào cũng có viền bạc",
+   "vn": "sau cơn mưa trời lại sáng",
+   "ex": "I lost my job, but I have more time with my kids. **Every cloud has a silver lining**.",
+   "hook": "mây đen có viền sáng bạc vì mặt trời ở phía sau",
+   "trap": "danh từ **a silver lining** cũng dùng riêng: “The silver lining is…”"},
+  {"w": "live and learn", "ipa": "ˌlɪv ən *ˈlɝːn*",
+   "mean": "sống là phải học từ sai lầm",
+   "lit": "sống và học",
+   "vn": "đi một ngày đàng, học một sàng khôn",
+   "ex": "I didn’t know you had to book in advance. Oh well, **live and learn**.",
+   "hook": "càng sống càng học thêm",
+   "trap": "**live** đọc {lɪv}; dùng như câu cảm thán"}
+ ],
+ "tips": [
+  "**A blessing in disguise** gần nghĩa câu “tái ông thất mã” của người Việt.",
+  "**Hindsight is 20/20** hay đi sau một câu tiếc nuối: “I should have…”"
+ ],
+ "quiz": {
+  "bank": ["learn the hard way", "hindsight is 20/20", "a blessing in disguise", "every cloud has a silver lining", "live and learn"],
+  "items": [
+   ["Breaking my leg was ___. I found time to write a book.", "a blessing in disguise"],
+   ["He ___ that you shouldn’t lend money to strangers.", "learned the hard way"],
+   ["I paid too much for that phone. Oh well, ___.", "live and learn"],
+   ["Of course we should have left earlier. ___.", "Hindsight is 20/20"],
+   ["The rain ruined our picnic, but we watched a great movie. ___.", "Every cloud has a silver lining"]
+  ]
+ }
+}
+]

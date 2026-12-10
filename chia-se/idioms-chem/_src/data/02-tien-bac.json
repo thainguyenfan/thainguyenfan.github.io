@@ -1,0 +1,307 @@
+[
+{
+ "no": 6, "topic": "Tiền bạc",
+ "title_vi": "Mười ngày cuối tháng", "title_en": "The Last Ten Days of the Month",
+ "story": [
+  "Ngày 20, tôi mở app ngân hàng và giật mình: chỉ còn hai triệu. Mười ngày nữa mới có lương. Từ hôm nay phải [tighten my belt|1|ˈtaɪtən maɪ ˈbelt] thôi: không trà sữa, không đặt đồ ăn.",
+  "Bông cười: “Chị lúc nào cũng [live paycheck to paycheck|2], lương về đầu tháng là tiêu sạch.” Tôi cãi không được, vì đúng thật.",
+  "Mẹ nghe chuyện liền kể ngày xưa ba mẹ lương ít, nuôi hai chị em, mà vẫn [make ends meet|3] nhờ ghi chép từng đồng. Mẹ bảo: đi chợ mua rau ngoài chợ thôi, đâu cần vào siêu thị.",
+  "Thế là tôi tự nấu cơm mang đi làm, vừa ngon vừa không [break the bank|4]. Đến ngày lương về, tôi còn dư ba trăm nghìn. Tôi mở một tài khoản tiết kiệm riêng, mỗi tháng bỏ vào một ít để [save for a rainy day|5]."
+ ],
+ "vocab": [
+  {"w": "tighten your belt", "ipa": "ˌtaɪtən jɚ *ˈbelt*",
+   "mean": "chi tiêu ít lại, sống tằn tiện",
+   "lit": "thắt chặt thắt lưng",
+   "vn": "thắt lưng buộc bụng",
+   "ex": "With prices rising, many families have to **tighten their belts**.",
+   "hook": "giống hệt tiếng Việt “thắt lưng buộc bụng”: ăn ít thì bụng nhỏ, phải thắt lưng chặt",
+   "trap": "đổi đại từ: **tighten my / our / their belts**; **tighten** đọc {ˈtaɪtən}"},
+  {"w": "live paycheck to paycheck", "ipa": "ˌlɪv ˈpeɪtʃek tə *ˈpeɪ*tʃek",
+   "mean": "tiêu hết lương mỗi tháng, không để dành được",
+   "lit": "sống từ séc lương này tới séc lương kia",
+   "vn": "làm ngày nào xào ngày ấy; tháng nào hết tháng ấy",
+   "ex": "Many young workers **live paycheck to paycheck**.",
+   "hook": "**paycheck** = tờ séc trả lương ở Mỹ",
+   "trap": "**live** đọc {lɪv} (động từ), không phải {laɪv}; Anh-Anh viết **pay cheque**"},
+  {"w": "make ends meet", "ipa": "ˌmeɪk ˌendz *ˈmiːt*",
+   "mean": "kiếm vừa đủ tiền để sống",
+   "lit": "làm cho hai đầu gặp nhau",
+   "vn": "xoay xở đủ sống; đắp đổi qua ngày",
+   "ex": "She works two jobs to **make ends meet**.",
+   "hook": "hai đầu thu và chi “gặp nhau” = vừa đủ, không thiếu",
+   "trap": "**ends** số nhiều, **meet** nguyên mẫu: không nói “make ends meeting”"},
+  {"w": "break the bank", "ipa": "ˌbreɪk ðə *ˈbæŋk*",
+   "mean": "tốn quá nhiều tiền",
+   "lit": "làm vỡ ngân hàng",
+   "vn": "tốn cả gia tài; đắt cắt cổ",
+   "ex": "A nice dinner doesn’t have to **break the bank**.",
+   "hook": "ở sòng bạc, thắng hết tiền của nhà cái gọi là “break the bank”",
+   "trap": "thường dùng phủ định: **won’t / doesn’t break the bank** = không tốn nhiều"},
+  {"w": "save for a rainy day", "ipa": "ˌseɪv fɚr ə ˌreɪni *ˈdeɪ*",
+   "mean": "để dành tiền phòng lúc khó khăn",
+   "lit": "để dành cho một ngày mưa",
+   "vn": "tích cốc phòng cơ; làm khi lành để dành khi đau",
+   "ex": "I put some money aside to **save for a rainy day**.",
+   "hook": "ngày mưa ở đây là ngày khó khăn, không đi làm được",
+   "trap": "cũng nói **put money aside for a rainy day**; **rainy-day fund** = quỹ dự phòng"}
+ ],
+ "tips": [
+  "**Make ends meet** = vừa đủ sống; **live paycheck to paycheck** = tiêu hết, không dư.",
+  "**Break the bank** gần như luôn đi với phủ định: “It **won’t break the bank**.”"
+ ],
+ "quiz": {
+  "bank": ["tighten your belt", "live paycheck to paycheck", "make ends meet", "break the bank", "save for a rainy day"],
+  "items": [
+   ["It’s hard to ___ when rent is so expensive.", "make ends meet"],
+   ["This phone is good and it won’t ___.", "break the bank"],
+   ["After losing his job, he had to ___.", "tighten his belt"],
+   ["My grandma taught me to ___.", "save for a rainy day"],
+   ["Without savings, they ___.", "live paycheck to paycheck"]
+  ]
+ }
+},
+{
+ "no": 7, "topic": "Tiền bạc",
+ "title_vi": "Đi trung tâm thương mại với Bông", "title_en": "A Mall Trip with Bông",
+ "story": [
+  "Chủ nhật, Bông rủ tôi đi trung tâm thương mại. Con bé nhìn chiếc túi da trong tủ kính, lật thẻ giá rồi le lưỡi: bốn mươi triệu, đúng là [cost an arm and a leg|1|ˈkɔːsts ən ˈɑːrm ənd ə ˈleɡ].",
+  "Ở quầy bên cạnh, một chiếc áo thun trơn giá tám trăm nghìn. Bông bảo: “Áo này ngoài chợ một trăm nghìn. Tám trăm là [a rip-off|2]!”",
+  "Rồi hai chị em gặp khu giảm giá. Một đôi giày thể thao đẹp từ hai triệu giảm còn năm trăm nghìn. Tôi reo lên: “[A steal|3]!” và mua ngay.",
+  "Bông được thưởng Tết sớm nên [splash out|4|ˈsplæʃt ˈaʊt] một bộ son mới. Hai chị em đi từ mười giờ sáng tới sáu giờ chiều, đúng kiểu [shop till you drop|5]. Về đến nhà, cả hai nằm bẹp trên ghế, chân mỏi rã rời."
+ ],
+ "vocab": [
+  {"w": "cost an arm and a leg", "ipa": "ˌkɔːst ən ˌɑːrm ənd ə *ˈleɡ*",
+   "mean": "rất đắt",
+   "lit": "tốn một cánh tay và một cái chân",
+   "vn": "đắt cắt cổ; đắt như vàng",
+   "ex": "That car must have **cost an arm and a leg**.",
+   "hook": "phải đổi cả tay lẫn chân mới mua nổi",
+   "trap": "chủ ngữ là món đồ: “The bag **costs** an arm and a leg”; người thì dùng **pay an arm and a leg**"},
+  {"w": "a rip-off", "ipa": "ə *ˈrɪp*.ɑːf",
+   "mean": "món đồ bị bán quá đắt, bị “chặt chém”",
+   "lit": "một cú giật phăng",
+   "vn": "bị chặt chém; hớ",
+   "ex": "Ten dollars for a coffee? That’s **a rip-off**!",
+   "hook": "người bán “giật” (rip) tiền khỏi túi bạn",
+   "trap": "danh từ **a rip-off** nhấn RIP; động từ **rip someone off** = lừa giá"},
+  {"w": "a steal", "ipa": "ə *ˈstiːl*",
+   "mean": "món hời, rẻ bất ngờ",
+   "lit": "một vụ ăn trộm",
+   "vn": "rẻ như cho; món hời",
+   "ex": "At this price, the sofa is **a steal**.",
+   "hook": "rẻ tới mức như là lấy không",
+   "trap": "đây là danh từ có **a**; đừng nhầm với **a rip-off** (nghĩa ngược lại)"},
+  {"w": "splash out", "ipa": "ˌsplæʃ *ˈaʊt*",
+   "mean": "tiêu một khoản lớn cho thứ mình thích",
+   "lit": "té nước ra ngoài",
+   "vn": "vung tiền; mạnh tay chi",
+   "ex": "We **splashed out** on a holiday in Japan.",
+   "hook": "tiền văng ra như nước té",
+   "trap": "đi với **on**: **splash out on something**; dùng nhiều ở Anh-Anh"},
+  {"w": "shop till you drop", "ipa": "ˌʃɑːp tɪl ju *ˈdrɑːp*",
+   "mean": "mua sắm rất lâu, tới khi mệt lả",
+   "lit": "mua sắm tới khi ngã gục",
+   "vn": "mua sắm quên trời đất",
+   "ex": "On Black Friday, people **shop till they drop**.",
+   "hook": "**shop** và **drop** vần với nhau, dễ thuộc",
+   "trap": "đổi đại từ: **till they drop**, **till we dropped**; **till** = **until**"}
+ ],
+ "tips": [
+  "**A steal** (rẻ bất ngờ) đối lập với **a rip-off** (đắt vô lý).",
+  "**Cost an arm and a leg** dùng cho giá; **break the bank** (bài 6) dùng cho túi tiền của mình."
+ ],
+ "quiz": {
+  "bank": ["cost an arm and a leg", "a rip-off", "a steal", "splash out", "shop till you drop"],
+  "items": [
+   ["Only fifty dollars for this jacket? It’s ___!", "a steal"],
+   ["For their anniversary, they ___ on a fancy dinner.", "splashed out"],
+   ["Twenty dollars for parking is ___.", "a rip-off"],
+   ["Fixing the roof will ___.", "cost an arm and a leg"],
+   ["The mall is open late, so we can ___.", "shop till we drop"]
+  ]
+ }
+},
+{
+ "no": 8, "topic": "Tiền bạc",
+ "title_vi": "Khoa muốn làm giàu nhanh", "title_en": "Khoa Wants to Get Rich Quick",
+ "story": [
+  "Khoa, bạn thân tôi từ thời đại học, gọi điện lúc mười giờ tối: “Có một app đầu tư, gửi mười triệu, một tháng lãi năm mươi phần trăm!” Tôi nghe xong chỉ nói: nghe [too good to be true|1] quá.",
+  "Khoa vừa nhận thưởng, tiền đang [burn a hole in his pocket|2|ˈbɝːnɪŋ ə ˈhoʊl ɪn hɪz ˈpɑːkɪt]. Cậu ấy định bỏ hết vào app đó. Tôi can: “Đừng [put all your eggs in one basket|3]. Có mất thì cũng chỉ mất một phần.”",
+  "Tôi kể cho Khoa nghe chuyện ba tôi: cả đời làm thầy giáo, mỗi tháng gửi tiết kiệm một ít, giờ có một [nest egg|4] đủ để về hưu sống yên ổn.",
+  "Một tuần sau, báo đăng tin app đầu tư kia lừa đảo, hàng nghìn người mất tiền. Khoa gọi lại, giọng run run: “May mà nghe mày.” Tôi cười: “[Money doesn’t grow on trees|5] đâu ông ơi.”"
+ ],
+ "vocab": [
+  {"w": "too good to be true", "ipa": "ˌtuː ˌɡʊd tə bi *ˈtruː*",
+   "mean": "tốt đến mức khó tin, có thể là lừa",
+   "lit": "quá tốt để là thật",
+   "vn": "ngon ăn quá, chắc có bẫy; không ai cho không cái gì",
+   "ex": "A free trip to Paris? It sounds **too good to be true**.",
+   "hook": "cấu trúc **too … to …** = quá … đến nỗi không thể …",
+   "trap": "thường đi với **sound / seem / look**: “It **sounds** too good to be true”"},
+  {"w": "burn a hole in your pocket", "ipa": "ˌbɝːn ə ˌhoʊl ɪn jɚ *ˈpɑː*kɪt",
+   "mean": "(tiền) khiến mình nóng lòng muốn tiêu ngay",
+   "lit": "đốt thủng một lỗ trong túi bạn",
+   "vn": "có tiền là ngứa tay muốn tiêu",
+   "ex": "My bonus is **burning a hole in my pocket**.",
+   "hook": "tiền nóng như lửa, giữ trong túi không yên",
+   "trap": "chủ ngữ là **tiền**, thường ở thì tiếp diễn: “The money **is burning** a hole in his pocket”"},
+  {"w": "put all your eggs in one basket", "ipa": "ˌpʊt ˌɔːl jɚr ˈeɡz ɪn ˌwʌn *ˈbæs*kɪt",
+   "mean": "dồn hết tiền bạc, hi vọng vào một chỗ",
+   "lit": "bỏ hết trứng vào một giỏ",
+   "vn": "được ăn cả, ngã về không",
+   "ex": "Don’t **put all your eggs in one basket**. Apply to several jobs.",
+   "hook": "rơi giỏ là vỡ hết trứng",
+   "trap": "thường dùng ở dạng khuyên: **don’t put all your eggs in one basket**"},
+  {"w": "nest egg", "ipa": "*ˈnest* ˌeɡ",
+   "mean": "khoản tiền tiết kiệm dành cho tương lai",
+   "lit": "quả trứng trong tổ",
+   "vn": "của để dành; quỹ hưu",
+   "ex": "They have a small **nest egg** for retirement.",
+   "hook": "người nuôi gà để một quả trứng trong ổ để gà tiếp tục đẻ ở đó",
+   "trap": "danh từ đếm được: **a nest egg**; nhấn vào **nest**"},
+  {"w": "money doesn’t grow on trees", "ipa": "ˌmʌni ˌdʌzənt ˌɡroʊ ɑːn *ˈtriːz*",
+   "mean": "tiền không dễ kiếm, phải biết tiết kiệm",
+   "lit": "tiền không mọc trên cây",
+   "vn": "tiền đâu phải lá mít; đồng tiền đi liền khúc ruột",
+   "ex": "Turn off the lights. **Money doesn’t grow on trees**!",
+   "hook": "tiếng Việt có câu gần giống: “tiền đâu phải lá mít”",
+   "trap": "cha mẹ hay nói với con; dùng nguyên câu, không đổi thì"}
+ ],
+ "tips": [
+  "**Nest egg** là tiền để dành dài hạn; **save for a rainy day** (bài 6) là để dành phòng lúc khó.",
+  "**Put all your eggs in one basket** dùng được cả ngoài chuyện tiền: chọn trường, xin việc, tình cảm."
+ ],
+ "quiz": {
+  "bank": ["too good to be true", "burn a hole in your pocket", "put all your eggs in one basket", "nest egg", "money doesn’t grow on trees"],
+  "items": [
+   ["They used their ___ to buy a small house.", "nest egg"],
+   ["The job offer seemed ___, and it was a scam.", "too good to be true"],
+   ["Don’t buy everything you see. ___!", "Money doesn’t grow on trees"],
+   ["Investors shouldn’t ___.", "put all their eggs in one basket"],
+   ["Kids with pocket money often feel it ___.", "burning a hole in their pocket"]
+  ]
+ }
+},
+{
+ "no": 9, "topic": "Tiền bạc",
+ "title_vi": "Quán cà phê của chị Hằng", "title_en": "Hằng’s Little Café",
+ "story": [
+  "Chị Hằng, chị họ tôi, mở một quán cà phê nhỏ ở Thủ Đức. Ba tháng đầu, tiền thuê mặt bằng và tiền máy pha cà phê làm quán luôn [in the red|1].",
+  "Chị không bỏ cuộc. Chị làm thêm bánh flan, mở bán online, mời sinh viên tới học nhóm. Tháng thứ năm, cuối cùng quán cũng [break even|2|ˈbroʊk ˈiːvən]: thu đủ bù chi.",
+  "Sang tháng thứ tám, quán bắt đầu [in the black|3], mỗi tháng lời vài triệu. Chị vui đến mức mời cả nhà đi ăn tối và tuyên bố: “Hôm nay chị [foot the bill|4]!”",
+  "Nhưng ba tôi không chịu. Ba bảo cả nhà cùng [go Dutch|5], vì tiền lời phải để dành sửa quán. Chị Hằng cười, rồi lén trả tiền chè tráng miệng cho cả nhà."
+ ],
+ "vocab": [
+  {"w": "in the red", "ipa": "ɪn ðə *ˈred*",
+   "mean": "đang lỗ, đang nợ",
+   "lit": "trong màu đỏ",
+   "vn": "đang lỗ; làm ăn thua lỗ",
+   "ex": "The company has been **in the red** for two years.",
+   "hook": "kế toán ngày xưa ghi số lỗ bằng mực đỏ",
+   "trap": "đi với **be / go / stay**: “**go into the red**” = bắt đầu lỗ"},
+  {"w": "break even", "ipa": "ˌbreɪk *ˈiː*vən",
+   "mean": "hoà vốn, không lời không lỗ",
+   "lit": "phá vỡ cho bằng",
+   "vn": "hoà vốn",
+   "ex": "We hope to **break even** next year.",
+   "hook": "**even** = bằng nhau: thu bằng chi",
+   "trap": "quá khứ **broke even**; danh từ **break-even point** = điểm hoà vốn"},
+  {"w": "in the black", "ipa": "ɪn ðə *ˈblæk*",
+   "mean": "đang có lời",
+   "lit": "trong màu đen",
+   "vn": "có lãi; làm ăn có lời",
+   "ex": "After the new product, the shop was back **in the black**.",
+   "hook": "ngược với **in the red**: số lời ghi bằng mực đen",
+   "trap": "tiếng Việt “làm ăn đen đủi” là xui; tiếng Anh **in the black** lại là tốt"},
+  {"w": "foot the bill", "ipa": "ˌfʊt ðə *ˈbɪl*",
+   "mean": "trả tiền (thường là khoản lớn, trả cho cả nhóm)",
+   "lit": "ký chân hoá đơn",
+   "vn": "bao cả; đứng ra trả tiền",
+   "ex": "Who’s going to **foot the bill** for the party?",
+   "hook": "người trả tiền ký tên ở cuối (chân) hoá đơn",
+   "trap": "**foot** ở đây là động từ; không nói “foot the money”"},
+  {"w": "go Dutch", "ipa": "ˌɡoʊ *ˈdʌtʃ*",
+   "mean": "mỗi người tự trả phần của mình",
+   "lit": "đi kiểu Hà Lan",
+   "vn": "chia đều tiền; ai trả nấy",
+   "ex": "On our first date, we decided to **go Dutch**.",
+   "hook": "người Anh xưa gọi kiểu “mỗi người tự trả” là kiểu Hà Lan (Dutch)",
+   "trap": "**Dutch** viết hoa; cách nói hiện đại hơn là **split the bill**"}
+ ],
+ "tips": [
+  "Ba mức làm ăn: **in the red** (lỗ) → **break even** (hoà vốn) → **in the black** (lời).",
+  "**Foot the bill** = một người trả hết; **go Dutch / split the bill** = chia ra trả."
+ ],
+ "quiz": {
+  "bank": ["in the red", "break even", "in the black", "foot the bill", "go Dutch"],
+  "items": [
+   ["The airline was ___ after the pandemic.", "in the red"],
+   ["Let’s ___. I’ll pay for my noodles, you pay for yours.", "go Dutch"],
+   ["It took the restaurant a year to ___.", "break even"],
+   ["The company that broke the road should ___ for repairs.", "foot the bill"],
+   ["Good news: we’re finally ___!", "in the black"]
+  ]
+ }
+},
+{
+ "no": 10, "topic": "Tiền bạc",
+ "title_vi": "Góp tiền mua quà cho mẹ", "title_en": "Chipping In for Mom’s Gift",
+ "story": [
+  "Sắp tới sinh nhật mẹ, tôi và Bông muốn mua tặng mẹ một chiếc máy massage. Nhưng tháng này hai chị em đều [strapped for cash|1].",
+  "Ba biết chuyện liền nói ba cũng [chip in|2]. Ba bảo cả đời ba là người [bring home the bacon|3], nhưng người giữ nhà, giữ tiền là mẹ, nên quà cho mẹ phải thật xịn.",
+  "Bông đề nghị mỗi ngày bớt một ly trà sữa. Ba thì [pinch pennies|4|ˈpɪntʃt ˈpeniz] bằng cách đi xe buýt thay vì đi taxi. Ba tuần sau, tiền đã đủ.",
+  "Tối sinh nhật, cả nhà ra quán ốc quen. Chủ quán biết là sinh nhật mẹ, mang ra một đĩa ốc len xào dừa và nói: “Đĩa này [on the house|5]!” Mẹ cười rạng rỡ, bảo đây là sinh nhật vui nhất."
+ ],
+ "vocab": [
+  {"w": "strapped for cash", "ipa": "ˌstræpt fɚ *ˈkæʃ*",
+   "mean": "đang kẹt tiền, thiếu tiền",
+   "lit": "bị trói vì tiền mặt",
+   "vn": "kẹt tiền; viêm màng túi",
+   "ex": "I can’t come tonight. I’m a bit **strapped for cash**.",
+   "hook": "bị dây (strap) siết chặt, không xoay xở được",
+   "trap": "đi với **be**: “I’m strapped for cash”; thân mật, dùng trong giao tiếp"},
+  {"w": "chip in", "ipa": "ˌtʃɪp *ˈɪn*",
+   "mean": "góp tiền (hoặc góp sức) cùng mọi người",
+   "lit": "bỏ thẻ chip vào",
+   "vn": "góp gạo thổi cơm chung; góp tiền",
+   "ex": "Everyone **chipped in** ten dollars for the gift.",
+   "hook": "trong bài bạc, người chơi bỏ “chip” vào giữa bàn",
+   "trap": "**chip in + số tiền**; muốn nói góp cho cái gì dùng **for**"},
+  {"w": "bring home the bacon", "ipa": "ˌbrɪŋ ˌhoʊm ðə *ˈbeɪ*kən",
+   "mean": "kiếm tiền nuôi gia đình",
+   "lit": "mang thịt xông khói về nhà",
+   "vn": "trụ cột gia đình; kiếm cơm nuôi nhà",
+   "ex": "Both parents work to **bring home the bacon**.",
+   "hook": "ngày xưa ở hội chợ Anh, người thắng cuộc thi được mang một tảng thịt heo về",
+   "trap": "thân mật; danh từ tương đương: **breadwinner** = trụ cột kiếm tiền"},
+  {"w": "pinch pennies", "ipa": "ˌpɪntʃ *ˈpe*niz",
+   "mean": "tiết kiệm từng đồng",
+   "lit": "véo từng đồng xu",
+   "vn": "chắt chiu từng đồng; tằn tiện",
+   "ex": "We’re **pinching pennies** to buy a house.",
+   "hook": "giữ chặt từng đồng xu nhỏ (penny) giữa hai ngón tay",
+   "trap": "người quá keo kiệt gọi là **penny-pincher** (chê)"},
+  {"w": "on the house", "ipa": "ɑːn ðə *ˈhaʊs*",
+   "mean": "quán mời, miễn phí",
+   "lit": "trên (tiền của) nhà",
+   "vn": "quán mời; miễn phí",
+   "ex": "The dessert is **on the house** tonight.",
+   "hook": "**the house** ở đây là quán, nhà hàng",
+   "trap": "chỉ dùng khi quán/nhà hàng mời; bạn mời thì nói **It’s on me**"}
+ ],
+ "tips": [
+  "Bạn bè mời nhau: **It’s on me** (để tớ trả). Quán mời: **It’s on the house**.",
+  "**Pinch pennies** là tiết kiệm (khen nhẹ); **penny-pincher** là keo kiệt (chê)."
+ ],
+ "quiz": {
+  "bank": ["strapped for cash", "chip in", "bring home the bacon", "pinch pennies", "on the house"],
+  "items": [
+   ["If we all ___, we can buy a big cake.", "chip in"],
+   ["Sorry, I can’t lend you money. I’m ___ too.", "strapped for cash"],
+   ["The first drink is ___ for new customers.", "on the house"],
+   ["In many families today, the mother ___.", "brings home the bacon"],
+   ["Students often have to ___ at the end of the month.", "pinch pennies"]
+  ]
+ }
+}
+]

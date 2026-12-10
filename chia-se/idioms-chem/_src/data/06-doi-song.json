@@ -1,0 +1,307 @@
+[
+{
+ "no": 26, "topic": "Đời sống",
+ "title_vi": "Bị cảm giữa mùa mưa", "title_en": "Catching a Cold in the Rainy Season",
+ "story": [
+  "Đầu mùa mưa, tôi đi làm về bị mắc mưa. Sáng hôm sau thức dậy thấy [under the weather|1]: đau họng, sổ mũi, người uể oải.",
+  "Chị Thảo bảo tôi ở nhà: “Em cứ [take it easy|2] vài hôm, việc để chị lo.” Tôi nằm cả ngày, uống nước cam mẹ gửi lên.",
+  "Mẹ gọi điện dặn ăn nhiều trái cây, rồi nhắc câu quen thuộc: “[An apple a day keeps the doctor away|3].” Bông nghe vậy liền mua về cả ký táo.",
+  "Ba ngày sau, tôi đã [back on my feet|4|ˈbæk ɑːn maɪ ˈfiːt]. Đến cuối tuần thì khoẻ hẳn, [as fit as a fiddle|5], còn rủ Bông đi bơi. Từ đó, túi tôi lúc nào cũng có một chiếc áo mưa mỏng."
+ ],
+ "vocab": [
+  {"w": "under the weather", "ipa": "ˌʌndɚ ðə *ˈwe*ðɚ",
+   "mean": "hơi mệt, hơi ốm",
+   "lit": "dưới thời tiết",
+   "vn": "trong người không khoẻ; hơi ốm",
+   "ex": "I’m feeling a bit **under the weather** today.",
+   "hook": "thuỷ thủ say sóng xuống dưới boong tàu để tránh gió bão",
+   "trap": "chỉ ốm nhẹ; ốm nặng thì không dùng; đi với **feel / be**"},
+  {"w": "take it easy", "ipa": "ˌteɪk ɪt *ˈiː*zi",
+   "mean": "nghỉ ngơi, thư giãn; bình tĩnh",
+   "lit": "cầm nó nhẹ nhàng",
+   "vn": "nghỉ ngơi đi; cứ từ từ",
+   "ex": "The doctor told me to **take it easy** for a week.",
+   "hook": "đừng gồng, cứ nhẹ nhàng",
+   "trap": "còn là lời chào tạm biệt thân mật: “**Take it easy!**” = đi nhé, giữ sức khoẻ"},
+  {"w": "an apple a day keeps the doctor away", "ipa": "ən ˈæpəl ə ˈdeɪ ˌkiːps ðə ˈdɑːktɚ ə*ˈweɪ*",
+   "mean": "ăn uống lành mạnh thì ít ốm",
+   "lit": "mỗi ngày một quả táo giữ bác sĩ tránh xa",
+   "vn": "phòng bệnh hơn chữa bệnh",
+   "ex": "Eat your fruit! **An apple a day keeps the doctor away**.",
+   "hook": "**day** và **away** vần với nhau",
+   "trap": "chủ ngữ “an apple” số ít nên chia **keeps**"},
+  {"w": "back on your feet", "ipa": "ˌbæk ɑːn jɚ *ˈfiːt*",
+   "mean": "khoẻ lại (sau ốm) hoặc ổn định lại (sau khó khăn)",
+   "lit": "đứng lại trên đôi chân",
+   "vn": "khoẻ lại; đứng dậy được",
+   "ex": "After the surgery, she was **back on her feet** in a week.",
+   "hook": "ốm thì nằm; khoẻ thì đứng dậy đi lại",
+   "trap": "đổi sở hữu: **my / his / her feet**; dùng cả cho doanh nghiệp: “the company is back on its feet”"},
+  {"w": "as fit as a fiddle", "ipa": "əz ˌfɪt əz ə *ˈfɪ*dəl",
+   "mean": "rất khoẻ mạnh",
+   "lit": "khoẻ như cây vĩ cầm",
+   "vn": "khoẻ như vâm; khoẻ như trâu",
+   "ex": "My grandpa is 80 and still **as fit as a fiddle**.",
+   "hook": "**fit** và **fiddle** cùng âm đầu “f”, dễ nhớ; cây đàn được lên dây chuẩn",
+   "trap": "**fiddle** = vĩ cầm (cách gọi dân dã); tiếng Việt so với “vâm/trâu”"}
+ ],
+ "tips": [
+  "Ốm nhẹ: **under the weather**; khoẻ lại: **back on my feet**; rất khoẻ: **as fit as a fiddle**.",
+  "**Take it easy** vừa là “nghỉ ngơi đi”, vừa là lời tạm biệt thân mật."
+ ],
+ "quiz": {
+  "bank": ["under the weather", "take it easy", "an apple a day keeps the doctor away", "back on your feet", "as fit as a fiddle"],
+  "items": [
+   ["You’ve worked hard all week. ___ this weekend.", "Take it easy"],
+   ["I won’t come to the party. I’m a bit ___.", "under the weather"],
+   ["After a month of rest, he’s ___ again.", "back on his feet"],
+   ["She runs every morning and is ___.", "as fit as a fiddle"],
+   ["My grandma always said ___.", "an apple a day keeps the doctor away"]
+  ]
+ }
+},
+{
+ "no": 27, "topic": "Đời sống",
+ "title_vi": "Bữa tối ở nhà Ngân", "title_en": "Dinner at Ngân’s House",
+ "story": [
+  "Ngân, vợ sắp cưới của Khoa, mời tôi tới nhà ăn tối. Em trai Ngân mới mười sáu tuổi mà [eats like a horse|1|ˈiːts laɪk ə ˈhɔːrs]: ba chén cơm, nửa con gà, rồi còn hỏi “Có gì nữa không chị?”",
+  "Mẹ Ngân thì [have a sweet tooth|2|hæz ə ˌswiːt ˈtuːθ], bữa nào cũng phải có chè hoặc bánh flan tráng miệng.",
+  "Khoa được mời ăn sầu riêng. Cậu ấy cười gượng: “Dạ, món này [not my cup of tea|3] lắm ạ.” Cả nhà cười ồ.",
+  "Trong bữa ăn, Khoa khoe sắp được lên trưởng phòng. Ngân bảo tôi nhỏ: “Anh ấy hay nói quá lắm, chị cứ [take it with a grain of salt|4|ˈteɪk ɪt wɪð ə ˌɡreɪn əv ˈsɔːlt].” Thật ra Khoa đang [have a lot on his plate|5|hæz ə ˈlɑːt ɑːn hɪz ˈpleɪt]: vừa chuẩn bị đám cưới, vừa làm dự án mới, nên ai cũng thông cảm cho cái tật khoe của cậu ấy."
+ ],
+ "vocab": [
+  {"w": "eat like a horse", "ipa": "ˌiːt laɪk ə *ˈhɔːrs*",
+   "mean": "ăn rất nhiều",
+   "lit": "ăn như con ngựa",
+   "vn": "ăn như rồng cuốn; ăn khoẻ như voi",
+   "ex": "My son **eats like a horse** after football practice.",
+   "hook": "ngựa ăn cỏ gần như cả ngày",
+   "trap": "ăn rất ít thì nói **eat like a bird**"},
+  {"w": "have a sweet tooth", "ipa": "ˌhæv ə ˌswiːt *ˈtuːθ*",
+   "mean": "thích ăn đồ ngọt",
+   "lit": "có một cái răng ngọt",
+   "vn": "hảo ngọt; mê đồ ngọt",
+   "ex": "I **have a sweet tooth**, so I can’t resist chocolate.",
+   "hook": "như có một chiếc răng chỉ thèm đồ ngọt",
+   "trap": "**tooth** số ít; không nói “sweet teeth”"},
+  {"w": "not my cup of tea", "ipa": "ˌnɑːt maɪ ˌkʌp əv *ˈtiː*",
+   "mean": "không phải thứ mình thích",
+   "lit": "không phải tách trà của tôi",
+   "vn": "không hợp gu; không phải sở thích của tôi",
+   "ex": "Horror movies are **not my cup of tea**.",
+   "hook": "người Anh mê trà; “tách trà của tôi” là thứ tôi thích",
+   "trap": "thường dùng phủ định; nói lịch sự để từ chối mà không chê thẳng"},
+  {"w": "take it with a grain of salt", "ipa": "ˌteɪk ɪt wɪð ə ˌɡreɪn əv *ˈsɔːlt*",
+   "mean": "nghe nhưng đừng tin hoàn toàn",
+   "lit": "dùng nó với một hạt muối",
+   "vn": "nghe vậy thôi, đừng tin hết; bán tín bán nghi",
+   "ex": "He exaggerates, so **take** his stories **with a grain of salt**.",
+   "hook": "thêm chút muối thì món khó nuốt cũng dễ nuốt hơn",
+   "trap": "Anh-Anh nói **with a pinch of salt**"},
+  {"w": "have a lot on your plate", "ipa": "ˌhæv ə ˈlɑːt ɑːn jɚ *ˈpleɪt*",
+   "mean": "có quá nhiều việc phải lo",
+   "lit": "có nhiều thứ trên đĩa",
+   "vn": "bận tối mắt tối mũi; trăm công nghìn việc",
+   "ex": "I can’t help you this week. I **have a lot on my plate**.",
+   "hook": "đĩa đầy đồ ăn, ăn mãi không hết",
+   "trap": "đổi sở hữu: **on my / his plate**; cũng nói **have enough on my plate**"}
+ ],
+ "tips": [
+  "Ăn nhiều: **eat like a horse**; ăn ít: **eat like a bird**.",
+  "Từ chối lịch sự: “Thanks, but it’s **not really my cup of tea**.”"
+ ],
+ "quiz": {
+  "bank": ["eat like a horse", "have a sweet tooth", "not my cup of tea", "take it with a grain of salt", "have a lot on your plate"],
+  "items": [
+   ["Online reviews can be fake, so ___.", "take them with a grain of salt"],
+   ["Jazz is ___. I prefer rock.", "not my cup of tea"],
+   ["Teenage boys often ___.", "eat like a horse"],
+   ["She’s planning a wedding and starting a new job, so she ___.", "has a lot on her plate"],
+   ["Kids usually ___ and love candy.", "have a sweet tooth"]
+  ]
+ }
+},
+{
+ "no": 28, "topic": "Đời sống",
+ "title_vi": "Đám cưới giữa mùa mưa", "title_en": "A Rainy-Season Wedding",
+ "story": [
+  "Sáng ngày cưới của Khoa và Ngân, trời Sài Gòn yên ắng lạ thường, nắng nhẹ, không gió. Ai ngờ đó chỉ là [the calm before the storm|1].",
+  "Mười giờ, lúc đoàn rước dâu vừa tới, trời [raining cats and dogs|2|ˈreɪnɪŋ ˌkæts ən ˈdɑːɡz]. Mẹ Ngân lo sốt vó vì rạp cưới bị dột một góc.",
+  "Khoa thì bình thản: “Có tí nước thôi mà, [a storm in a teacup|3].” Anh em bưng bàn ghế dời vào trong, chưa đầy mười phút là xong.",
+  "Cô ca sĩ được mời tới hát chưa kịp lên sân khấu thì Bông, em gái tôi, cầm micro hát một bài tặng cô dâu chú rể, hay đến mức [stole the singer’s thunder|4|ˈstoʊl ðə ˈsɪŋɚz ˈθʌndɚ]. Khoa ôm vai Ngân nói: “Từ nay, [come rain or shine|5], anh luôn ở bên em.” Cả rạp vỗ tay rần rần."
+ ],
+ "vocab": [
+  {"w": "the calm before the storm", "ipa": "ðə ˌkɑːm bɪˌfɔːr ðə *ˈstɔːrm*",
+   "mean": "sự yên lặng trước khi có chuyện lớn",
+   "lit": "sự yên ả trước cơn bão",
+   "vn": "sự yên lặng trước cơn bão",
+   "ex": "The office was quiet, but it was just **the calm before the storm**.",
+   "hook": "trước bão thường lặng gió",
+   "trap": "**calm** đọc {kɑːm}, chữ **l** câm"},
+  {"w": "raining cats and dogs", "ipa": "ˌreɪnɪŋ ˌkæts ən *ˈdɑːɡz*",
+   "mean": "mưa rất to",
+   "lit": "mưa chó mưa mèo",
+   "vn": "mưa như trút nước",
+   "ex": "Take an umbrella. It’s **raining cats and dogs**.",
+   "hook": "nguồn gốc không rõ; tưởng tượng chó mèo rơi từ trời cho dễ nhớ",
+   "trap": "chủ ngữ là **it**: “It’s raining cats and dogs”; người bản xứ ngày nay ít dùng, hay nói **pouring**"},
+  {"w": "a storm in a teacup", "ipa": "ə ˌstɔːrm ɪn ə *ˈtiː*kʌp",
+   "mean": "chuyện bé xé ra to",
+   "lit": "cơn bão trong tách trà",
+   "vn": "chuyện bé xé ra to",
+   "ex": "Their argument was just **a storm in a teacup**.",
+   "hook": "bão thì to nhưng chỉ nằm gọn trong một tách trà",
+   "trap": "Anh-Anh; Mỹ nói **a tempest in a teapot**"},
+  {"w": "steal someone’s thunder", "ipa": "ˌstiːl ˌsʌmwʌnz *ˈθʌn*dɚ",
+   "mean": "giành mất sự chú ý, công trạng của người khác",
+   "lit": "đánh cắp tiếng sấm của ai",
+   "vn": "cướp spotlight; nẫng tay trên",
+   "ex": "She announced her engagement at my party and **stole my thunder**.",
+   "hook": "một nhà viết kịch thế kỷ 18 chế ra máy tạo tiếng sấm, rồi bị vở kịch khác “mượn” mất",
+   "trap": "đổi sở hữu: **stole my / her thunder**; quá khứ **stole**"},
+  {"w": "come rain or shine", "ipa": "ˌkʌm ˌreɪn ɔːr *ˈʃaɪn*",
+   "mean": "dù có chuyện gì xảy ra",
+   "lit": "dù mưa hay nắng",
+   "vn": "dù mưa hay nắng; bất chấp mọi chuyện",
+   "ex": "He jogs every morning, **come rain or shine**.",
+   "hook": "giống hệt tiếng Việt “dù mưa hay nắng”",
+   "trap": "thường đứng cuối câu, có dấu phẩy phía trước"}
+ ],
+ "tips": [
+  "**A storm in a teacup** (chuyện nhỏ làm to) khác **the calm before the storm** (yên lặng trước chuyện lớn).",
+  "Người Mỹ ngày nay hay nói **It’s pouring** thay cho **raining cats and dogs**."
+ ],
+ "quiz": {
+  "bank": ["the calm before the storm", "raining cats and dogs", "a storm in a teacup", "steal someone’s thunder", "come rain or shine"],
+  "items": [
+   ["The market opens at 6 a.m., ___.", "come rain or shine"],
+   ["Don’t worry about the gossip. It’s ___.", "a storm in a teacup"],
+   ["The streets flooded because it was ___.", "raining cats and dogs"],
+   ["My little brother always tries to ___ at family parties.", "steal my thunder"],
+   ["The quiet week before exams felt like ___.", "the calm before the storm"]
+  ]
+ }
+},
+{
+ "no": 29, "topic": "Đời sống",
+ "title_vi": "Bí mật của Bông", "title_en": "Bông’s Secret",
+ "story": [
+  "Bông có người yêu được ba tháng, nhưng giấu cả nhà. Con bé bắt tôi hứa phải [keep it under wraps|1|ˈkiːp ɪt ˌʌndɚ ˈræps]. Tôi gật đầu, nói: “[Mum’s the word|2].”",
+  "Ai ngờ một tuần sau, mẹ hỏi thẳng: “Bông có bồ rồi phải không?” Hoá ra mẹ [heard it through the grapevine|3|ˈhɝːd ɪt θruː ðə ˈɡreɪpvaɪn], từ cô hàng xóm thấy Bông đi cà phê với một cậu trai.",
+  "Tối đó, ăn cơm, ba hỏi Bông đi đâu mà về trễ. Tôi buột miệng: “Chắc đi với anh Huy!” Thế là tôi [let the cat out of the bag|4|ˈlet ðə ˈkæt ˌaʊt əv ðə ˈbæɡ].",
+  "Bông lườm tôi cháy mặt. Không giấu được nữa, con bé đành [spill the beans|5|ˈspɪld ðə ˈbiːnz], kể hết từ đầu. Ba mẹ không giận, chỉ dặn cuối tuần dẫn Huy về nhà ăn cơm."
+ ],
+ "vocab": [
+  {"w": "keep it under wraps", "ipa": "ˌkiːp ɪt ˌʌndɚ *ˈræps*",
+   "mean": "giữ bí mật",
+   "lit": "giữ nó dưới lớp bọc",
+   "vn": "giữ kín như bưng",
+   "ex": "The new phone design is being **kept under wraps**.",
+   "hook": "sản phẩm mới được phủ khăn che kín trước buổi ra mắt",
+   "trap": "**wraps** đọc {ræps}, chữ **w** câm; dùng nhiều ở bị động"},
+  {"w": "mum’s the word", "ipa": "ˌmʌmz ðə *ˈwɝːd*",
+   "mean": "tôi sẽ im lặng, không nói với ai",
+   "lit": "“ừm” là lời duy nhất",
+   "vn": "kín miệng nhé; im như thóc",
+   "ex": "Don’t worry, I won’t tell anyone. **Mum’s the word**.",
+   "hook": "“mum” là âm “mmm” khi miệng ngậm lại, không phải “mẹ”",
+   "trap": "**mum** ở đây không liên quan đến mẹ; dùng như câu hứa"},
+  {"w": "hear it through the grapevine", "ipa": "ˌhɪr ɪt θruː ðə *ˈɡreɪp*vaɪn",
+   "mean": "nghe tin đồn qua người khác",
+   "lit": "nghe qua cây nho",
+   "vn": "nghe phong thanh; nghe đồn",
+   "ex": "I **heard it through the grapevine** that you’re moving.",
+   "hook": "thời nội chiến Mỹ, dây điện báo chằng chịt như giàn nho, tin truyền đi lung tung",
+   "trap": "cũng là tên bài hát nổi tiếng “I Heard It Through the Grapevine”"},
+  {"w": "let the cat out of the bag", "ipa": "ˌlet ðə ˈkæt ˌaʊt əv ðə *ˈbæɡ*",
+   "mean": "lỡ tiết lộ bí mật",
+   "lit": "thả con mèo ra khỏi túi",
+   "vn": "lỡ miệng để lộ bí mật; tuột miệng",
+   "ex": "We planned a surprise, but Tom **let the cat out of the bag**.",
+   "hook": "mèo ra khỏi túi rồi thì không nhét lại được",
+   "trap": "thường là vô tình; quá khứ **let** giữ nguyên"},
+  {"w": "spill the beans", "ipa": "ˌspɪl ðə *ˈbiːnz*",
+   "mean": "kể ra bí mật (thường là cố ý)",
+   "lit": "làm đổ đậu",
+   "vn": "khai thật; kể hết ra",
+   "ex": "Come on, **spill the beans**! What happened on your date?",
+   "hook": "đậu đổ ra thì ai cũng thấy",
+   "trap": "khác **let the cat out of the bag** (lỡ lời): **spill the beans** có thể chủ động kể"}
+ ],
+ "tips": [
+  "Giữ bí mật: **keep it under wraps**, **mum’s the word**. Lộ bí mật: **let the cat out of the bag**, **spill the beans**.",
+  "**Through the grapevine** dùng cho tin đồn, nguồn không rõ ràng."
+ ],
+ "quiz": {
+  "bank": ["keep it under wraps", "mum’s the word", "hear it through the grapevine", "let the cat out of the bag", "spill the beans"],
+  "items": [
+   ["The company wants to ___ until the launch.", "keep it under wraps"],
+   ["I ___ that the boss is leaving.", "heard it through the grapevine"],
+   ["Who ___ about the surprise party?", "let the cat out of the bag"],
+   ["I won’t tell your mom. ___.", "Mum’s the word"],
+   ["Finally, she ___ about her new job.", "spilled the beans"]
+  ]
+ }
+},
+{
+ "no": 30, "topic": "Đời sống",
+ "title_vi": "Tết đoàn viên", "title_en": "A Tết Reunion",
+ "story": [
+  "Hai mươi tám Tết, tôi kéo vali về tới nhà. Nhìn cây mai trước cổng, mùi nồi thịt kho trứng của mẹ, tôi thở phào: [home sweet home|1].",
+  "Năm nay nhà đông hơn mọi năm: có Khoa với Ngân, có cả Huy, bạn trai của Bông. Mẹ cười: “[The more the merrier|2]. Mâm cơm đông mới vui.”",
+  "Đêm giao thừa, cả nhà ra sân xem pháo hoa trên tivi, đếm ngược để [ring in the new year|3]. Ba lì xì cho từng người, kèm một lời chúc.",
+  "Tôi viết vào sổ tay: năm mới sẽ [turn over a new leaf|4]: dậy sớm, tập thể dục, tiết kiệm nhiều hơn. Nhìn lại một năm có lúc buồn, lúc mệt, nhưng giờ cả nhà quây quần bên nhau. [All’s well that ends well|5]."
+ ],
+ "vocab": [
+  {"w": "home sweet home", "ipa": "ˌhoʊm ˌswiːt *ˈhoʊm*",
+   "mean": "về nhà thật dễ chịu, thoải mái",
+   "lit": "nhà ơi nhà ngọt ngào",
+   "vn": "đâu bằng nhà mình; ta về ta tắm ao ta",
+   "ex": "After two weeks of travel: **home sweet home**!",
+   "hook": "từ một bài hát Anh thế kỷ 19: “There’s no place like home”",
+   "trap": "dùng như câu cảm thán, không thêm động từ"},
+  {"w": "the more the merrier", "ipa": "ðə ˌmɔːr ðə *ˈmer*iɚ",
+   "mean": "càng đông càng vui",
+   "lit": "càng nhiều càng vui",
+   "vn": "càng đông càng vui",
+   "ex": "Can I bring my cousin? Sure, **the more the merrier**!",
+   "hook": "cấu trúc so sánh kép **the + so sánh hơn, the + so sánh hơn**",
+   "trap": "**merrier** đọc {ˈmeriɚ}; hay dùng để đồng ý cho ai đó tham gia"},
+  {"w": "ring in the new year", "ipa": "ˌrɪŋ ɪn ðə ˌnuː *ˈjɪr*",
+   "mean": "đón chào năm mới",
+   "lit": "rung chuông đón năm mới",
+   "vn": "đón giao thừa; đón năm mới",
+   "ex": "We **rang in the new year** with fireworks.",
+   "hook": "nhà thờ ở châu Âu rung chuông lúc nửa đêm giao thừa",
+   "trap": "quá khứ **rang**; tương tự **ring out the old year** = tiễn năm cũ"},
+  {"w": "turn over a new leaf", "ipa": "ˌtɝːn ˌoʊvɚ ə ˌnuː *ˈliːf*",
+   "mean": "thay đổi bản thân, bắt đầu sống tốt hơn",
+   "lit": "lật sang một trang mới",
+   "vn": "làm lại cuộc đời; sang trang mới",
+   "ex": "He quit smoking and **turned over a new leaf**.",
+   "hook": "**leaf** ở đây là trang sách, không phải chiếc lá",
+   "trap": "không nói “turn a new leaf”; phải có **over**"},
+  {"w": "all’s well that ends well", "ipa": "ˌɔːlz ˌwel ðæt ˌendz *ˈwel*",
+   "mean": "kết thúc tốt đẹp thì mọi chuyện đều ổn",
+   "lit": "mọi thứ tốt nếu kết thúc tốt",
+   "vn": "kết thúc có hậu là được; đâu rồi cũng vào đấy",
+   "ex": "We got lost, but we arrived on time. **All’s well that ends well**.",
+   "hook": "tên một vở kịch của Shakespeare",
+   "trap": "**All’s** = **All is**; dùng sau khi đã vượt qua chuyện khó"}
+ ],
+ "tips": [
+  "**The more the merrier** dùng khi ai đó hỏi “Mình rủ thêm người được không?”.",
+  "**Turn over a new leaf** rất hợp với lời hứa đầu năm (**New Year’s resolutions**)."
+ ],
+ "quiz": {
+  "bank": ["home sweet home", "the more the merrier", "ring in the new year", "turn over a new leaf", "all’s well that ends well"],
+  "items": [
+   ["The flight was delayed, but we got there safely. ___.", "All’s well that ends well"],
+   ["Thousands of people gathered downtown to ___.", "ring in the new year"],
+   ["After years of being late, he ___.", "turned over a new leaf"],
+   ["Invite your friends too. ___!", "The more the merrier"],
+   ["I opened the door and said, “___!”", "Home sweet home"]
+  ]
+ }
+}
+]

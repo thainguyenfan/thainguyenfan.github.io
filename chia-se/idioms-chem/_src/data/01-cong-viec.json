@@ -1,0 +1,307 @@
+[
+{
+ "no": 1, "topic": "Công việc",
+ "title_vi": "Tuần đầu ở công ty mới", "title_en": "My First Week at a New Company",
+ "story": [
+  "Sáng thứ Hai đầu tiên ở công ty mới, tôi ngồi im re ở bàn, chẳng biết bắt chuyện với ai. May mà chị Thảo, trưởng nhóm, mang hộp bánh bò ra mời cả phòng và hỏi mỗi người một câu chuyện cười để [break the ice|1]. Mười phút sau, cả phòng đã cười rần rần.",
+  "Tuần đầu, việc chính của tôi là [learn the ropes|2]: phần mềm nội bộ ở đâu, mẫu báo cáo thế nào, gửi email cho khách thì cc ai. Chị Thảo dặn: đừng ngại hỏi, hỏi một lần còn hơn sai mười lần.",
+  "Ngày thứ ba, tôi phải làm bảng số liệu bằng phần mềm mới. Lúc đầu bấm lung tung, nhưng đến chiều thì đã [get the hang of it|3]. Chị Thảo bảo: “Thấy chưa, đâu có khó.”",
+  "Chiều thứ Năm, cả nhóm họp để mọi người [on the same page|4] về chiến dịch quảng cáo tháng sau. Ai làm gì, hạn chót ngày nào, đều ghi lên bảng. Đến thứ Sáu, chị giao tôi gửi email tổng kết cho khách. Tôi tưởng sẽ run, nhưng làm xong trong mười lăm phút. Đúng là [a piece of cake|5]!"
+ ],
+ "vocab": [
+  {"w": "break the ice", "ipa": "ˌbreɪk ði *ˈaɪs*",
+   "mean": "phá vỡ không khí ngượng ngùng, mở lời làm quen",
+   "lit": "đập vỡ lớp băng",
+   "vn": "phá băng; mở lời làm quen",
+   "ex": "He told a joke to **break the ice**.",
+   "hook": "ngày xưa tàu phá băng mở đường cho các tàu khác đi theo → người mở đầu câu chuyện",
+   "trap": "nói “break the ice”, không nói “break the snow”; quá khứ là **broke the ice**"},
+  {"w": "learn the ropes", "ipa": "ˌlɝːn ðə *ˈroʊps*",
+   "mean": "học những điều cơ bản của một công việc mới",
+   "lit": "học các sợi dây thừng",
+   "vn": "học việc; làm quen với công việc",
+   "ex": "It took me a month to **learn the ropes**.",
+   "hook": "thuỷ thủ mới phải học cách buộc và kéo dây buồm trước tiên",
+   "trap": "luôn dùng số nhiều **ropes**; người dạy thì dùng **show someone the ropes**"},
+  {"w": "get the hang of it", "ipa": "ˌɡet ðə *ˈhæŋ* əv ɪt",
+   "mean": "bắt đầu quen tay, nắm được cách làm",
+   "lit": "nắm được độ treo của nó",
+   "vn": "quen tay hay việc",
+   "ex": "Driving is hard at first, but you’ll **get the hang of it**.",
+   "hook": "“hang” ở đây là cách một vật nằm/rủ xuống: cầm lâu sẽ quen “độ rủ” của nó",
+   "trap": "thường đi với tương lai/đã xong: **you’ll get**, **I’ve got the hang of it**; muốn nói cụ thể dùng **of + V-ing**"},
+  {"w": "on the same page", "ipa": "ɑːn ðə ˌseɪm *ˈpeɪdʒ*",
+   "mean": "hiểu giống nhau, thống nhất ý kiến",
+   "lit": "ở cùng một trang sách",
+   "vn": "chung một suy nghĩ; thống nhất",
+   "ex": "Let’s meet so everyone is **on the same page**.",
+   "hook": "cả lớp mở cùng một trang sách thì mới học cùng một bài",
+   "trap": "đi với **be** hoặc **get**: “Are we **on the same page**?”, không dùng “in the same page”"},
+  {"w": "a piece of cake", "ipa": "ə ˌpiːs əv *ˈkeɪk*",
+   "mean": "việc rất dễ",
+   "lit": "một miếng bánh ngọt",
+   "vn": "dễ như ăn kẹo; dễ như trở bàn tay",
+   "ex": "The test was **a piece of cake**.",
+   "hook": "ăn một miếng bánh thì có gì khó → tiếng Việt cũng nói “dễ như ăn kẹo”",
+   "trap": "có mạo từ **a**; thân mật, không dùng trong văn bản trang trọng"}
+ ],
+ "tips": [
+  "Người dạy việc thì **show someone the ropes**; người học thì **learn the ropes**.",
+  "**Get the hang of** + danh từ / V-ing: “I’m **getting the hang of** this app / of cooking.”"
+ ],
+ "quiz": {
+  "bank": ["break the ice", "learn the ropes", "get the hang of", "on the same page", "a piece of cake"],
+  "items": [
+   ["New staff need a few weeks to ___.", "learn the ropes"],
+   ["Before we start, let’s make sure we’re all ___.", "on the same page"],
+   ["Don’t worry about the exam. It’ll be ___.", "a piece of cake"],
+   ["Playing a simple game is a good way to ___ at parties.", "break the ice"],
+   ["After a few lessons, she finally ___ swimming.", "got the hang of"]
+  ]
+ }
+},
+{
+ "no": 2, "topic": "Công việc",
+ "title_vi": "Chạy deadline", "title_en": "Racing Against the Deadline",
+ "story": [
+  "Thứ Ba, khách hàng gọi điện: họ muốn xem bản kế hoạch quảng cáo vào sáng thứ Năm, sớm hơn cả tuần. Cả nhóm lập tức bước vào một cuộc [race against time|1].",
+  "Tối thứ Ba, tôi [burn the midnight oil|2|ˌbɝːnd ðə ˌmɪdnaɪt ˈɔɪl] ở nhà với ba ly cà phê sữa đá. Bông, em gái tôi, thấy đèn phòng chị sáng tới hai giờ sáng.",
+  "Sáng thứ Tư, anh Duy trong nhóm đề nghị bỏ bớt phần khảo sát khách hàng cho nhanh. Chị Thảo lắc đầu: “Mình có thể làm nhanh, nhưng không được [cut corners|3]. Thiếu khảo sát là khách hỏi một câu mình không trả lời được.”",
+  "Thế là đêm thứ Tư, cả nhóm [pulled an all-nighter|4|pʊld ən ˌɑːl ˈnaɪtɚ] ở văn phòng, ăn mì gói thay cơm. Bảy giờ sáng thứ Năm, chị Thảo bấm gửi file, đúng mười phút trước giờ họp. Đúng là chạy tới [down to the wire|5] mới xong."
+ ],
+ "vocab": [
+  {"w": "race against time", "ipa": "ˌreɪs əˌɡenst *ˈtaɪm*",
+   "mean": "phải làm thật gấp để kịp thời hạn",
+   "lit": "chạy đua với thời gian",
+   "vn": "chạy đua với thời gian",
+   "ex": "Finishing the bridge before the rain was a **race against time**.",
+   "hook": "giống hệt tiếng Việt “chạy đua với thời gian”, dễ nhớ",
+   "trap": "dùng như danh từ: **a race against time** / động từ: **race against time** (không có “the” trước time)"},
+  {"w": "burn the midnight oil", "ipa": "ˌbɝːn ðə ˌmɪdnaɪt *ˈɔɪl*",
+   "mean": "thức khuya làm việc hoặc học bài",
+   "lit": "đốt dầu lúc nửa đêm",
+   "vn": "thức khuya dậy sớm; chong đèn thâu đêm",
+   "ex": "Students often **burn the midnight oil** before exams.",
+   "hook": "trước khi có điện, người ta thắp đèn dầu để làm việc ban đêm",
+   "trap": "chỉ việc thức khuya làm việc/học, không dùng cho thức khuya đi chơi"},
+  {"w": "cut corners", "ipa": "ˌkʌt *ˈkɔːr*nɚz",
+   "mean": "làm ẩu, bỏ bớt bước để nhanh hoặc rẻ",
+   "lit": "cắt góc",
+   "vn": "làm ăn cẩu thả; ăn bớt công đoạn",
+   "ex": "Never **cut corners** on safety.",
+   "hook": "đi tắt qua góc đường thay vì đi đúng lối → nhanh nhưng phạm luật",
+   "trap": "nghĩa tiêu cực; giới từ là **on**: “cut corners **on** quality”"},
+  {"w": "pull an all-nighter", "ipa": "ˌpʊl ən ˌɑːl *ˈnaɪ*tɚ",
+   "mean": "thức trắng đêm để học hoặc làm việc",
+   "lit": "kéo một cái “trọn đêm”",
+   "vn": "thức trắng đêm; cày xuyên đêm",
+   "ex": "I **pulled an all-nighter** to finish my essay.",
+   "hook": "**all-nighter** = cái kéo dài cả (all) đêm (night)",
+   "trap": "nói **pull** chứ không phải “do/make an all-nighter”; có gạch nối **all-nighter**"},
+  {"w": "down to the wire", "ipa": "ˌdaʊn tə ðə *ˈwaɪɚ*",
+   "mean": "đến tận phút chót",
+   "lit": "xuống tới sợi dây",
+   "vn": "nước đến chân mới nhảy; đến phút chót",
+   "ex": "The game went **down to the wire**.",
+   "hook": "đua ngựa ngày xưa có sợi dây căng ở vạch đích",
+   "trap": "thường đi với **go / come / be**: “It **came down to the wire**”; tiếng Việt “nước đến chân mới nhảy” có ý chê, tiếng Anh thì không"}
+ ],
+ "tips": [
+  "**Burn the midnight oil** là thức khuya; **pull an all-nighter** là thức trắng cả đêm, nặng hơn.",
+  "**Cut corners** luôn là chê: làm nhanh mà ẩu. Làm nhanh mà vẫn tốt thì nói **work efficiently**."
+ ],
+ "quiz": {
+  "bank": ["race against time", "burn the midnight oil", "cut corners", "pull an all-nighter", "down to the wire"],
+  "items": [
+   ["The builders ___ to save money, and the roof leaked.", "cut corners"],
+   ["Saving the trapped miners was a ___.", "race against time"],
+   ["She’s been ___ all week to prepare for the interview.", "burning the midnight oil"],
+   ["The election went right ___.", "down to the wire"],
+   ["I ___ last night, so I’m exhausted today.", "pulled an all-nighter"]
+  ]
+ }
+},
+{
+ "no": 3, "topic": "Công việc",
+ "title_vi": "Cuộc họp dài nhất năm", "title_en": "The Longest Meeting of the Year",
+ "story": [
+  "Chín giờ sáng, anh Quân, giám đốc, mở đầu buổi họp: “Mình [get the ball rolling|1] nhé. Doanh số quý này giảm, ai có ý tưởng gì không?”",
+  "Anh Duy nói suốt mười phút về thời tiết, về đối thủ, về mạng xã hội, mà chưa nói ra ý chính. Anh Quân kiên nhẫn nghe rồi bảo: “Đừng [beat around the bush|2] nữa em. [Cut to the chase|3] đi, em đề xuất gì?”",
+  "Anh Duy đỏ mặt, rồi nói thẳng: làm video ngắn trên mạng xã hội. Chị Thảo thêm: “Em có kinh nghiệm quay dựng, em sẽ [bring to the table|4] kỹ năng đó.”",
+  "Nhưng khi tính chi phí, con số cao gấp đôi ngân sách. Cả phòng im lặng. Anh Quân thở dài: “Thôi, [back to the drawing board|5]. Thứ Sáu họp lại với phương án rẻ hơn.”"
+ ],
+ "vocab": [
+  {"w": "get the ball rolling", "ipa": "ˌɡet ðə ˌbɑːl *ˈroʊ*lɪŋ",
+   "mean": "bắt đầu một việc, khởi động",
+   "lit": "làm cho quả bóng lăn",
+   "vn": "khai cuộc; bắt đầu thôi",
+   "ex": "Let’s **get the ball rolling** with a quick introduction.",
+   "hook": "quả bóng đã lăn rồi thì tự đi tiếp, chỉ khó lúc đầu",
+   "trap": "dùng **get** hoặc **start**: “start the ball rolling” cũng đúng; không dùng “make the ball roll”"},
+  {"w": "beat around the bush", "ipa": "ˌbiːt əˌraʊnd ðə *ˈbʊʃ*",
+   "mean": "nói vòng vo, không vào thẳng vấn đề",
+   "lit": "đập quanh bụi cây",
+   "vn": "vòng vo tam quốc",
+   "ex": "Stop **beating around the bush** and tell me what happened.",
+   "hook": "người đi săn đập quanh bụi cây để lùa chim ra, chứ không chui thẳng vào",
+   "trap": "thường dùng phủ định: **don’t / stop beating around the bush**; Anh-Anh nói **beat about the bush**"},
+  {"w": "cut to the chase", "ipa": "ˌkʌt tə ðə *ˈtʃeɪs*",
+   "mean": "đi thẳng vào điểm chính",
+   "lit": "cắt tới cảnh rượt đuổi",
+   "vn": "vào thẳng vấn đề; nói ngắn gọn",
+   "ex": "I’m busy, so let’s **cut to the chase**.",
+   "hook": "phim câm ngày xưa: biên tập viên cắt bớt đoạn dài dòng để tới cảnh rượt đuổi hấp dẫn",
+   "trap": "**chase** {tʃeɪs}, đừng đọc thành **case**; hơi thẳng thắn, nói với sếp nên mềm lại"},
+  {"w": "bring to the table", "ipa": "ˌbrɪŋ tə ðə *ˈteɪ*bəl",
+   "mean": "đóng góp (kỹ năng, kinh nghiệm, ý tưởng) cho nhóm",
+   "lit": "mang lên bàn",
+   "vn": "đóng góp; góp phần",
+   "ex": "What skills can you **bring to the table**?",
+   "hook": "mỗi người mang một món lên bàn tiệc chung",
+   "trap": "cấu trúc là **bring something to the table**; câu hỏi phỏng vấn rất hay gặp"},
+  {"w": "back to the drawing board", "ipa": "ˌbæk tə ðə *ˈdrɔː*ɪŋ ˌbɔːrd",
+   "mean": "phải làm lại từ đầu vì kế hoạch thất bại",
+   "lit": "quay về bàn vẽ",
+   "vn": "làm lại từ đầu",
+   "ex": "The client hated the design, so it’s **back to the drawing board**.",
+   "hook": "kỹ sư vẽ bản thiết kế trên bàn vẽ; thiết kế hỏng thì quay về bàn vẽ",
+   "trap": "thường đứng một mình như câu cảm thán, hoặc **go back to the drawing board**"}
+ ],
+ "tips": [
+  "**Beat around the bush** (nói vòng vo) và **cut to the chase** (vào thẳng) là hai cụm trái nghĩa, hay đi cùng nhau.",
+  "**Get the ball rolling** dùng lúc mở đầu cuộc họp; **back to the drawing board** dùng khi kế hoạch hỏng."
+ ],
+ "quiz": {
+  "bank": ["get the ball rolling", "beat around the bush", "cut to the chase", "bring to the table", "back to the drawing board"],
+  "items": [
+   ["The test failed, so it’s ___ for our engineers.", "back to the drawing board"],
+   ["Please don’t ___. Did we get the contract or not?", "beat around the bush"],
+   ["Who wants to ___ by sharing an idea?", "get the ball rolling"],
+   ["She ___ ten years of sales experience.", "brings to the table"],
+   ["We only have five minutes, so I’ll ___.", "cut to the chase"]
+  ]
+ }
+},
+{
+ "no": 4, "topic": "Công việc",
+ "title_vi": "Ai gánh việc?", "title_en": "Who Carries the Load?",
+ "story": [
+  "Dự án video bị trễ, khách phàn nàn. Trong cuộc họp, anh Duy đổ cho bên thiết kế, bên thiết kế đổ cho bên nội dung. Ai cũng [pass the buck|1|ˈpæs ðə ˈbʌk] cho người khác.",
+  "Chỉ có chị Thảo đứng lên nhận trách nhiệm chính và đưa ra kế hoạch sửa. Anh Quân gật đầu: “Đấy, lúc khó phải có người [step up to the plate|2] như vậy.”",
+  "Tuần đó, chị Thảo không chỉ làm phần mình. Chị gọi điện cho khách mỗi tối để báo tiến độ, còn tự tay sửa lại phụ đề. Chị luôn [go the extra mile|3] như thế.",
+  "Tôi thì tự nhủ: mình là người mới, nhưng cũng phải [pull my weight|4|ˈpʊl maɪ ˈweɪt], không để chị gánh hết. Thế là tôi nhận viết lại kịch bản. Cuối tuần, video được duyệt. Anh Quân [gave us a pat on the back|5|ɡeɪv ʌs ə ˈpæt ɑːn ðə ˈbæk] và mời cả nhóm đi ăn lẩu."
+ ],
+ "vocab": [
+  {"w": "pass the buck", "ipa": "ˌpæs ðə *ˈbʌk*",
+   "mean": "đổ trách nhiệm cho người khác",
+   "lit": "chuyền con dao “buck”",
+   "vn": "đổ trách nhiệm; đá quả bóng trách nhiệm",
+   "ex": "Don’t **pass the buck**. It was your decision.",
+   "hook": "trong bài poker, “buck” là vật đánh dấu người chia bài, ai không muốn chia thì chuyền đi",
+   "trap": "**buck** ở đây không phải đô-la; ngược nghĩa là **the buck stops here** (tôi chịu trách nhiệm)"},
+  {"w": "step up to the plate", "ipa": "ˌstep ʌp tə ðə *ˈpleɪt*",
+   "mean": "đứng ra nhận việc khó, nhận trách nhiệm",
+   "lit": "bước lên vị trí đánh bóng",
+   "vn": "đứng mũi chịu sào; xung phong nhận việc",
+   "ex": "When the manager left, Anna **stepped up to the plate**.",
+   "hook": "trong bóng chày, “home plate” là chỗ người đánh bóng đứng",
+   "trap": "**plate** ở đây không phải cái đĩa; có thể nói ngắn **step up**"},
+  {"w": "go the extra mile", "ipa": "ˌɡoʊ ði ˌekstrə *ˈmaɪl*",
+   "mean": "cố gắng nhiều hơn mức được yêu cầu",
+   "lit": "đi thêm một dặm",
+   "vn": "làm hơn cả bổn phận; tận tâm",
+   "ex": "Our staff always **go the extra mile** for customers.",
+   "hook": "người ta chỉ bắt đi một dặm, mình tự nguyện đi thêm một dặm nữa",
+   "trap": "có **the**: **go the extra mile**, không nói “go an extra mile”; thường dùng để khen"},
+  {"w": "pull your weight", "ipa": "ˌpʊl jɚ *ˈweɪt*",
+   "mean": "làm đủ phần việc của mình trong nhóm",
+   "lit": "kéo đủ phần cân nặng của mình",
+   "vn": "làm tròn phần việc; không ăn bám",
+   "ex": "Everyone on the team has to **pull their weight**.",
+   "hook": "chèo thuyền nhiều người: ai cũng phải kéo mái chèo bằng sức của mình",
+   "trap": "đổi đại từ theo người: **pull my / his / their weight**; hay dùng phủ định để chê: “He doesn’t **pull his weight**”"},
+  {"w": "a pat on the back", "ipa": "ə ˌpæt ɑːn ðə *ˈbæk*",
+   "mean": "lời khen, sự ghi nhận",
+   "lit": "một cái vỗ lưng",
+   "vn": "lời khen; vỗ vai khích lệ",
+   "ex": "You deserve **a pat on the back** for your hard work.",
+   "hook": "vỗ nhẹ lưng ai đó là cử chỉ khen “làm tốt lắm”",
+   "trap": "thường đi với **give / get / deserve**; người Việt hay nói “vỗ vai”, tiếng Anh nói “vỗ lưng”"}
+ ],
+ "tips": [
+  "**Pass the buck** (đổ trách nhiệm) đối lập với **step up to the plate** (nhận trách nhiệm).",
+  "**Pull your weight** = làm đủ phần; **go the extra mile** = làm hơn phần mình."
+ ],
+ "quiz": {
+  "bank": ["pass the buck", "step up to the plate", "go the extra mile", "pull your weight", "a pat on the back"],
+  "items": [
+   ["The hotel staff ___ to make our stay special.", "went the extra mile"],
+   ["If you don’t ___, the others will be angry.", "pull your weight"],
+   ["Give yourself ___. You did a great job.", "a pat on the back"],
+   ["Politicians often ___ when something goes wrong.", "pass the buck"],
+   ["Someone needs to ___ and lead this project.", "step up to the plate"]
+  ]
+ }
+},
+{
+ "no": 5, "topic": "Công việc",
+ "title_vi": "Lá đơn nghỉ việc của anh Duy", "title_en": "Duy’s Resignation Letter",
+ "story": [
+  "Anh Duy vào công ty năm năm trước, lúc đó chỉ là thực tập sinh. Anh kể: “Hồi ấy chỉ cần [get a foot in the door|1] là anh vui rồi, lương bao nhiêu cũng được.”",
+  "Năm năm, anh từ từ [climb the corporate ladder|2]: nhân viên, trưởng nhóm nhỏ, rồi phó phòng. Nhưng việc càng nhiều, giờ về càng muộn, tối nào cũng tám giờ mới [call it a day|3|ˈkɔːl ɪt ə ˈdeɪ].",
+  "Tháng trước, anh bị giao thêm ba dự án trong khi lương không tăng. Anh bảo đó là [the last straw|4]. Anh viết đơn nghỉ việc ngay tối hôm đó.",
+  "Hôm chia tay, anh cười: “Anh sang công ty khác, đi tìm [greener pastures|5] thôi.” Chị Thảo ôm anh và dặn: nhớ ghé uống cà phê. Tôi thì nghĩ: năm năm nữa, mình sẽ ở đâu nhỉ?"
+ ],
+ "vocab": [
+  {"w": "get a foot in the door", "ipa": "ˌɡet ə ˌfʊt ɪn ðə *ˈdɔːr*",
+   "mean": "có được cơ hội đầu tiên để vào một công ty, một ngành",
+   "lit": "đặt được một chân vào cửa",
+   "vn": "đặt chân vào nghề; có cơ hội bước đầu",
+   "ex": "An internship can help you **get a foot in the door**.",
+   "hook": "người bán hàng chặn chân vào cửa để người ta không đóng sập lại",
+   "trap": "danh từ **foot** số ít; không nói “get the feet in the door”"},
+  {"w": "climb the corporate ladder", "ipa": "ˌklaɪm ðə ˌkɔːrpərət *ˈlæ*dɚ",
+   "mean": "thăng tiến dần trong công ty",
+   "lit": "leo cái thang công ty",
+   "vn": "thăng quan tiến chức; leo từng nấc thang",
+   "ex": "She **climbed the corporate ladder** quickly.",
+   "hook": "mỗi chức vụ là một nấc thang",
+   "trap": "**climb** đọc {klaɪm}, chữ **b** câm; có thể nói ngắn **climb the ladder**"},
+  {"w": "call it a day", "ipa": "ˌkɔːl ɪt ə *ˈdeɪ*",
+   "mean": "nghỉ, dừng làm việc (trong hôm nay)",
+   "lit": "gọi nó là một ngày",
+   "vn": "nghỉ thôi; hôm nay tới đây thôi",
+   "ex": "It’s seven o’clock. Let’s **call it a day**.",
+   "hook": "coi như làm đủ một ngày rồi",
+   "trap": "buổi tối có thể nói **call it a night**; nói về nghỉ hưu cũng dùng được"},
+  {"w": "the last straw", "ipa": "ðə ˌlæst *ˈstrɑː*",
+   "mean": "chuyện cuối cùng làm ai đó hết chịu nổi",
+   "lit": "cọng rơm cuối cùng",
+   "vn": "giọt nước tràn ly",
+   "ex": "When he was late again, it was **the last straw**.",
+   "hook": "câu đầy đủ: cọng rơm cuối cùng làm gãy lưng con lạc đà",
+   "trap": "có **the**; tiếng Việt nói “giọt nước”, tiếng Anh nói “cọng rơm”"},
+  {"w": "greener pastures", "ipa": "ˌɡriːnɚ *ˈpæs*tʃɚz",
+   "mean": "nơi mới (thường là việc mới) được cho là tốt hơn",
+   "lit": "đồng cỏ xanh hơn",
+   "vn": "đất lành chim đậu; tìm bến đỗ mới",
+   "ex": "He left the company for **greener pastures**.",
+   "hook": "gia súc luôn muốn sang đồng cỏ xanh hơn",
+   "trap": "thường đi với **move on to / leave for / seek** + **greener pastures**; số nhiều"}
+ ],
+ "tips": [
+  "Câu liên quan: **the grass is always greener on the other side** = đứng núi này trông núi nọ.",
+  "**Call it a day** chỉ dừng hôm nay; nghỉ hẳn việc thì nói **quit** hoặc **resign**."
+ ],
+ "quiz": {
+  "bank": ["get a foot in the door", "climb the corporate ladder", "call it a day", "the last straw", "greener pastures"],
+  "items": [
+   ["After ten hours of work, we decided to ___.", "call it a day"],
+   ["Many young people leave small towns for ___ in the city.", "greener pastures"],
+   ["Volunteering helped him ___ at the charity.", "get a foot in the door"],
+   ["Losing my keys was ___ after such a bad day.", "the last straw"],
+   ["She doesn’t want to ___. She just wants a quiet life.", "climb the corporate ladder"]
+  ]
+ }
+}
+]

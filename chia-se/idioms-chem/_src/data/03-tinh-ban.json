@@ -1,0 +1,307 @@
+[
+{
+ "no": 11, "topic": "Tình bạn & tình cảm",
+ "title_vi": "Họp lớp sau mười năm", "title_en": "A Class Reunion After Ten Years",
+ "story": [
+  "Mười năm ra trường, lớp cấp ba của tôi tổ chức họp lớp. Ai cũng háo hức [catch up|1] với nhau: ai đã lấy vợ lấy chồng, ai đi nước ngoài, ai mở công ty.",
+  "Tôi ngồi cạnh Khoa. Hai đứa [go way back|2|ɡoʊ ˈweɪ ˈbæk], chơi với nhau từ năm lớp sáu, ngồi chung bàn, bị phạt chung, ăn chung gói xôi.",
+  "Nhóm “ba con mèo” hồi xưa giờ vẫn dính nhau, cả ba cùng làm ngân hàng, cùng mê du lịch. Cô chủ nhiệm cười: “[Birds of a feather flock together|3] mà.”",
+  "Khoa nâng ly: “Mười năm qua, có lúc tao thất nghiệp, có lúc mày thất tình, nhưng mình vẫn bên nhau [through thick and thin|4].” Hai đứa không phải lúc nào cũng [see eye to eye|5], cãi nhau suốt về bóng đá, nhưng chưa bao giờ giận nhau quá một ngày."
+ ],
+ "vocab": [
+  {"w": "catch up", "ipa": "ˌkætʃ *ˈʌp*",
+   "mean": "hàn huyên, kể cho nhau nghe chuyện đã qua",
+   "lit": "đuổi kịp",
+   "vn": "hàn huyên; tâm sự chuyện cũ",
+   "ex": "Let’s have coffee and **catch up** soon.",
+   "hook": "lâu không gặp, phải “đuổi kịp” những gì đã xảy ra với nhau",
+   "trap": "**catch up with someone / on something**; danh từ **a catch-up** = buổi gặp hàn huyên"},
+  {"w": "go way back", "ipa": "ˌɡoʊ ˌweɪ *ˈbæk*",
+   "mean": "quen nhau từ rất lâu",
+   "lit": "đi xa về phía sau",
+   "vn": "chơi với nhau từ thuở nhỏ; bạn nối khố",
+   "ex": "Tom and I **go way back**. We met in kindergarten.",
+   "hook": "tình bạn “đi ngược” về quá khứ rất xa",
+   "trap": "chủ ngữ số nhiều hoặc **I go way back with him**; **way** ở đây = rất"},
+  {"w": "birds of a feather flock together", "ipa": "ˌbɝːdz əv ə ˈfeðɚ ˌflɑːk tə*ˈɡe*ðɚ",
+   "mean": "người giống nhau thì hay chơi với nhau",
+   "lit": "chim cùng loại lông thì bay thành đàn",
+   "vn": "ngưu tầm ngưu, mã tầm mã",
+   "ex": "They both love jazz. **Birds of a feather flock together**.",
+   "hook": "chim cùng loài, cùng màu lông, thì bay chung đàn",
+   "trap": "tiếng Việt “ngưu tầm ngưu” hay có ý chê; tiếng Anh dùng được cả nghĩa trung tính"},
+  {"w": "through thick and thin", "ipa": "θruː ˌθɪk ən *ˈθɪn*",
+   "mean": "dù thuận lợi hay khó khăn",
+   "lit": "qua chỗ rậm và chỗ thưa",
+   "vn": "đồng cam cộng khổ; có phúc cùng hưởng, có hoạ cùng chia",
+   "ex": "She stood by her husband **through thick and thin**.",
+   "hook": "đi qua rừng rậm (thick) lẫn đồi trống (thin) vẫn cùng nhau",
+   "trap": "ba âm {θ}: lưỡi đặt giữa răng; không đổi thứ tự “thin and thick”"},
+  {"w": "see eye to eye", "ipa": "ˌsiː ˌaɪ tu *ˈaɪ*",
+   "mean": "đồng ý, cùng quan điểm",
+   "lit": "nhìn mắt đối mắt",
+   "vn": "đồng quan điểm; tâm đầu ý hợp",
+   "ex": "My parents don’t always **see eye to eye** on money.",
+   "hook": "hai người đứng ngang tầm, nhìn thẳng vào mắt nhau",
+   "trap": "hay dùng phủ định; **see eye to eye with someone on something**"}
+ ],
+ "tips": [
+  "**Go way back** = quen nhau lâu; **catch up** = gặp lại để kể chuyện.",
+  "**See eye to eye** gần nghĩa **on the same page** (bài 1), nhưng thiên về quan điểm cá nhân hơn công việc."
+ ],
+ "quiz": {
+  "bank": ["catch up", "go way back", "birds of a feather flock together", "through thick and thin", "see eye to eye"],
+  "items": [
+   ["My brother and I don’t ___ on politics.", "see eye to eye"],
+   ["We ___. We grew up on the same street.", "go way back"],
+   ["Real friends stay with you ___.", "through thick and thin"],
+   ["It was great to ___ with my old roommate.", "catch up"],
+   ["All his friends are gamers. ___, I guess.", "Birds of a feather flock together"]
+  ]
+ }
+},
+{
+ "no": 12, "topic": "Tình bạn & tình cảm",
+ "title_vi": "Chuyện tình của Khoa", "title_en": "Khoa’s Love Story",
+ "story": [
+  "Hai năm trước, Khoa gặp Ngân ở một lớp học nấu ăn. Hai người [hit it off|1|ˈhɪt ɪt ˈɔːf] ngay buổi đầu: cùng mê phở, cùng ghét rau mùi, nói chuyện tới lúc lớp tắt đèn.",
+  "Lần đầu hẹn Ngân đi cà phê, Khoa nhắn cho tôi: “Tao hồi hộp quá, [butterflies in my stomach|2|ˈbʌtɚflaɪz ɪn maɪ ˈstʌmək] luôn.”",
+  "Ba tháng sau, Khoa đã [head over heels|3] vì Ngân. Cậu ấy học nấu bún bò Huế chỉ vì Ngân thích, dù trước đó chưa bao giờ vào bếp.",
+  "Tháng trước, trên chuyến đi Đà Lạt, Khoa quỳ xuống bên hồ Xuân Hương để [pop the question|4]. Ngân khóc và gật đầu. Tháng sau hai người [tie the knot|5]. Tôi được mời làm phù dâu, còn đang lo không biết mặc áo dài màu gì."
+ ],
+ "vocab": [
+  {"w": "hit it off", "ipa": "ˌhɪt ɪt *ˈɔːf*",
+   "mean": "hợp nhau ngay từ lần đầu gặp",
+   "lit": "đánh trúng nó",
+   "vn": "vừa gặp đã hợp; tâm đầu ý hợp",
+   "ex": "We **hit it off** at the party and talked all night.",
+   "hook": "như hai miếng ghép “trúng” nhau ngay lần đầu",
+   "trap": "**hit** quá khứ vẫn là **hit**; **hit it off with someone**"},
+  {"w": "butterflies in your stomach", "ipa": "ˈbʌtɚflaɪz ɪn jɚ *ˈstʌ*mək",
+   "mean": "cảm giác hồi hộp, nôn nao",
+   "lit": "bướm trong bụng",
+   "vn": "tim đập thình thịch; bồn chồn",
+   "ex": "I always get **butterflies in my stomach** before a speech.",
+   "hook": "cảm giác bụng rộn ràng như có bướm bay",
+   "trap": "thường **have / get butterflies**; **stomach** đọc {ˈstʌmək}, chữ “ch” = {k}"},
+  {"w": "head over heels", "ipa": "ˌhed oʊvɚ *ˈhiːlz*",
+   "mean": "yêu say đắm",
+   "lit": "đầu lộn qua gót chân",
+   "vn": "yêu say đắm; yêu đến mất ăn mất ngủ",
+   "ex": "He’s **head over heels** in love with her.",
+   "hook": "yêu đến mức lộn nhào, đầu chúc xuống",
+   "trap": "thường **be / fall head over heels (in love) with someone**"},
+  {"w": "pop the question", "ipa": "ˌpɑːp ðə *ˈkwes*tʃən",
+   "mean": "cầu hôn",
+   "lit": "bật ra câu hỏi",
+   "vn": "ngỏ lời cầu hôn",
+   "ex": "He **popped the question** on the beach.",
+   "hook": "“câu hỏi” ở đây là “Em lấy anh nhé?”",
+   "trap": "có **the**; **question** đọc {ˈkwestʃən}"},
+  {"w": "tie the knot", "ipa": "ˌtaɪ ðə *ˈnɑːt*",
+   "mean": "kết hôn",
+   "lit": "thắt cái nút",
+   "vn": "nên duyên vợ chồng; se duyên",
+   "ex": "They **tied the knot** last spring.",
+   "hook": "nhiều nền văn hoá có nghi lễ buộc dây cổ tay cho cô dâu chú rể; tiếng Việt cũng có “se duyên”",
+   "trap": "**knot** đọc {nɑːt}, chữ **k** câm, giống **not**"}
+ ],
+ "tips": [
+  "Thứ tự một chuyện tình: **hit it off** → **head over heels** → **pop the question** → **tie the knot**.",
+  "**Butterflies** dùng được cho mọi lúc hồi hộp: phỏng vấn, thi, lên sân khấu."
+ ],
+ "quiz": {
+  "bank": ["hit it off", "butterflies in your stomach", "head over heels", "pop the question", "tie the knot"],
+  "items": [
+   ["My parents ___ in 1995.", "tied the knot"],
+   ["He’s planning to ___ at dinner tonight.", "pop the question"],
+   ["The two puppies ___ immediately.", "hit it off"],
+   ["She fell ___ in love with a French artist.", "head over heels"],
+   ["Before my first flight, I had ___.", "butterflies in my stomach"]
+  ]
+ }
+},
+{
+ "no": 13, "topic": "Tình bạn & tình cảm",
+ "title_vi": "Hai chị em giận nhau", "title_en": "When Sisters Fight",
+ "story": [
+  "Bông mượn chiếc váy mới của tôi đi dự tiệc mà không hỏi, còn làm dính nước sốt. Tôi bực mình nói nặng lời. Mấy hôm nay Bông cứ bật nhạc to lúc tôi làm việc, thật [get on my nerves|1|ˌɡet ɑːn maɪ ˈnɝːvz].",
+  "Hai chị em [gave each other the cold shoulder|2|ɡeɪv ˌiːtʃ ˌʌðɚ ðə ˌkoʊld ˈʃoʊldɚ] suốt ba ngày: ăn cơm không nói, đi ngang nhau không nhìn.",
+  "Mẹ chịu hết nổi, gọi cả hai vào bếp: “Có gì thì nói ra cho hết để [clear the air|3]. Chị em ruột mà giận nhau thế à?”",
+  "Bông xin lỗi trước và hứa giặt khô cái váy. Tôi cũng xin lỗi vì đã nói nặng. Hai chị em quyết định [bury the hatchet|4] bằng một tô bún riêu. Chuyện cái váy giờ đã là [water under the bridge|5]."
+ ],
+ "vocab": [
+  {"w": "get on your nerves", "ipa": "ˌɡet ɑːn jɚ *ˈnɝːvz*",
+   "mean": "làm ai đó bực mình",
+   "lit": "đứng lên dây thần kinh của bạn",
+   "vn": "chọc tức; làm ngứa mắt, ngứa tai",
+   "ex": "That noise is **getting on my nerves**.",
+   "hook": "giẫm lên dây thần kinh thì ai cũng khó chịu",
+   "trap": "chủ ngữ là người/vật gây bực: “**He** gets on my nerves”; **nerves** số nhiều"},
+  {"w": "give the cold shoulder", "ipa": "ˌɡɪv ðə ˌkoʊld *ˈʃoʊl*dɚ",
+   "mean": "lạnh nhạt, phớt lờ ai đó",
+   "lit": "đưa cái vai lạnh",
+   "vn": "lạnh nhạt; ngó lơ",
+   "ex": "After the argument, she **gave me the cold shoulder**.",
+   "hook": "quay vai về phía người ta thay vì quay mặt",
+   "trap": "cấu trúc **give someone the cold shoulder**; bị lạnh nhạt thì **get the cold shoulder**"},
+  {"w": "clear the air", "ipa": "ˌklɪr ði *ˈer*",
+   "mean": "nói chuyện thẳng thắn để hết hiểu lầm",
+   "lit": "làm sạch không khí",
+   "vn": "nói cho ra lẽ; giải toả hiểu lầm",
+   "ex": "We had a long talk to **clear the air**.",
+   "hook": "sau cơn bão, không khí trong lành hơn",
+   "trap": "dùng khi đã có căng thẳng; không dùng nghĩa đen “lọc không khí” trong ngữ cảnh này"},
+  {"w": "bury the hatchet", "ipa": "ˌberi ðə *ˈhæ*tʃɪt",
+   "mean": "làm lành, thôi thù hằn",
+   "lit": "chôn cái rìu",
+   "vn": "làm lành; bỏ qua hiềm khích",
+   "ex": "The two neighbors finally **buried the hatchet**.",
+   "hook": "theo một truyền thống của người bản địa Bắc Mỹ, chôn rìu chiến là dấu hiệu hoà bình",
+   "trap": "**bury** đọc {ˈberi} như **berry**, không đọc “bu-ry”"},
+  {"w": "water under the bridge", "ipa": "ˌwɑːtɚ ˌʌndɚ ðə *ˈbrɪdʒ*",
+   "mean": "chuyện cũ đã qua, không còn quan trọng",
+   "lit": "nước chảy dưới cầu",
+   "vn": "chuyện đã qua thì cho qua; nước chảy qua cầu",
+   "ex": "Don’t worry about last year. It’s **water under the bridge**.",
+   "hook": "nước đã chảy qua cầu thì không quay lại",
+   "trap": "dùng sau động từ **be**: “It’s water under the bridge”"}
+ ],
+ "tips": [
+  "Trình tự làm lành: **clear the air** (nói cho ra lẽ) → **bury the hatchet** (làm lành) → **water under the bridge** (cho qua).",
+  "**Get on your nerves** dùng cho bực bội nhẹ; giận dữ hơn xem bài 19."
+ ],
+ "quiz": {
+  "bank": ["get on your nerves", "give the cold shoulder", "clear the air", "bury the hatchet", "water under the bridge"],
+  "items": [
+   ["My coworker’s loud phone calls really ___.", "get on my nerves"],
+   ["We had a fight years ago, but it’s ___ now.", "water under the bridge"],
+   ["It’s time for the two brothers to ___.", "bury the hatchet"],
+   ["Why is everyone giving me ___? What did I do?", "the cold shoulder"],
+   ["The manager called a meeting to ___.", "clear the air"]
+  ]
+ }
+},
+{
+ "no": 14, "topic": "Tình bạn & tình cảm",
+ "title_vi": "Đám giỗ ở nhà nội", "title_en": "A Memorial Day at Grandpa’s House",
+ "story": [
+  "Đám giỗ ông cố, cả họ tụ về nhà nội ở Long An. Ba tôi và chú Út đứng cạnh nhau, ai cũng bảo hai anh em [like two peas in a pod|1]: cùng cái mũi to, cùng tiếng cười khà khà.",
+  "Con trai chú Út mới mười tuổi đã vẽ rất đẹp, giống hệt chú hồi nhỏ. Bà nội cười: “[The apple doesn’t fall far from the tree|2].” Mà nhà mình thì tài vẽ [runs in the family|3|ˈrʌnz ɪn ðə ˈfæməli], từ ông nội đến cháu.",
+  "Anh Tín, con bác Hai, là [black sheep|4] của dòng họ: bỏ học đại học, đi phượt khắp nơi, mấy năm không về giỗ. Năm nay anh bất ngờ xuất hiện, mang theo một xấp ảnh đẹp chụp khắp ba miền.",
+  "Bác Hai giận lắm, nhưng rồi vẫn ôm con. Bà nội nói với tôi: “Giận thì giận, chứ [blood is thicker than water|5], con à.” Bữa giỗ năm đó là bữa đông vui nhất."
+ ],
+ "vocab": [
+  {"w": "like two peas in a pod", "ipa": "laɪk ˌtuː ˌpiːz ɪn ə *ˈpɑːd*",
+   "mean": "giống nhau như đúc",
+   "lit": "như hai hạt đậu trong một quả",
+   "vn": "giống nhau như hai giọt nước; như đúc",
+   "ex": "The twins are **like two peas in a pod**.",
+   "hook": "các hạt đậu Hà Lan trong một quả trông y hệt nhau",
+   "trap": "tiếng Việt nói “hai giọt nước”, tiếng Anh nói “hai hạt đậu”"},
+  {"w": "the apple doesn’t fall far from the tree", "ipa": "ði ˈæpəl ˌdʌzənt ˌfɑːl ˈfɑːr frəm ðə *ˈtriː*",
+   "mean": "con cái thường giống cha mẹ",
+   "lit": "quả táo không rơi xa cây",
+   "vn": "con nhà tông không giống lông cũng giống cánh",
+   "ex": "Her dad is a doctor too. **The apple doesn’t fall far from the tree**.",
+   "hook": "quả rơi ngay gốc cây mẹ",
+   "trap": "dùng cả khen lẫn chê; có thể nói ngắn “the apple never falls far…”"},
+  {"w": "run in the family", "ipa": "ˌrʌn ɪn ðə *ˈfæ*məli",
+   "mean": "(tài năng, bệnh, tính cách) có ở nhiều người trong gia đình",
+   "lit": "chạy trong gia đình",
+   "vn": "di truyền; cha truyền con nối",
+   "ex": "Musical talent **runs in the family**.",
+   "hook": "như dòng nước chạy qua các thế hệ",
+   "trap": "chủ ngữ là đặc điểm: “Tall height **runs** in our family”, chia **runs**"},
+  {"w": "black sheep", "ipa": "ˌblæk *ˈʃiːp*",
+   "mean": "người khác biệt, bị xem là “cá biệt” trong gia đình hay nhóm",
+   "lit": "con cừu đen",
+   "vn": "con sâu làm rầu nồi canh; đứa con cá biệt",
+   "ex": "He was the **black sheep** of the family.",
+   "hook": "cừu đen hiếm, len không nhuộm được, nên bị coi kém giá trị",
+   "trap": "thường **the black sheep of the family**; ý chê nhưng đôi khi nói vui"},
+  {"w": "blood is thicker than water", "ipa": "ˌblʌd ɪz ˌθɪkɚ ðən *ˈwɑː*tɚ",
+   "mean": "tình thân ruột thịt quan trọng hơn mọi quan hệ khác",
+   "lit": "máu đặc hơn nước",
+   "vn": "một giọt máu đào hơn ao nước lã",
+   "ex": "She forgave her brother. **Blood is thicker than water**.",
+   "hook": "tiếng Việt và tiếng Anh cùng dùng hình ảnh máu và nước",
+   "trap": "**blood** đọc {blʌd} như **mud**, không phải “blút”"}
+ ],
+ "tips": [
+  "**Run in the family** dùng cho đặc điểm; **the apple doesn’t fall far from the tree** nói về một người con cụ thể.",
+  "**Blood is thicker than water** gần như dịch thẳng câu “một giọt máu đào hơn ao nước lã”."
+ ],
+ "quiz": {
+  "bank": ["like two peas in a pod", "the apple doesn’t fall far from the tree", "run in the family", "black sheep", "blood is thicker than water"],
+  "items": [
+   ["Heart disease ___, so I check my health often.", "runs in the family"],
+   ["My cousin is the ___ of the family. He never calls anyone.", "black sheep"],
+   ["Mom and Aunt Lan look ___.", "like two peas in a pod"],
+   ["He’s lazy, just like his father. ___.", "The apple doesn’t fall far from the tree"],
+   ["In the end, he helped his brother, because ___.", "blood is thicker than water"]
+  ]
+ }
+},
+{
+ "no": 15, "topic": "Tình bạn & tình cảm",
+ "title_vi": "Ngày chuyển nhà", "title_en": "Moving Day",
+ "story": [
+  "Tôi thuê được căn phòng mới gần công ty. Ngày chuyển nhà, Khoa có mặt từ sáu giờ sáng để [lend a hand|1|ˈlend ə ˈhænd], dù hôm đó là ngày nghỉ duy nhất của cậu ấy.",
+  "Khoa còn [went out of his way|2|ˈwent ˌaʊt əv hɪz ˈweɪ] mượn chiếc xe tải nhỏ của chú mình, chạy ba chuyến từ Gò Vấp sang quận Bảy.",
+  "Tối đó, ngồi giữa đống thùng các-tông, tôi kể chuyện vừa chia tay người yêu. Khoa không khuyên gì nhiều, chỉ ngồi nghe tới khuya. Những lúc buồn, Khoa luôn là [a shoulder to cry on|3].",
+  "Trước khi về, cậu ấy bảo: “Có chuyện gì cứ gọi, tao luôn [have your back|4].” Tôi nhớ câu mẹ hay dặn: [a friend in need is a friend indeed|5]. Có một người bạn như Khoa, tôi thấy mình giàu lắm."
+ ],
+ "vocab": [
+  {"w": "lend a hand", "ipa": "ˌlend ə *ˈhænd*",
+   "mean": "giúp một tay",
+   "lit": "cho mượn một bàn tay",
+   "vn": "giúp một tay; chung tay",
+   "ex": "Can you **lend me a hand** with these boxes?",
+   "hook": "tiếng Việt cũng nói “giúp một tay”",
+   "trap": "**lend someone a hand (with something)**; quá khứ **lent**"},
+  {"w": "go out of your way", "ipa": "ˌɡoʊ ˌaʊt əv jɚ *ˈweɪ*",
+   "mean": "cố gắng đặc biệt, chịu phiền để giúp ai",
+   "lit": "đi lệch khỏi đường của mình",
+   "vn": "chịu khó, chịu phiền vì người khác",
+   "ex": "The hotel staff **went out of their way** to help us.",
+   "hook": "phải đi vòng, rẽ khỏi lối mình định đi",
+   "trap": "theo sau là **to + V**: “went out of her way **to help**”"},
+  {"w": "a shoulder to cry on", "ipa": "ə ˌʃoʊldɚ tə *ˈkraɪ* ɑːn",
+   "mean": "người lắng nghe và an ủi lúc buồn",
+   "lit": "một bờ vai để khóc",
+   "vn": "bờ vai để tựa; chỗ dựa tinh thần",
+   "ex": "When I failed the exam, my sister was **a shoulder to cry on**.",
+   "hook": "tựa đầu vào vai ai đó mà khóc",
+   "trap": "có giới từ **on** ở cuối; thường **need / be / offer a shoulder to cry on**"},
+  {"w": "have your back", "ipa": "ˌhæv jɚ *ˈbæk*",
+   "mean": "luôn ủng hộ, bảo vệ ai",
+   "lit": "giữ lưng cho bạn",
+   "vn": "luôn ở phía sau ủng hộ; có tao đây",
+   "ex": "Don’t worry. I **have your back**.",
+   "hook": "trong chiến đấu, người đồng đội canh phía sau lưng bạn",
+   "trap": "thân mật; Mỹ hay nói **I’ve got your back**"},
+  {"w": "a friend in need is a friend indeed", "ipa": "ə ˌfrend ɪn ˈniːd ɪz ə ˌfrend ɪn*ˈdiːd*",
+   "mean": "người bạn giúp mình lúc khó khăn mới là bạn thật",
+   "lit": "người bạn lúc cần là người bạn thật sự",
+   "vn": "hoạn nạn mới biết bạn hiền",
+   "ex": "He drove me to the hospital at 3 a.m. **A friend in need is a friend indeed**.",
+   "hook": "**need** và **indeed** vần với nhau",
+   "trap": "dùng nguyên câu như tục ngữ, không đổi thì"}
+ ],
+ "tips": [
+  "**Lend a hand** = giúp việc cụ thể; **have your back** = ủng hộ lâu dài.",
+  "**Go out of your way** + **to V**: nhấn mạnh người giúp đã chịu phiền."
+ ],
+ "quiz": {
+  "bank": ["lend a hand", "go out of your way", "a shoulder to cry on", "have your back", "a friend in need is a friend indeed"],
+  "items": [
+   ["If anyone criticizes you, I’ll ___.", "have your back"],
+   ["He ___ to make the new student feel welcome.", "went out of his way"],
+   ["The neighbors came to ___ after the flood.", "lend a hand"],
+   ["You helped me when I was sick. ___!", "A friend in need is a friend indeed"],
+   ["After the breakup, she needed ___.", "a shoulder to cry on"]
+  ]
+ }
+}
+]
