@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đi một ngày đàng, học một sàng khôn · Nguyen Phan</title>
+<meta name="description" content="Hoạt hình cho bé: Sọ Dừa, Dế Cốm, Cậu Cóc, Chim Khế, Chú Cuội bay khắp Việt Nam, mỗi tập một câu tục ngữ.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<style>
+  @font-face { font-family: "Baloo2"; src: url("Baloo2.ttf") format("truetype"); font-weight: 400 800; }
+  :root { --cream:#fff6e0; --red:#c8402c; --gold:#e9a520; --ink:#3b2a1a; --navy:#24456b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Baloo2", system-ui, sans-serif; color:var(--ink);
+         background: radial-gradient(circle at 50% 0%, #fffbef 0%, var(--cream) 55%, #f7e3b5 100%); min-height:100vh; }
+  header { text-align:center; padding:28px 16px 8px; }
+  h1 { margin:0; font-size:clamp(28px,5vw,52px); line-height:1.05; color:var(--red); font-weight:800; }
+  h1 span { display:block; color:var(--gold); text-shadow:0 2px 0 #9a5d10; }
+  .tag { display:inline-block; margin-top:12px; background:var(--navy); color:#fff; padding:4px 16px;
+         border-radius:999px; font-weight:700; font-size:16px; }
+  .new { background:var(--red); color:#fff; border-radius:999px; padding:0 10px; font-size:13px; margin-left:8px; vertical-align:middle; }
+  main { max-width:1040px; margin:0 auto; padding:16px; }
+  .player { background:#000; border-radius:18px; overflow:hidden; border:4px solid var(--ink);
+            box-shadow:0 10px 0 rgba(59,42,26,.18); }
+  .player iframe { display:block; width:100%; aspect-ratio:16/9; border:0; background:#000; }
+  .back { position:absolute; left:16px; top:16px; background:#fff; color:var(--ink); border:2px solid var(--ink);
+          border-radius:999px; padding:2px 14px; font-weight:700; text-decoration:none; font-size:15px; }
+  header { position:relative; }
+  .info { display:grid; grid-template-columns: 1.3fr 1fr; gap:18px; margin-top:22px; }
+  .card { background:#fff; border:3px solid var(--ink); border-radius:16px; padding:16px 20px; }
+  .card h2 { margin:0 0 6px; font-size:22px; color:var(--red); }
+  .card p { margin:6px 0; line-height:1.5; font-size:16px; }
+  .proverb { font-weight:800; color:var(--navy); font-size:19px; }
+  .cast img { width:100%; border-radius:10px; }
+  .dl { display:inline-block; margin-top:8px; background:var(--gold); color:var(--ink); font-weight:800;
+        text-decoration:none; padding:6px 16px; border-radius:10px; border:2px solid var(--ink); }
+  .list h2 { font-size:26px; color:var(--red); margin:30px 0 12px; }
+  .eps { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:16px; }
+  .ep { display:block; text-decoration:none; color:inherit; background:#fff; border:3px solid var(--ink);
+        border-radius:16px; overflow:hidden; transition:transform .15s; }
+  .ep:hover { transform:translateY(-3px); }
+  .ep img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-bottom:3px solid var(--ink); }
+  .ep .t { padding:8px 14px 12px; }
+  .ep b { display:block; font-size:19px; }
+  .ep small { font-size:14px; opacity:.8; }
+  .ep.on { outline:4px solid var(--gold); outline-offset:-1px; }
+  .ep.on .t::after { content:"Đang xem"; display:inline-block; margin-top:4px; background:var(--gold); border-radius:999px;
+        padding:0 10px; font-size:13px; font-weight:800; }
+  footer { text-align:center; font-size:14px; opacity:.7; padding:24px 16px 32px; }
+  @media (max-width:760px) { .info { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="../">← Chia sẻ</a>
+  <h1>Đi một ngày đàng<span>học một sàng khôn</span></h1>
+  <div class="tag" id="tag"></div>
+</header>
+<main>
+  <div class="player">
+    <iframe id="vid" title="Đi một ngày đàng, học một sàng khôn"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div class="info">
+    <div class="card">
+      <h2 id="ttl"></h2>
+      <p id="sum"></p>
+      <p id="provline">Bài học của tập: <span class="proverb" id="prov"></span></p>
+      <a class="dl" id="dl" target="_blank" rel="noopener">▶ Xem trên YouTube</a>
+    </div>
+    <div class="card cast">
+      <h2>Các nhân vật</h2>
+      <img src="dan-nhan-vat.png" alt="Sọ Dừa, Dế Cốm, Cậu Cóc, Chim Khế, Chú Cuội, Ông Bụt">
+      <p>Sọ Dừa · Dế Cốm · Cậu Cóc · Chim Khế · Chú Cuội · Ông Bụt</p>
+      <p id="guest"></p>
+    </div>
+  </div>
+  <section class="list">
+    <h2>Các tập phim</h2>
+    <div class="eps" id="eps"></div>
+  </section>
+</main>
+<footer>Hoạt hình cho bé · Kênh YouTube <a href="https://www.youtube.com/@thainguyenfan" target="_blank" rel="noopener">@thainguyenfan</a></footer>
+<script>
+// Tập mới nhất đặt đầu danh sách và được phát mặc định.
+// Thêm tập mới: chèn một mục vào đầu mảng, yt = mã video YouTube (phần sau watch?v=).
+const EPS = [
+  { n: 3, yt: "55atQ6ezBC4", name: "Hạt cơm biết khóc", len: "khoảng 4 phút 20 giây",
+    proverb: "", guest: "", sum: "" },
+  { n: 2, yt: "nhHWwsPU5kQ", name: "Chợ gì mà nổi?", len: "khoảng 4 phút 20 giây",
+    proverb: "Muốn biết phải hỏi, muốn giỏi phải học", guest: "",
+    sum: "Chim Khế đưa cả nhóm tới chợ nổi Cái Răng lúc bình minh. Dế Cốm nhận đi mua khế nhưng nhất định không chịu hỏi đường: xuồng xoay vòng vòng, nghe nhầm lời Cuội, lạc giữa trăm chiếc ghe rồi mua phải… “khế vua” đầy gai! May mà Sọ Dừa biết mở miệng hỏi Cô Ba." },
+  { n: 1, yt: "FXFeZAyaNuU", name: "Chuyến bay đầu tiên", len: "khoảng 4 phút",
+    proverb: "Tốt gỗ hơn tốt nước sơn", guest: "",
+    sum: "Chú Cuội từ cung trăng rơi xuống Làng Dừa, tuyên bố: “Chim Thần chỉ chở người đẹp nhất!”. Thế là cả làng lao vào cuộc thi làm đẹp: sơn vàng, chà mỡ, cắm lông gà… Nhưng một trận mưa bất ngờ sẽ cho mọi người thấy điều gì mới thật sự quý." },
+];
+const thumb = e => `https://i.ytimg.com/vi/${e.yt}/hqdefault.jpg`;
+const $ = id => document.getElementById(id);
+function show(n, play) {
+  const e = EPS.find(x => x.n === n) || EPS[0];
+  $("tag").innerHTML = `Tập ${e.n} · ${e.name}` + (e === EPS[0] ? '<span class="new">MỚI</span>' : "");
+  $("vid").src = `https://www.youtube-nocookie.com/embed/${e.yt}?rel=0&playsinline=1${play ? "&autoplay=1" : ""}`;
+  $("ttl").textContent = `Nội dung tập ${e.n}`;
+  $("sum").textContent = e.sum || "Cùng xem nhóm bạn gặp chuyện gì ở tập này nhé!";
+  $("prov").textContent = e.proverb;
+  $("provline").hidden = !e.proverb;
+  $("dl").href = `https://www.youtube.com/watch?v=${e.yt}`;
+  $("guest").textContent = e.guest;
+  $("eps").innerHTML = EPS.map(x => `<a class="ep${x.n === e.n ? " on" : ""}" href="#tap-${x.n}" data-n="${x.n}">
+      <img src="${thumb(x)}" alt="Tập ${x.n}" loading="lazy"><div class="t"><b>Tập ${x.n} · ${x.name}</b>
+      <small>${x.proverb || x.len}</small></div></a>`).join("");
+}
+$("eps").addEventListener("click", ev => {
+  const a = ev.target.closest(".ep"); if (!a) return;
+  ev.preventDefault(); history.replaceState(null, "", a.getAttribute("href"));
+  show(+a.dataset.n, true); window.scrollTo({ top: 0, behavior: "smooth" });
+});
+const m = location.hash.match(/tap-(\d+)/);
+show(m ? +m[1] : EPS[0].n, false);
+</script>
+</body>
+</html>
