@@ -1,0 +1,438 @@
+# Chặng 0 · Nhập môn · Bài 2–6
+LV = 'Nhập môn'
+
+LESSONS = [
+# ---------------------------------------------------------------- Bài 2
+{
+ 'no': 2, 'slug': 'phu-am-dau-1', 'title': 'Phụ âm đầu (1): bật hơi', 'bg': 'b p',
+ 'level': LV, 'goal': 'phân biệt b–p, d–t, g–k',
+ 'lead': 'Tiếng Hoa có 21 phụ âm đầu. Bài này học 11 âm đầu tiên, phần lớn có sẵn trong tiếng Việt. Chìa khoá duy nhất là chuyện “bật hơi”: b và p khác nhau không phải ở môi, mà ở luồng hơi.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Thử ngay với một tờ giấy',
+   'b': [
+    ('p', 'Cầm một tờ giấy mỏng trước miệng, đọc ‹bā› rồi ‹pā›. Với ‹pā› tờ giấy phải rung lên vì có một luồng hơi mạnh bật ra. Đó là toàn bộ khác biệt giữa sáu âm sau:'),
+    ('tbl', ['Không bật hơi', 'Bật hơi', 'Ví dụ'], [
+      ['‹b› ≈ “p” nhẹ, như “pin” tiếng Việt', '‹p› = p + luồng hơi', '«八» ‹bā› tám · «怕» ‹pà› sợ'],
+      ['‹d› ≈ “t” tiếng Việt', '‹t› ≈ “th” tiếng Việt', '«大» ‹dà› to · «他» ‹tā› anh ấy'],
+      ['‹g› ≈ “c, k” tiếng Việt', '‹k› = k + luồng hơi', '«哥» ‹gē› anh trai · «看» ‹kàn› nhìn'],
+    ]),
+    ('note', '**Bẫy lớn nhất:** chữ ‹b›, ‹d› trong pinyin <strong>không</strong> phải b, đ tiếng Việt. B, đ tiếng Việt là âm hữu thanh, “nặng” hơn. Hãy đọc ‹d› như “t” trong “tôi”, còn ‹t› như “th” trong “thôi”.'),
+    ('tip', 'Tiếng Việt đã có sẵn cặp “t” và “th”, chính là ‹d› và ‹t›. Lấy cảm giác của cặp này áp sang ‹b›–‹p› và ‹g›–‹k›.'),
+   ]},
+  {'k': 'Phần 2', 'h': 'Năm âm còn lại: dễ',
+   'b': [
+    ('words', [
+      ('妈', 'mā', 'ma', 'mẹ', '‹m› như tiếng Việt'),
+      ('飞', 'fēi', 'phi', 'bay', '‹f› = ph'),
+      ('你', 'nǐ', 'nhĩ', 'bạn, anh, chị', '‹n› như tiếng Việt'),
+      ('来', 'lái', 'lai', 'đến', '‹l› như tiếng Việt'),
+      ('好', 'hǎo', 'hảo', 'tốt', '‹h› ≈ **kh** tiếng Việt, cọ ở cuống họng'),
+      ('喝', 'hē', 'hát', 'uống', '‹h› + ‹e›: ≈ “khưa”'),
+    ]),
+    ('tip', '‹h› tiếng Hoa cọ sát ở cuống lưỡi, nghe giống “kh” hơn là “h” tiếng Việt. ‹hǎo› nghe gần như “khảo”.'),
+   ]},
+  {'k': 'Phần 3', 'h': 'Mười một âm và những chữ quen',
+   'b': [
+    ('words', [
+      ('爸爸', 'bàba', 'bá bá', 'bố'),
+      ('朋友', 'péngyou', 'bằng hữu', 'bạn bè'),
+      ('跑', 'pǎo', 'bào', 'chạy'),
+      ('饭', 'fàn', 'phạn', 'cơm'),
+      ('弟弟', 'dìdi', 'đệ đệ', 'em trai'),
+      ('太', 'tài', 'thái', 'quá, lắm'),
+      ('男', 'nán', 'nam', 'nam, đàn ông'),
+      ('老', 'lǎo', 'lão', 'già, cũ'),
+      ('高', 'gāo', 'cao', 'cao'),
+      ('口', 'kǒu', 'khẩu', 'miệng'),
+    ]),
+    ('h3', 'Mẹo Hán-Việt cho phụ âm'),
+    ('list', [
+      'Hán-Việt **ph** → thường là ‹f›: «方» ⟨phương⟩ ‹fāng›, «法» ⟨pháp⟩ ‹fǎ›, «风» ⟨phong⟩ ‹fēng›.',
+      'Hán-Việt **kh** → thường là ‹k› hoặc ‹q›: «开» ⟨khai⟩ ‹kāi›, «看» ⟨khán⟩ ‹kàn›, «去» ⟨khứ⟩ ‹qù›.',
+      'Hán-Việt **th** → hay là ‹t›: «天» ⟨thiên⟩ ‹tiān›, «太» ⟨thái⟩ ‹tài›, «他» ⟨tha⟩ ‹tā›.',
+    ]),
+   ]},
+  {'k': 'Phần 4', 'h': 'Cặp tối thiểu: chỉ khác hơi',
+   'b': [
+    ('tbl', ['Không bật hơi', 'Bật hơi', 'Nghĩa'], [
+      ['«饱» ‹bǎo›', '«跑» ‹pǎo›', 'no · chạy'],
+      ['«肚» ‹dù›', '«兔» ‹tù›', 'bụng · con thỏ'],
+      ['«大» ‹dà›', '«踏» ‹tà›', 'to · giẫm'],
+      ['«哥» ‹gē›', '«科» ‹kē›', 'anh trai · khoa'],
+      ['«贵» ‹guì›', '«愧» ‹kuì›', 'đắt · hổ thẹn'],
+    ]),
+   ]},
+  {'k': 'Luyện tai', 'h': 'Nghe một chữ, đoán phụ âm',
+   'b': [('game', '', 'Máy đọc một chữ. Bạn chọn phụ âm đầu. Hãy chú ý luồng hơi.')]},
+ ],
+ 'game': {'opts': ['b', 'p', 'd', 't', 'g', 'k'], 'items': [
+   ['八', 'bā', 0, 'tám'], ['爸', 'bà', 0, 'bố'], ['饱', 'bǎo', 0, 'no'], ['跑', 'pǎo', 1, 'chạy'], ['怕', 'pà', 1, 'sợ'], ['朋', 'péng', 1, 'bạn'],
+   ['大', 'dà', 2, 'to'], ['弟', 'dì', 2, 'em trai'], ['肚', 'dù', 2, 'bụng'], ['他', 'tā', 3, 'anh ấy'], ['太', 'tài', 3, 'quá'], ['兔', 'tù', 3, 'thỏ'],
+   ['哥', 'gē', 4, 'anh trai'], ['高', 'gāo', 4, 'cao'], ['贵', 'guì', 4, 'đắt'], ['看', 'kàn', 5, 'nhìn'], ['口', 'kǒu', 5, 'miệng'], ['科', 'kē', 5, 'khoa']]},
+ 'quiz': [
+  {'title': 'Nghe và chọn', 'hint': 'Bấm loa, nghe rồi chọn phụ âm đầu.', 'items': [
+    ('Chữ này bắt đầu bằng?', '‹b›', ['‹p›'], '饱 bǎo: không bật hơi.', '饱'),
+    ('Chữ này bắt đầu bằng?', '‹t›', ['‹d›'], '兔 tù: có luồng hơi mạnh.', '兔'),
+    ('Chữ này bắt đầu bằng?', '‹k›', ['‹g›'], '口 kǒu: k bật hơi.', '口'),
+    ('Chữ này bắt đầu bằng?', '‹h›', ['‹f›', '‹k›'], '喝 hē: h cọ ở cuống họng, giống kh.', '喝'),
+  ]},
+  {'title': 'Hiểu quy tắc', 'items': [
+    ('Pinyin ‹d› đọc gần với âm tiếng Việt nào nhất?', 't', ['đ', 'd', 'th'], 'd không bật hơi, giống t trong “tôi”.'),
+    ('Pinyin ‹t› đọc gần với âm tiếng Việt nào nhất?', 'th', ['t', 'đ'], 't bật hơi, giống th trong “thôi”.'),
+    ('Pinyin ‹h› nghe giống âm tiếng Việt nào?', 'kh', ['h', 'g'], 'h tiếng Hoa cọ sát ở cuống lưỡi như kh.'),
+    ('«风» Hán-Việt là ⟨phong⟩. Phụ âm đầu tiếng Hoa có lẽ là?', '‹f›', ['‹p›', '‹b›'], 'Hán-Việt ph thường ứng với f: fēng.'),
+    ('«饱» ‹bǎo› nghĩa là no, còn «跑» ‹pǎo› nghĩa là?', 'chạy', ['no', 'ôm'], 'Chỉ khác luồng hơi mà nghĩa khác hẳn.'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 3
+{
+ 'no': 3, 'slug': 'phu-am-dau-2', 'title': 'Phụ âm đầu (2): ba bộ ba', 'bg': 'zh',
+ 'level': LV, 'goal': 'phân biệt z–zh, c–ch, s–sh, j–q–x',
+ 'lead': 'Mười âm còn lại xếp thành ba bộ: j q x (mặt lưỡi), zh ch sh r (uốn lưỡi) và z c s (đầu lưỡi). Người miền Nam phân biệt tr với ch, s với x sẽ thấy rất quen.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Bộ uốn lưỡi: zh ch sh r',
+   'b': [
+    ('p', 'Cong đầu lưỡi lên chạm vòm miệng phía sau lợi trên, như khi nói “tr” và “s” giọng chuẩn (không phải giọng Hà Nội).'),
+    ('words', [
+      ('中', 'zhōng', 'trung', 'giữa', '‹zh› ≈ **tr** uốn lưỡi, không bật hơi'),
+      ('吃', 'chī', 'cật', 'ăn', '‹ch› ≈ **tr** + luồng hơi. Không phải ch tiếng Việt!'),
+      ('是', 'shì', 'thị', 'là', '‹sh› ≈ **s** uốn lưỡi'),
+      ('人', 'rén', 'nhân', 'người', '‹r› ≈ **r** uốn lưỡi không rung, gần “d” giọng Bắc'),
+      ('茶', 'chá', 'trà', 'trà'),
+      ('书', 'shū', 'thư', 'sách'),
+      ('热', 'rè', 'nhiệt', 'nóng'),
+      ('这', 'zhè', 'giá', 'này'),
+    ]),
+    ('note', '**Bẫy:** ‹ch› của pinyin <strong>không</strong> đọc như “ch” tiếng Việt. Nó là “tr” bật hơi: ‹chá› (trà) nghe giống “thra” với đầu lưỡi cong.'),
+    ('tip', 'Hán-Việt **tr** thường ứng với ‹zh› hoặc ‹ch›: «中» ⟨trung⟩ ‹zhōng›, «茶» ⟨trà⟩ ‹chá›, «知» ⟨tri⟩ ‹zhī›. Chữ có Hán-Việt **nh** hay ứng với ‹r›: «人» ⟨nhân⟩ ‹rén›, «日» ⟨nhật⟩ ‹rì›, «热» ⟨nhiệt⟩ ‹rè›.'),
+   ]},
+  {'k': 'Phần 2', 'h': 'Bộ đầu lưỡi: z c s',
+   'b': [
+    ('p', 'Đầu lưỡi đặt phẳng sau răng cửa dưới, không cong. ‹s› chính là “x” tiếng Việt. ‹z› là “ts” (như “pizza”), ‹c› là “ts” có bật hơi.'),
+    ('words', [
+      ('在', 'zài', 'tại', 'ở', '‹z› ≈ ts'),
+      ('早', 'zǎo', 'tảo', 'sớm'),
+      ('菜', 'cài', 'thái', 'món ăn, rau', '‹c› ≈ ts + hơi. Không phải k!'),
+      ('从', 'cóng', 'tòng', 'từ (nơi nào)'),
+      ('三', 'sān', 'tam', 'ba', '‹s› = x tiếng Việt'),
+      ('四', 'sì', 'tứ', 'bốn'),
+    ]),
+    ('note', '**Bẫy:** ‹c› không bao giờ đọc là “k”. ‹cài› (món ăn) nghe như “tsai”.'),
+    ('tip', 'Hán-Việt **t** và **th** hay ứng với bộ này: «在» ⟨tại⟩ ‹zài›, «早» ⟨tảo⟩ ‹zǎo›, «菜» ⟨thái⟩ ‹cài›, «三» ⟨tam⟩ ‹sān›.'),
+   ]},
+  {'k': 'Phần 3', 'h': 'Bộ mặt lưỡi: j q x',
+   'b': [
+    ('p', 'Mặt lưỡi áp lên vòm cứng, miệng dẹt như đang cười. Ba âm này <strong>chỉ</strong> đứng trước ‹i› và ‹ü›.'),
+    ('words', [
+      ('鸡', 'jī', 'kê', 'con gà', '‹j› ≈ **ch** tiếng Việt'),
+      ('家', 'jiā', 'gia', 'nhà'),
+      ('七', 'qī', 'thất', 'bảy', '‹q› ≈ **ch** + luồng hơi. Không phải “qu”!'),
+      ('钱', 'qián', 'tiền', 'tiền'),
+      ('西', 'xī', 'tây', 'phía tây', '‹x› ≈ **x** nhưng miệng dẹt, nghe hơi như “xi”'),
+      ('谢', 'xiè', 'tạ', 'cảm ơn'),
+      ('小', 'xiǎo', 'tiểu', 'nhỏ'),
+      ('九', 'jiǔ', 'cửu', 'chín'),
+    ]),
+    ('tip', 'Hán-Việt **gi**, **c/k** hay ứng với ‹j›: «家» ⟨gia⟩ ‹jiā›, «九» ⟨cửu⟩ ‹jiǔ›, «见» ⟨kiến⟩ ‹jiàn›. Hán-Việt **t**, **h** trước i hay ứng với ‹x›: «小» ⟨tiểu⟩, «学» ⟨học⟩ ‹xué›.'),
+   ]},
+  {'k': 'Phần 4', 'h': 'Chữ “i” không phải là i',
+   'b': [
+    ('p', 'Sau bảy phụ âm ‹zh ch sh r z c s›, chữ ‹i› <strong>không</strong> đọc là “i”. Nó chỉ là phụ âm kéo dài ra, nghe như “ư” rất mờ.'),
+    ('tbl', ['Chữ', 'Đọc gần như', 'Nghĩa'], [
+      ['«知» ‹zhī›', '“trư” uốn lưỡi', 'biết'],
+      ['«吃» ‹chī›', '“trư” bật hơi', 'ăn'],
+      ['«十» ‹shí›', '“sư”', 'mười'],
+      ['«日» ‹rì›', '“rư”', 'ngày, mặt trời'],
+      ['«字» ‹zì›', '“tư” (ts)', 'chữ'],
+      ['«次» ‹cì›', '“tsư” bật hơi', 'lần'],
+      ['«四» ‹sì›', '“xư”', 'bốn'],
+    ]),
+    ('note', 'Câu luyện lưỡi nổi tiếng: «四是四，十是十» ‹sì shì sì, shí shì shí›: bốn là bốn, mười là mười. Người Hoa cũng phải luyện câu này!'),
+   ]},
+  {'k': 'Luyện tai', 'h': 'Đầu lưỡi hay uốn lưỡi?',
+   'b': [('game', '', 'Máy đọc một chữ. Bạn chọn phụ âm đầu.')]},
+ ],
+ 'game': {'opts': ['z', 'zh', 'c', 'ch', 's', 'sh'], 'items': [
+   ['在', 'zài', 0, 'ở'], ['早', 'zǎo', 0, 'sớm'], ['字', 'zì', 0, 'chữ'], ['中', 'zhōng', 1, 'giữa'], ['这', 'zhè', 1, 'này'], ['知', 'zhī', 1, 'biết'],
+   ['菜', 'cài', 2, 'món ăn'], ['次', 'cì', 2, 'lần'], ['从', 'cóng', 2, 'từ'], ['吃', 'chī', 3, 'ăn'], ['茶', 'chá', 3, 'trà'], ['车', 'chē', 3, 'xe'],
+   ['三', 'sān', 4, 'ba'], ['四', 'sì', 4, 'bốn'], ['色', 'sè', 4, 'màu'], ['书', 'shū', 5, 'sách'], ['是', 'shì', 5, 'là'], ['十', 'shí', 5, 'mười']]},
+ 'quiz': [
+  {'title': 'Nghe và chọn', 'items': [
+    ('Bạn nghe thấy?', '«四» ‹sì›', ['«是» ‹shì›', '«十» ‹shí›'], '四 sì: đầu lưỡi phẳng, thanh 4.', '四'),
+    ('Bạn nghe thấy?', '«十» ‹shí›', ['«四» ‹sì›', '«是» ‹shì›'], '十 shí: uốn lưỡi, thanh 2.', '十'),
+    ('Bạn nghe thấy?', '«七» ‹qī›', ['«鸡» ‹jī›', '«西» ‹xī›'], '七 qī: ch bật hơi.', '七'),
+  ]},
+  {'title': 'Hiểu quy tắc', 'items': [
+    ('Pinyin ‹c› đọc như?', 'ts bật hơi', ['k', 'ch tiếng Việt'], 'c = ts + luồng hơi, ví dụ 菜 cài.'),
+    ('Pinyin ‹q› đọc như?', 'ch tiếng Việt + luồng hơi', ['qu tiếng Việt', 'k'], 'q đứng trước i, ü: 七 qī, 钱 qián.'),
+    ('Pinyin ‹ch› đọc như?', 'tr uốn lưỡi + luồng hơi', ['ch tiếng Việt', 'k'], 'ch là bản bật hơi của zh: 茶 chá.'),
+    ('Trong ‹shí› (十), chữ ‹i› đọc như thế nào?', 'như “ư” rất mờ', ['như i', 'như ơ'], 'Sau zh ch sh r z c s, i chỉ kéo dài phụ âm.'),
+    ('«日» Hán-Việt là ⟨nhật⟩. Phụ âm đầu tiếng Hoa có lẽ là?', '‹r›', ['‹n›', '‹zh›'], 'Hán-Việt nh hay ứng với r: rì.'),
+    ('Ba âm ‹j q x› chỉ đứng trước nguyên âm nào?', '‹i› và ‹ü›', ['‹a› và ‹o›', 'mọi nguyên âm'], 'j q x luôn đi với i hoặc ü.'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 4
+{
+ 'no': 4, 'slug': 'van', 'title': 'Vần: nguyên âm và âm mũi', 'bg': 'ü',
+ 'level': LV, 'goal': 'đọc đúng 36 vần pinyin',
+ 'lead': 'Pinyin viết ‹tiān› nhưng đọc gần như “thiên”, viết ‹duì› nhưng đọc “tuây”. Bài này chỉ ra những vần “viết một đằng đọc một nẻo” và hai âm tiếng Việt không có: ‹e› và ‹ü›.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Sáu nguyên âm đơn',
+   'b': [
+    ('tbl', ['Pinyin', 'Đọc gần như', 'Ví dụ'], [
+      ['‹a›', 'a', '«八» ‹bā› tám'],
+      ['‹o›', 'ua / ô (chỉ sau b p m f)', '«波» ‹bō› sóng'],
+      ['‹e›', '**ưa** đọc lướt, hoặc “ơ”', '«饿» ‹è› đói · «喝» ‹hē› uống'],
+      ['‹i›', 'i', '«你» ‹nǐ› bạn'],
+      ['‹u›', 'u', '«五» ‹wǔ› năm'],
+      ['‹ü›', '**uy** tròn môi: giữ lưỡi như i, chu môi như u', '«鱼» ‹yú› cá · «女» ‹nǚ› nữ'],
+    ]),
+    ('note', '**Hai âm phải tập:** ‹e› không phải “e” tiếng Việt. Hãy đọc “ơ” rồi trượt sang “ư”: ‹hē› ≈ “khưa”. ‹ü› là “i” nhưng chu môi tròn, gần “uy” đọc liền một hơi.'),
+   ]},
+  {'k': 'Phần 2', 'h': 'Vần đôi, vần ba: những cái bẫy',
+   'b': [
+    ('tbl', ['Viết', 'Đọc gần như', 'Ví dụ'], [
+      ['‹ai› · ‹ao›', 'ai · ao', '«来» ‹lái› đến · «好» ‹hǎo› tốt'],
+      ['‹ei›', '**ây**', '«黑» ‹hēi› đen'],
+      ['‹ou›', '**âu**', '«狗» ‹gǒu› chó'],
+      ['‹ie›', '**iê**', '«谢» ‹xiè› cảm ơn'],
+      ['‹uo›', '**ua / uô**', '«我» ‹wǒ› tôi · «国» ‹guó› nước'],
+      ['‹üe› (viết ‹ue› sau j q x y)', '**uê** tròn môi', '«学» ‹xué› học'],
+      ['‹iu› (= iou)', '**iêu**', '«九» ‹jiǔ› chín'],
+      ['‹ui› (= uei)', '**uây**', '«对» ‹duì› đúng'],
+      ['‹iao› · ‹uai›', 'iao · oai', '«小» ‹xiǎo› nhỏ · «快» ‹kuài› nhanh'],
+    ]),
+    ('tip', 'Pinyin viết gọn ‹iu›, ‹ui› nhưng thật ra là “iou”, “uei”. Khi đọc thanh 3 hoặc thanh 4 thì phần giữa nghe rất rõ: ‹jiǔ› ≈ “chiểu”, ‹duì› ≈ “tuây”.'),
+   ]},
+  {'k': 'Phần 3', 'h': 'Âm mũi: -n hay -ng',
+   'b': [
+    ('tbl', ['Viết', 'Đọc gần như', 'Ví dụ'], [
+      ['‹an› · ‹ang›', 'an · ang', '«三» ‹sān› ba · «糖» ‹táng› đường'],
+      ['‹en› · ‹eng›', '**ân · âng**', '«门» ‹mén› cửa · «冷» ‹lěng› lạnh'],
+      ['‹in› · ‹ing›', 'in · **inh**', '«心» ‹xīn› tim · «星» ‹xīng› sao'],
+      ['‹ong›', '**ung**', '«中» ‹zhōng› giữa'],
+      ['‹ian›', '**iên**', '«天» ‹tiān› trời · «钱» ‹qián› tiền'],
+      ['‹un› (= uen)', '**uân**', '«春» ‹chūn› mùa xuân'],
+      ['‹ün› · ‹üan›', 'uyn · uyên', '«云» ‹yún› mây · «远» ‹yuǎn› xa'],
+      ['‹iang› · ‹uang›', 'eng · oang', '«想» ‹xiǎng› nghĩ · «黄» ‹huáng› vàng'],
+    ]),
+    ('note', '**Bẫy lớn nhất của bài:** ‹ian› đọc là “iên”, không phải “i-an”. ‹tiān› ≈ “thiên”, ‹qián› ≈ “chiến” bật hơi. Thật thú vị: Hán-Việt của hai chữ này chính là ⟨thiên⟩ và ⟨tiền⟩!'),
+    ('tip', 'Hán-Việt tận cùng **-n** thường giữ ‹-n›, Hán-Việt **-ng**, **-nh** thường giữ ‹-ng›: «山» ⟨sơn⟩ ‹shān›, «心» ⟨tâm⟩ ‹xīn›, «风» ⟨phong⟩ ‹fēng›, «星» ⟨tinh⟩ ‹xīng›. Hán-Việt **-m** (âm cổ) nay thành ‹-n›: «三» ⟨tam⟩ ‹sān›, «心» ⟨tâm⟩.'),
+   ]},
+  {'k': 'Phần 4', 'h': 'Âm cuộn lưỡi: er',
+   'b': [
+    ('words', [
+      ('二', 'èr', 'nhị', 'hai', 'đọc “ơ” rồi cong lưỡi lên'),
+      ('儿子', 'érzi', 'nhi tử', 'con trai'),
+      ('耳朵', 'ěrduo', 'nhĩ đóa', 'cái tai'),
+    ]),
+   ]},
+  {'k': 'Luyện tai', 'h': 'Âm cuối -n hay -ng?',
+   'b': [('game', '', 'Máy đọc một chữ. Bạn chọn âm cuối. Với ‹-ng› lưỡi lùi về sau, miệng mở rộng hơn.')]},
+ ],
+ 'game': {'opts': ['-n', '-ng'], 'items': [
+   ['三', 'sān', 0, 'ba'], ['门', 'mén', 0, 'cửa'], ['心', 'xīn', 0, 'tim'], ['看', 'kàn', 0, 'nhìn'], ['钱', 'qián', 0, 'tiền'], ['山', 'shān', 0, 'núi'], ['人', 'rén', 0, 'người'],
+   ['糖', 'táng', 1, 'đường'], ['风', 'fēng', 1, 'gió'], ['星', 'xīng', 1, 'sao'], ['中', 'zhōng', 1, 'giữa'], ['忙', 'máng', 1, 'bận'], ['冷', 'lěng', 1, 'lạnh'], ['商', 'shāng', 1, 'buôn bán']]},
+ 'quiz': [
+  {'title': 'Nghe và chọn', 'items': [
+    ('Bạn nghe thấy?', '«山» ‹shān›', ['«商» ‹shāng›'], '山 shān núi: -n.', '山'),
+    ('Bạn nghe thấy?', '«星» ‹xīng›', ['«心» ‹xīn›'], '星 xīng ngôi sao: -ng.', '星'),
+    ('Bạn nghe thấy?', '«鱼» ‹yú›', ['«一» ‹yī›', '«五» ‹wǔ›'], '鱼 yú: âm ü tròn môi.', '鱼'),
+  ]},
+  {'title': 'Viết một đằng, đọc một nẻo', 'items': [
+    ('‹tiān› (天) đọc gần như?', 'thiên', ['thi-an', 'tian'], 'ian đọc là iên.'),
+    ('‹duì› (对) đọc gần như?', 'tuây', ['tui', 'đuy'], 'ui là viết gọn của uei.'),
+    ('‹hēi› (黑) đọc gần như?', 'khây', ['khê', 'hi'], 'ei đọc là ây, h ≈ kh.'),
+    ('‹gǒu› (狗) đọc gần như?', 'cẩu', ['gồ', 'gu'], 'ou đọc là âu. Hán-Việt của 狗 cũng là ⟨cẩu⟩!'),
+    ('Trong ‹xué› (学), chữ ‹u› thật ra là?', '‹ü›', ['‹u›', '‹o›'], 'Sau j q x y, ü viết thành u.'),
+    ('«三» Hán-Việt là ⟨tam⟩. Âm cuối tiếng Hoa là?', '‹-n›', ['‹-m›', '‹-ng›'], 'Âm -m cổ đã thành -n: sān.'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 5
+{
+ 'no': 5, 'slug': 'bien-dieu-va-quy-tac-viet', 'title': 'Biến điệu và quy tắc viết pinyin', 'bg': '一',
+ 'level': LV, 'goal': 'đọc đúng 不, 一 và thanh 3',
+ 'lead': 'Có ba trường hợp chữ viết một thanh mà đọc thanh khác: hai thanh 3 liền nhau, chữ 不 và chữ 一. Bài này cũng giải thích vì sao pinyin có chữ y, w và dấu nháy.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Thanh 3 gặp thanh 3',
+   'b': [
+    ('p', 'Hai thanh 3 đứng liền nhau thì thanh đầu đọc thành <strong>thanh 2</strong>. Pinyin vẫn viết dấu gốc.'),
+    ('words', [
+      ('你好', 'nǐ hǎo', 'nhĩ hảo', 'xin chào', 'đọc ‹ní hǎo›'),
+      ('很好', 'hěn hǎo', 'ngận hảo', 'rất tốt', 'đọc ‹hén hǎo›'),
+      ('水果', 'shuǐguǒ', 'thủy quả', 'hoa quả', 'đọc ‹shuíguǒ›'),
+      ('老虎', 'lǎohǔ', 'lão hổ', 'con hổ', 'đọc ‹láohǔ›'),
+    ]),
+    ('h3', 'Thanh 3 “nửa”'),
+    ('p', 'Trước thanh 1, 2, 4 và thanh nhẹ, thanh 3 chỉ đọc phần <strong>xuống thấp</strong>, bỏ phần đi lên. Thực tế đây là cách đọc thanh 3 phổ biến nhất, giống dấu nặng kéo dài mà không ngắt.'),
+    ('lines', [
+      ('很高', 'hěn gāo', 'rất cao: ‹hěn› thấp rồi ‹gāo› vọt lên cao'),
+      ('好人', 'hǎo rén', 'người tốt'),
+      ('很大', 'hěn dà', 'rất to'),
+    ]),
+   ]},
+  {'k': 'Phần 2', 'h': 'Chữ 不: bù hay bú?',
+   'b': [
+    ('p', '«不» ‹bù› (không) mang thanh 4. Nhưng đứng <strong>trước một thanh 4</strong> thì đọc thành ‹bú›. Sách thường viết luôn dấu đã đổi.'),
+    ('tbl', ['Trước thanh 1, 2, 3: bù', 'Trước thanh 4: bú'], [
+      ['«不吃» ‹bù chī› không ăn', '«不是» ‹bú shì› không phải'],
+      ['«不来» ‹bù lái› không đến', '«不去» ‹bú qù› không đi'],
+      ['«不好» ‹bù hǎo› không tốt', '«不对» ‹bú duì› không đúng'],
+    ]),
+   ]},
+  {'k': 'Phần 3', 'h': 'Chữ 一: ba cách đọc',
+   'b': [
+    ('tbl', ['Khi nào', 'Đọc', 'Ví dụ'], [
+      ['Đứng một mình, đếm số, cuối từ, số thứ tự', '‹yī›', '«一» · «十一» ‹shíyī› · «第一» ‹dì-yī›'],
+      ['Trước thanh 4 (và «个»)', '‹yí›', '«一个» ‹yí ge› · «一样» ‹yíyàng› · «一下» ‹yíxià›'],
+      ['Trước thanh 1, 2, 3', '‹yì›', '«一天» ‹yì tiān› · «一年» ‹yì nián› · «一起» ‹yìqǐ›'],
+    ]),
+    ('tip', 'Quy tắc của «一» trước thanh 4 giống hệt «不»: đều thành thanh 2. Còn trước các thanh khác thì «一» đọc thanh 4.'),
+   ]},
+  {'k': 'Phần 4', 'h': 'Vì sao có y, w và dấu nháy?',
+   'b': [
+    ('list', [
+      'Âm tiết bắt đầu bằng ‹i› thì viết ‹y›: ‹ia› → ‹ya›, ‹i› → ‹yi›. Ví dụ «要» ‹yào› muốn, «衣» ‹yī› áo.',
+      'Bắt đầu bằng ‹u› thì viết ‹w›: ‹uo› → ‹wo›, ‹u› → ‹wu›. Ví dụ «我» ‹wǒ› tôi, «五» ‹wǔ› năm.',
+      'Bắt đầu bằng ‹ü› thì viết ‹yu›: «鱼» ‹yú› cá, «月» ‹yuè› trăng.',
+      'Sau ‹j q x y›, ‹ü› bỏ hai chấm: «去» ‹qù›, «学» ‹xué›. Sau ‹n l› thì giữ: «女» ‹nǚ›, «绿» ‹lǜ›.',
+      'Dấu nháy ngăn hai âm tiết dính vào nhau: «西安» ‹Xī\'ān› (Tây An, hai âm tiết) khác «先» ‹xiān› (tiên, một âm tiết).',
+    ]),
+   ]},
+  {'k': 'Phần 5', 'h': 'Thanh nhẹ và âm “nhi hoá”',
+   'b': [
+    ('p', 'Âm tiết thứ hai của nhiều từ đọc thanh nhẹ. Đôi khi thanh nhẹ làm thay đổi nghĩa:'),
+    ('tbl', ['Từ', 'Đọc', 'Nghĩa'], [
+      ['«东西»', '‹dōngxī›', 'đông và tây'],
+      ['«东西»', '‹dōngxi›', 'đồ vật, đồ đạc'],
+      ['«朋友»', '‹péngyou›', 'bạn bè'],
+    ]),
+    ('p', 'Người Bắc Kinh hay thêm âm ‹r› cong lưỡi vào cuối từ, viết bằng chữ «儿»:'),
+    ('words', [
+      ('哪儿', 'nǎr', 'na nhi', 'ở đâu'),
+      ('一点儿', 'yìdiǎnr', 'nhất điểm nhi', 'một chút'),
+      ('玩儿', 'wánr', 'ngoạn nhi', 'chơi'),
+    ]),
+   ]},
+  {'k': 'Luyện tai', 'h': 'Chữ 一 đọc thế nào?',
+   'b': [('game', '', 'Máy đọc một từ có chữ «一». Bạn chọn cách đọc của chữ «一» trong từ đó.')]},
+ ],
+ 'game': {'opts': ['yī', 'yí', 'yì'], 'items': [
+   ['十一', 'shíyī', 0, 'mười một'], ['第一', 'dì-yī', 0, 'thứ nhất'], ['统一', 'tǒngyī', 0, 'thống nhất'],
+   ['一个', 'yí ge', 1, 'một cái'], ['一下', 'yíxià', 1, 'một chút'], ['一样', 'yíyàng', 1, 'giống nhau'], ['一定', 'yídìng', 1, 'nhất định'],
+   ['一天', 'yì tiān', 2, 'một ngày'], ['一年', 'yì nián', 2, 'một năm'], ['一起', 'yìqǐ', 2, 'cùng nhau'], ['一般', 'yìbān', 2, 'thông thường'], ['一点儿', 'yìdiǎnr', 2, 'một chút']]},
+ 'quiz': [
+  {'title': 'Đọc đúng', 'items': [
+    ('«不是» thật sự đọc là?', '‹bú shì›', ['‹bù shì›', '‹bǔ shì›'], 'Trước thanh 4, 不 đọc thanh 2.'),
+    ('«不吃» thật sự đọc là?', '‹bù chī›', ['‹bú chī›'], 'Trước thanh 1, 不 giữ thanh 4.'),
+    ('«一个» thật sự đọc là?', '‹yí ge›', ['‹yī ge›', '‹yì ge›'], '个 vốn là thanh 4 nên 一 thành yí.'),
+    ('«一天» thật sự đọc là?', '‹yì tiān›', ['‹yí tiān›', '‹yī tiān›'], 'Trước thanh 1, 一 đọc thanh 4.'),
+    ('«水果» thật sự đọc là?', '‹shuíguǒ›', ['‹shuǐguǒ›', '‹shuìguǒ›'], 'Hai thanh 3: thanh đầu thành thanh 2.'),
+    ('«第一» đọc là?', '‹dì-yī›', ['‹dì-yí›', '‹dì-yì›'], 'Số thứ tự: 一 giữ thanh 1.'),
+  ]},
+  {'title': 'Quy tắc viết', 'items': [
+    ('Âm ‹uo› đứng đầu âm tiết viết thế nào?', '‹wo›', ['‹uo›', '‹yo›'], 'u ở đầu âm tiết viết thành w.'),
+    ('‹qù› (去) thật ra chứa nguyên âm nào?', '‹ü›', ['‹u›', '‹i›'], 'Sau q, ü bỏ hai chấm.'),
+    ('Vì sao viết ‹Xī\'ān›?', 'để không nhầm với một âm tiết ‹xiān›', ['vì là tên riêng', 'để đánh dấu thanh nhẹ'], 'Dấu nháy tách hai âm tiết.'),
+    ('«东西» ‹dōngxi› (thanh nhẹ) nghĩa là?', 'đồ vật', ['đông và tây', 'phương đông'], 'Đọc dōngxī mới là đông tây.'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 6
+{
+ 'no': 6, 'slug': 'net-va-bo-thu', 'title': 'Chữ Hán: nét và bộ thủ', 'bg': '永',
+ 'level': LV, 'goal': 'viết đúng thứ tự nét, nhận ra 10 bộ thủ',
+ 'lead': 'Chữ Hán trông rối mắt, nhưng mọi chữ đều ghép từ khoảng tám loại nét và vài trăm bộ phận. Hiểu luật thứ tự nét và bộ thủ, bạn sẽ nhìn một chữ lạ như nhìn một câu đố có gợi ý.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Tám nét cơ bản',
+   'b': [
+    ('p', 'Chữ «永» ‹yǒng› (vĩnh, mãi mãi) chứa gần đủ các nét cơ bản, nên từ xưa người ta dùng nó để tập viết.'),
+    ('tbl', ['Nét', 'Tên Hán-Việt', 'Cách viết', 'Có trong'], [
+      ['一', '«横» ngang', 'trái → phải', '«三» ‹sān›'],
+      ['丨', '«竖» sổ', 'trên → dưới', '«十» ‹shí›'],
+      ['丿', '«撇» phẩy', 'phải trên → trái dưới', '«人» ‹rén›'],
+      ['丶', '«点» chấm', 'một chấm ngắn', '«六» ‹liù›'],
+      ['㇏', '«捺» mác', 'trái trên → phải dưới, đuôi to', '«八» ‹bā›'],
+      ['㇀', '«提» hất', 'trái dưới → phải trên', '«我» ‹wǒ›'],
+      ['𠃍', '«折» gập', 'đổi hướng giữa chừng', '«口» ‹kǒu›'],
+      ['亅', '«钩» móc', 'cuối nét hất lên', '«小» ‹xiǎo›'],
+    ]),
+    ('chars', [
+      ('永', 'yǒng', 'vĩnh', 'mãi mãi', '5 nét, chứa chấm, ngang gập móc, hất, phẩy, mác.'),
+      ('人', 'rén', 'nhân', 'người', '2 nét: phẩy trước, mác sau.'),
+      ('十', 'shí', 'thập', 'mười', '2 nét: ngang trước, sổ sau.'),
+      ('口', 'kǒu', 'khẩu', 'miệng', '3 nét: sổ, ngang gập, ngang đáy.'),
+    ]),
+   ]},
+  {'k': 'Phần 2', 'h': 'Bảy luật thứ tự nét',
+   'b': [
+    ('tbl', ['Luật', 'Ví dụ'], [
+      ['Ngang trước, sổ sau', '«十» ‹shí›'],
+      ['Phẩy trước, mác sau', '«人» ‹rén› · «八» ‹bā›'],
+      ['Trên trước, dưới sau', '«三» ‹sān›'],
+      ['Trái trước, phải sau', '«你» ‹nǐ›'],
+      ['Ngoài trước, trong sau', '«月» ‹yuè›'],
+      ['Vào nhà rồi mới đóng cửa: nét đáy của khung viết cuối', '«日» ‹rì› · «国» ‹guó›'],
+      ['Giữa trước, hai bên sau', '«小» ‹xiǎo› · «水» ‹shuǐ›'],
+    ]),
+    ('tip', 'Viết đúng thứ tự nét không chỉ để đẹp: chữ viết tay nhanh và phần mềm nhận dạng chữ viết trên điện thoại đều dựa vào thứ tự nét.'),
+    ('chars', [
+      ('日', 'rì', 'nhật', 'mặt trời, ngày', 'Vào nhà rồi đóng cửa: nét ngang đáy viết cuối.'),
+      ('小', 'xiǎo', 'tiểu', 'nhỏ', 'Giữa trước (sổ móc), hai bên sau.'),
+      ('月', 'yuè', 'nguyệt', 'mặt trăng, tháng', 'Ngoài trước, trong sau.'),
+      ('水', 'shuǐ', 'thủy', 'nước', 'Giữa trước, rồi bên trái, cuối cùng bên phải.'),
+    ]),
+   ]},
+  {'k': 'Phần 3', 'h': 'Bộ thủ: chìa khoá đoán nghĩa',
+   'b': [
+    ('p', 'Khoảng 80% chữ Hán là <strong>chữ hình thanh</strong>: một phần gợi nghĩa (bộ thủ), một phần gợi âm. Mười bộ hay gặp nhất:'),
+    ('tbl', ['Bộ', 'Hán-Việt', 'Liên quan tới', 'Ví dụ'], [
+      ['亻', 'nhân đứng', 'người', '«你» bạn · «他» anh ấy · «们» (số nhiều)'],
+      ['氵', 'ba chấm thủy', 'nước', '«汉» Hán · «河» sông · «洗» rửa'],
+      ['口', 'khẩu', 'miệng, âm thanh', '«吃» ăn · «喝» uống · «叫» gọi'],
+      ['女', 'nữ', 'phụ nữ', '«妈» mẹ · «姐» chị · «好» tốt'],
+      ['讠', 'ngôn', 'lời nói', '«说» nói · «话» lời · «语» ngữ'],
+      ['扌', 'thủ', 'tay, hành động', '«打» đánh · «找» tìm · «拿» cầm'],
+      ['艹', 'thảo', 'cây cỏ', '«茶» trà · «花» hoa · «菜» rau'],
+      ['木', 'mộc', 'cây, gỗ', '«林» rừng · «树» cây · «桌» bàn'],
+      ['日', 'nhật', 'mặt trời, thời gian', '«明» sáng · «时» giờ · «晚» tối'],
+      ['忄 / 心', 'tâm', 'tâm trạng', '«忙» bận · «怕» sợ · «想» nghĩ'],
+    ]),
+    ('h3', 'Phần gợi âm'),
+    ('p', 'Chữ «马» ‹mǎ› (ngựa) gợi âm “ma” trong cả họ: «妈» ‹mā› mẹ (bộ nữ), «吗» ‹ma› (bộ khẩu), «骂» ‹mà› mắng (hai chữ khẩu). Âm Hán-Việt cũng giữ quy luật này: ⟨ma⟩, ⟨mã⟩, ⟨mạ⟩.'),
+   ]},
+  {'k': 'Phần 4', 'h': 'Giản thể và phồn thể',
+   'b': [
+    ('p', 'Từ năm 1956, Trung Quốc đại lục dùng <strong>chữ giản thể</strong>, bớt nét cho dễ viết. Đài Loan, Hồng Kông và các văn bản Hán Nôm ở Việt Nam dùng <strong>chữ phồn thể</strong>. Loạt bài này học giản thể, chuẩn của kỳ thi HSK.'),
+    ('tbl', ['Giản thể', 'Phồn thể', 'Hán-Việt', 'Nghĩa'], [
+      ['«马»', '«馬»', 'mã', 'ngựa'],
+      ['«门»', '«門»', 'môn', 'cửa'],
+      ['«说»', '«說»', 'thuyết', 'nói'],
+      ['«国»', '«國»', 'quốc', 'nước'],
+      ['«学»', '«學»', 'học', 'học'],
+      ['«东»', '«東»', 'đông', 'phía đông'],
+    ]),
+    ('tip', 'Nếu bạn từng học chữ Nôm hoặc đọc câu đối ở đình chùa, bạn đã quen chữ phồn thể. Biết một kiểu thì đọc kiểu kia không khó, vì phần lớn chữ chỉ đơn giản hoá bộ phận.'),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Thứ tự nét', 'items': [
+    ('Chữ «十» viết nét nào trước?', 'nét ngang', ['nét sổ'], 'Ngang trước, sổ sau.'),
+    ('Chữ «人» viết nét nào trước?', 'nét phẩy', ['nét mác'], 'Phẩy trước, mác sau.'),
+    ('Chữ «日», nét ngang dưới cùng viết lúc nào?', 'cuối cùng', ['đầu tiên', 'thứ hai'], 'Vào nhà rồi mới đóng cửa.'),
+    ('Chữ «小» viết phần nào trước?', 'nét sổ móc ở giữa', ['chấm bên trái', 'chấm bên phải'], 'Giữa trước, hai bên sau.'),
+  ]},
+  {'title': 'Đoán nghĩa nhờ bộ thủ', 'items': [
+    ('«湖» có bộ ba chấm thủy. Nó có thể nghĩa là?', 'cái hồ', ['ngọn núi', 'cái cây'], '氵 liên quan tới nước. 湖 hú: hồ.'),
+    ('«松» có bộ mộc. Nó có thể nghĩa là?', 'cây thông', ['con cá', 'nói chuyện'], '木 liên quan tới cây. 松 sōng: tùng, thông.'),
+    ('«请» có bộ ngôn. Nó có thể nghĩa là?', 'mời', ['chạy', 'nước'], '讠 liên quan tới lời nói. 请 qǐng: mời.'),
+    ('«姐» có bộ nữ. Nó có thể nghĩa là?', 'chị gái', ['anh trai', 'cái bàn'], '女 liên quan tới phụ nữ.'),
+    ('Trong «妈», phần nào gợi âm?', '«马»', ['«女»'], '马 mǎ gợi âm ma, 女 gợi nghĩa.'),
+    ('Chữ phồn thể của «门» là?', '«門»', ['«們»', '«問»'], '門 vẽ hình hai cánh cửa.'),
+  ]},
+ ],
+},
+]
