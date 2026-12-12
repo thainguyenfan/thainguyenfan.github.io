@@ -1,0 +1,20 @@
+# IDS bổ sung / thay thế. Dòng "X Y": vẽ chữ X theo cấu tạo Y (Y có thể là một chữ để mượn hình).
+# Dạng chữ Hán phồn thể chưa có dữ liệu nét: mượn dạng gần nhất
+爲 為
+潙 ⿰氵為
+㇒ 丿
+𧰨 豕
+𠘨 几
+乛 乙
+# 𱺵 là dạng viết tắt (thảo) của 羅; vẽ bằng dạng đầy đủ
+𱺵 羅
+𨔍 ⿺辶羅
+𦋦 ⿰羅出
+# 𫜵 (làm) gần như trùng hình với 爫
+𫜵 爫
+# 𢬣 tay: viết bộ thủ 扌 thay cho 手
+𢬣 ⿰扌西
+𨔿 ⿺辶⿰豕十
+羮 ⿱羔美
+𬂙 ⿺竜望
+𬖉 ⿺篭望
