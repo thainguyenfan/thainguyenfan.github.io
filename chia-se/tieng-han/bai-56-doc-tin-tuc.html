@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 56 · Đọc tin tức và thông báo · Tiếng Hàn · Nguyen Phan</title>
+<meta name="description" content="Tin tức tiếng Hàn dày đặc từ Hán-Hàn, đây là lúc vốn Hán-Việt của bạn phát huy tối đa. Bài này dạy cách đọc tít báo rút gọn, một bản tin ngắn, dự báo thời tiết và thông báo chung cư.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700;7..72,800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="han.css?v=2">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-say" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol></svg>
+<div class="wrap">
+<div class="row">
+<div class="main">
+  <header class="hero" data-bg="뉴스">
+    <span class="kicker"><a href="../">Chia sẻ</a> · <a href="./">Tiếng Hàn</a> · Bài 56</span>
+    <h1>Đọc tin tức và thông báo</h1>
+    <p class="lead">Tin tức tiếng Hàn dày đặc từ Hán-Hàn, đây là lúc vốn Hán-Việt của bạn phát huy tối đa. Bài này dạy cách đọc tít báo rút gọn, một bản tin ngắn, dự báo thời tiết và thông báo chung cư.</p>
+    <ul class="meta">
+      <li><span>Trình độ</span><b>Trung cấp 2</b></li>
+      <li><span>Thời gian</span><b>khoảng 55 phút</b></li>
+      <li><span>Bạn sẽ</span><b>đọc tin ngắn, thông báo</b></li>
+    </ul>
+  </header>
+  <div class="voicebar" role="region" aria-label="Giọng đọc">
+    <span>Giọng đọc: <b id="voice-name">đang tìm…</b></span>
+    <label><input type="checkbox" id="slow"> Đọc chậm</label>
+    <label><input type="checkbox" id="hide-rm"> Ẩn phiên âm</label>
+    <label><input type="checkbox" id="hide-vn"> Ẩn nghĩa</label>
+    <span class="spacer"></span>
+    <span class="warn" id="voice-warn" hidden>Máy chưa có giọng tiếng Hàn. Thử Chrome, hoặc cài giọng “Korean” trong phần cài đặt giọng nói của máy.</span>
+  </div>
+
+  <section class="card">
+    <h2><small>Phần 1</small>Từ vựng tin tức</h2>
+    <div class="tblwrap"><table class="tbl"><thead><tr><th>Tiếng Hàn</th><th>Hán-Việt</th><th>Nghĩa</th><th class="tbl__say"></th></tr></thead><tbody><tr><td><span class="ko" lang="ko">정부</span> <span class="rm">jeong-bu</span></td><td>chính phủ</td><td>chính phủ</td><td class="tbl__say"><button class="say" type="button" data-say="정부" aria-label="Nghe 정부"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">발표하다</span> <span class="rm">bal-pyo-ha-da</span></td><td>phát biểu</td><td>công bố</td><td class="tbl__say"><button class="say" type="button" data-say="발표하다" aria-label="Nghe 발표하다"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">물가</span> <span class="rm">mul-kka</span></td><td>vật giá</td><td>giá cả, vật giá</td><td class="tbl__say"><button class="say" type="button" data-say="물가" aria-label="Nghe 물가"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">경제 성장률</span> <span class="rm">gyeong-je seong-jang-nyul</span></td><td>kinh tế thành trưởng suất</td><td>tỷ lệ tăng trưởng kinh tế</td><td class="tbl__say"><button class="say" type="button" data-say="경제 성장률" aria-label="Nghe 경제 성장률"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">사고</span> <span class="rm">sa-go</span></td><td>sự cố</td><td>tai nạn</td><td class="tbl__say"><button class="say" type="button" data-say="사고" aria-label="Nghe 사고"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">예보</span> <span class="rm">ye-bo</span></td><td>dự báo</td><td>dự báo</td><td class="tbl__say"><button class="say" type="button" data-say="예보" aria-label="Nghe 예보"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">기온</span> <span class="rm">gi-on</span></td><td>khí ôn</td><td>nhiệt độ không khí</td><td class="tbl__say"><button class="say" type="button" data-say="기온" aria-label="Nghe 기온"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">미세먼지</span> <span class="rm">mi-se-meon-ji</span></td><td>vi tế + bụi</td><td>bụi mịn</td><td class="tbl__say"><button class="say" type="button" data-say="미세먼지" aria-label="Nghe 미세먼지"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">예정</span> <span class="rm">ye-jeong</span></td><td>dự định</td><td>dự kiến</td><td class="tbl__say"><button class="say" type="button" data-say="예정" aria-label="Nghe 예정"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr><tr><td><span class="ko" lang="ko">관계자</span> <span class="rm">gwan-gye-ja</span></td><td>quan hệ giả</td><td>người có liên quan, đại diện</td><td class="tbl__say"><button class="say" type="button" data-say="관계자" aria-label="Nghe 관계자"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></td></tr></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2><small>Phần 2</small>Đọc tít báo</h2>
+    <p>Tít báo tiếng Hàn <strong>bỏ trợ từ và đuôi câu</strong>, kết thúc bằng danh từ Hán-Hàn hoặc gốc động từ. Đọc như điện tín:</p>
+    <div class="lines"><div class="ln"><div class="ln__t"><div class="ln__ko" lang="ko">서울 첫눈… 작년보다 일주일 빨라</div><div class="ln__rm"><span class="rm">seo-ul cheon-nun… jang-nyeon-bo-da il-ju-il ppal-la</span></div><div class="ln__vn">Seoul có tuyết đầu mùa… sớm hơn năm ngoái một tuần. (<span class="ko" lang="ko">-보다</span> = hơn)</div></div><div class="btns"><button class="say" type="button" data-say="서울 첫눈 작년보다 일주일 빨라" aria-label="Nghe 서울 첫눈 작년보다 일주일 빨라"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></div></div><div class="ln"><div class="ln__t"><div class="ln__ko" lang="ko">정부, 내년 최저임금 인상 발표</div><div class="ln__rm"><span class="rm">jeong-bu, nae-nyeon choe-jeo-im-geum in-sang bal-pyo</span></div><div class="ln__vn">Chính phủ công bố tăng (引上 dẫn thượng) lương tối thiểu (最低賃金 tối đê nhẫm kim) năm sau.</div></div><div class="btns"><button class="say" type="button" data-say="정부, 내년 최저임금 인상 발표" aria-label="Nghe 정부, 내년 최저임금 인상 발표"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></div></div><div class="ln"><div class="ln__t"><div class="ln__ko" lang="ko">베트남 관광객 역대 최다</div><div class="ln__rm"><span class="rm">be-teu-nam gwan-gwang-gaek yeok-tae choe-da</span></div><div class="ln__vn">Khách du lịch Việt Nam đông nhất từ trước tới nay (歷代 lịch đại, 最多 tối đa).</div></div><div class="btns"><button class="say" type="button" data-say="베트남 관광객 역대 최다" aria-label="Nghe 베트남 관광객 역대 최다"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg></button></div></div></div>
+  </section>
+
+  <section class="card">
+    <h2><small>Phần 3</small>Dự báo thời tiết</h2>
+    <div class="reading"><div class="reading__bar"><span>Bài đọc</span><button class="btn-all" type="button" data-say="내일은 전국이 대체로 맑겠습니다. 아침 기온은 서울 영하 5도로 오늘보다 춥겠고, 낮 기온은 3도에서 8도 사이로 예상됩니다. 건조한 날씨가 이어지면서 화재 위험이 높으니 불조심하시기 바랍니다."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg> Nghe</button></div><div class="reading__ko" lang="ko">내일은 전국이 대체로 맑겠습니다. 아침 기온은 서울 영하 5도로 오늘보다 춥겠고, 낮 기온은 3도에서 8도 사이로 예상됩니다. 건조한 날씨가 이어지면서 화재 위험이 높으니 불조심하시기 바랍니다.</div><div class="reading__rm"><span class="rm">nae-i-reun jeon-gu-gi dae-che-ro mal-kket-sseum-ni-da. a-chim gi-o-neun seo-ul yeong-ha o-do-ro o-neul-bo-da chup-kket-kko, nat gi-o-neun sam-do-e-seo pal-do sa-i-ro ye-sang-doem-ni-da. geon-jo-han nal-ssi-ga i-eo-ji-myeon-seo hwa-jae wi-heo-mi no-peu-ni bul-jo-sim-ha-si-gi ba-ram-ni-da.</span></div><details class="reading__vn"><summary>Xem bản dịch</summary><div>Ngày mai cả nước (全國 toàn quốc) nhìn chung trời quang. Nhiệt độ buổi sáng ở Seoul âm 5 độ (零下 linh hạ), lạnh hơn hôm nay; nhiệt độ ban ngày dự kiến (豫想 dự tưởng) từ 3 đến 8 độ. Thời tiết khô (乾燥 can táo) kéo dài nên nguy cơ hoả hoạn (火災 hoả tai) cao, xin hãy cẩn thận với lửa.</div></details></div>
+    <p class="note">Bản tin thời tiết dùng <span class="ko" lang="ko">-겠습니다</span> (bài 39) cho phỏng đoán trang trọng, và <span class="ko" lang="ko">-시기 바랍니다</span> (mong quý vị…) để khuyến cáo lịch sự.</p>
+  </section>
+
+  <section class="card">
+    <h2><small>Phần 4</small>Thông báo chung cư</h2>
+    <div class="reading"><div class="reading__bar"><span>Bài đọc</span><button class="btn-all" type="button" data-say="관리사무소 안내 12월 20일 토 오전 9시부터 오후 3시까지 엘리베이터 점검이 있을 예정입니다. 점검 시간 동안 엘리베이터를 이용하실 수 없으니 양해 부탁드립니다. 문의 사항은 관리사무소 031 123 4567 로 연락해 주시기 바랍니다."><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-say"/></svg> Nghe</button></div><div class="reading__ko" lang="ko">[관리사무소 안내] 12월 20일(토) 오전 9시부터 오후 3시까지 엘리베이터 점검이 있을 예정입니다. 점검 시간 동안 엘리베이터를 이용하실 수 없으니 양해 부탁드립니다. 문의 사항은 관리사무소(031-123-4567)로 연락해 주시기 바랍니다.</div><div class="reading__rm"><span class="rm">gwal-li-sa-mu-so an-nae. si-bi-wol i-si-bil to-yo-il o-jeon a-hop-ssi-bu-teo o-hu se-si-kka-ji el-li-be-i-teo jeom-geo-mi i-sseul ye-jeong-im-ni-da. jeom-geom si-gan dong-an el-li-be-i-teo-reul i-yong-ha-sil ssu eop-sseu-ni yang-hae bu-tak-tteu-rim-ni-da. mu-ui sa-hang-eun gwal-li-sa-mu-so-ro yeol-la-kae ju-si-gi ba-ram-ni-da.</span></div><details class="reading__vn"><summary>Xem bản dịch</summary><div>[Thông báo của Ban quản lý (管理事務所 quản lý sự vụ sở)] Thứ bảy ngày 20/12 từ 9 giờ sáng đến 3 giờ chiều dự kiến có kiểm tra (點檢 điểm kiểm) thang máy. Trong thời gian kiểm tra không thể sử dụng thang máy, mong cư dân thông cảm (諒解 lượng giải). Mọi thắc mắc (問議事項 vấn nghị sự hạng) xin liên lạc ban quản lý.</div></details></div>
+  </section>
+
+  <section class="card" id="on-tap">
+    <h2><small>Ôn tập</small>Tự kiểm tra</h2>
+    <div id="quiz"></div>
+    <p class="score" id="score" aria-live="polite"></p>
+  </section>
+  <nav class="pager" aria-label="Chuyển bài"><a href="bai-55-on-tap-4.html">← Bài 55 · Ôn tập 4</a><a href="bai-57-tuc-ngu-thanh-ngu.html">Bài 57 · Tục ngữ và thành ngữ →</a></nav>
+  <p class="foot">Giọng đọc dùng bộ đọc văn bản có sẵn trong trình duyệt của bạn (tiếng Hàn, ko-KR). Phiên âm theo Romaja chính thức của Hàn Quốc, viết theo cách đọc thật.</p>
+</div>
+<aside class="rail" aria-label="Giao diện"><div class="rail__in">
+  <a class="theme-btn" href="./" aria-label="Về mục lục Tiếng Hàn" title="Mục lục"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+  <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+</div></aside>
+</div>
+</div>
+<script>window.KO_NEXT = "Bài 57"; window.KO_QUIZ = [{"title": "Đọc hiểu", "hint": "", "items": [{"ask": "Theo dự báo, sáng mai ở Seoul nhiệt độ bao nhiêu?", "opts": ["âm 5 độ", "5 độ", "từ 3 đến 8 độ"], "ans": "âm 5 độ", "why": "<span class=\"ko\" lang=\"ko\">영하 5도</span>."}, {"ask": "Vì sao bản tin khuyên cẩn thận với lửa?", "opts": ["vì thời tiết khô", "vì có tuyết", "vì có bụi mịn"], "ans": "vì thời tiết khô", "why": "<span class=\"ko\" lang=\"ko\">건조한 날씨</span>."}, {"ask": "Thang máy ngừng hoạt động khi nào?", "opts": ["thứ bảy 20/12, từ 9 giờ sáng đến 3 giờ chiều", "cả ngày 20/12", "chủ nhật"], "ans": "thứ bảy 20/12, từ 9 giờ sáng đến 3 giờ chiều", "why": ""}, {"ask": "<span class=\"ko\" lang=\"ko\">물가</span> nghĩa là?", "opts": ["giá cả, vật giá", "nước", "hàng hoá"], "ans": "giá cả, vật giá", "why": "物價."}, {"ask": "Tít báo <span class=\"ko\" lang=\"ko\">정부, … 발표</span> nghĩa là?", "opts": ["Chính phủ công bố …", "Chính phủ phản đối …", "Chính phủ hỏi …"], "ans": "Chính phủ công bố …", "why": ""}]}];</script>
+<script src="han.js?v=1"></script>
+</body>
+</html>

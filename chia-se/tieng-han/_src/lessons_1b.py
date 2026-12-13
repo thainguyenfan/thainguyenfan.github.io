@@ -1,0 +1,517 @@
+# Chặng 1 · Sơ cấp 1 (TOPIK 1) · Bài 18–24
+LV = 'Sơ cấp 1'
+
+LESSONS = [
+# ---------------------------------------------------------------- Bài 18
+{
+ 'no': 18, 'slug': 'on-tap-1', 'title': 'Ôn tập 1', 'bg': '하루',
+ 'level': LV, 'goal': 'kể việc hằng ngày',
+ 'lead': 'Gộp mọi thứ đã học từ bài 11: tự giới thiệu, trợ từ, đuôi «-아요/-어요» và nơi chốn. Cuối bài bạn sẽ đọc hiểu một đoạn văn ngắn và tự kể một ngày của mình.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Từ vựng: một ngày',
+   'b': [
+    ('words', [
+      ('아침', 'a-chim', 'buổi sáng; bữa sáng'),
+      ('점심', 'jeom-sim', 'buổi trưa; bữa trưa', 'Hán-Hàn 點心 “điểm tâm”, nhưng nghĩa là bữa trưa.'),
+      ('저녁', 'jeo-nyeok', 'buổi tối; bữa tối'),
+      ('매일', 'mae-il', 'mỗi ngày', 'Hán-Hàn 每日 “mỗi nhật”.'),
+      ('일어나요', 'i-reo-na-yo', 'thức dậy (일어나다)'),
+      ('세수해요', 'se-su-hae-yo', 'rửa mặt', 'Hán-Hàn 洗手 “tẩy thủ”.'),
+      ('출근해요', 'chul-geun-hae-yo', 'đi làm', 'Hán-Hàn 出勤 “xuất cần”.'),
+      ('퇴근해요', 'toe-geun-hae-yo', 'tan làm', 'Hán-Hàn 退勤 “thoái cần”.'),
+      ('수업', 'su-eop', 'giờ học, tiết học', 'Hán-Hàn 授業 “thụ nghiệp”.'),
+      ('운동해요', 'un-dong-hae-yo', 'tập thể dục', 'Hán-Hàn 運動 “vận động”.'),
+      ('쉬어요', 'swi-eo-yo', 'nghỉ ngơi (쉬다)'),
+      ('그리고', 'geu-ri-go', 'và, rồi thì (nối hai câu)'),
+    ]),
+   ]},
+  {'k': 'Phần 2', 'h': 'Bảng tóm tắt ngữ pháp',
+   'b': [
+    ('tbl', ['Mẫu', 'Sau patchim', 'Sau nguyên âm', 'Ví dụ'], [
+      ['là N', 'N이에요', 'N예요', '«학생이에요», «의사예요»'],
+      ['không phải N', 'N이 아니에요', 'N가 아니에요', '«학생이 아니에요»'],
+      ['chủ đề', '은', '는', '«저는», «선생님은»'],
+      ['chủ ngữ', '이', '가', '«시간이», «제가»'],
+      ['tân ngữ', '을', '를', '«밥을», «커피를»'],
+      ['đến, ở, lúc', '에', '에', '«학교에 가요», «세 시에»'],
+      ['làm ở, từ', '에서', '에서', '«집에서 쉬어요»'],
+    ], None),
+   ]},
+  {'k': 'Phần 3', 'h': 'Bài đọc: Một ngày của Lan',
+   'b': [
+    ('read', '저는 응우옌 란이에요. 베트남 사람이에요. 지금 서울에 있어요. 저는 대학생이에요. 매일 아침 일곱 시에 일어나요. 그리고 학교에 가요. 학교에서 한국어를 공부해요. 점심은 학교 식당에서 먹어요. 오후에 도서관에서 숙제를 해요. 저녁에는 친구를 만나요. 우리는 카페에서 커피를 마셔요. 밤에는 집에서 쉬어요.',
+     'jeo-neun eung-u-yen ra-ni-e-yo. be-teu-nam sa-ra-mi-e-yo. ji-geum seo-u-re i-sseo-yo. jeo-neun dae-hak-ssaeng-i-e-yo. mae-il a-chim il-gop si-e i-reo-na-yo. geu-ri-go hak-kkyo-e ga-yo. hak-kkyo-e-seo han-gu-geo-reul gong-bu-hae-yo. jeom-si-meun hak-kkyo sik-ttang-e-seo meo-geo-yo. o-hu-e do-seo-gwa-ne-seo suk-jje-reul hae-yo. jeo-nyeo-ge-neun chin-gu-reul man-na-yo. u-ri-neun ka-pe-e-seo keo-pi-reul ma-syeo-yo. ba-me-neun ji-be-seo swi-eo-yo.',
+     'Tôi là Nguyễn Lan. Tôi là người Việt Nam. Bây giờ tôi ở Seoul. Tôi là sinh viên đại học. Mỗi ngày tôi dậy lúc 7 giờ sáng. Rồi tôi đến trường. Tôi học tiếng Hàn ở trường. Bữa trưa thì tôi ăn ở nhà ăn của trường. Buổi chiều tôi làm bài tập ở thư viện. Buổi tối tôi gặp bạn. Chúng tôi uống cà phê ở quán. Ban đêm tôi nghỉ ngơi ở nhà.'),
+    ('tip', 'Đọc lại bài và tìm tất cả trợ từ «에» và «에서». Câu nào có động từ hành động thì dùng «에서», câu nào có «가요», «있어요» thì dùng «에». Để ý cả «점심은», «저녁에는»: «은/는» đưa thời gian lên làm chủ đề.'),
+   ]},
+  {'k': 'Phần 4', 'h': 'Đến lượt bạn',
+   'b': [
+    ('p', 'Viết ra giấy 6–8 câu về một ngày của bạn theo khung dưới đây, rồi đọc to:'),
+    ('lines', [
+      ('저는 ___이에요/예요.', 'jeo-neun ___-i-e-yo/ye-yo', 'Tôi là [tên].'),
+      ('저는 ___ 사람이에요.', 'jeo-neun ___ sa-ra-mi-e-yo', 'Tôi là người [nước].'),
+      ('저는 ___이에요/예요.', 'jeo-neun ___-i-e-yo/ye-yo', 'Tôi là [nghề].'),
+      ('아침에 ___에 가요.', 'a-chi-me ___-e ga-yo', 'Buổi sáng tôi đi [nơi].'),
+      ('___에서 ___을/를 ___아요/어요.', '___-e-seo ___-eul/reul ___-a-yo/eo-yo', 'Tôi [làm gì] ở [đâu].'),
+      ('밤에는 ___.', 'ba-me-neun ___', 'Ban đêm thì tôi…'),
+    ]),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Đọc hiểu', 'hint': 'Dựa vào bài đọc “Một ngày của Lan”.', 'items': [
+    ('Lan dậy lúc mấy giờ?', '7 giờ', ['6 giờ', '8 giờ'], '«일곱 시».'),
+    ('Lan ăn trưa ở đâu?', 'nhà ăn của trường', ['quán cà phê', 'ở nhà'], '«학교 식당에서».'),
+    ('Buổi chiều Lan làm gì?', 'làm bài tập ở thư viện', ['gặp bạn', 'học tiếng Hàn'], '«도서관에서 숙제를 해요».'),
+    ('Lan làm gì vào buổi tối?', 'gặp bạn, uống cà phê', ['nghỉ ở nhà', 'tập thể dục'], ''),
+  ]},
+  {'title': 'Ngữ pháp', 'items': [
+    ('«저는 회사원___.»', '이에요', ['예요', '이요'], 'Có patchim ㄴ.'),
+    ('«카페___ 커피를 마셔요.»', '에서', ['에', '를'], 'Hành động → 에서.'),
+    ('«매일 학교___ 가요.»', '에', ['에서', '를'], 'Đi đến → 에.'),
+    ('«출근하다» chia 해요체 là?', '«출근해요»', ['«출근하요»', '«출근허요»'], '하다 → 해요.'),
+    ('«쉬다» chia 해요체 là?', '«쉬어요»', ['«쉬요»', '«셔요»'], 'ㅟ + 어, không gộp.'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 19
+{
+ 'no': 19, 'slug': 'ngay-thang-gio', 'title': 'Ngày tháng, thứ, giờ giấc', 'bg': '시간',
+ 'level': LV, 'goal': 'hẹn giờ, nói ngày tháng', 'time': 'khoảng 55 phút',
+ 'lead': 'Thứ trong tuần của tiếng Hàn đặt theo Nhật, Nguyệt và năm hành Kim Mộc Thuỷ Hoả Thổ, những chữ người Việt đã quen. Ngày tháng dùng số Hán-Hàn, giờ dùng số thuần Hàn, phút lại quay về Hán-Hàn.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Thứ trong tuần',
+   'b': [
+    ('tbl', ['Thứ', 'Tiếng Hàn', 'Chữ Hán'], [
+      ['Thứ hai', '«월요일» ‹wo-ryo-il›', '月 nguyệt (mặt trăng)'],
+      ['Thứ ba', '«화요일» ‹hwa-yo-il›', '火 hoả'],
+      ['Thứ tư', '«수요일» ‹su-yo-il›', '水 thuỷ'],
+      ['Thứ năm', '«목요일» ‹mo-gyo-il›', '木 mộc'],
+      ['Thứ sáu', '«금요일» ‹geu-myo-il›', '金 kim'],
+      ['Thứ bảy', '«토요일» ‹to-yo-il›', '土 thổ'],
+      ['Chủ nhật', '«일요일» ‹i-ryo-il›', '日 nhật (mặt trời)'],
+    ], 1),
+    ('p', '«요일» ‹yo-il› là 曜日 “diệu nhật”: ngày trong tuần. Hỏi: «오늘 무슨 요일이에요?» ‹o-neul mu-seun yo-i-ri-e-yo?› “Hôm nay thứ mấy?”'),
+   ]},
+  {'k': 'Phần 2', 'h': 'Ngày, tháng, năm',
+   'b': [
+    ('p', 'Tháng = số Hán-Hàn + «월» (月 nguyệt). Ngày = số Hán-Hàn + «일» (日 nhật). Năm = số Hán-Hàn + «년» (年 niên). Thứ tự như tiếng Trung: **năm → tháng → ngày**.'),
+    ('tbl', ['Tháng', 'Tiếng Hàn', 'Ghi chú'], [
+      ['1', '«일월» ‹i-rwol›', ''], ['2', '«이월» ‹i-wol›', ''], ['3', '«삼월» ‹sa-mwol›', ''],
+      ['4', '«사월» ‹sa-wol›', ''], ['5', '«오월» ‹o-wol›', ''], ['6', '«유월» ‹yu-wol›', 'không phải 육월!'],
+      ['7', '«칠월» ‹chi-rwol›', ''], ['8', '«팔월» ‹pa-rwol›', ''], ['9', '«구월» ‹gu-wol›', ''],
+      ['10', '«시월» ‹si-wol›', 'không phải 십월!'], ['11', '«십일월» ‹si-bi-rwol›', ''], ['12', '«십이월» ‹si-bi-wol›', ''],
+    ], 1),
+    ('lines', [
+      ('오늘은 십이월 십삼일이에요.', 'o-neu-reun si-bi-wol sip-ssa-mi-ri-e-yo', 'Hôm nay là ngày 13 tháng 12.'),
+      ('이천이십육 년', 'i-cheon-i-sim-nyuk nyeon', 'năm 2026'),
+      ('몇 월 며칠이에요?', 'myeo-dwol myeo-chi-ri-e-yo?', 'Ngày bao nhiêu tháng mấy?'),
+      ('생일이 언제예요?', 'saeng-i-ri eon-je-ye-yo?', 'Sinh nhật bạn là khi nào? (生日 sinh nhật)'),
+      ('제 생일은 오월 이십일이에요.', 'je saeng-i-reun o-wol i-si-bi-ri-e-yo', 'Sinh nhật tôi là ngày 20 tháng 5.'),
+    ]),
+    ('words', [
+      ('오늘', 'o-neul', 'hôm nay'),
+      ('내일', 'nae-il', 'ngày mai', 'Hán-Hàn 來日 “lai nhật”.'),
+      ('어제', 'eo-je', 'hôm qua'),
+      ('모레', 'mo-re', 'ngày kia'),
+      ('이번 주', 'i-beon ju', 'tuần này'),
+      ('다음 주', 'da-eum ju', 'tuần sau'),
+    ]),
+   ]},
+  {'k': 'Phần 3', 'h': 'Giờ giấc', 'id': 'gio',
+   'b': [
+    ('p', '**Giờ** dùng số **thuần Hàn** dạng rút gọn + «시» ‹si›: «한 시», «두 시», «세 시»… «열두 시». **Phút** dùng số **Hán-Hàn** + «분» ‹bun› (分 phân). Rưỡi là «반» ‹ban› (半 bán).'),
+    ('clock',),
+    ('words', [
+      ('오전', 'o-jeon', 'buổi sáng (AM)', 'Hán-Hàn 午前 “ngọ tiền”.'),
+      ('오후', 'o-hu', 'buổi chiều (PM)', 'Hán-Hàn 午後 “ngọ hậu”.'),
+      ('지금', 'ji-geum', 'bây giờ'),
+      ('몇 시', 'myeot-ssi', 'mấy giờ'),
+      ('쯤', 'jjeum', 'khoảng (đặt sau số)'),
+      ('부터 … 까지', 'bu-teo … kka-ji', 'từ … đến …'),
+    ]),
+    ('lines', [
+      ('지금 몇 시예요?', 'ji-geum myeot-ssi-ye-yo?', 'Bây giờ là mấy giờ?'),
+      ('오후 세 시 반이에요.', 'o-hu se si ba-ni-e-yo', 'Ba giờ rưỡi chiều.'),
+      ('아홉 시부터 여섯 시까지 일해요.', 'a-hop si-bu-teo yeo-seot si-kka-ji il-hae-yo', 'Tôi làm việc từ 9 giờ đến 6 giờ.'),
+      ('일곱 시쯤 만나요.', 'il-gop si-jjeum man-na-yo', 'Gặp nhau khoảng 7 giờ nhé.'),
+    ]),
+   ]},
+  {'k': 'Phần 4', 'h': 'Hội thoại',
+   'b': [
+    ('dlg', 'Hẹn gặp', [
+      ('Minh', '지수 씨, 내일 시간 있어요?', 'ji-su ssi, nae-il si-gan i-sseo-yo?', 'Ji-su, mai chị có thời gian không?'),
+      ('Ji-su', '내일은 금요일이에요? 오후에는 수업이 있어요.', 'nae-i-reun geu-myo-i-ri-e-yo? o-hu-e-neun su-eo-bi i-sseo-yo', 'Mai là thứ sáu à? Buổi chiều tôi có giờ học.'),
+      ('Minh', '수업이 몇 시에 끝나요?', 'su-eo-bi myeot-ssi-e kkeun-na-yo?', 'Giờ học kết thúc lúc mấy giờ?'),
+      ('Ji-su', '다섯 시에 끝나요.', 'da-seot si-e kkeun-na-yo', 'Kết thúc lúc 5 giờ.'),
+      ('Minh', '그럼 여섯 시에 강남역에서 만나요.', 'geu-reom yeo-seot si-e gang-nam-nyeo-ge-seo man-na-yo', 'Vậy 6 giờ gặp ở ga Gangnam nhé.'),
+      ('Ji-su', '좋아요. 내일 봐요!', 'jo-a-yo. nae-il bwa-yo!', 'Được đó. Mai gặp nhé!'),
+    ]),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Ôn tập', 'items': [
+    ('«목요일» là thứ mấy?', 'thứ năm', ['thứ tư', 'thứ sáu'], '木 mộc.'),
+    ('Tháng 6 là?', '«유월»', ['«육월»', '«여섯 월»'], 'Bỏ ㄱ: 유월.'),
+    ('Tháng 10 là?', '«시월»', ['«십월»', '«열 월»'], 'Bỏ ㅂ: 시월.'),
+    ('“4 giờ” là?', '«네 시»', ['«사 시»', '«넷 시»'], 'Giờ dùng thuần Hàn rút gọn.'),
+    ('“20 phút” là?', '«이십 분»', ['«스무 분»', '«스물 분»'], 'Phút dùng Hán-Hàn.'),
+    ('«오후» nghĩa là?', 'buổi chiều (PM)', ['buổi sáng', 'buổi trưa'], '午後.'),
+    ('«내일» ứng với Hán-Việt nào?', 'lai nhật (ngày mai)', ['nội nhật', 'nay nhật'], '來日.'),
+  ]},
+  {'title': 'Nghe và chọn', 'hint': 'Bấm loa để nghe.', 'items': [
+    ('Bạn nghe thấy giờ nào?', '7 giờ 30', ['7 giờ 13', '8 giờ 30'], '«일곱 시 삼십 분».', '일곱 시 삼십 분'),
+    ('Bạn nghe thấy thứ nào?', 'thứ ba', ['thứ tư', 'thứ bảy'], '«화요일».', '화요일'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 20
+{
+ 'no': 20, 'slug': 'qua-khu', 'title': 'Thì quá khứ -았/었어요', 'bg': '했어요',
+ 'level': LV, 'goal': 'kể chuyện đã xảy ra', 'time': 'khoảng 55 phút',
+ 'lead': 'Nếu đã chia được «-아요/-어요», bạn chia được quá khứ ngay: chỉ cần gắn thêm «ㅆ» vào khối cuối rồi thêm «어요». Bài này kèm máy chia hai thì để bạn tự kiểm tra.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Quy tắc',
+   'b': [
+    ('p', 'Lấy dạng «-아요/-어요» bỏ «요», gắn **«ㅆ»** làm patchim, rồi thêm **«어요»**:'),
+    ('tbl', ['Từ điển', 'Hiện tại', 'Quá khứ'], [
+      ['«가다» đi', '«가요»', '«갔어요» ‹ga-sseo-yo›'],
+      ['«먹다» ăn', '«먹어요»', '«먹었어요» ‹meo-geo-sseo-yo›'],
+      ['«하다» làm', '«해요»', '«했어요» ‹hae-sseo-yo›'],
+      ['«보다» xem', '«봐요»', '«봤어요» ‹bwa-sseo-yo›'],
+      ['«마시다» uống', '«마셔요»', '«마셨어요» ‹ma-syeo-sseo-yo›'],
+      ['«좋다» tốt', '«좋아요»', '«좋았어요» ‹jo-a-sseo-yo›'],
+    ], 2),
+    ('p', 'Với «이에요/예요»: «학생이에요» → **«학생이었어요»** (đã là học sinh), «의사예요» → **«의사였어요»**.'),
+   ]},
+  {'k': 'Phần 2', 'h': 'Máy chia hai thì', 'id': 'may-chia',
+   'b': [
+    ('conj', 'both', ['먹다', '가다', '하다', '보다', '마시다', '만나다', '배우다', '쓰다', '읽다', '듣다', '바쁘다', '재미있다']),
+   ]},
+  {'k': 'Phần 3', 'h': 'Từ chỉ thời gian quá khứ',
+   'b': [
+    ('words', [
+      ('어제', 'eo-je', 'hôm qua'),
+      ('아까', 'a-kka', 'lúc nãy'),
+      ('지난주', 'ji-nan-ju', 'tuần trước'),
+      ('지난달', 'ji-nan-dal', 'tháng trước'),
+      ('작년', 'jang-nyeon', 'năm ngoái', 'Hán-Hàn 昨年 “tạc niên”.'),
+      ('주말', 'ju-mal', 'cuối tuần'),
+      ('재미있다', 'jae-mi-it-tta', 'thú vị, vui', '재미 (sự thú vị) + 있다 (có).'),
+      ('재미없다', 'jae-mi-eop-tta', 'chán'),
+    ]),
+   ]},
+  {'k': 'Phần 4', 'h': 'Hội thoại',
+   'b': [
+    ('dlg', 'Thứ hai đầu tuần', [
+      ('Ji-su', '란 씨, 주말에 뭐 했어요?', 'ran ssi, ju-ma-re mwo hae-sseo-yo?', 'Lan ơi, cuối tuần chị làm gì?'),
+      ('Lan', '토요일에 친구하고 명동에 갔어요.', 'to-yo-i-re chin-gu-ha-go myeong-dong-e ga-sseo-yo', 'Thứ bảy tôi đi Myeongdong với bạn. («하고» = với)'),
+      ('Ji-su', '명동에서 뭐 했어요?', 'myeong-dong-e-seo mwo hae-sseo-yo?', 'Ở Myeongdong chị làm gì?'),
+      ('Lan', '쇼핑했어요. 그리고 떡볶이를 먹었어요. 정말 맛있었어요!', 'syo-ping-hae-sseo-yo. geu-ri-go tteok-ppo-kki-reul meo-geo-sseo-yo. jeong-mal ma-si-sseo-sseo-yo!', 'Tôi đi mua sắm. Rồi ăn tteokbokki. Ngon thật sự!'),
+      ('Ji-su', '일요일에는요?', 'i-ryo-i-re-neun-yo?', 'Còn chủ nhật?'),
+      ('Lan', '집에서 한국 드라마를 봤어요. 재미있었어요.', 'ji-be-seo han-guk deu-ra-ma-reul bwa-sseo-yo. jae-mi-i-sseo-sseo-yo', 'Tôi xem phim truyền hình Hàn ở nhà. Hay lắm.'),
+    ]),
+   ]},
+  {'k': 'Phần 5', 'h': 'Bài đọc: Nhật ký',
+   'b': [
+    ('read', '오늘은 정말 바빴어요. 아침 여섯 시에 일어났어요. 회사에서 아홉 시간 일했어요. 점심은 못 먹었어요. 저녁에 친구를 만났어요. 우리는 삼겹살을 먹고 소주를 마셨어요. 피곤했어요. 그렇지만 즐거웠어요.',
+     'o-neu-reun jeong-mal ba-ppa-sseo-yo. a-chim yeo-seot si-e i-reo-na-sseo-yo. hoe-sa-e-seo a-hop si-gan il-hae-sseo-yo. jeom-si-meun mon meo-geo-sseo-yo. jeo-nyeo-ge chin-gu-reul man-na-sseo-yo. u-ri-neun sam-gyeop-ssa-reul meok-kko so-ju-reul ma-syeo-sseo-yo. pi-gon-hae-sseo-yo. geu-reo-chi-man jeul-geo-wo-sseo-yo.',
+     'Hôm nay thật sự bận. Tôi dậy lúc 6 giờ sáng. Tôi làm việc ở công ty 9 tiếng. Bữa trưa thì tôi không ăn được. Buổi tối tôi gặp bạn. Chúng tôi ăn thịt ba chỉ nướng và uống soju. Tôi mệt (疲困 bì khốn). Nhưng mà vui.'),
+    ('note', 'Bài đọc có vài điểm sẽ học sau: «못» “không thể” (bài 21), «-고» “và” (bài 27), «즐겁다 → 즐거웠어요» bất quy tắc (bài 32). Đọc hiểu được nghĩa là đủ.'),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Chia quá khứ', 'items': [
+    ('«오다» → quá khứ?', '«왔어요»', ['«오았어요»', '«웠어요»'], '와요 → 왔어요.'),
+    ('«공부하다» → quá khứ?', '«공부했어요»', ['«공부하았어요»', '«공부헀어요»'], '해요 → 했어요.'),
+    ('«마시다» → quá khứ?', '«마셨어요»', ['«마시었어요»', '«마샀어요»'], '마셔요 → 마셨어요.'),
+    ('«의사예요» → quá khứ?', '«의사였어요»', ['«의사이었어요»', '«의사했어요»'], 'Sau nguyên âm → 였어요.'),
+    ('«학생이에요» → quá khứ?', '«학생이었어요»', ['«학생였어요»', '«학생이에었어요»'], 'Sau patchim → 이었어요.'),
+    ('«작년» nghĩa là?', 'năm ngoái', ['năm nay', 'năm sau'], '昨年.'),
+    ('«재미있었어요» nghĩa là?', 'đã rất thú vị', ['chán', 'sẽ thú vị'], ''),
+  ]},
+  {'title': 'Nghe và chọn', 'hint': 'Bấm loa để nghe.', 'items': [
+    ('Bạn nghe thấy câu nào?', '«주말에 뭐 했어요?»', ['«주말에 뭐 해요?»', '«주말에 어디 가요?»'], 'Cuối tuần đã làm gì?', '주말에 뭐 했어요?'),
+    ('Bạn nghe thấy từ nào?', '«봤어요»', ['«봐요»', '«왔어요»'], 'Đã xem.', '봤어요'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 21
+{
+ 'no': 21, 'slug': 'phu-dinh', 'title': 'Phủ định 안, 못, -지 않아요', 'bg': '안',
+ 'level': LV, 'goal': 'nói “không”, “không thể”',
+ 'lead': 'Tiếng Việt có “không” và “không thể”. Tiếng Hàn cũng vậy: «안» là không muốn, không làm; «못» là muốn mà không làm được. Đặt sai, câu của bạn có thể nghe như đang từ chối thẳng thừng.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': '«안»: không',
+   'b': [
+    ('p', 'Đặt «안» ‹an› **ngay trước động từ, tính từ**:'),
+    ('lines', [
+      ('안 가요.', 'an ga-yo', 'Tôi không đi.'),
+      ('고기를 안 먹어요.', 'go-gi-reul an meo-geo-yo', 'Tôi không ăn thịt.'),
+      ('안 비싸요.', 'an bi-ssa-yo', 'Không đắt.'),
+      ('어제 학교에 안 갔어요.', 'eo-je hak-kkyo-e an ga-sseo-yo', 'Hôm qua tôi không đi học.'),
+    ]),
+    ('note', 'Với động từ dạng **«N + 하다»** (공부하다, 운동하다, 일하다…), «안» chen vào **giữa**: «공부 **안** 해요», không phải «안 공부해요». Nhưng tính từ «하다» như «피곤하다» (mệt) thì đặt trước: «안 피곤해요».'),
+   ]},
+  {'k': 'Phần 2', 'h': '«-지 않아요»: không (dài, trang trọng hơn)',
+   'b': [
+    ('p', 'Gắn **«-지 않아요»** vào gốc. Nghĩa giống «안», hay dùng trong văn viết và lời nói lịch sự:'),
+    ('lines', [
+      ('가지 않아요.', 'ga-ji a-na-yo', 'Không đi.'),
+      ('맵지 않아요.', 'maep-jji a-na-yo', 'Không cay.'),
+      ('공부하지 않았어요.', 'gong-bu-ha-ji a-na-sseo-yo', 'Đã không học.'),
+    ]),
+   ]},
+  {'k': 'Phần 3', 'h': '«못»: không thể',
+   'b': [
+    ('p', '«못» ‹mot› nghĩa là **muốn nhưng không làm được** (do khả năng hay hoàn cảnh). Vị trí giống «안». Dạng dài là «-지 못해요».'),
+    ('lines', [
+      ('못 가요.', 'mot-kka-yo', 'Tôi không đi được. (bận, ốm…)'),
+      ('매운 음식을 못 먹어요.', 'mae-un eum-si-geul mon-meo-geo-yo', 'Tôi không ăn được đồ cay.'),
+      ('수영 못 해요.', 'su-yeong mo-tae-yo', 'Tôi không biết bơi.'),
+      ('어제 잠을 못 잤어요.', 'eo-je ja-meul mot-jja-sseo-yo', 'Hôm qua tôi không ngủ được.'),
+    ]),
+    ('tip', 'Phát âm «못» thay đổi theo âm sau: trước nguyên âm hoặc ㄴㅁ thành [몬] (mũi hoá: «못 먹어요» [몬머거요]), trước ㄱㄷㅂㅅㅈ làm căng âm sau («못 가요» [몯까요]), trước ㅎ thành bật hơi («못 해요» [모태요]). Tất cả là quy tắc của bài 8–9!'),
+    ('tbl', ['Câu', 'Sắc thái'], [
+      ['«파티에 안 가요»', 'Tôi không đi tiệc. (tôi chọn không đi, nghe hơi lạnh lùng)'],
+      ['«파티에 못 가요»', 'Tôi không đi tiệc được. (tiếc quá, có lý do) → **lịch sự hơn khi từ chối**'],
+    ], 0),
+   ]},
+  {'k': 'Phần 4', 'h': 'Cặp từ trái nghĩa có sẵn',
+   'b': [
+    ('p', 'Vài động từ có từ phủ định riêng, **không** dùng «안»:'),
+    ('tbl', ['Khẳng định', 'Phủ định', 'Đừng nói'], [
+      ['«있어요» có', '«없어요» không có', '«안 있어요»'],
+      ['«알아요» biết', '«몰라요» không biết', '«안 알아요»'],
+      ['«맛있어요» ngon', '«맛없어요» dở', '«안 맛있어요» (ít dùng)'],
+      ['«재미있어요» hay', '«재미없어요» chán', ''],
+      ['«이에요» là', '«아니에요» không phải', '«안 이에요»'],
+    ], 0),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Phủ định', 'items': [
+    ('“Tôi không học” (공부하다) là?', '«공부 안 해요»', ['«안 공부해요»', '«공부해요 안»'], '안 chen giữa N và 하다.'),
+    ('Bạn bị ốm nên không đi làm được. Nói?', '«회사에 못 가요»', ['«회사에 안 가요»', '«회사에 없어요»'], 'Không thể → 못.'),
+    ('“Tôi không biết” là?', '«몰라요»', ['«안 알아요»', '«못 알아요»'], '알다 ↔ 모르다.'),
+    ('«못 먹어요» đọc là?', '[몬머거요]', ['[못머거요]', '[모머거요]'], 'Mũi hoá.'),
+    ('“Không cay” dạng dài là?', '«맵지 않아요»', ['«맵 안 해요»', '«안 맵지요»'], '-지 않아요.'),
+    ('Từ chối lời mời lịch sự hơn bằng?', '«못»', ['«안»', '«없어요»'], 'Nghe như “tiếc là không được”.'),
+  ]},
+  {'title': 'Nghe và chọn', 'hint': 'Bấm loa để nghe.', 'items': [
+    ('Bạn nghe thấy câu nào?', '«수영 못 해요»', ['«수영 안 해요»', '«수영해요»'], 'Không biết bơi.', '수영 못 해요'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 22
+{
+ 'no': 22, 'slug': 'an-uong', 'title': 'Ăn uống, gọi món', 'bg': '맛있어요',
+ 'level': LV, 'goal': 'gọi món ở quán Hàn',
+ 'lead': 'Từ lúc bước vào quán tới lúc trả tiền, bài này cho bạn đủ câu để ăn một bữa trọn vẹn ở Hàn Quốc, kèm vài phép lịch sự trên bàn ăn mà người Hàn rất để ý.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Từ mới',
+   'b': [
+    ('words', [
+      ('배고파요', 'bae-go-pa-yo', 'đói bụng (배고프다)'),
+      ('배불러요', 'bae-bul-leo-yo', 'no (배부르다)'),
+      ('맛있어요', 'ma-si-sseo-yo', 'ngon'),
+      ('맛없어요', 'ma-deop-sseo-yo', 'không ngon'),
+      ('매워요', 'mae-wo-yo', 'cay (맵다)'),
+      ('짜요', 'jja-yo', 'mặn'),
+      ('달아요', 'da-ra-yo', 'ngọt (달다)'),
+      ('메뉴판', 'me-nyu-pan', 'thực đơn'),
+      ('주문', 'ju-mun', 'gọi món', 'Hán-Hàn 注文 “chú văn”.'),
+      ('계산', 'gye-san', 'tính tiền', 'Hán-Hàn 計算 “kế toán”.'),
+      ('인분', 'in-bun', 'suất, phần (thịt nướng)', 'Hán-Hàn 人分 “nhân phần”.'),
+      ('숟가락 / 젓가락', 'sut-kka-rak / jeot-kka-rak', 'thìa / đũa'),
+    ]),
+   ]},
+  {'k': 'Phần 2', 'h': 'Từ cửa đến bàn',
+   'b': [
+    ('lines', [
+      ('몇 분이세요?', 'myeot-ppu-ni-se-yo?', 'Quý khách mấy người ạ? (nhân viên hỏi)'),
+      ('두 명이에요.', 'du myeong-i-e-yo', 'Hai người.'),
+      ('여기요! / 저기요!', 'yeo-gi-yo! / jeo-gi-yo!', 'Em ơi! (gọi nhân viên, nghĩa đen “ở đây ạ / ở kia ạ”)'),
+      ('메뉴판 좀 주세요.', 'me-nyu-pan jom ju-se-yo', 'Cho tôi xem thực đơn. («좀» làm câu nhờ nhẹ nhàng hơn)'),
+      ('뭐가 맛있어요?', 'mwo-ga ma-si-sseo-yo?', 'Món gì ngon ạ?'),
+      ('김치찌개 하나, 비빔밥 하나 주세요.', 'gim-chi-jji-gae ha-na, bi-bim-ppap ha-na ju-se-yo', 'Cho một canh kim chi, một cơm trộn.'),
+      ('삼겹살 이 인분 주세요.', 'sam-gyeop-ssal i in-bun ju-se-yo', 'Cho hai suất thịt ba chỉ.'),
+      ('덜 맵게 해 주세요.', 'deol maep-kke hae ju-se-yo', 'Làm bớt cay giúp tôi.'),
+      ('물은 셀프예요.', 'mu-reun sel-peu-ye-yo', 'Nước thì tự lấy ạ. (biển hay gặp)'),
+      ('계산해 주세요.', 'gye-san-hae ju-se-yo', 'Tính tiền giúp tôi.'),
+    ]),
+    ('tip', '«반찬» ‹ban-chan› (món ăn kèm như kim chi, giá đỗ) được **miễn phí và thêm thoải mái**. Hết thì nói «반찬 좀 더 주세요» “cho thêm ít đồ ăn kèm”. Ở nhiều quán bạn tự đi lấy.'),
+   ]},
+  {'k': 'Phần 3', 'h': 'Phép lịch sự trên bàn ăn',
+   'b': [
+    ('list', [
+      'Trước khi ăn nói «잘 먹겠습니다» ‹jal meok-kket-sseum-ni-da› (tôi xin phép ăn ạ), sau khi ăn nói «잘 먹었습니다» ‹jal meo-geot-sseum-ni-da› (cảm ơn vì bữa ăn), nhất là khi được mời.',
+      'Chờ người lớn tuổi nhất cầm đũa rồi mới ăn.',
+      'Không cắm đũa thẳng đứng vào bát cơm (giống cúng người chết, như ở Việt Nam).',
+      'Người Hàn ăn cơm, canh bằng **thìa**, gắp thức ăn bằng **đũa**. Không nâng bát cơm lên miệng.',
+      'Rót rượu cho người lớn bằng hai tay. Khi uống trước mặt người lớn, quay mặt sang một bên.',
+      'Không rót rượu cho chính mình: hãy rót cho người khác, họ sẽ rót lại cho bạn.',
+    ]),
+   ]},
+  {'k': 'Phần 4', 'h': 'Hội thoại',
+   'b': [
+    ('dlg', 'Ở quán canh hầm', [
+      ('Nhân viên', '어서 오세요. 몇 분이세요?', 'eo-seo o-se-yo. myeot-ppu-ni-se-yo?', 'Xin mời vào. Mấy người ạ?'),
+      ('Minh', '두 명이에요.', 'du myeong-i-e-yo', 'Hai người.'),
+      ('Nhân viên', '이쪽으로 앉으세요. 뭐 드릴까요?', 'i-jjo-geu-ro an-jeu-se-yo. mwo deu-ril-kka-yo?', 'Mời ngồi bên này. Quý khách dùng gì ạ?'),
+      ('Minh', '된장찌개 두 개 주세요. 많이 매워요?', 'doen-jang-jji-gae du gae ju-se-yo. ma-ni mae-wo-yo?', 'Cho hai canh tương đậu. Có cay lắm không?'),
+      ('Nhân viên', '아니요, 안 매워요.', 'a-ni-yo, an mae-wo-yo', 'Không, không cay đâu ạ.'),
+      ('Minh', '(…) 저기요, 계산해 주세요. 정말 맛있었어요!', 'jeo-gi-yo, gye-san-hae ju-se-yo. jeong-mal ma-si-sseo-sseo-yo!', 'Em ơi, tính tiền giúp. Ngon thật đấy!'),
+      ('Nhân viên', '감사합니다. 이만 원입니다.', 'gam-sa-ham-ni-da. i-man wo-nim-ni-da', 'Cảm ơn quý khách. 20.000 won ạ.'),
+    ]),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Ôn tập', 'items': [
+    ('Gọi nhân viên trong quán, bạn nói?', '«저기요!»', ['«안녕히 계세요!»', '«실례했어요!»'], 'Hoặc «여기요!».'),
+    ('“Cho hai suất thịt nướng” dùng từ nào?', '«이 인분»', ['«두 개분»', '«이 명»'], '人分.'),
+    ('Trước khi ăn, người Hàn nói?', '«잘 먹겠습니다»', ['«잘 먹었습니다»', '«맛있어요»'], ''),
+    ('«계산해 주세요» nghĩa là?', 'Tính tiền giúp tôi', ['Gọi món giúp tôi', 'Cho thêm nước'], '計算.'),
+    ('«반찬» là?', 'món ăn kèm miễn phí', ['món tráng miệng', 'canh'], ''),
+    ('«배불러요» nghĩa là?', 'no rồi', ['đói rồi', 'đau bụng'], ''),
+  ]},
+  {'title': 'Nghe và chọn', 'hint': 'Bấm loa để nghe.', 'items': [
+    ('Bạn nghe thấy câu nào?', '«덜 맵게 해 주세요»', ['«많이 매워요»', '«물 좀 주세요»'], 'Bớt cay giúp tôi.', '덜 맵게 해 주세요'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 23
+{
+ 'no': 23, 'slug': 'mua-sam-don-vi-dem', 'title': 'Mua sắm và đơn vị đếm', 'bg': '개',
+ 'level': LV, 'goal': 'hỏi giá, đếm đồ vật',
+ 'lead': 'Tiếng Hàn dùng lượng từ như tiếng Việt: “cái, con, chiếc, quyển”. Chỉ khác thứ tự: người Việt nói “hai quả táo”, người Hàn nói “táo hai quả”.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Lượng từ',
+   'b': [
+    ('p', 'Cấu trúc: **danh từ + số thuần Hàn + lượng từ**. Nhớ dạng rút gọn «한, 두, 세, 네, 스무».'),
+    ('tbl', ['Lượng từ', 'Dùng cho', 'Ví dụ'], [
+      ['«개» ‹gae›', 'cái, quả (đồ vật nói chung)', '«사과 두 개» hai quả táo'],
+      ['«명» ‹myeong›', 'người (名 danh)', '«학생 세 명» ba học sinh'],
+      ['«분» ‹bun›', 'vị (người, kính trọng)', '«손님 네 분» bốn vị khách'],
+      ['«마리» ‹ma-ri›', 'con (động vật)', '«고양이 한 마리» một con mèo'],
+      ['«병» ‹byeong›', 'chai (瓶 bình)', '«맥주 한 병» một chai bia'],
+      ['«잔» ‹jan›', 'cốc, ly (盞 trản)', '«커피 두 잔» hai cốc cà phê'],
+      ['«권» ‹gwon›', 'quyển (卷 quyển)', '«책 다섯 권» năm quyển sách'],
+      ['«장» ‹jang›', 'tờ, tấm (張 trương)', '«표 두 장» hai tấm vé'],
+      ['«대» ‹dae›', 'chiếc (xe, máy; 臺 đài)', '«차 한 대» một chiếc ô tô'],
+      ['«벌» ‹beol›', 'bộ (quần áo)', '«옷 한 벌» một bộ quần áo'],
+      ['«켤레» ‹kyeol-le›', 'đôi (giày, tất)', '«신발 한 켤레» một đôi giày'],
+    ], 2),
+    ('tip', 'Không nhớ lượng từ? Dùng «개» cho mọi đồ vật, người Hàn vẫn hiểu. Riêng người thì luôn dùng «명» hoặc «분».'),
+   ]},
+  {'k': 'Phần 2', 'h': 'Câu cần ở cửa hàng',
+   'b': [
+    ('lines', [
+      ('이거 얼마예요?', 'i-geo eol-ma-ye-yo?', 'Cái này bao nhiêu?'),
+      ('너무 비싸요.', 'neo-mu bi-ssa-yo', 'Đắt quá.'),
+      ('좀 깎아 주세요.', 'jom kka-kka ju-se-yo', 'Bớt cho tôi chút. (chỉ ở chợ truyền thống)'),
+      ('더 싼 거 있어요?', 'deo ssan geo i-sseo-yo?', 'Có cái nào rẻ hơn không?'),
+      ('다른 색 있어요?', 'da-reun saek i-sseo-yo?', 'Có màu khác không? (色 sắc)'),
+      ('입어 봐도 돼요?', 'i-beo bwa-do dwae-yo?', 'Tôi mặc thử được không?'),
+      ('카드 돼요?', 'ka-deu dwae-yo?', 'Trả bằng thẻ được không?'),
+      ('현금으로 할게요.', 'hyeon-geu-meu-ro hal-kke-yo', 'Tôi trả tiền mặt. (現金 hiện kim)'),
+      ('봉투 필요하세요?', 'bong-tu pi-ryo-ha-se-yo?', 'Quý khách cần túi không? (thu phí ở siêu thị)'),
+      ('영수증 주세요.', 'yeong-su-jeung ju-se-yo', 'Cho tôi hoá đơn. (領收證 lĩnh thu chứng)'),
+    ]),
+   ]},
+  {'k': 'Phần 3', 'h': 'Hội thoại',
+   'b': [
+    ('dlg', 'Mua áo ở Dongdaemun', [
+      ('Lan', '이 티셔츠 얼마예요?', 'i ti-syeo-cheu eol-ma-ye-yo?', 'Áo phông này bao nhiêu ạ?'),
+      ('Người bán', '한 장에 만 원이에요.', 'han jang-e man wo-ni-e-yo', 'Mười nghìn won một chiếc.'),
+      ('Lan', '다른 색 있어요?', 'da-reun saek i-sseo-yo?', 'Có màu khác không ạ?'),
+      ('Người bán', '네, 검은색하고 흰색 있어요.', 'ne, geo-meun-saek-ha-go hin-saek i-sseo-yo', 'Có, có màu đen và màu trắng.'),
+      ('Lan', '그럼 흰색 두 장 주세요. 좀 깎아 주세요.', 'geu-reom hin-saek du jang ju-se-yo. jom kka-kka ju-se-yo', 'Vậy cho tôi hai chiếc màu trắng. Bớt chút đi ạ.'),
+      ('Người bán', '그럼 두 장에 만 팔천 원 주세요.', 'geu-reom du jang-e man pal-cheon won ju-se-yo', 'Vậy hai chiếc 18.000 won nhé.'),
+    ]),
+    ('note', 'Áo phông đếm bằng «장» (tờ, vì phẳng) hoặc «벌» (bộ). Đến siêu thị, cửa hàng lớn thì giá cố định, không mặc cả.'),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Lượng từ', 'items': [
+    ('“Hai cốc cà phê” là?', '«커피 두 잔»', ['«커피 이 잔»', '«두 잔 커피»'], 'N + số thuần Hàn + 잔.'),
+    ('“Một con chó” là?', '«개 한 마리»', ['«개 한 개»', '«개 하나 명»'], 'Động vật → 마리.'),
+    ('“Năm quyển sách” là?', '«책 다섯 권»', ['«책 오 권»', '«책 다섯 장»'], '卷 quyển.'),
+    ('Đếm người lịch sự (khách) dùng?', '«분»', ['«명»', '«개»'], 'Kính trọng.'),
+    ('«깎아 주세요» nghĩa là?', 'bớt giá cho tôi', ['gói lại cho tôi', 'đổi cho tôi'], ''),
+    ('«현금» là?', 'tiền mặt', ['thẻ', 'hoá đơn'], '現金 hiện kim.'),
+  ]},
+ ],
+},
+# ---------------------------------------------------------------- Bài 24
+{
+ 'no': 24, 'slug': 'tong-ket-a1', 'title': 'Tổng kết sơ cấp 1', 'bg': 'TOPIK',
+ 'level': LV, 'goal': 'hội thoại đời thường đơn giản', 'time': 'khoảng 60 phút',
+ 'lead': 'Bạn đã đi hết Chặng 1, tương đương TOPIK cấp 1. Bài tổng kết gồm một bài đọc dài, một đoạn hội thoại và bài kiểm tra tổng hợp, cùng giới thiệu về kỳ thi năng lực tiếng Hàn TOPIK.',
+ 'secs': [
+  {'k': 'Phần 1', 'h': 'Kỳ thi TOPIK',
+   'b': [
+    ('p', '«토픽» TOPIK (Test of Proficiency in Korean) là kỳ thi năng lực tiếng Hàn do Hàn Quốc tổ chức, có thi ở Việt Nam. Chứng chỉ cần cho du học, xin việc và một số loại visa.'),
+    ('tbl', ['Bài thi', 'Kỹ năng', 'Cấp', 'Điểm đạt'], [
+      ['TOPIK I', 'Nghe, Đọc (200 điểm)', 'Cấp 1', 'từ 80 điểm'],
+      ['', '', 'Cấp 2', 'từ 140 điểm'],
+      ['TOPIK II', 'Nghe, Viết, Đọc (300 điểm)', 'Cấp 3', 'từ 120 điểm'],
+      ['', '', 'Cấp 4', 'từ 150 điểm'],
+      ['', '', 'Cấp 5', 'từ 190 điểm'],
+      ['', '', 'Cấp 6', 'từ 230 điểm'],
+    ], None),
+    ('p', 'Khoá học này đi tới **cấp 4**: Chặng 1 ≈ cấp 1, Chặng 2 ≈ cấp 2, Chặng 3 ≈ cấp 3, Chặng 4 ≈ cấp 4.'),
+   ]},
+  {'k': 'Phần 2', 'h': 'Hội thoại tổng hợp',
+   'b': [
+    ('dlg', 'Gặp bạn mới ở quán cà phê', [
+      ('Ji-su', '여기 앉아도 돼요?', 'yeo-gi an-ja-do dwae-yo?', 'Tôi ngồi đây được không?'),
+      ('Minh', '네, 앉으세요. 학생이에요?', 'ne, an-jeu-se-yo. hak-ssaeng-i-e-yo?', 'Vâng, mời chị ngồi. Chị là sinh viên à?'),
+      ('Ji-su', '아니요, 회사원이에요. 이 근처 회사에서 일해요.', 'a-ni-yo, hoe-sa-wo-ni-e-yo. i geun-cheo hoe-sa-e-seo il-hae-yo', 'Không, tôi là nhân viên công ty. Tôi làm ở công ty gần đây.'),
+      ('Minh', '저는 베트남에서 왔어요. 한국어를 배워요.', 'jeo-neun be-teu-na-me-seo wa-sseo-yo. han-gu-geo-reul bae-wo-yo', 'Tôi đến từ Việt Nam. Tôi đang học tiếng Hàn.'),
+      ('Ji-su', '와, 한국어를 정말 잘해요! 언제 한국에 왔어요?', 'wa, han-gu-geo-reul jeong-mal jal-hae-yo! eon-je han-gu-ge wa-sseo-yo?', 'Ồ, anh nói tiếng Hàn giỏi thật! Anh đến Hàn khi nào?'),
+      ('Minh', '작년 구월에 왔어요. 아직 잘 못해요.', 'jang-nyeon gu-wo-re wa-sseo-yo. a-jik jal mo-tae-yo', 'Tôi đến tháng 9 năm ngoái. Tôi vẫn chưa giỏi đâu.'),
+      ('Ji-su', '아니에요. 이 커피 제가 살게요!', 'a-ni-e-yo. i keo-pi je-ga sal-kke-yo!', 'Đâu có. Cà phê này để tôi mời!'),
+    ]),
+    ('tip', 'Khi được khen, người Hàn thường đáp khiêm tốn «아니에요» hoặc «아직 잘 못해요» (tôi vẫn chưa giỏi). Giống hệt văn hoá khiêm tốn của người Việt.'),
+   ]},
+  {'k': 'Phần 3', 'h': 'Bài đọc: Gia đình tôi',
+   'b': [
+    ('read', '우리 가족은 네 명이에요. 아버지, 어머니, 남동생 그리고 저예요. 아버지는 회사원이에요. 어머니는 선생님이에요. 남동생은 고등학생이에요. 우리 가족은 하노이에 살아요. 저는 지금 서울에 있어요. 주말에 가족하고 전화해요. 다음 달에 베트남에 가요. 정말 기뻐요.',
+     'u-ri ga-jo-geun ne myeong-i-e-yo. a-beo-ji, eo-meo-ni, nam-dong-saeng geu-ri-go jeo-ye-yo. a-beo-ji-neun hoe-sa-wo-ni-e-yo. eo-meo-ni-neun seon-saeng-ni-mi-e-yo. nam-dong-saeng-eun go-deung-hak-ssaeng-i-e-yo. u-ri ga-jo-geun ha-no-i-e sa-ra-yo. jeo-neun ji-geum seo-u-re i-sseo-yo. ju-ma-re ga-jok-ha-go jeon-hwa-hae-yo. da-eum da-re be-teu-na-me ga-yo. jeong-mal gi-ppeo-yo.',
+     'Gia đình tôi có bốn người. Bố, mẹ, em trai và tôi. Bố là nhân viên công ty. Mẹ là giáo viên. Em trai là học sinh cấp ba (高等學生 cao đẳng học sinh). Gia đình tôi sống ở Hà Nội. Bây giờ tôi ở Seoul. Cuối tuần tôi gọi điện cho gia đình (電話 điện thoại). Tháng sau tôi về Việt Nam. Tôi vui lắm.'),
+    ('note', 'Người Hàn nói «우리 가족», «우리 엄마» (“gia đình **chúng tôi**”, “mẹ **chúng tôi**”) ngay cả khi chỉ nói về mình, giống người Việt nói “nhà tôi”, “mẹ tôi” với sắc thái cộng đồng.'),
+   ]},
+  {'k': 'Phần 4', 'h': 'Tự đánh giá',
+   'b': [
+    ('p', 'Đánh dấu những gì bạn đã làm được. Mục nào chưa chắc, hãy quay lại bài tương ứng:'),
+    ('list', [
+      'Đọc được mọi chữ Hangeul, biết nối âm và căng hoá (bài 1–10).',
+      'Chào hỏi, cảm ơn, xin lỗi, tạm biệt đúng hoàn cảnh (bài 11).',
+      'Tự giới thiệu tên, quốc tịch, nghề nghiệp (bài 12).',
+      'Dùng được «은/는, 이/가, 을/를, 에, 에서» (bài 13, 17).',
+      'Đếm bằng cả hai hệ số, hỏi giá, nói ngày giờ (bài 14, 19, 23).',
+      'Chia động từ hiện tại, quá khứ, phủ định (bài 16, 20, 21).',
+      'Gọi món, mua hàng (bài 22, 23).',
+    ]),
+   ]},
+ ],
+ 'quiz': [
+  {'title': 'Kiểm tra tổng hợp', 'items': [
+    ('«저는 베트남___ 왔어요.» (đến từ)', '에서', ['에', '을'], 'Xuất phát → 에서.'),
+    ('«어제 영화를 ___» (đã xem)', '«봤어요»', ['«봐요»', '«보았요»'], ''),
+    ('“Ba người” là?', '«세 명»', ['«삼 명»', '«셋 명»'], ''),
+    ('«우리 가족은 네 명이에요» nghĩa là?', 'Gia đình tôi có bốn người', ['Gia đình tôi ở bốn nơi', 'Tôi có bốn anh em'], ''),
+    ('Bạn không ăn được đồ cay. Nói?', '«매운 음식을 못 먹어요»', ['«매운 음식을 안 먹었어요»', '«매운 음식이 없어요»'], ''),
+    ('“Thứ sáu” là?', '«금요일»', ['«토요일»', '«목요일»'], '金.'),
+    ('Đáp lại lời khen lịch sự là?', '«아니에요»', ['«네, 맞아요»', '«감사합니다» rồi khen lại ngay'], 'Khiêm tốn.'),
+    ('«공부하다» phủ định là?', '«공부 안 해요»', ['«안 공부해요»', '«공부 못 안 해요»'], ''),
+    ('TOPIK cấp 2 cần bao nhiêu điểm TOPIK I?', 'từ 140/200', ['từ 80/200', 'từ 120/300'], ''),
+    ('«남동생» là?', 'em trai', ['anh trai', 'em gái'], '男 + 동생 (em).'),
+  ]},
+  {'title': 'Nghe và chọn', 'hint': 'Bấm loa để nghe.', 'items': [
+    ('Bạn nghe thấy câu nào?', '«언제 한국에 왔어요?»', ['«어디에서 왔어요?»', '«언제 한국에 가요?»'], 'Bạn đến Hàn khi nào?', '언제 한국에 왔어요?'),
+    ('Bạn nghe thấy câu nào?', '«제가 살게요»', ['«제가 갈게요»', '«제가 할게요»'], 'Để tôi trả.', '제가 살게요'),
+  ]},
+ ],
+},
+]
