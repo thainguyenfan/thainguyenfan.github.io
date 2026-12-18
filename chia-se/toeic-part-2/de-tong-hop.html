@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đề tổng hợp · TOEIC Part 2 · Nguyen Phan</title>
+<meta name="description" content="Đề TOEIC Part 2 (Hỏi – đáp) tổng hợp, chọn cấp độ 500 đến 800+, nghe một lần như phòng thi, chấm điểm theo cấp và dạng câu.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700;7..72,800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<div class="row">
+<div class="main">
+  <header class="hero" data-bg="⏱">
+    <span class="kicker"><a href="../">Chia sẻ</a> · <a href="./">TOEIC Part 2</a> · Đề tổng hợp</span>
+    <h1>Đề tổng hợp Part 2</h1>
+    <p class="lead">Mỗi câu chỉ được nghe <strong>một lần</strong>, giống phòng thi. Chọn cấp độ, hoặc trộn cả bốn cấp (dễ trước, khó sau như đề thật). Lời thoại và lời giải hiện ra sau khi nộp bài.</p>
+    <ul class="meta"><li><span>Ngân hàng</span><b>60 câu · 60 câu</b></li><li><span>Đánh số</span><b>từ câu 7</b></li><li><span>Sau khi nộp</span><b>lời thoại + thống kê</b></li></ul>
+    <nav class="partnav" aria-label="Các phần nghe"><a href="../toeic-part-1/">Part 1 · Mô tả tranh</a><a href="../toeic-part-2/" class=on>Part 2 · Hỏi – đáp</a><a href="../toeic-part-3/">Part 3 · Hội thoại</a><a href="../toeic-part-4/">Part 4 · Bài nói ngắn</a></nav>
+  </header>
+  <div class="nctl" role="group" aria-label="Cài đặt nghe"></div>
+
+  <section class="card" id="exam">
+    <div id="ex-setup">
+      <h2><small>Bước 1</small>Chọn cấp độ</h2>
+      <div class="lvbtns"><button type="button" data-lv="all">Trộn 4 cấp</button><button type="button" data-lv="500">500</button><button type="button" data-lv="600">600</button><button type="button" data-lv="700">700</button><button type="button" data-lv="800">800+</button></div>
+      <h2 style="margin-top:18px"><small>Bước 2</small>Chọn độ dài và bắt đầu</h2>
+      <div class="task__bar"><button class="btn" type="button" data-n="10">10 câu</button><button class="btn btn--main" type="button" data-n="25">25 câu · như đề thật</button></div>
+      <p id="ex-best"></p>
+    </div>
+    <div id="ex-run" hidden>
+      <h2><small>Đang làm bài</small>Nghe từng câu một lần, chọn đáp án rồi bấm Nộp bài</h2>
+      <div class="statbar"><span>Đã chọn <b id="ex-count">0</b></span><span class="spacer"></span><button class="btn btn--main" id="ex-submit" type="button">Nộp bài</button><div class="meter"><i id="ex-meter"></i></div></div>
+    </div>
+    <div id="ex-result" class="result" hidden>
+      <h2><small>Kết quả</small>Điểm của bạn</h2>
+      <div class="result__big" id="ex-score"></div>
+      <p id="ex-note"></p>
+      <h3>Theo cấp độ</h3>
+      <div class="bars" id="ex-bars"></div>
+      <div class="task__bar"><button class="btn btn--main" id="ex-again" type="button">Làm đề mới</button></div>
+      <h3>Lời giải từng câu</h3>
+    </div>
+    <div id="ex-qs" hidden></div>
+  </section>
+  <nav class="pager" aria-label="Chuyển bài"><a href="./">← Mục lục Part 2</a><a href="bai-01-cap-500-cau-hoi-wh.html">Cấp 500 · Câu hỏi WH: bắt chặt từ đầu tiên →</a></nav>
+  <p class="foot">Bài nghe và câu hỏi do AI Claude soạn theo cấu trúc đề TOEIC Listening, đọc bằng giọng máy của trình duyệt, không sao chép từ đề thi thật. Có góp ý xin gửi về <a href="mailto:thainguyenfan@gmail.com">thainguyenfan@gmail.com</a>.</p>
+</div>
+<aside class="rail" aria-label="Giao diện"><div class="rail__in">
+  <a class="theme-btn" href="./" aria-label="Về mục lục" title="Mục lục"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+  <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+</div></aside>
+</div>
+</div>
+<script src="bank.js?v=1"></script>
+<script src="nghe.js?v=1"></script>
+</body>
+</html>
