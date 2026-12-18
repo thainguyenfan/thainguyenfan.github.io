@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 66 · 까망이가 늙어 가요 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 66: 까망이가 늙어 가요 — Mực già rồi. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-66-muc-gia-roi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-66-muc-gia-roi.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-66-muc-gia-roi.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-66-muc-gia-roi.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 66 · Bin 9 tuổi · Lớp Bốn</span>
+    <h1 lang="ko">까망이가 늙어 가요 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Mực già rồi</div>
+    <p class="lead">Mực không còn chạy nhanh như xưa. Mõm đã bạc. Bin bắt đầu hiểu: thời gian cũng trôi với cả chó.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-65-chuc-tet.html" lang="ko">← 새해 인사</a><a class="pill" href="bai-67-nam-phut-nua-thoi.html" lang="ko">5분만 더요 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":9,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"9 tuổi","age":9},{"who":"muc","name":"Mực","role":"chó"},{"who":"dad","name":"Bố","role":""}],"panels":[{"bg":"park","chars":[{"who":"bin","expr":"happy","pose":"up","age":9,"s":0.865,"y":349,"x":105},{"who":"muc","expr":"sleepy","old":true,"s":0.82,"y":292,"x":300,"flip":true},{"who":"prop","name":"ball","x":300.0,"y":200.0,"s":1}],"say":[{"who":"bin","en":"까망아, 받아! …까망아?","vi":"Mực, bắt nè! …Mực?","rom":"kkamanga, bada! …kkamanga?","x":7.9,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"park","chars":[{"who":"muc","expr":"sleepy","old":true,"s":1.5,"y":360,"x":200}],"say":[{"who":"muc","en":"…","vi":"(Mực nằm im)","kind":"sfx","x":78.2,"y":71.3,"tail":"none","script":true}]},{"bg":"porch","chars":[{"who":"bin","expr":"worried","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"아빠, 까망이가 왜 이제 안 놀아요? 아파요?","vi":"Bố ơi, sao Mực không muốn chơi nữa? Nó bệnh hả?","rom":"appa, kkamangiga wae ije an norayo? apayo?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"dad","en":"아픈 게 아니야. 나이가 든 거야. 봐, 코가 하얘지고 있잖아.","vi":"Không bệnh đâu. Nó già rồi. Coi kìa, mõm nó bạc rồi.","rom":"apeun ge aniya. naiga deun geoya. bwa, koga hayaejigo itjana.","x":41.0,"y":26.3,"w":57.0,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"sad","pose":"down","age":9,"s":1.5,"y":500.5,"x":140}],"say":[{"who":"bin","en":"내가 아기였을 때 까망이는 강아지였는데.","vi":"Nhưng hồi con còn bé, nó là chó con mà.","rom":"naega agiyeosseul ttae kkamangineun gangajiyeotneunde.","x":5.4,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"teary","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"muc","expr":"sleepy","old":true,"s":0.82,"y":292,"x":205}],"say":[{"who":"dad","en":"개는 사람보다 빨리 나이 들어. 이제 우리가 다정하게, 천천히 기다려 줘야 해.","vi":"Chó lớn nhanh hơn người. Giờ nó cần mình nhẹ nhàng và kiên nhẫn.","rom":"gaeneun saramboda ppalri nai deureo. ije uriga dajeonghage, cheoncheonhi gidaryeo jwoya hae.","x":43.3,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"smile","pose":"down","fx":["heart"],"age":9,"s":0.865,"y":349,"x":105},{"who":"muc","expr":"happy","old":true,"s":0.82,"y":292,"x":205}],"say":[{"who":"bin","en":"그럼 내가 천천히 같이 걸을게, 까망아. 내가 어릴 때 네가 나 기다려 준 것처럼.","vi":"Vậy tao sẽ đi chậm với mày, Mực. Giống hồi nhỏ mày chờ tao.","rom":"geureom naega cheoncheonhi gati georeulge, kkamanga. naega eoril ttae nega na gidaryeo jun geotcheoreom.","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"muc","en":"멍.","vi":"Gâu.","kind":"sfx","x":67.6,"y":66.3,"tail":"none","script":true}]}],"phrases":[{"en":"나이가 들다","vi":"có tuổi, già đi","note":"","rom":"naiga deulda"},{"en":"하얘지다","vi":"bạc trắng đi","note":"","rom":"hayaejida"},{"en":"기다려 주다","vi":"chờ đợi (vì ai đó)","note":"","rom":"gidaryeo juda"},{"en":"-(으)ㄴ 것처럼","vi":"giống như đã…","note":"","rom":"-(eu)n geotcheoreom"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “có tuổi, già đi”?","opts":["나이가 들다","기다려 주다","-(으)ㄴ 것처럼"],"a":0,"why":"<b>나이가 들다<\/b> <i>naiga deulda<\/i> = có tuổi, già đi"},{"q":"Câu nào có nghĩa “bạc trắng đi”?","opts":["-(으)ㄴ 것처럼","하얘지다","기다려 주다"],"a":1,"why":"<b>하얘지다<\/b> <i>hayaejida<\/i> = bạc trắng đi"},{"q":"Câu nào có nghĩa “chờ đợi (vì ai đó)”?","opts":["하얘지다","나이가 들다","기다려 주다"],"a":2,"why":"<b>기다려 주다<\/b> <i>gidaryeo juda<\/i> = chờ đợi (vì ai đó)"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

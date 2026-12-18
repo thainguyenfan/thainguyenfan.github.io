@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 99 · 엄마의 작은 공책 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 99: 엄마의 작은 공책 — Cuốn sổ của mẹ. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-99-cuon-so-cua-me.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-99-cuon-so-cua-me.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-99-cuon-so-cua-me.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-99-cuon-so-cua-me.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 99 · Bin 12 tuổi · Anh hai trưởng thành</span>
+    <h1 lang="ko">엄마의 작은 공책 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Cuốn sổ của mẹ</div>
+    <p class="lead">Dọn tủ, Bin tìm thấy một cuốn sổ cũ của mẹ, ghi đầy những câu nói ngô nghê của Bin từ năm bốn tuổi. Cuốn sổ có tên: “Mẩu chuyện bé yêu”.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-98-mung-tho-ong.html" lang="ko">← 할아버지 팔순 잔치</a><a class="pill" href="../#ko">Tất cả mẩu chuyện →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":12,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"12 tuổi","age":12},{"who":"mom","name":"Mẹ","role":""},{"who":"na","name":"Na","role":"em gái, 5 tuổi","age":5}],"panels":[{"bg":"bedroom","chars":[{"who":"bin","expr":"curious","pose":"down","age":12,"s":0.94,"y":382,"x":105},{"who":"prop","name":"book","x":220.0,"y":292.0,"s":1}],"say":[{"who":"bin","en":"이 낡은 공책은 뭐지? “사랑스러운 우리 아기 이야기”?","vi":"Cuốn sổ cũ gì đây? “Mẩu chuyện bé yêu”?","rom":"i nalgeun gongchaegeun mwoji? “sarangseureoun uri agi iyagi”?","x":2,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"laugh","pose":"down","age":12,"s":1.5,"y":548.02,"x":140}],"say":[{"who":"bin","en":"“오늘 빈이가 모기한테도 인사해야 되냐고 물었다.” “빈이가 왜 맨날 둘 반에서 멈추냐고 물었다.”","vi":"“Hôm nay Bin hỏi có phải chào cả con muỗi không.” “Bin hỏi sao mẹ cứ dừng ở hai rưỡi.”","kind":"small","rom":"“oneul biniga mogihantedo insahaeya doenyago mureotda.” “biniga wae maennal dul baneseo meomchunyago mureotda.”","x":12.7,"y":3,"w":44.6,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"mom","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"curious","pose":"down","age":12,"s":0.94,"y":382,"x":105},{"who":"prop","name":"book","x":200.0,"y":292.0,"s":1}],"say":[{"who":"mom","en":"네가 한 귀여운 말을 전부 적어 뒀어. 하나도 잊고 싶지 않았거든.","vi":"Mẹ ghi lại mọi câu ngộ nghĩnh con nói. Mẹ không muốn quên câu nào.","rom":"nega han gwiyeoun mareul jeonbu jeogeo dwosseo. hanado itgo sipji anatgeodeun.","x":36.5,"y":3,"w":61.5,"tail":"bc"},{"who":"bin","en":"수백 개는 되겠다!","vi":"Có cả trăm câu!","rom":"subaek gaeneun doegetda!","x":3.9,"y":32.7,"w":44.8,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"mom","expr":"love","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"mom","en":"정확히 아흔아홉 개야. 네가 엄마를 웃게… 또 울게 했던 순간마다 하나씩.","vi":"Chín mươi chín, chính xác. Mỗi câu là một lần con làm mẹ cười… hoặc khóc.","rom":"jeonghwakhi aheunahop gaeya. nega eommareul utge… tto ulge haetdeon sunganmada hanassik.","x":33.5,"y":3,"w":64,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"smile","pose":"down","age":12,"s":0.94,"y":382,"x":105},{"who":"na","expr":"curious","fx":["q"],"age":5,"s":0.7,"y":294,"x":205},{"who":"prop","name":"book","x":200.0,"y":292.0,"s":1}],"say":[{"who":"na","en":"나도 공책에 들어갈 수 있어?","vi":"Na cũng được vô cuốn sổ không?","rom":"nado gongchaege deureogal su isseo?","x":29.6,"y":3,"w":43.4,"tail":"bc"},{"who":"bin","en":"벌써 들어가 있어, 나야. 봐, 백 번째 페이지: “나는 자기가 달콤한 바나나라고 생각한다.”","vi":"Em có rồi đó Na. Coi nè, trang một trăm: “Na nghĩ mình là trái chuối ngọt.”","rom":"beolsseo deureoga isseo, naya. bwa, baek beonjjae peiji: “naneun jagiga dalkomhan bananarago saenggakhanda.”","x":2,"y":26.3,"w":61.5,"tail":"bc"}]},{"bg":"night","chars":[{"who":"bin","expr":"smile","pose":"fold","age":12,"s":0.94,"y":382,"x":105},{"who":"na","expr":"sleepy","fx":["zzz"],"age":5,"s":0.7,"y":294,"x":205},{"who":"mom","expr":"love","pose":"down","fx":["heart"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"book","x":300.0,"y":240.0,"s":1}],"say":[{"who":"bin","en":"엄마, 내가 계속 써 줄게요. 나는 질문이 엄청 많거든요.","vi":"Mẹ, con sẽ viết tiếp cho mẹ. Na có nhiều câu hỏi lắm.","rom":"eomma, naega gyesok sseo julgeyo. naneun jilmuni eomcheong mankeodeunyo.","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"mom","en":"그리고 언젠가, 너도 네 아이를 위해 한 권 쓰겠지.","vi":"Và một ngày nào đó, con sẽ viết một cuốn cho con của con.","rom":"geurigo eonjenga, neodo ne aireul wihae han gwon sseugetji.","x":47.8,"y":32.7,"w":50.2,"tail":"bc"}]}],"phrases":[{"en":"적어 두다","vi":"ghi lại","note":"","rom":"jeogeo duda"},{"en":"하나도 잊고 싶지 않다","vi":"không muốn quên một điều nào","note":"","rom":"hanado itgo sipji anta"},{"en":"정확히","vi":"chính xác là","note":"","rom":"jeonghwakhi"},{"en":"언젠가","vi":"một ngày nào đó","note":"","rom":"eonjenga"}],"vs":[],"culture":["Bố mẹ Hàn hay làm <b>육아일기<\/b> (nhật ký nuôi con) để ghi lại những câu nói ngộ nghĩnh của con. Cảm ơn bạn đã đồng hành cùng Bin từ 4 đến 12 tuổi!"],"quiz":[{"q":"Câu nào có nghĩa “ghi lại”?","opts":["하나도 잊고 싶지 않다","적어 두다","정확히"],"a":1,"why":"<b>적어 두다<\/b> <i>jeogeo duda<\/i> = ghi lại"},{"q":"Câu nào có nghĩa “không muốn quên một điều nào”?","opts":["적어 두다","하나도 잊고 싶지 않다","정확히"],"a":1,"why":"<b>하나도 잊고 싶지 않다<\/b> <i>hanado itgo sipji anta<\/i> = không muốn quên một điều nào"},{"q":"Câu nào có nghĩa “chính xác là”?","opts":["언젠가","적어 두다","정확히"],"a":2,"why":"<b>정확히<\/b> <i>jeonghwakhi<\/i> = chính xác là"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

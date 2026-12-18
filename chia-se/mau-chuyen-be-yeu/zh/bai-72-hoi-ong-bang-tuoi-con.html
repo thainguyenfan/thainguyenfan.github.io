@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 72 · 我们那时候…… · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 72: 我们那时候…… — Hồi ông bằng tuổi con…. Truyện tranh hội thoại tiếng Hoa (phổ thông) về gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-72-hoi-ong-bang-tuoi-con.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-72-hoi-ong-bang-tuoi-con.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-72-hoi-ong-bang-tuoi-con.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-72-hoi-ong-bang-tuoi-con.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 72 · Bin 10 tuổi · Lớp Năm</span>
+    <h1 lang="zh-CN">我们那时候…… <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Hồi ông bằng tuổi con…</div>
+    <p class="lead">Bin than đường đi học xa. Ông nội bắt đầu câu chuyện quen thuộc: “Hồi ông bằng tuổi con…”</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-71-hoi-hop-truoc-ky-thi.html" lang="zh-CN">← 心里七上八下</a><a class="pill" href="bai-73-do-banh-xeo.html" lang="zh-CN">跟奶奶做越南煎饼 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":10,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"10 tuổi","age":10},{"who":"ong","name":"Ông nội","role":""}],"panels":[{"bg":"porch","chars":[{"who":"bin","expr":"deadpan","pose":"down","outfit":"school","age":10,"s":0.89,"y":360,"x":105},{"who":"ong","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"唉，学校太远了。腿好酸。","vi":"Trời, trường xa quá. Chân con mỏi.","rom":"āi, xué xiào tài yuǎn le. tuǐ hǎo suān.","x":7.9,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ong","expr":"sly","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ong","en":"我们那时候，走五公里路上学。光着脚。","vi":"Hồi ông bằng tuổi con, ông đi bộ năm cây số tới trường. Chân đất.","rom":"wǒ men nà shí hòu, zǒu wǔ gōng lǐ lù shàng xué. guāng zhe jiǎo.","x":40.4,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"curious","pose":"down","age":10,"s":0.89,"y":360,"x":105},{"who":"ong","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"光着脚？为什么不穿鞋？","vi":"Chân đất? Sao ông không mang giày?","rom":"guāng zhe jiǎo? wèi shén me bù chuān xié?","x":9.1,"y":3,"w":34.4,"tail":"bc"},{"who":"ong","en":"没有鞋啊。布鞋舍不得穿，拿在手上。","vi":"Ông đâu có giày. Ông cầm dép trên tay để khỏi mòn.","rom":"méi yǒu xié a. bù xié shě bù dé chuān, ná zài shǒu shàng.","x":50.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"shock","pose":"down","age":10,"s":1.5,"y":516.34,"x":140}],"say":[{"who":"bin","en":"然后还要翻三座山、过两条河，对吧？","vi":"Và đường lên dốc cả lượt đi lẫn lượt về, đúng không ông?","rom":"rán hòu hái yào fān sān zuò shān, guò liǎng tiáo hé, duì ba?","x":11.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ong","expr":"laugh","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"laugh","pose":"down","age":10,"s":0.89,"y":360,"x":105}],"say":[{"who":"ong","en":"哈哈！谁教你的？","vi":"Haha! Ai dạy con câu đùa đó?","rom":"hā hā! shuí jiào nǐ de?","x":55.9,"y":3,"w":40.2,"tail":"bc"},{"who":"bin","en":"网上说的。全世界的爷爷都讲这个故事。","vi":"Cô dạy tiếng Anh. Cô nói ông nào trên thế giới cũng kể chuyện đó.","rom":"wǎng shàng shuō de. quán shì jiè de yé yé dōu jiǎng zhè ge gù shì.","x":2,"y":26.3,"w":50.2,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"smile","pose":"fold","age":10,"s":0.89,"y":360,"x":105},{"who":"ong","expr":"happy","pose":"down","fx":["heart"],"s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"不过我信你，爷爷。您辛苦了。","vi":"Nhưng con tin ông. Cảm ơn ông đã vất vả như vậy.","rom":"bù guò wǒ xìn nǐ, yé yé. nín xīn kǔ le.","x":5.6,"y":3,"w":41.2,"tail":"bc"},{"who":"ong","en":"好孩子。去写作业吧。穿上鞋。","vi":"Ngoan lắm. Giờ đi làm bài đi. Có mang giày.","rom":"hǎo hái zi. qù xiě zuò yè ba. chuān shàng xié.","x":55.4,"y":3,"w":41.2,"tail":"bc"}]}],"phrases":[{"en":"我们那时候","vi":"thời của ông","note":"Câu mở đầu “kể khổ”.","rom":"wǒ men nà shí hòu"},{"en":"光着脚","vi":"đi chân đất","note":"","rom":"guāng zhe jiǎo"},{"en":"舍不得","vi":"tiếc, không nỡ","note":"","rom":"shě bù dé"},{"en":"您辛苦了","vi":"Ông vất vả rồi","note":"Câu cảm ơn người lớn.","rom":"nín xīn kǔ le"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “thời của ông”?","opts":["光着脚","您辛苦了","我们那时候"],"a":2,"why":"<b>我们那时候<\/b> <i>wǒ men nà shí hòu<\/i> = thời của ông"},{"q":"Câu nào có nghĩa “đi chân đất”?","opts":["光着脚","我们那时候","您辛苦了"],"a":0,"why":"<b>光着脚<\/b> <i>guāng zhe jiǎo<\/i> = đi chân đất"},{"q":"Câu nào có nghĩa “tiếc, không nỡ”?","opts":["舍不得","我们那时候","您辛苦了"],"a":0,"why":"<b>舍不得<\/b> <i>shě bù dé<\/i> = tiếc, không nỡ"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

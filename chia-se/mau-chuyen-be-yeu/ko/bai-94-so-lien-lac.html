@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 94 · 성적표 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 94: 성적표 — Sổ liên lạc. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-94-so-lien-lac.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-94-so-lien-lac.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-94-so-lien-lac.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-94-so-lien-lac.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 94 · Bin 12 tuổi · Anh hai trưởng thành</span>
+    <h1 lang="ko">성적표 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Sổ liên lạc</div>
+    <p class="lead">Bin bị điểm kém môn Toán. Bin định giấu sổ liên lạc. Rồi Bin nhớ ra một bài học từ năm sáu tuổi.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-93-bo-cung-khoc.html" lang="ko">← 울어도 괜찮아</a><a class="pill" href="bai-95-tam-biet-muc.html" lang="ko">잘 가, 까망아 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":12,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"12 tuổi","age":12},{"who":"na","name":"Na","role":"em gái, 5 tuổi","age":5},{"who":"dad","name":"Bố","role":""},{"who":"mom","name":"Mẹ","role":""}],"panels":[{"bg":"bedroom","chars":[{"who":"bin","expr":"worried","pose":"down","outfit":"school","fx":["sweat"],"age":12,"s":0.94,"y":382,"x":105},{"who":"prop","name":"paper","text":4.0,"x":200.0,"y":240.0,"s":1}],"say":[{"who":"bin","en":"수학 40점… 엄마 아빠 난리 나겠다.","vi":"Bốn điểm Toán… Bố mẹ sẽ phát hoảng mất.","rom":"suhak 40jeom… eomma appa nanri nagetda.","x":2,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"think","pose":"down","age":12,"s":1.5,"y":548.02,"x":140}],"say":[{"who":"bin","en":"침대 밑에 숨길 수도 있는데. 아무도 모를 거야…","vi":"Mình có thể giấu dưới gầm giường. Không ai biết…","rom":"chimdae mite sumgil sudo itneunde. amudo moreul geoya…","x":3.0,"y":3,"w":64,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"think","pose":"down","age":12,"s":0.94,"y":382,"x":105},{"who":"na","expr":"curious","age":5,"s":0.7,"y":294,"x":300,"flip":true}],"say":[{"who":"na","en":"빈 오빠, 솔직하게 말하는 게 더 용감한 거야. 오빠가 그랬잖아.","vi":"Anh Bin, nói thật mới dũng cảm. Anh nói mà.","rom":"bin oppa, soljikhage malhaneun ge deo yonggamhan geoya. oppaga geuraetjana.","x":38.7,"y":3,"w":59.3,"tail":"bc"},{"who":"bin","en":"아휴. 넌 왜 내가 한 말을 다 기억해?","vi":"Trời. Sao em nhớ hết mọi thứ anh nói vậy?","rom":"ahyu. neon wae naega han mareul da gieokhae?","x":2,"y":32.7,"w":52.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"worried","pose":"fold","outfit":"school","age":12,"s":0.94,"y":382,"x":105},{"who":"dad","expr":"stern","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"mom","expr":"stern","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"prop","name":"paper","text":4.0,"x":200.0,"y":240.0,"s":1}],"say":[{"who":"bin","en":"보여 드릴 게 있어요. 수학 40점 받았어요. 공부를 덜 했어요.","vi":"Con cần cho bố mẹ xem cái này. Con bị bốn điểm Toán. Con học chưa đủ.","rom":"boyeo deuril ge isseoyo. suhak 40jeom badasseoyo. gongbureul deol haesseoyo.","x":2,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"living","chars":[{"who":"dad","expr":"smile","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"dad","en":"솔직하게 말해 줘서 고마워. 점수 하나로 세상 안 끝나. 계획이 뭐야?","vi":"Cảm ơn con đã thẳng thắn. Một điểm kém không phải tận thế. Kế hoạch của con là gì?","rom":"soljikhage malhae jwoseo gomawo. jeomsu hanaro sesang an kkeutna. gyehoegi mwoya?","x":33.6,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"smile","pose":"down","outfit":"school","age":12,"s":0.94,"y":382,"x":105},{"who":"mom","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":250,"flip":true}],"say":[{"who":"bin","en":"매일 30분씩 공부하고, 선생님께 도와달라고 할게요. 따라잡을 때까지 게임 안 해요.","vi":"Học ba mươi phút mỗi ngày, và nhờ cô giúp. Không chơi game cho tới khi theo kịp.","rom":"maeil 30bunssik gongbuhago, seonsaengnimkke dowadalrago halgeyo. ttarajabeul ttaekkaji geim an haeyo.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"mom","en":"계획 좋다. 우린 네가 자랑스러워. 점수 때문이 아니라, 솔직해서.","vi":"Kế hoạch tốt lắm. Bố mẹ tự hào về con, không phải vì điểm số, mà vì sự trung thực của con.","rom":"gyehoek jota. urin nega jarangseureowo. jeomsu ttaemuni anira, soljikhaeseo.","x":36.5,"y":39.0,"w":61.5,"tail":"bc"}]}],"phrases":[{"en":"난리 나다","vi":"náo loạn, nổi trận lôi đình","note":"","rom":"nanri nada"},{"en":"숨기다","vi":"giấu","note":"","rom":"sumgida"},{"en":"세상 안 끝나","vi":"không phải tận thế","note":"","rom":"sesang an kkeutna"},{"en":"따라잡다","vi":"đuổi kịp","note":"","rom":"ttarajapda"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “náo loạn, nổi trận lôi đình”?","opts":["세상 안 끝나","숨기다","난리 나다"],"a":2,"why":"<b>난리 나다<\/b> <i>nanri nada<\/i> = náo loạn, nổi trận lôi đình"},{"q":"Câu nào có nghĩa “giấu”?","opts":["따라잡다","세상 안 끝나","숨기다"],"a":2,"why":"<b>숨기다<\/b> <i>sumgida<\/i> = giấu"},{"q":"Câu nào có nghĩa “không phải tận thế”?","opts":["숨기다","세상 안 끝나","난리 나다"],"a":1,"why":"<b>세상 안 끝나<\/b> <i>sesang an kkeutna<\/i> = không phải tận thế"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

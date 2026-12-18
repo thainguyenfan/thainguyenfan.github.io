@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 44 · 爸爸和斌斌去购物 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 44: 爸爸和斌斌去购物 — Hai bố con đi mua đồ cho em. Truyện tranh hội thoại tiếng Hoa (phổ thông) về gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-44-bo-con-di-mua-do.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-44-bo-con-di-mua-do.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-44-bo-con-di-mua-do.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-44-bo-con-di-mua-do.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 44 · Bin 7 tuổi · Em Na chào đời</span>
+    <h1 lang="zh-CN">爸爸和斌斌去购物 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Hai bố con đi mua đồ cho em</div>
+    <p class="lead">Mẹ đưa danh sách. Bố và Bin đi siêu thị. Họ về nhà với… hầu hết những thứ không có trong danh sách.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-43-ba-ru-em.html" lang="zh-CN">← 奶奶的摇篮曲</a><a class="pill" href="bai-45-khan-quang-do.html" lang="zh-CN">红领巾 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":7,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"mom","name":"Mẹ","role":""},{"who":"dad","name":"Bố","role":""},{"who":"bin","name":"Bin","role":"7 tuổi","age":7}],"panels":[{"bg":"living","chars":[{"who":"mom","expr":"talk","pose":"point","s":0.95,"y":380,"x":304,"flip":true},{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":104},{"who":"bin","expr":"happy","pose":"down","age":7,"s":0.815,"y":327,"x":160},{"who":"prop","name":"paper","text":"✓","x":300.0,"y":200.0,"s":1}],"say":[{"who":"mom","en":"这是清单：尿布、湿巾、奶粉。就这些！","vi":"Danh sách đây: tã, khăn ướt, sữa bột. Vậy thôi!","rom":"zhè shì qīng dān: niào bù, shī jīn, nǎi fěn. jiù zhè xiē!","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"dad","en":"小意思！","vi":"Dễ ợt!","rom":"xiǎo yì si!","x":13.7,"y":26.3,"w":24.6,"tail":"bc"}]},{"bg":"market","chars":[{"who":"dad","expr":"think","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"happy","pose":"point","age":7,"s":0.815,"y":327,"x":105},{"who":"prop","name":"toycar","x":200.0,"y":292.0,"s":1}],"say":[{"who":"bin","en":"爸爸，娜娜需要这辆小汽车！","vi":"Bố ơi, em Na cần chiếc xe này!","rom":"bà bà, nà nà xū yào zhè liàng xiǎo qì chē!","x":6.8,"y":3,"w":38.9,"tail":"bc"},{"who":"dad","en":"是吗？……好吧。","vi":"Vậy hả? …Được.","rom":"shì ma?…… hǎo ba.","x":57.9,"y":3,"w":36.3,"tail":"bc"}]},{"bg":"market","chars":[{"who":"dad","expr":"happy","pose":"point","s":0.95,"y":380,"x":104},{"who":"bin","expr":"curious","pose":"down","age":7,"s":0.815,"y":327,"x":300,"flip":true},{"who":"prop","name":"ball","x":120.0,"y":292.0,"s":1}],"say":[{"who":"dad","en":"娜娜肯定还需要一个足球。","vi":"Và Na chắc chắn cần trái banh.","rom":"nà nà kěn dìng hái xū yào yí gè zú qiú.","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"bin","en":"等她长大了用？","vi":"Để khi em lớn hả bố?","rom":"děng tā zhǎng dà le yòng?","x":56.9,"y":3,"w":36.3,"tail":"bc"}]},{"bg":"market","chars":[{"who":"dad","expr":"sly","pose":"down","s":1.32,"y":440,"x":140}],"say":[{"who":"dad","en":"对，等她长大了用。我们先帮她保管。","vi":"Đúng. Khi em lớn. Mình giữ giùm em.","rom":"duì, děng tā zhǎng dà le yòng. wǒ men xiān bāng tā bǎo guǎn.","x":11.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"stern","pose":"hip","fx":["anger"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"dad","expr":"deadpan","pose":"down","fx":["sweat"],"s":0.95,"y":380,"x":104},{"who":"bin","expr":"worried","pose":"down","age":7,"s":0.815,"y":327,"x":160},{"who":"prop","name":"toycar","x":160.0,"y":292.0,"s":1},{"who":"prop","name":"ball","x":250.0,"y":292.0,"s":1}],"say":[{"who":"mom","en":"尿布呢？","vi":"Tã đâu?","rom":"niào bù ne?","x":63.7,"y":3,"w":24.6,"tail":"bc"},{"who":"dad","en":"……我就知道忘了什么。","vi":"…Biết ngay là quên cái gì mà.","rom":"…… wǒ jiù zhī dào wàng le shén me.","x":9.9,"y":26.3,"w":32.1,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"sly","pose":"down","age":7,"s":0.815,"y":327,"x":105},{"who":"mom","expr":"deadpan","pose":"hip","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"妈妈，足球你帮娜娜存着好不好？就像压岁钱那样？","vi":"Mẹ ơi, mẹ giữ giùm em trái banh nha? Giống tiền lì xì đó.","rom":"mā mā, zú qiú nǐ bāng nà nà cún zhe hǎo bù hǎo? jiù xiàng yā suì qián nà yàng?","x":2,"y":3,"w":61.5,"tail":"bc"}]}],"phrases":[{"en":"清单","vi":"danh sách","note":"","rom":"qīng dān"},{"en":"小意思！","vi":"Chuyện nhỏ!","note":"","rom":"xiǎo yì si!"},{"en":"湿巾","vi":"khăn ướt","note":"","rom":"shī jīn"},{"en":"保管","vi":"cất giữ","note":"","rom":"bǎo guǎn"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “danh sách”?","opts":["清单","保管","小意思！"],"a":0,"why":"<b>清单<\/b> <i>qīng dān<\/i> = danh sách"},{"q":"Câu nào có nghĩa “Chuyện nhỏ!”?","opts":["保管","湿巾","小意思！"],"a":2,"why":"<b>小意思！<\/b> <i>xiǎo yì si!<\/i> = Chuyện nhỏ!"},{"q":"Câu nào có nghĩa “khăn ướt”?","opts":["小意思！","清单","湿巾"],"a":2,"why":"<b>湿巾<\/b> <i>shī jīn<\/i> = khăn ướt"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 4 · 눈 감았어요! · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 4: 눈 감았어요! — Ngủ trưa đi con! — Con nhắm mắt rồi mà!. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-04-ngu-trua.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-04-ngu-trua.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-04-ngu-trua.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-04-ngu-trua.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 4 · Bin 4 tuổi · Mẫu giáo</span>
+    <h1 lang="ko">눈 감았어요! <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Ngủ trưa đi con! — Con nhắm mắt rồi mà!</div>
+    <p class="lead">Trưa hè, cả nhà đi ngủ. Riêng Bin thì “ngủ” kiểu rất đặc biệt: mắt nhắm, miệng nói, chân đạp.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-03-ngam-com.html" lang="ko">← 꼭꼭 씹어야지!</a><a class="pill" href="bai-05-nhat-o-bui-chuoi.html" lang="ko">나는 어디서 왔어요? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":4,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"4 tuổi","age":4},{"who":"mom","name":"Mẹ","role":""},{"who":"muop","name":"Mướp","role":"mèo"}],"panels":[{"bg":"bedroom","chars":[{"who":"bin","expr":"happy","pose":"down","age":4,"s":0.74,"y":294,"x":105},{"who":"mom","expr":"talk","pose":"point","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"mom","en":"낮잠 잘 시간이야, 빈아. 눈 감아.","vi":"Tới giờ ngủ trưa rồi Bin. Nhắm mắt lại.","rom":"natjam jal siganiya, bina. nun gama.","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"bin","en":"근데 하나도 안 졸려요!","vi":"Nhưng con đâu có buồn ngủ!","rom":"geunde hanado an jolryeoyo!","x":7.9,"y":26.3,"w":36.6,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"sleepy","pose":"down","age":4,"s":0.74,"y":294,"x":105},{"who":"mom","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"fanmachine","x":200.0,"y":292.0,"s":1}],"say":[{"who":"bin","en":"알았어요, 눈 감았어요.","vi":"Rồi, con nhắm mắt rồi nè.","rom":"arasseoyo, nun gamasseoyo.","x":7.9,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"sleepy","pose":"down","age":4,"s":0.74,"y":294,"x":105},{"who":"mom","expr":"sleepy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"엄마? 자요?","vi":"Mẹ ơi? Mẹ ngủ chưa?","rom":"eomma? jayo?","x":10.1,"y":3,"w":32.2,"tail":"bc"},{"who":"mom","en":"…응.","vi":"…Ngủ rồi.","rom":"…eung.","x":67.3,"y":3,"w":17.4,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"curious","pose":"down","fx":["q"],"age":4,"s":1.5,"y":421.3,"x":140}],"say":[{"who":"bin","en":"그럼 어떻게 말을 해요?","vi":"Vậy sao mẹ nói chuyện được?","rom":"geureom eotteoke mareul haeyo?","x":16.7,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"mom","expr":"stern","pose":"down","fx":["anger"],"s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"mom","en":"빈. 자. 당장.","vi":"Bin. Ngủ. Ngay.","rom":"bin. ja. dangjang.","x":47.3,"y":3,"w":36.4,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"sleepy","pose":"down","fx":["zzz"],"age":4,"s":0.74,"y":294,"x":105},{"who":"mom","expr":"sleepy","pose":"down","fx":["zzz"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"muop","expr":"sleepy","s":0.7,"y":292,"x":250,"flip":true}],"say":[{"who":"muop","en":"골골…","vi":"Rừ rừ…","kind":"small","rom":"golgol…","x":54.7,"y":3,"w":15.6,"tail":"bc"}]}],"phrases":[{"en":"낮잠 잘 시간이야.","vi":"Tới giờ ngủ trưa rồi.","note":"낮잠 = giấc ngủ trưa.","rom":"natjam jal siganiya."},{"en":"눈 감아.","vi":"Nhắm mắt lại.","note":"감다 = nhắm.","rom":"nun gama."},{"en":"하나도 안 졸려요!","vi":"Con chẳng buồn ngủ chút nào!","note":"하나도 안 = không… chút nào.","rom":"hanado an jolryeoyo!"},{"en":"자요?","vi":"(Mẹ) ngủ chưa?","note":"Câu hỏi đơn giản bằng ngữ điệu.","rom":"jayo?"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “Tới giờ ngủ trưa rồi.”?","opts":["낮잠 잘 시간이야.","자요?","눈 감아."],"a":0,"why":"<b>낮잠 잘 시간이야.<\/b> <i>natjam jal siganiya.<\/i> = Tới giờ ngủ trưa rồi."},{"q":"Câu nào có nghĩa “Nhắm mắt lại.”?","opts":["눈 감아.","자요?","낮잠 잘 시간이야."],"a":0,"why":"<b>눈 감아.<\/b> <i>nun gama.<\/i> = Nhắm mắt lại."},{"q":"Câu nào có nghĩa “Con chẳng buồn ngủ chút nào!”?","opts":["낮잠 잘 시간이야.","하나도 안 졸려요!","자요?"],"a":1,"why":"<b>하나도 안 졸려요!<\/b> <i>hanado an jolryeoyo!<\/i> = Con chẳng buồn ngủ chút nào!"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

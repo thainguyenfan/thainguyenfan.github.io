@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 77 · 안녕, 초등학교 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 77: 안녕, 초등학교 — Tạm biệt trường tiểu học. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-77-tot-nghiep-tieu-hoc.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-77-tot-nghiep-tieu-hoc.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-77-tot-nghiep-tieu-hoc.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-77-tot-nghiep-tieu-hoc.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 77 · Bin 10 tuổi · Lớp Năm</span>
+    <h1 lang="ko">안녕, 초등학교 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Tạm biệt trường tiểu học</div>
+    <p class="lead">Lễ tổng kết lớp Năm. Bin nhận giấy khen. Người khóc nhiều nhất trong hội trường không phải là học sinh.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-76-su-di-xa.html" lang="ko">← 보고 싶을 거야, 수야</a><a class="pill" href="bai-78-ngay-dau-cap-hai.html" lang="ko">엄마, 저기 모퉁이에서 내려 줘요 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":10,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"teacher","name":"Cô giáo","role":""},{"who":"bin","name":"Bin","role":"10 tuổi","age":10},{"who":"mom","name":"Mẹ","role":""},{"who":"dad","name":"Bố","role":""},{"who":"na","name":"Na","role":"em gái, 3 tuổi","age":3}],"panels":[{"bg":"school","chars":[{"who":"teacher","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"proud","pose":"fold","outfit":"school","age":10,"s":0.89,"y":360,"x":105},{"who":"prop","name":"paper","text":"★","x":230.0,"y":200.0,"s":1}],"say":[{"who":"teacher","en":"축하해, 빈아. 5년 동안 정말 많이 컸구나.","vi":"Chúc mừng Bin. Năm năm qua con đã trưởng thành nhiều lắm.","rom":"chukhahae, bina. 5nyeon dongan jeongmal mani keotguna.","x":38.7,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"school","chars":[{"who":"mom","expr":"cry","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"mom","en":"우리 아기… 첫날엔 이만했는데…","vi":"Con tôi… ngày đầu đi học nó nhỏ xíu…","rom":"uri agi… cheotnaren imanhaetneunde…","x":42.6,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"deadpan","pose":"down","outfit":"school","fx":["sweat"],"age":10,"s":0.89,"y":360,"x":105},{"who":"mom","expr":"cry","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"엄마, 제발요. 다들 보잖아요.","vi":"Mẹ ơi, thôi mà. Mọi người đang nhìn kìa.","rom":"eomma, jebaryo. dadeul bojanayo.","x":3.4,"y":3,"w":45.7,"tail":"bc"},{"who":"mom","en":"어떡해, 눈물이 안 멈춰!","vi":"Mẹ không kìm được!","rom":"eotteokhae, nunmuri an meomchwo!","x":56.5,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"school","chars":[{"who":"dad","expr":"teary","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"shock","pose":"down","outfit":"school","age":10,"s":0.89,"y":360,"x":105}],"say":[{"who":"bin","en":"아빠? 아빠도 울어요?","vi":"Bố? Bố cũng khóc hả?","rom":"appa? appado ureoyo?","x":9.1,"y":3,"w":34.4,"tail":"bc"},{"who":"dad","en":"아니. 눈에 뭐가 들어갔어. 양쪽 다.","vi":"Không. Có gì bay vô mắt. Cả hai mắt.","rom":"ani. nune mwoga deureogasseo. yangjjok da.","x":45.5,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"smile","pose":"down","outfit":"school","age":10,"s":1.5,"y":516.34,"x":140}],"say":[{"who":"bin","en":"내 첫날 기억나요? 내가 “엄마, 가지 마!” 하고 울었잖아요. 이제는 내가 “엄마, 괜찮아요” 하네요.","vi":"Nhớ ngày đầu con đi học không? Con khóc “Mẹ ơi đừng đi!”. Giờ con mới là người nói “Mẹ ơi, không sao đâu.”","rom":"nae cheotnal gieoknayo? naega “eomma, gaji ma!” hago ureotjanayo. ijeneun naega “eomma, gwaenchanayo” haneyo.","x":6.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"school","chars":[{"who":"mom","expr":"happy","pose":"down","fx":["heart"],"s":0.95,"y":380,"x":104},{"who":"bin","expr":"happy","pose":"down","outfit":"school","age":10,"s":0.89,"y":360,"x":205},{"who":"dad","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"na","expr":"happy","age":3,"s":0.7,"y":294,"x":250,"flip":true}],"say":[{"who":"mom","en":"다 같이 안아!","vi":"Ôm tập thể nào!","rom":"da gati ana!","x":7.8,"y":3,"w":36.4,"tail":"bc"},{"who":"bin","en":"네… 근데 짧게요!","vi":"Dạ… mà ôm nhanh thôi nha!","rom":"ne… geunde jjalgeyo!","x":55.3,"y":3,"w":42.7,"tail":"bl"}]}],"phrases":[{"en":"많이 컸구나","vi":"lớn nhiều rồi","note":"","rom":"mani keotguna"},{"en":"이만했는데","vi":"(từng) nhỏ cỡ này","note":"Kèm động tác tay.","rom":"imanhaetneunde"},{"en":"눈에 뭐가 들어갔어","vi":"có gì bay vô mắt","note":"Câu chữa ngượng khi khóc.","rom":"nune mwoga deureogasseo"},{"en":"다 같이","vi":"tất cả cùng","note":"","rom":"da gati"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “lớn nhiều rồi”?","opts":["이만했는데","다 같이","많이 컸구나"],"a":2,"why":"<b>많이 컸구나<\/b> <i>mani keotguna<\/i> = lớn nhiều rồi"},{"q":"Câu nào có nghĩa “(từng) nhỏ cỡ này”?","opts":["이만했는데","눈에 뭐가 들어갔어","많이 컸구나"],"a":0,"why":"<b>이만했는데<\/b> <i>imanhaetneunde<\/i> = (từng) nhỏ cỡ này"},{"q":"Câu nào có nghĩa “có gì bay vô mắt”?","opts":["많이 컸구나","다 같이","눈에 뭐가 들어갔어"],"a":2,"why":"<b>눈에 뭐가 들어갔어<\/b> <i>nune mwoga deureogasseo<\/i> = có gì bay vô mắt"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

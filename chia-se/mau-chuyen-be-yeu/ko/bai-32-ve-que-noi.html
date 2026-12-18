@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 32 · 시골에 가요 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 32: 시골에 가요 — Về quê nội. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-32-ve-que-noi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-32-ve-que-noi.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-32-ve-que-noi.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-32-ve-que-noi.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 32 · Bin 6 tuổi · Vào lớp Một</span>
+    <h1 lang="ko">시골에 가요 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Về quê nội</div>
+    <p class="lead">Hè này cả nhà về quê. Bin thấy ruộng lúa, cây dừa và… nhà vệ sinh ngoài vườn.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-31-diem-muoi.html" lang="ko">← 백 점 받았어요!</a><a class="pill" href="bai-33-lan-dau-noi-doi.html" lang="ko">내가 안 그랬어요! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":6,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"6 tuổi","age":6},{"who":"dad","name":"Bố","role":""},{"who":"ong","name":"Ông nội","role":""},{"who":"ba","name":"Bà nội","role":""}],"panels":[{"bg":"countryside","chars":[{"who":"bin","expr":"shock","pose":"up","age":6,"s":0.79,"y":316,"x":105},{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"우와! 온통 초록색이야! 건물은 어디 있어요?","vi":"Woa! Xanh quá! Nhà cao tầng đâu hết rồi?","rom":"uwa! ontong choroksaegiya! geonmureun eodi isseoyo?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"dad","en":"여기는 건물 없어. 논밖에 없어.","vi":"Ở đây không có nhà cao tầng. Chỉ có ruộng lúa.","rom":"yeogineun geonmul eopseo. nonbakke eopseo.","x":50.0,"y":26.3,"w":48.0,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"ong","expr":"happy","pose":"point","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"curious","pose":"down","age":6,"s":0.79,"y":316,"x":105}],"say":[{"who":"ong","en":"쌀이 어디서 나오는지 보여 줄까?","vi":"Muốn xem gạo từ đâu ra không?","rom":"ssari eodiseo naoneunji boyeo julkka?","x":50.0,"y":3,"w":48.0,"tail":"bc"},{"who":"bin","en":"밥솥에서요!","vi":"Từ nồi cơm điện!","rom":"bapsoteseoyo!","x":10.1,"y":26.3,"w":32.2,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"ong","expr":"laugh","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ong","en":"하하! 이 벼에서 나오는 거야, 서울 촌놈아!","vi":"Haha! Từ mấy cây lúa này nè, thằng cu thành phố!","rom":"haha! i byeoeseo naoneun geoya, seoul chonnoma!","x":34.8,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"worried","pose":"down","age":6,"s":0.79,"y":316,"x":105},{"who":"ba","expr":"smile","pose":"point","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"할머니, 화장실 어디예요?","vi":"Bà ơi, nhà vệ sinh ở đâu?","rom":"halmeoni, hwajangsil eodiyeyo?","x":6.8,"y":3,"w":38.9,"tail":"bc"},{"who":"ba","en":"뒤뜰에 있어, 바나나 나무 옆에.","vi":"Ra sau vườn, cạnh mấy bụi chuối.","rom":"dwitteure isseo, banana namu yeope.","x":50.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"shock","pose":"down","fx":["sweat"],"age":6,"s":1.5,"y":452.98,"x":140}],"say":[{"who":"bin","en":"바나나 나무요?! 나 주운 데?!","vi":"Bụi chuối?! Chỗ bà nhặt con hả?!","rom":"banana namuyo?! na juun de?!","x":12.1,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":336,"x":104},{"who":"ong","expr":"laugh","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"teary","pose":"down","age":6,"s":0.79,"y":316,"x":205}],"say":[{"who":"ba","en":"가 봐! 동생 하나 주울지도 모르잖아!","vi":"Đi đi! Biết đâu con nhặt được em trai!","rom":"ga bwa! dongsaeng hana juuljido moreujana!","x":2,"y":3,"w":52.5,"tail":"bc"}]}],"phrases":[{"en":"온통","vi":"toàn là, khắp nơi","note":"","rom":"ontong"},{"en":"논","vi":"ruộng lúa","note":"Lúa là 벼, gạo là 쌀, cơm là 밥.","rom":"non"},{"en":"서울 촌놈","vi":"“dân quê thủ đô”","note":"Câu trêu người thành phố không biết chuyện đồng ruộng.","rom":"seoul chonnom"},{"en":"화장실 어디예요?","vi":"Nhà vệ sinh ở đâu ạ?","note":"","rom":"hwajangsil eodiyeyo?"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “toàn là, khắp nơi”?","opts":["온통","논","서울 촌놈"],"a":0,"why":"<b>온통<\/b> <i>ontong<\/i> = toàn là, khắp nơi"},{"q":"Câu nào có nghĩa “ruộng lúa”?","opts":["화장실 어디예요?","온통","논"],"a":2,"why":"<b>논<\/b> <i>non<\/i> = ruộng lúa"},{"q":"Câu nào có nghĩa ““dân quê thủ đô””?","opts":["화장실 어디예요?","논","서울 촌놈"],"a":2,"why":"<b>서울 촌놈<\/b> <i>seoul chonnom<\/i> = “dân quê thủ đô”"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

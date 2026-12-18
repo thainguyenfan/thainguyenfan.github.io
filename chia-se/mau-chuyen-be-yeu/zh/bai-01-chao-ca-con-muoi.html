@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 1 · 蚊子先生，你好！ · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 1: 蚊子先生，你好！ — Khoanh tay chào cả nhà… và chào luôn con muỗi. Truyện tranh hội thoại tiếng Hoa (phổ thông) về gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-01-chao-ca-con-muoi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-01-chao-ca-con-muoi.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-01-chao-ca-con-muoi.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-01-chao-ca-con-muoi.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 1 · Bin 4 tuổi · Mẫu giáo</span>
+    <h1 lang="zh-CN">蚊子先生，你好！ <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Khoanh tay chào cả nhà… và chào luôn con muỗi</div>
+    <p class="lead">Mẹ dạy Bin khoanh tay chào người lớn. Bin học rất nhanh, nhanh tới mức chào luôn chó, mèo, thạch sùng… và cả con muỗi.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="../#zh">← Tất cả mẩu chuyện</a><a class="pill" href="bai-02-me-dem-toi-ba.html" lang="zh-CN">我数到三！ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":4,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"4 tuổi","age":4},{"who":"mom","name":"Mẹ","role":""},{"who":"lan","name":"Cô Lan","role":"hàng xóm"},{"who":"ba","name":"Bà nội","role":""},{"who":"muop","name":"Mướp","role":"mèo"},{"who":"muc","name":"Mực","role":"chó"}],"panels":[{"bg":"gate","chars":[{"who":"bin","expr":"happy","pose":"fold","age":4,"x":112.0,"y":292.0,"s":0.78},{"who":"mom","expr":"talk","pose":"point","x":300.0,"y":372.0,"s":1.0,"flip":true}],"say":[{"who":"mom","en":"斌斌，快叫兰阿姨！","vi":"Bin ơi, khoanh tay chào cô Lan đi con.","rom":"bīn bīn, kuài jiào lán ā yí!","x":53.0,"y":3,"w":44.1,"tail":"bc"},{"who":"bin","en":"兰阿姨好！","vi":"Con chào cô Lan ạ!","rom":"lán ā yí hǎo!","x":13.8,"y":26.3,"w":28.5,"tail":"bc"}]},{"bg":"gate","chars":[{"who":"bin","expr":"talk","pose":"down","age":4,"x":110.0,"y":296.0,"s":0.78},{"who":"lan","expr":"happy","pose":"hold","x":292.0,"y":404.0,"s":1.0,"flip":true}],"say":[{"who":"lan","en":"哎哟，都长这么高啦！","vi":"Ôi chà, nhìn con kìa! Lớn quá trời luôn!","rom":"āi yō, dōu zhǎng zhè me gāo la!","x":57.0,"y":3,"w":32.1,"tail":"bc"},{"who":"bin","en":"因为我每顿饭都吃光光！","vi":"Tại con ăn hết cơm đó cô!","rom":"yīn wèi wǒ měi dùn fàn dōu chī guāng guāng!","x":10.3,"y":26.3,"w":34.4,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ba","expr":"laugh","pose":"down","x":92.0,"y":336.0,"s":0.95},{"who":"bin","expr":"happy","pose":"point","age":4,"x":222.0,"y":294.0,"s":0.72,"flip":true},{"who":"mom","expr":"proud","pose":"hip","fx":["sparkle"],"x":346.0,"y":384.0,"s":0.95,"flip":true}],"say":[{"who":"ba","en":"真懂事！谁教你的呀？","vi":"Cháu bà ngoan quá! Ai dạy con vậy?","rom":"zhēn dǒng shì! shuí jiào nǐ de ya?","x":6.9,"y":3,"w":32.1,"tail":"bc"},{"who":"bin","en":"妈妈教的！","vi":"Mẹ dạy con đó bà!","rom":"mā mā jiào de!","x":41.2,"y":3,"w":28.5,"tail":"bc"},{"who":"mom","en":"嘿嘿！","vi":"(Mẹ cười tít mắt)","kind":"sfx","x":81.4,"y":33.9,"tail":"none","script":true}]},{"bg":"wall","chars":[{"who":"muop","expr":"curious","x":330.0,"y":136.0,"s":0.8,"flip":true},{"who":"gecko","rot":-15.0,"x":236.0,"y":178.0,"s":0.8},{"who":"muc","mouth":"bark","x":284.0,"y":292.0,"s":0.82,"flip":true},{"who":"bin","expr":"happy","pose":"fold","age":4,"x":88.0,"y":294.0,"s":0.72}],"say":[{"who":"bin","en":"墨墨好！丝瓜好！壁虎叔叔好！","vi":"Chào Mực! Chào Mướp! Chào chú Thạch Sùng!","rom":"mò mò hǎo! sī guā hǎo! bì hǔ shū shū hǎo!","x":2,"y":3,"w":41.2,"tail":"bc"},{"who":"muc","en":"汪汪！","vi":"Gâu! Gâu!","kind":"sfx","x":70.1,"y":57.9,"tail":"none","script":true},{"who":"muop","en":"喵？","vi":"Meo?","kind":"small","rom":"miāo?","x":75.8,"y":3,"w":13.4,"tail":"bc"},{"who":"gecko","en":"啧啧！","vi":"Tặc tặc! (thạch sùng chép miệng)","kind":"small","rom":"zé zé!","x":50.7,"y":16.2,"w":16.6,"tail":"bc"}]},{"bg":"plain","chars":[{"who":"mosquito","big":true,"x":330.0,"y":150.0},{"who":"bin","expr":"ask","pose":"down","fx":["q"],"age":4,"x":170.0,"y":432.0,"s":1.5}],"say":[{"who":"mosquito","en":"嗡嗡…","vi":"Vo ve…","kind":"sfx","x":84.0,"y":31.9,"tail":"none","script":true},{"who":"bin","en":"妈妈，蚊子我也要叫吗？","vi":"Mẹ ơi, con có phải chào cả con muỗi luôn không?","rom":"mā mā, wén zi wǒ yě yào jiào ma?","x":25.3,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"plain","chars":[{"who":"mom","expr":"deadpan","pose":"down","fx":["sweat"],"x":140.0,"y":440.0,"s":1.32},{"who":"ba","expr":"laugh","pose":"down","delay":0.5,"x":332.0,"y":352.0,"s":0.8,"flip":true}],"say":[{"who":"mom","en":"…","vi":"(Mẹ cạn lời)","kind":"think","rom":"…","x":28.5,"y":3,"w":13,"tail":"bc","script":true},{"who":"ba","en":"先叫一声……再一巴掌拍死它！","vi":"Chào nó trước… rồi đập nó!","rom":"xiān jiào yī shēng…… zài yī bā zhǎng pāi sǐ tā!","x":59.1,"y":3,"w":38.9,"tail":"bc"}]}],"phrases":[{"en":"快叫阿姨！","vi":"Mau chào cô đi!","note":"Bố mẹ Hoa dạy con chào bằng cách “叫人” – gọi đúng vai vế.","rom":"kuài jiào ā yí!"},{"en":"长这么高了！","vi":"Cao quá rồi!","note":"Câu người lớn hay nói khi gặp trẻ con.","rom":"zhǎng zhè me gāo le!"},{"en":"真懂事！","vi":"Hiểu chuyện ghê!","note":"Lời khen trẻ ngoan, lễ phép.","rom":"zhēn dǒng shì!"},{"en":"阿姨好！","vi":"Con chào cô ạ!","note":"Gọi phụ nữ lớn tuổi hơn bố mẹ là 阿姨.","rom":"ā yí hǎo!"}],"vs":[],"culture":["Trẻ Trung Quốc chào người lớn bằng cách <b>gọi đúng vai vế + 好<\/b>: 叔叔好 (chào chú), 阿姨好 (chào cô), 爷爷好 (chào ông). Gọi đúng vai vế được xem là lễ phép, giống trẻ Việt."],"quiz":[{"q":"Câu nào có nghĩa “Mau chào cô đi!”?","opts":["阿姨好！","快叫阿姨！","长这么高了！"],"a":1,"why":"<b>快叫阿姨！<\/b> <i>kuài jiào ā yí!<\/i> = Mau chào cô đi!"},{"q":"Câu nào có nghĩa “Cao quá rồi!”?","opts":["真懂事！","长这么高了！","阿姨好！"],"a":1,"why":"<b>长这么高了！<\/b> <i>zhǎng zhè me gāo le!<\/i> = Cao quá rồi!"},{"q":"Câu nào có nghĩa “Hiểu chuyện ghê!”?","opts":["真懂事！","阿姨好！","长这么高了！"],"a":0,"why":"<b>真懂事！<\/b> <i>zhēn dǒng shì!<\/i> = Hiểu chuyện ghê!"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

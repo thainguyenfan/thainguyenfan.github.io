@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 69 · Liburan ke pantai · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 69: Liburan ke pantai — Đi biển. Truyện tranh hội thoại tiếng Indonesia về gia đình Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-69-di-bien.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-69-di-bien.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-69-di-bien.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-69-di-bien.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 69 · Bin 10 tuổi · Lớp Năm</span>
+    <h1 lang="id">Liburan ke pantai <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Đi biển</div>
+    <p class="lead">Cả nhà đi biển. Mẹ bôi kem chống nắng cho cả nhà. Bố chỉ đem theo… sự tự tin.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-68-nhom-zalo-phu-huynh.html" lang="id">← Mama masuk grup WA</a><a class="pill" href="bai-70-ban-tuong-tuong-cua-na.html" lang="id">Teman khayalan Na →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","age":10,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"10 tuổi","age":10},{"who":"na","name":"Na","role":"em gái, 3 tuổi","age":3},{"who":"dad","name":"Bố","role":""},{"who":"mom","name":"Mẹ","role":""}],"panels":[{"bg":"beach","chars":[{"who":"bin","expr":"happy","pose":"up","age":10,"s":0.89,"y":360,"x":105},{"who":"na","expr":"happy","age":3,"s":0.7,"y":294,"x":205},{"who":"dad","expr":"happy","pose":"up","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"Pantai! Yang terakhir nyebur, traktir es krim!","vi":"Biển! Ai xuống nước sau cùng là trứng thối!","x":2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"beach","chars":[{"who":"mom","expr":"stern","pose":"point","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"deadpan","pose":"down","age":10,"s":0.89,"y":360,"x":105}],"say":[{"who":"mom","en":"Berhenti! Pakai sunblock dulu. Nggak ada yang boleh pergi sebelum pakai.","vi":"Đứng yên! Kem chống nắng trước. Không ai đi đâu khi chưa bôi.","x":34.2,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"beach","chars":[{"who":"dad","expr":"sly","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"mom","expr":"stern","pose":"hip","s":0.95,"y":380,"x":250,"flip":true}],"say":[{"who":"dad","en":"Papa nggak perlu sunblock. Papa nggak pernah gosong.","vi":"Anh đâu cần kem chống nắng. Anh có bao giờ bị cháy nắng.","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"mom","en":"Jangan sesumbar dulu.","vi":"Nói trước bước không qua.","x":45.3,"y":32.7,"w":34.4,"tail":"bc"}]},{"bg":"beach","chars":[{"who":"bin","expr":"laugh","pose":"up","age":10,"s":0.89,"y":360,"x":105},{"who":"na","expr":"happy","age":3,"s":0.7,"y":294,"x":205},{"who":"prop","name":"ball","x":300.0,"y":240.0,"s":1}],"say":[{"who":"na","en":"Kak Bin! Istana pasir!","vi":"Anh Bin! Lâu đài cát!","x":34.0,"y":3,"w":34.4,"tail":"bc"},{"who":"bin","en":"Kita bikin sebesar rumah kita!","vi":"Làm to bằng nhà mình luôn!","x":4.6,"y":26.3,"w":43.4,"tail":"bc"}]},{"bg":"beach","chars":[{"who":"dad","expr":"teary","pose":"down","fx":["sweat"],"s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"dad","en":"Aduh… bahuku… kok merah banget?","vi":"Úi… vai anh… sao đỏ vậy?","x":42.6,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"beach","chars":[{"who":"mom","expr":"sly","pose":"hip","s":0.95,"y":380,"x":304,"flip":true},{"who":"dad","expr":"deadpan","pose":"down","fx":["sweat"],"s":0.95,"y":380,"x":104},{"who":"bin","expr":"laugh","pose":"down","age":10,"s":0.89,"y":360,"x":205}],"say":[{"who":"mom","en":"Coba Mama tebak. Nggak pernah gosong, ya?","vi":"Để em đoán nhé. Anh có bao giờ bị cháy nắng?","x":41.0,"y":3,"w":57.0,"tail":"bc"},{"who":"bin","en":"Papa kayak udang rebus!","vi":"Bố giống con tôm luộc!","x":33.0,"y":26.3,"w":36.6,"tail":"bc"}]}],"phrases":[{"en":"nyebur","vi":"nhảy xuống nước","note":""},{"en":"traktir","vi":"khao, bao","note":""},{"en":"gosong","vi":"cháy nắng (đen sạm)","note":"Nghĩa gốc: cháy khét!"},{"en":"Jangan sesumbar!","vi":"Đừng nói trước!","note":"<b>sesumbar<\/b> = khoe khoang."}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “nhảy xuống nước”?","opts":["nyebur","traktir","gosong"],"a":0,"why":"<b>nyebur<\/b> = nhảy xuống nước"},{"q":"Câu nào có nghĩa “khao, bao”?","opts":["traktir","gosong","nyebur"],"a":0,"why":"<b>traktir<\/b> = khao, bao"},{"q":"Câu nào có nghĩa “cháy nắng (đen sạm)”?","opts":["nyebur","Jangan sesumbar!","gosong"],"a":2,"why":"<b>gosong<\/b> = cháy nắng (đen sạm)"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

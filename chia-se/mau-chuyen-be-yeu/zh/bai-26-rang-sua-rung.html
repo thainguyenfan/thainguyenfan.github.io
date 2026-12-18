@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 26 · 我的牙掉了！ · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 26: 我的牙掉了！ — Răng sữa rụng. Truyện tranh hội thoại tiếng Hoa (phổ thông) về gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-26-rang-sua-rung.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-26-rang-sua-rung.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-26-rang-sua-rung.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-26-rang-sua-rung.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 26 · Bin 6 tuổi · Vào lớp Một</span>
+    <h1 lang="zh-CN">我的牙掉了！ <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Răng sữa rụng</div>
+    <p class="lead">Chiếc răng sữa đầu tiên rụng. Bà nội bảo ném lên mái nhà. Su bảo để dưới gối cho tiên răng. Bin rối trí.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-25-chu-nhu-ga-boi.html" lang="zh-CN">← 鸡爪子写的字</a><a class="pill" href="bai-27-xe-dap-moi.html" lang="zh-CN">爸爸别松手！ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":6,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"6 tuổi","age":6},{"who":"mom","name":"Mẹ","role":""},{"who":"ba","name":"Bà nội","role":""},{"who":"su","name":"Su","role":"bạn nhà bên","age":6}],"panels":[{"bg":"living","chars":[{"who":"bin","expr":"shock","pose":"up","fx":["sweat"],"age":6,"s":0.79,"y":316,"x":105},{"who":"prop","name":"tooth","x":160.0,"y":170.0,"s":1}],"say":[{"who":"bin","en":"妈妈！我的牙掉了！","vi":"Mẹ ơi! Răng con rụng rồi!","rom":"mā mā! wǒ de yá diào le!","x":4.2,"y":3,"w":44.1,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"happy","pose":"down","age":6,"s":0.79,"y":316,"x":105}],"say":[{"who":"mom","en":"耶！你长大啦！","vi":"Hoan hô! Con lớn rồi đó!","rom":"yé! nǐ zhǎng dà la!","x":57.9,"y":3,"w":36.3,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ba","expr":"smile","pose":"point","s":0.95,"y":336,"x":104},{"who":"bin","expr":"curious","pose":"down","age":6,"s":0.79,"y":316,"x":300,"flip":true}],"say":[{"who":"ba","en":"扔到房顶上，新牙才长得直。","vi":"Ném lên mái nhà để răng mới mọc thẳng.","rom":"rēng dào fáng dǐng shàng, xīn yá cái zhǎng dé zhí.","x":6.6,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"gate","chars":[{"who":"su","expr":"talk","pose":"point","age":6,"s":0.79,"y":316,"x":300,"flip":true},{"who":"bin","expr":"curious","pose":"down","age":6,"s":0.79,"y":316,"x":105}],"say":[{"who":"su","en":"不对！放在枕头下面，牙仙子会给你钱！","vi":"Đừng! Để dưới gối. Tiên răng sẽ cho cậu tiền!","rom":"bú duì! fàng zài zhěn tou xià miàn, yá xiān zi huì gěi nǐ qián!","x":47.8,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"think","pose":"down","fx":["q"],"age":6,"s":1.5,"y":452.98,"x":140}],"say":[{"who":"bin","en":"要钱……还是要直牙齿？要钱……还是要直牙齿？","vi":"Tiền… hay răng thẳng? Tiền… hay răng thẳng?","rom":"yào qián…… hái shì yào zhí yá chǐ? yào qián…… hái shì yào zhí yá chǐ?","x":7.6,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"night","chars":[{"who":"bin","expr":"sleepy","pose":"down","fx":["zzz"],"age":6,"s":0.79,"y":316,"x":105},{"who":"mom","expr":"sly","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"paper","text":"$","x":250.0,"y":240.0,"s":1}],"say":[{"who":"bin","en":"亲爱的牙仙子，请把钱给奶奶。奶奶会帮我扔的。","vi":"Tiên răng ơi, trả tiền cho bà con nha. Bà sẽ ném răng giùm.","kind":"small","rom":"qīn ài de yá xiān zi, qǐng bǎ qián gěi nǎi nǎi. nǎi nǎi huì bāng wǒ rēng de.","x":2.2,"y":3,"w":48,"tail":"bc"}]}],"phrases":[{"en":"牙掉了","vi":"răng rụng","note":"","rom":"yá diào le"},{"en":"长大啦！","vi":"Lớn rồi!","note":"","rom":"zhǎng dà la!"},{"en":"枕头下面","vi":"dưới gối","note":"","rom":"zhěn tou xià miàn"},{"en":"牙仙子","vi":"tiên răng","note":"Trẻ Trung Quốc ngày nay biết cả hai tục.","rom":"yá xiān zi"}],"vs":[],"culture":["Tục cổ của người Hoa: răng hàm trên ném xuống gầm giường, răng hàm dưới ném lên mái nhà, để răng mới mọc thẳng. Tục này giống hệt ở Việt Nam."],"quiz":[{"q":"Câu nào có nghĩa “răng rụng”?","opts":["牙掉了","枕头下面","牙仙子"],"a":0,"why":"<b>牙掉了<\/b> <i>yá diào le<\/i> = răng rụng"},{"q":"Câu nào có nghĩa “Lớn rồi!”?","opts":["牙掉了","长大啦！","牙仙子"],"a":1,"why":"<b>长大啦！<\/b> <i>zhǎng dà la!<\/i> = Lớn rồi!"},{"q":"Câu nào có nghĩa “dưới gối”?","opts":["牙仙子","枕头下面","长大啦！"],"a":1,"why":"<b>枕头下面<\/b> <i>zhěn tou xià miàn<\/i> = dưới gối"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

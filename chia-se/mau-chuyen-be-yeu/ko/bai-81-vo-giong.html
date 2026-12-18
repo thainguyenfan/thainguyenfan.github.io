@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 81 · 변성기 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 81: 변성기 — Vỡ giọng. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-81-vo-giong.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-81-vo-giong.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-81-vo-giong.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-81-vo-giong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 81 · Bin 11 tuổi · Lên cấp Hai</span>
+    <h1 lang="ko">변성기 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Vỡ giọng</div>
+    <p class="lead">Giọng Bin dạo này lúc trầm lúc bổng như cái kèn hỏng. Đúng hôm phải đọc bài trước lớp.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-80-na-di-mau-giao.html" lang="ko">← 나의 유치원 첫날</a><a class="pill" href="bai-82-day-me-dung-dien-thoai.html" lang="ko">엄마의 IT 도우미 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":11,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"teacher","name":"Cô giáo","role":""},{"who":"bin","name":"Bin","role":"11 tuổi","age":11},{"who":"su","name":"Su","role":"bạn nhà bên","age":11},{"who":"dad","name":"Bố","role":""}],"panels":[{"bg":"classroom","chars":[{"who":"teacher","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105}],"say":[{"who":"teacher","en":"빈아, 첫 문단 소리 내서 읽어 볼래?","vi":"Bin, đọc to đoạn đầu cho cả lớp nghe.","rom":"bina, cheot mundan sori naeseo ilgeo bolrae?","x":45.5,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"classroom","chars":[{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":1.5,"y":532.18,"x":140}],"say":[{"who":"bin","en":"“옛날 옛적에, 용감한 기사가 살았어요오오…”","vi":"“Ngày xửa ngày xưa, có một hiệp sĩ dũng CẢMMM…”","rom":"“yetnal yetjeoge, yonggamhan gisaga sarasseoyooo…”","x":4.2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"classroom","chars":[{"who":"su","expr":"laugh","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":300,"flip":true},{"who":"bin","expr":"shock","pose":"down","outfit":"school","fx":["sweat"],"age":11,"s":0.915,"y":371,"x":105}],"say":[{"who":"su","en":"하하! 너 삐걱거리는 문 소리 같아!","vi":"Haha! Cậu nghe như cánh cửa kêu cót két!","rom":"haha! neo ppigeokgeorineun mun sori gata!","x":47.8,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"sad","pose":"down","fx":["gloom"],"age":11,"s":0.915,"y":371,"x":105},{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"아빠, 내 목소리 왜 이래요? 자꾸 갈라져요!","vi":"Bố ơi, giọng con bị sao vậy? Nó cứ bị vỡ!","rom":"appa, nae moksori wae iraeyo? jakku galrajyeoyo!","x":2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"dad","expr":"smile","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"dad","en":"변성기야. 남자애들은 다 겪어. 이제 청년이 되는 거야.","vi":"Con đang vỡ giọng. Con trai nào cũng vậy. Con đang thành thanh niên đó.","rom":"byeonseonggiya. namjaaedeureun da gyeokkeo. ije cheongnyeoni doeneun geoya.","x":39.2,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"think","pose":"down","age":11,"s":0.915,"y":371,"x":105},{"who":"dad","expr":"laugh","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"그럼 몇 달 뒤엔 아빠처럼 목소리가 굵어져요?","vi":"Vậy vài tháng nữa con sẽ có giọng trầm như bố hả?","rom":"geureom myeot dal dwien appacheoreom moksoriga gulgeojyeoyo?","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"dad","en":"그럼. 그때는 할머니 자장가를 저음으로 불러 드려!","vi":"Ừ. Lúc đó con hát ru giọng trầm cho bà nghe!","rom":"geureom. geuttaeneun halmeoni jajanggareul jeoeumeuro bulreo deuryeo!","x":47.8,"y":26.3,"w":50.2,"tail":"bc"}]}],"phrases":[{"en":"소리 내서 읽다","vi":"đọc to thành tiếng","note":"","rom":"sori naeseo ikda"},{"en":"갈라지다","vi":"(giọng) bị vỡ, rè","note":"","rom":"galrajida"},{"en":"변성기","vi":"thời kỳ vỡ giọng","note":"","rom":"byeonseonggi"},{"en":"목소리가 굵다","vi":"giọng trầm","note":"","rom":"moksoriga gukda"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “đọc to thành tiếng”?","opts":["소리 내서 읽다","갈라지다","변성기"],"a":0,"why":"<b>소리 내서 읽다<\/b> <i>sori naeseo ikda<\/i> = đọc to thành tiếng"},{"q":"Câu nào có nghĩa “(giọng) bị vỡ, rè”?","opts":["변성기","갈라지다","목소리가 굵다"],"a":1,"why":"<b>갈라지다<\/b> <i>galrajida<\/i> = (giọng) bị vỡ, rè"},{"q":"Câu nào có nghĩa “thời kỳ vỡ giọng”?","opts":["목소리가 굵다","소리 내서 읽다","변성기"],"a":2,"why":"<b>변성기<\/b> <i>byeonseonggi<\/i> = thời kỳ vỡ giọng"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

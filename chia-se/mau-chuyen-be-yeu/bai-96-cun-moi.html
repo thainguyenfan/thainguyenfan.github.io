@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 96 · A new puppy? · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 96: A new puppy? — Một chú cún mới?. Truyện tranh hội thoại tiếng Anh tự nhiên về gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-96-cun-moi.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-96-cun-moi.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-96-cun-moi.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="id/bai-96-cun-moi.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 96 · Bin 12 tuổi · Anh hai trưởng thành</span>
+    <h1 lang="en">A new puppy? <span class="lvl" lang="vi">B2</span></h1>
+    <div class="vi-title">Một chú cún mới?</div>
+    <p class="lead">Vài tháng sau, Na hỏi có thể nuôi chó con không. Bin còn đang lưỡng lự. Ông nội có một câu trả lời nhẹ nhàng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật trong nhà, ngoài ngõ. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-95-tam-biet-muc.html" lang="en">← Goodbye, Mực</a><a class="pill" href="bai-97-ngay-cua-me.html" lang="en">Mom&#x27;s day off →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":12,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"na","name":"Na","role":"em gái, 5 tuổi","age":5},{"who":"bin","name":"Bin","role":"12 tuổi","age":12},{"who":"ong","name":"Ông nội","role":""},{"who":"muc","name":"Mực","role":"chó"}],"panels":[{"bg":"living","chars":[{"who":"na","expr":"ask","fx":["q"],"age":5,"s":0.7,"y":294,"x":205},{"who":"bin","expr":"sad","pose":"down","age":12,"s":0.94,"y":382,"x":105}],"say":[{"who":"na","en":"Anh Bin, can we get a puppy?","vi":"Anh Bin ơi, mình nuôi chó con được không?","x":30.6,"y":3,"w":41.2,"tail":"bc"},{"who":"bin","en":"I don't know, Na. It feels like we'd be replacing Mực.","vi":"Anh không biết, Na. Cảm giác như mình thay thế Mực vậy.","x":2,"y":26.3,"w":50.2,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ong","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"sad","pose":"down","age":12,"s":0.94,"y":382,"x":105}],"say":[{"who":"ong","en":"Bin, a new dog doesn't replace an old friend. Your heart just grows a little bigger.","vi":"Bin, một chú chó mới không thay thế người bạn cũ. Trái tim con chỉ lớn thêm một chút thôi.","x":41.0,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"think","pose":"down","age":12,"s":1.5,"y":548.02,"x":140}],"say":[{"who":"bin","en":"Like when Na was born? Mom said love isn't like cake.","vi":"Giống hồi Na mới sinh? Mẹ nói tình thương không như cái bánh.","x":9.9,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"street","chars":[{"who":"bin","expr":"curious","pose":"down","age":12,"s":0.94,"y":382,"x":105},{"who":"na","expr":"happy","age":5,"s":0.7,"y":294,"x":205},{"who":"muc","expr":"happy","x":290.0,"y":292.0,"s":0.55,"flip":true}],"say":[{"who":"na","en":"Look! A puppy at the shelter! He's all black!","vi":"Coi kìa! Một chú chó con ở trại cứu hộ! Đen thui luôn!","x":20.5,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"street","chars":[{"who":"muc","expr":"happy","s":1.5,"y":360,"x":200}],"say":[{"who":"muc","en":"Yip!","vi":"Ẳng!","kind":"sfx","x":78.2,"y":71.3,"tail":"none","script":true}]},{"bg":"living","chars":[{"who":"bin","expr":"happy","pose":"down","fx":["heart"],"age":12,"s":0.94,"y":382,"x":105},{"who":"na","expr":"happy","pose":"up","age":5,"s":0.7,"y":294,"x":205},{"who":"muc","expr":"happy","x":300.0,"y":292.0,"s":0.55,"flip":true}],"say":[{"who":"na","en":"What should we name him?","vi":"Mình đặt tên nó là gì?","x":33.0,"y":3,"w":36.6,"tail":"bc"},{"who":"bin","en":"How about… Mực Junior? Mực would like that.","vi":"Hay là… Mực Con? Mực sẽ thích vậy.","x":2,"y":26.3,"w":59.3,"tail":"bc"}]}],"phrases":[{"en":"get a puppy","vi":"nuôi chó con","note":"<b>get<\/b> = có được, nhận về."},{"en":"replace","vi":"thay thế","note":"<i>A new dog doesn't replace an old friend.<\/i>"},{"en":"It feels like…","vi":"Cảm giác như…","note":"<i>It feels like we're replacing him.<\/i>"},{"en":"How about…?","vi":"Hay là…?","note":"Đưa ra gợi ý."},{"en":"would like that","vi":"sẽ thích vậy","note":"<i>Mực would like that.<\/i>"}],"vs":[{"vn":"Hay mình đặt tên là…?","bad":"Or we put name…?","good":"How about calling him…?"},{"vn":"Cảm giác như…","bad":"Feeling same…","good":"It feels like…"}],"culture":["Chó con kêu <b>yip<\/b>, chó lớn sủa <b>woof<\/b>. Nhận nuôi từ trại cứu hộ là <b>adopt a dog from a shelter<\/b>."],"quiz":[{"q":"“Thay thế”:","opts":["replace","repeat","return"],"a":0,"why":"<b>replace<\/b>."},{"q":"Đưa gợi ý “Hay là…?”:","opts":["What about is…?","How about…?","How is…?"],"a":1,"why":"<b>How about…?<\/b>"},{"q":"Tiếng chó con kêu:","opts":["woof","yip","meow"],"a":1,"why":"<b>yip<\/b>."}]};
+</script>
+<script src="truyen.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 58 · 왜? 왜? 왜? · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 58: 왜? 왜? 왜? — Tại sao? Tại sao? Tại sao?. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-58-tai-sao-tai-sao.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-58-tai-sao-tai-sao.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-58-tai-sao-tai-sao.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-58-tai-sao-tai-sao.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 58 · Bin 9 tuổi · Lớp Bốn</span>
+    <h1 lang="ko">왜? 왜? 왜? <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Tại sao? Tại sao? Tại sao?</div>
+    <p class="lead">Na đã tới tuổi hỏi “tại sao”. Bin, người từng hỏi ông nội cả trăm câu, giờ mới hiểu cảm giác của ông.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-57-heo-dat.html" lang="ko">← 돼지 저금통</a><a class="pill" href="bai-59-bo-cat-toc.html" lang="ko">아빠표 이발 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":9,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"na","name":"Na","role":"em gái, 2.5 tuổi","age":2.5},{"who":"bin","name":"Bin","role":"9 tuổi","age":9},{"who":"ong","name":"Ông nội","role":""}],"panels":[{"bg":"park","chars":[{"who":"na","expr":"curious","fx":["q"],"age":2.5,"s":0.7,"y":294,"x":300,"flip":true},{"who":"bin","expr":"smile","pose":"down","age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"na","en":"빈 오빠, 하늘은 왜 파래?","vi":"Anh Bin ơi, sao trời màu xanh?","rom":"bin oppa, haneureun wae parae?","x":55.5,"y":3,"w":38.9,"tail":"bc"},{"who":"bin","en":"쉽지! 하늘이 제일 좋아하는 색이 파란색이라서.","vi":"Dễ! Vì màu xanh là màu trời thích nhất.","rom":"swipji! haneuri jeil joahaneun saegi paransaegiraseo.","x":2,"y":26.3,"w":64,"tail":"bc"}]},{"bg":"park","chars":[{"who":"na","expr":"curious","fx":["q"],"age":2.5,"s":0.7,"y":294,"x":300,"flip":true},{"who":"bin","expr":"smile","pose":"down","age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"na","en":"왜?","vi":"Tại sao?","rom":"wae?","x":67.3,"y":3,"w":15.3,"tail":"bc"},{"who":"bin","en":"왜냐면… 바다랑 깔맞춤하려고.","vi":"Vì… nó hợp với biển.","rom":"waenyamyeon… badarang kkalmatchumharyeogo.","x":3.4,"y":20.0,"w":45.7,"tail":"bc"}]},{"bg":"park","chars":[{"who":"na","expr":"curious","fx":["q"],"age":2.5,"s":0.7,"y":294,"x":300,"flip":true},{"who":"bin","expr":"think","pose":"down","fx":["sweat"],"age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"na","en":"왜?","vi":"Tại sao?","rom":"wae?","x":67.3,"y":3,"w":15.3,"tail":"bc"},{"who":"bin","en":"물고기들이 좋아하니까?","vi":"Vì… cá thích?","rom":"mulgogideuri joahanikka?","x":7.9,"y":20.0,"w":36.6,"tail":"bc"}]},{"bg":"park","chars":[{"who":"na","expr":"curious","fx":["q"],"age":2.5,"s":1.5,"y":398.05,"x":262,"flip":true}],"say":[{"who":"na","en":"왜?","vi":"Tại sao?","rom":"wae?","x":57.9,"y":3,"w":15.3,"tail":"bc"}]},{"bg":"park","chars":[{"who":"bin","expr":"deadpan","pose":"down","fx":["gloom"],"age":9,"s":1.5,"y":500.5,"x":140}],"say":[{"who":"bin","en":"…나야, 오빠 대답이 다 떨어졌어.","vi":"…Na ơi, anh hết câu trả lời rồi.","rom":"…naya, oppa daedabi da tteoreojyeosseo.","x":11.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"think","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"ong","expr":"laugh","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"할아버지, 내 질문엔 어떻게 다 대답하셨어요?","vi":"Ông ơi, hồi đó sao ông trả lời hết câu hỏi của con được vậy?","rom":"harabeoji, nae jilmunen eotteoke da daedaphasyeosseoyo?","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"ong","en":"거의 다 지어낸 거지!","vi":"Ông bịa phần lớn đó!","rom":"geoui da jieonaen geoji!","x":58.8,"y":26.3,"w":34.4,"tail":"bc"}]}],"phrases":[{"en":"왜냐면","vi":"bởi vì","note":"","rom":"waenyamyeon"},{"en":"깔맞춤","vi":"phối màu cho hợp","note":"Tiếng lóng Hàn.","rom":"kkalmatchum"},{"en":"떨어지다","vi":"hết (cạn)","note":"","rom":"tteoreojida"},{"en":"지어내다","vi":"bịa ra","note":"","rom":"jieonaeda"}],"vs":[],"culture":["Tuổi hỏi “tại sao” liên tục của trẻ Hàn được gọi là <b>“왜요” 시기<\/b> (giai đoạn “tại sao”)."],"quiz":[{"q":"Câu nào có nghĩa “bởi vì”?","opts":["깔맞춤","떨어지다","왜냐면"],"a":2,"why":"<b>왜냐면<\/b> <i>waenyamyeon<\/i> = bởi vì"},{"q":"Câu nào có nghĩa “phối màu cho hợp”?","opts":["깔맞춤","떨어지다","지어내다"],"a":0,"why":"<b>깔맞춤<\/b> <i>kkalmatchum<\/i> = phối màu cho hợp"},{"q":"Câu nào có nghĩa “hết (cạn)”?","opts":["떨어지다","왜냐면","지어내다"],"a":0,"why":"<b>떨어지다<\/b> <i>tteoreojida<\/i> = hết (cạn)"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

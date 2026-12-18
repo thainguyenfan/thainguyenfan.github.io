@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 16 · 달님이 나를 따라와요! · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 16: 달님이 나를 따라와요! — Mặt trăng đi theo con!. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-16-mat-trang-di-theo.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-16-mat-trang-di-theo.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-16-mat-trang-di-theo.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-16-mat-trang-di-theo.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 16 · Bin 5 tuổi · Mười vạn câu hỏi vì sao</span>
+    <h1 lang="ko">달님이 나를 따라와요! <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Mặt trăng đi theo con!</div>
+    <p class="lead">Đêm Trung thu, Bin cầm đèn ông sao đi rước đèn. Bin phát hiện ra một bí mật: mặt trăng cứ đi theo mình.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-15-trung-o-dau-ra.html" lang="ko">← 달걀은 어디서 와요?</a><a class="pill" href="bai-17-nong-dung-dung.html" lang="ko">뜨거워, 만지지 마! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":5,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"5 tuổi","age":5},{"who":"dad","name":"Bố","role":""}],"panels":[{"bg":"street","chars":[{"who":"bin","expr":"happy","pose":"up","age":5,"s":0.765,"y":305,"x":105},{"who":"prop","name":"lantern","x":150.0,"y":180.0,"s":1},{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"아빠, 내 별 등불 좀 봐요!","vi":"Bố ơi, coi đèn ông sao của con nè!","rom":"appa, nae byeol deungbul jom bwayo!","x":5.6,"y":3,"w":41.2,"tail":"bc"},{"who":"dad","en":"우와, 정말 밝다!","vi":"Woa, sáng quá!","rom":"uwa, jeongmal bakda!","x":54.6,"y":3,"w":42.7,"tail":"bc"}]},{"bg":"night","chars":[{"who":"bin","expr":"shock","pose":"down","age":5,"s":1.5,"y":437.14,"x":140}],"say":[{"who":"bin","en":"아빠! 달님이 나를 따라와요!","vi":"Bố ơi! Mặt trăng đi theo con!","rom":"appa! dalnimi nareul ttarawayo!","x":13.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"night","chars":[{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"curious","pose":"down","age":5,"s":0.765,"y":305,"x":105}],"say":[{"who":"dad","en":"그래? 저쪽으로 걸어가 봐.","vi":"Thật hả? Con đi qua bên kia thử coi.","rom":"geurae? jeojjogeuro georeoga bwa.","x":55.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"night","chars":[{"who":"bin","expr":"shock","pose":"up","fx":["sweat"],"age":5,"s":0.765,"y":305,"x":205}],"say":[{"who":"bin","en":"그래도 따라와요!","vi":"Nó vẫn đi theo con!","rom":"geuraedo ttarawayo!","x":29.9,"y":3,"w":42.7,"tail":"bc"}]},{"bg":"night","chars":[{"who":"dad","expr":"laugh","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"think","pose":"down","age":5,"s":0.765,"y":305,"x":105},{"who":"prop","name":"mooncake","x":200.0,"y":292.0,"s":1}],"say":[{"who":"dad","en":"네 월병이 먹고 싶은가 보다.","vi":"Chắc nó muốn ăn bánh trung thu của con.","rom":"ne wolbyeongi meokgo sipeunga boda.","x":54.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"night","chars":[{"who":"bin","expr":"stern","pose":"down","age":5,"s":1.5,"y":437.14,"x":140}],"say":[{"who":"bin","en":"절대 안 돼! 달님 건 달님이 사 먹어요!","vi":"Còn lâu! Tự đi mua bánh đi, Mặt Trăng!","rom":"jeoldae an dwae! dalnim geon dalnimi sa meogeoyo!","x":7.6,"y":3,"w":54.7,"tail":"bc"}]}],"phrases":[{"en":"따라와요!","vi":"Đi theo con kìa!","note":"따라오다 = đi theo.","rom":"ttarawayo!"},{"en":"걸어가 봐.","vi":"Đi thử coi.","note":"<b>-아/어 보다<\/b> = thử.","rom":"georeoga bwa."},{"en":"-나 보다","vi":"chắc là…","note":"Đoán: 먹고 싶은가 보다 = chắc muốn ăn.","rom":"-na boda"},{"en":"달님","vi":"ông trăng","note":"<b>-님<\/b> thêm vào để gọi trìu mến, kính trọng.","rom":"dalnim"}],"vs":[],"culture":["Trung thu ở Hàn là <b>추석<\/b> (Chuseok), ngày cả nhà về quê làm bánh <b>송편<\/b>. Bánh trung thu (월병) thì người Hàn ít ăn."],"quiz":[{"q":"Câu nào có nghĩa “Đi theo con kìa!”?","opts":["-나 보다","따라와요!","달님"],"a":1,"why":"<b>따라와요!<\/b> <i>ttarawayo!<\/i> = Đi theo con kìa!"},{"q":"Câu nào có nghĩa “Đi thử coi.”?","opts":["-나 보다","걸어가 봐.","따라와요!"],"a":1,"why":"<b>걸어가 봐.<\/b> <i>georeoga bwa.<\/i> = Đi thử coi."},{"q":"Câu nào có nghĩa “chắc là…”?","opts":["-나 보다","달님","걸어가 봐."],"a":0,"why":"<b>-나 보다<\/b> <i>-na boda<\/i> = chắc là…"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

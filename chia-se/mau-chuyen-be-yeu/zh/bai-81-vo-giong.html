@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 81 · 变声期 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 81: 变声期 — Vỡ giọng. Truyện tranh hội thoại tiếng Hoa (phổ thông) về gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-81-vo-giong.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-81-vo-giong.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-81-vo-giong.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-81-vo-giong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 81 · Bin 11 tuổi · Lên cấp Hai</span>
+    <h1 lang="zh-CN">变声期 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Vỡ giọng</div>
+    <p class="lead">Giọng Bin dạo này lúc trầm lúc bổng như cái kèn hỏng. Đúng hôm phải đọc bài trước lớp.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-80-na-di-mau-giao.html" lang="zh-CN">← 娜娜上幼儿园</a><a class="pill" href="bai-82-day-me-dung-dien-thoai.html" lang="zh-CN">给妈妈当技术支持 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"teacher","name":"Cô giáo","role":""},{"who":"bin","name":"Bin","role":"11 tuổi","age":11},{"who":"su","name":"Su","role":"bạn nhà bên","age":11},{"who":"dad","name":"Bố","role":""}],"panels":[{"bg":"classroom","chars":[{"who":"teacher","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105}],"say":[{"who":"teacher","en":"斌斌，请你大声朗读第一段。","vi":"Bin, đọc to đoạn đầu cho cả lớp nghe.","rom":"bīn bīn, qǐng nǐ dà shēng lǎng dú dì yī duàn.","x":56.5,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"classroom","chars":[{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":1.5,"y":532.18,"x":140}],"say":[{"who":"bin","en":"“从前，有一位勇敢的骑——士——！”","vi":"“Ngày xửa ngày xưa, có một hiệp sĩ dũng CẢMMM…”","rom":"\"cóng qián, yǒu yī wèi yǒng gǎn de qí——shì——!\"","x":13.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"classroom","chars":[{"who":"su","expr":"laugh","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":300,"flip":true},{"who":"bin","expr":"shock","pose":"down","outfit":"school","fx":["sweat"],"age":11,"s":0.915,"y":371,"x":105}],"say":[{"who":"su","en":"哈哈！你的声音像吱吱响的门！","vi":"Haha! Cậu nghe như cánh cửa kêu cót két!","rom":"hā hā! nǐ de shēng yīn xiàng zhī zhī xiǎng de mén!","x":54.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"sad","pose":"down","fx":["gloom"],"age":11,"s":0.915,"y":371,"x":105},{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"爸爸，我的声音怎么了？老是破音！","vi":"Bố ơi, giọng con bị sao vậy? Nó cứ bị vỡ!","rom":"bà bà, wǒ de shēng yīn zěn me le? lǎo shì pò yīn!","x":3.4,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"living","chars":[{"who":"dad","expr":"smile","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"dad","en":"你在变声。每个男孩都会这样。你要变成小伙子了。","vi":"Con đang vỡ giọng. Con trai nào cũng vậy. Con đang thành thanh niên đó.","rom":"nǐ zài biàn shēng. měi gè nán hái dū huì zhè yàng. nǐ yào biàn chéng xiǎo huǒ zi le.","x":34.8,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"think","pose":"down","age":11,"s":0.915,"y":371,"x":105},{"who":"dad","expr":"laugh","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"那过几个月，我的声音就会像你一样低沉？","vi":"Vậy vài tháng nữa con sẽ có giọng trầm như bố hả?","rom":"nà guò jǐ gè yuè, wǒ de shēng yīn jiù huì xiàng nǐ yī yàng dī chén?","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"dad","en":"对。到时候你可以用低音给奶奶唱摇篮曲！","vi":"Ừ. Lúc đó con hát ru giọng trầm cho bà nghe!","rom":"duì. dào shí hòu nǐ kě yǐ yòng dī yīn gěi nǎi nǎi chàng yáo lán qǔ!","x":45.5,"y":26.3,"w":52.5,"tail":"bc"}]}],"phrases":[{"en":"朗读","vi":"đọc to","note":"","rom":"lǎng dú"},{"en":"破音","vi":"vỡ giọng (khi nói, hát)","note":"","rom":"pò yīn"},{"en":"变声期","vi":"thời kỳ vỡ giọng","note":"","rom":"biàn shēng qī"},{"en":"小伙子","vi":"chàng trai trẻ","note":"","rom":"xiǎo huǒ zi"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “đọc to”?","opts":["朗读","破音","变声期"],"a":0,"why":"<b>朗读<\/b> <i>lǎng dú<\/i> = đọc to"},{"q":"Câu nào có nghĩa “vỡ giọng (khi nói, hát)”?","opts":["变声期","破音","小伙子"],"a":1,"why":"<b>破音<\/b> <i>pò yīn<\/i> = vỡ giọng (khi nói, hát)"},{"q":"Câu nào có nghĩa “thời kỳ vỡ giọng”?","opts":["小伙子","朗读","变声期"],"a":2,"why":"<b>变声期<\/b> <i>biàn shēng qī<\/i> = thời kỳ vỡ giọng"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

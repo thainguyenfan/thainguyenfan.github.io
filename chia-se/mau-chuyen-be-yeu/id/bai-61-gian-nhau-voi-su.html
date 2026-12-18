@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 61 · Bin dan Su marahan · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 61: Bin dan Su marahan — Giận nhau với Su. Truyện tranh hội thoại tiếng Indonesia về gia đình Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-61-gian-nhau-voi-su.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-61-gian-nhau-voi-su.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-61-gian-nhau-voi-su.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-61-gian-nhau-voi-su.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 61 · Bin 9 tuổi · Lớp Bốn</span>
+    <h1 lang="id">Bin dan Su marahan <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Giận nhau với Su</div>
+    <p class="lead">Bin và Su cãi nhau vì một chuyện rất nhỏ. Hai đứa quyết định không nói chuyện với nhau… nhưng vẫn cần nhắn tin qua Na.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-60-xem-phim-ma.html" lang="id">← Aku nggak takut!</a><a class="pill" href="bai-62-ngay-bi-om.html" lang="id">Hari sakit →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","age":9,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"su","name":"Su","role":"bạn nhà bên","age":9},{"who":"bin","name":"Bin","role":"9 tuổi","age":9},{"who":"na","name":"Na","role":"em gái, 2.5 tuổi","age":2.5}],"panels":[{"bg":"park","chars":[{"who":"su","expr":"angry","pose":"down","fx":["anger"],"age":9,"s":0.865,"y":349,"x":300,"flip":true},{"who":"bin","expr":"angry","pose":"down","fx":["anger"],"age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"su","en":"Kamu rusakin layanganku!","vi":"Cậu làm hư diều của tớ!","x":56.7,"y":3,"w":36.6,"tail":"bc"},{"who":"bin","en":"Itu anginnya!","vi":"Tại gió mà!","x":9.1,"y":26.3,"w":34.3,"tail":"bc"}]},{"bg":"park","chars":[{"who":"su","expr":"stern","pose":"fold","age":9,"s":0.865,"y":349,"x":300,"flip":true},{"who":"bin","expr":"stern","pose":"fold","age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"su","en":"Aku nggak mau ngomong sama kamu lagi!","vi":"Tớ không nói chuyện với cậu nữa!","x":45.5,"y":3,"w":52.5,"tail":"bc"},{"who":"bin","en":"Ya udah! Aku juga!","vi":"Được! Tớ cũng vậy!","x":4.2,"y":26.3,"w":44.1,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"stern","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"na","expr":"curious","age":2.5,"s":0.7,"y":294,"x":205},{"who":"su","expr":"stern","pose":"down","age":9,"s":0.865,"y":349,"x":300,"flip":true}],"say":[{"who":"bin","en":"Na, bilang ke Su dia kekanak-kanakan.","vi":"Na, nói với Su là bạn ấy vô lý.","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"su","en":"Na, bilang ke Bin dia nggak sopan.","vi":"Na, nói với Bin là bạn ấy bất lịch sự.","x":50.0,"y":26.3,"w":48.0,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"na","expr":"deadpan","age":2.5,"s":1.5,"y":398.05,"x":200}],"say":[{"who":"na","en":"Na capek. Ngomong sendiri.","vi":"Na mệt. Hai người tự nói.","x":30.6,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"bin","expr":"teary","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"su","expr":"teary","pose":"down","age":9,"s":0.865,"y":349,"x":300,"flip":true}],"say":[{"who":"bin","en":"…Maaf ya, layanganmu rusak. Aku bantu bikin yang baru.","vi":"…Tớ xin lỗi chuyện cái diều. Tớ phụ cậu làm cái mới.","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"su","en":"…Maaf aku teriak.","vi":"…Tớ xin lỗi vì đã la.","x":54.0,"y":3,"w":42.1,"tail":"bc"}]},{"bg":"park","chars":[{"who":"bin","expr":"happy","pose":"up","age":9,"s":0.865,"y":349,"x":105},{"who":"su","expr":"happy","pose":"up","age":9,"s":0.865,"y":349,"x":300,"flip":true},{"who":"prop","name":"kite","x":200.0,"y":200.0,"s":1}],"say":[{"who":"su","en":"Temenan lagi?","vi":"Làm bạn lại nha?","x":57.9,"y":3,"w":34.3,"tail":"bc"},{"who":"bin","en":"Temenan lagi!","vi":"Làm bạn lại!","x":9.1,"y":26.3,"w":34.3,"tail":"bc"}]}],"phrases":[{"en":"marahan","vi":"giận nhau","note":""},{"en":"layangan","vi":"con diều","note":""},{"en":"Aku nggak mau ngomong sama kamu!","vi":"Không thèm nói chuyện với cậu!","note":""},{"en":"Temenan lagi?","vi":"Làm bạn lại nha?","note":""}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “giận nhau”?","opts":["Temenan lagi?","marahan","Aku nggak mau ngomong sama kamu!"],"a":1,"why":"<b>marahan<\/b> = giận nhau"},{"q":"Câu nào có nghĩa “con diều”?","opts":["Aku nggak mau ngomong sama kamu!","layangan","marahan"],"a":1,"why":"<b>layangan<\/b> = con diều"},{"q":"Câu nào có nghĩa “Không thèm nói chuyện với cậu!”?","opts":["Aku nggak mau ngomong sama kamu!","layangan","Temenan lagi?"],"a":0,"why":"<b>Aku nggak mau ngomong sama kamu!<\/b> = Không thèm nói chuyện với cậu!"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

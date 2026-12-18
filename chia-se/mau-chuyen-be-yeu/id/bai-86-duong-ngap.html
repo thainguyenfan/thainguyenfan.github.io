@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 86 · Jalan kebanjiran · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 86: Jalan kebanjiran — Đường ngập. Truyện tranh hội thoại tiếng Indonesia về gia đình Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-86-duong-ngap.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-86-duong-ngap.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-86-duong-ngap.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-86-duong-ngap.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 86 · Bin 11 tuổi · Lên cấp Hai</span>
+    <h1 lang="id">Jalan kebanjiran <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Đường ngập</div>
+    <p class="lead">Mưa lớn, đường ngập tới bánh xe. Xe máy của bố chết máy giữa đường. Hai bố con lội nước đẩy xe.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-85-na-hoi-o-dau-ra.html" lang="id">← Pertanyaan besar Na</a><a class="pill" href="bai-87-kinh-moi-cho-ba.html" lang="id">Kacamata baru buat Nenek →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","age":11,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"dad","name":"Bố","role":""},{"who":"bin","name":"Bin","role":"11 tuổi","age":11},{"who":"lan","name":"Cô Lan","role":"hàng xóm"},{"who":"mom","name":"Mẹ","role":""}],"panels":[{"bg":"rain","chars":[{"who":"dad","expr":"worried","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105},{"who":"prop","name":"moto","x":220.0,"y":292.0,"s":1}],"say":[{"who":"dad","en":"Waduh. Mesinnya mogok. Kita harus dorong.","vi":"Thôi rồi. Xe chết máy. Mình phải đẩy thôi.","x":41.0,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"rain","chars":[{"who":"bin","expr":"shock","pose":"down","outfit":"school","age":11,"s":1.5,"y":532.18,"x":140}],"say":[{"who":"bin","en":"Di air begini? Sampai lututku!","vi":"Trong nước này hả? Ngập tới đầu gối con luôn!","x":13.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"rain","chars":[{"who":"dad","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"stern","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105},{"who":"prop","name":"moto","x":220.0,"y":292.0,"s":1}],"say":[{"who":"dad","en":"Siap? Hitungan ketiga. Satu, dua, tiga… dorong!","vi":"Sẵn sàng chưa? Đếm tới ba. Một, hai, ba… đẩy!","x":34.2,"y":3,"w":63.8,"tail":"bc"},{"who":"bin","en":"Eh, Papa beneran sampai tiga!","vi":"Ê, bố đếm tới ba thật kìa!","x":4.6,"y":26.3,"w":43.4,"tail":"bc"}]},{"bg":"rain","chars":[{"who":"lan","expr":"happy","pose":"down","s":0.95,"y":404,"x":304,"flip":true},{"who":"dad","expr":"shock","pose":"down","s":0.95,"y":380,"x":104}],"say":[{"who":"lan","en":"Semangat! Tante sudah siapin handuk sama wedang jahe!","vi":"Cố lên! Cô có khăn với trà gừng nóng chờ sẵn rồi!","x":47.8,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"dad","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"happy","pose":"down","age":11,"s":0.915,"y":371,"x":105},{"who":"prop","name":"cup","x":160.0,"y":240.0,"s":1}],"say":[{"who":"dad","en":"Makasih sudah bantu, Nak. Kamu makin kuat.","vi":"Cảm ơn con đã giúp. Con khoẻ ra rồi đó.","x":41.0,"y":3,"w":57.0,"tail":"bc"},{"who":"bin","en":"Sebenarnya seru juga.","vi":"Nói thật cũng vui vui.","x":9.1,"y":26.3,"w":34.4,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"mom","expr":"stern","pose":"hip","s":0.95,"y":380,"x":304,"flip":true},{"who":"dad","expr":"deadpan","pose":"down","fx":["sweat"],"s":0.95,"y":380,"x":104},{"who":"bin","expr":"deadpan","pose":"down","age":11,"s":0.915,"y":371,"x":205}],"say":[{"who":"mom","en":"Seru?! Kalian berdua, mandi. Sekarang. Bau got.","vi":"Vui hả?! Hai bố con, đi tắm. Ngay. Mùi như cống.","x":34.2,"y":3,"w":63.8,"tail":"bc"}]}],"phrases":[{"en":"kebanjiran","vi":"bị ngập","note":"Chuyện quen thuộc ở Jakarta mùa mưa."},{"en":"mogok","vi":"chết máy","note":""},{"en":"Semangat!","vi":"Cố lên!","note":""},{"en":"wedang jahe","vi":"nước gừng nóng","note":"Đồ uống truyền thống Java."}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “bị ngập”?","opts":["Semangat!","kebanjiran","mogok"],"a":1,"why":"<b>kebanjiran<\/b> = bị ngập"},{"q":"Câu nào có nghĩa “chết máy”?","opts":["mogok","kebanjiran","wedang jahe"],"a":0,"why":"<b>mogok<\/b> = chết máy"},{"q":"Câu nào có nghĩa “Cố lên!”?","opts":["Semangat!","mogok","wedang jahe"],"a":0,"why":"<b>Semangat!<\/b> = Cố lên!"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 78 · 엄마, 저기 모퉁이에서 내려 줘요 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 78: 엄마, 저기 모퉁이에서 내려 줘요 — Mẹ cho con xuống ở góc đường. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-78-ngay-dau-cap-hai.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-78-ngay-dau-cap-hai.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-78-ngay-dau-cap-hai.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-78-ngay-dau-cap-hai.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 78 · Bin 11 tuổi · Lên cấp Hai</span>
+    <h1 lang="ko">엄마, 저기 모퉁이에서 내려 줘요 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Mẹ cho con xuống ở góc đường</div>
+    <p class="lead">Ngày đầu lên cấp Hai. Mẹ muốn dắt Bin tới tận cổng. Bin muốn… mẹ biến mất trước khi ai kịp nhìn thấy.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-77-tot-nghiep-tieu-hoc.html" lang="ko">← 안녕, 초등학교</a><a class="pill" href="bai-79-con-tu-lam-duoc.html" lang="ko">혼자 할 수 있어요! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":11,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"mom","name":"Mẹ","role":""},{"who":"bin","name":"Bin","role":"11 tuổi","age":11}],"panels":[{"bg":"street","chars":[{"who":"mom","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105},{"who":"prop","name":"moto","x":230.0,"y":292.0,"s":1}],"say":[{"who":"mom","en":"중요한 날이다! 교실까지 데려다주고 사진 찍어 줄게!","vi":"Ngày trọng đại! Mẹ dẫn con vô lớp rồi chụp hình nha!","rom":"jungyohan narida! gyosilkkaji deryeodajugo sajin jjigeo julge!","x":47.8,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"street","chars":[{"who":"bin","expr":"shock","pose":"down","outfit":"school","fx":["sweat"],"age":11,"s":1.5,"y":532.18,"x":140}],"say":[{"who":"bin","en":"엄마, 안 돼요! 그냥 모퉁이에서 내려 주세요. 제발요.","vi":"Mẹ, đừng! Cho con xuống ở góc đường thôi. Năn nỉ.","rom":"eomma, an dwaeyo! geunyang motungieseo naeryeo juseyo. jebaryo.","x":8.8,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"street","chars":[{"who":"mom","expr":"sad","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105}],"say":[{"who":"mom","en":"엄마가 창피해?","vi":"Con xấu hổ vì mẹ hả?","rom":"eommaga changpihae?","x":56.8,"y":3,"w":38.5,"tail":"bc"},{"who":"bin","en":"엄마 때문이 아니라… 중학생은 엄마랑 같이 교실 안 들어가요.","vi":"Không phải tại mẹ. Chỉ là… học sinh cấp Hai không ai được mẹ dắt vô hết.","rom":"eomma ttaemuni anira… junghaksaengeun eommarang gati gyosil an deureogayo.","x":2,"y":26.3,"w":57.0,"tail":"bc"}]},{"bg":"street","chars":[{"who":"mom","expr":"think","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"mom","en":"알았어. 대신 조건이 있어. 도착하면 문자 해.","vi":"Được. Với một điều kiện: tới nơi thì nhắn mẹ.","rom":"arasseo. daesin jogeoni isseo. dochakhamyeon munja hae.","x":33.6,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"smile","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105},{"who":"prop","name":"phone","x":160.0,"y":200.0,"s":1}],"say":[{"who":"bin","en":"“도착. 사랑해요. 이거 단톡방에 올리지 마세요.”","vi":"“Con tới rồi. Thương mẹ. Đừng đăng tin này.”","kind":"small","rom":"“dochak. saranghaeyo. igeo dantokbange olriji maseyo.”","x":6.7,"y":3,"w":39.1,"tail":"bc"}]},{"bg":"street","chars":[{"who":"mom","expr":"love","pose":"down","fx":["heart"],"s":1.32,"y":440,"x":262,"flip":true},{"who":"prop","name":"phone","x":220.0,"y":200.0,"s":1}],"say":[{"who":"mom","en":"“사랑해요”… 아직도 이렇게 말해 주네. 이 문자 액자에 넣어야지.","vi":"“Thương mẹ”… Nó vẫn nói vậy. Mẹ sẽ đóng khung tin nhắn này.","rom":"“saranghaeyo”… ajikdo ireoke malhae june. i munja aekjae neoeoyaji.","x":35.9,"y":3,"w":59.3,"tail":"bc"}]}],"phrases":[{"en":"내려 주세요","vi":"cho con xuống","note":"","rom":"naeryeo juseyo"},{"en":"창피하다","vi":"xấu hổ","note":"","rom":"changpihada"},{"en":"대신 조건이 있어","vi":"đổi lại có điều kiện","note":"","rom":"daesin jogeoni isseo"},{"en":"도착하면 문자 해","vi":"tới nơi nhắn tin","note":"","rom":"dochakhamyeon munja hae"}],"vs":[],"culture":["Học sinh cấp Hai ở Hàn gọi là <b>중학생<\/b>. Tuổi này có biệt danh <b>중2병<\/b> (“bệnh lớp 8”) chỉ thời kỳ nổi loạn, ngại bố mẹ."],"quiz":[{"q":"Câu nào có nghĩa “cho con xuống”?","opts":["내려 주세요","창피하다","대신 조건이 있어"],"a":0,"why":"<b>내려 주세요<\/b> <i>naeryeo juseyo<\/i> = cho con xuống"},{"q":"Câu nào có nghĩa “xấu hổ”?","opts":["내려 주세요","도착하면 문자 해","창피하다"],"a":2,"why":"<b>창피하다<\/b> <i>changpihada<\/i> = xấu hổ"},{"q":"Câu nào có nghĩa “đổi lại có điều kiện”?","opts":["대신 조건이 있어","내려 주세요","창피하다"],"a":0,"why":"<b>대신 조건이 있어<\/b> <i>daesin jogeoni isseo<\/i> = đổi lại có điều kiện"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

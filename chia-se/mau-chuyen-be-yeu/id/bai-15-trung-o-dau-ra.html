@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 15 · Telur dari mana? · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 15: Telur dari mana? — Trứng ở đâu ra?. Truyện tranh hội thoại tiếng Indonesia về gia đình Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-15-trung-o-dau-ra.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-15-trung-o-dau-ra.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-15-trung-o-dau-ra.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-15-trung-o-dau-ra.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 15 · Bin 5 tuổi · Mười vạn câu hỏi vì sao</span>
+    <h1 lang="id">Telur dari mana? <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Trứng ở đâu ra?</div>
+    <p class="lead">Về quê chơi với ông bà nội, Bin lần đầu thấy con gà mái thật. Và thấy… trứng còn ấm.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-14-ban-moi-nha-ben.html" lang="id">← Kenalan sama Su!</a><a class="pill" href="bai-16-mat-trang-di-theo.html" lang="id">Bulannya ngikutin aku! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","age":5,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"hen","name":"Gà mái","role":""},{"who":"bin","name":"Bin","role":"5 tuổi","age":5},{"who":"ong","name":"Ông nội","role":""}],"panels":[{"bg":"countryside","chars":[{"who":"hen","expr":"happy","s":0.8,"y":292,"x":300,"flip":true},{"who":"bin","expr":"curious","pose":"point","fx":["q"],"age":5,"s":0.765,"y":305,"x":105}],"say":[{"who":"bin","en":"Kek, itu apa?","vi":"Ông ơi, con gì vậy?","x":9.1,"y":3,"w":34.3,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"ong","expr":"happy","pose":"point","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"shock","pose":"down","age":5,"s":0.765,"y":305,"x":105},{"who":"prop","name":"egg","x":330.0,"y":292.0,"s":1}],"say":[{"who":"ong","en":"Itu ayam betina. Lihat, dia baru bertelur!","vi":"Con gà mái đó. Coi kìa, nó mới đẻ một quả trứng!","x":41.0,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"shock","pose":"down","age":5,"s":1.5,"y":437.14,"x":140}],"say":[{"who":"bin","en":"Telur keluar dari ayam?! Bukan dari supermarket?","vi":"Trứng từ con gà ra hả?! Không phải từ chợ hả ông?","x":3.1,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"ong","expr":"laugh","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ong","en":"Supermarketnya juga ambil dari ayam, cucuku!","vi":"Ngoài chợ cũng lấy từ con gà mà, cái thằng!","x":35.9,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"think","pose":"down","age":5,"s":0.765,"y":305,"x":105},{"who":"ong","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"Terus susu dari mana?","vi":"Vậy sữa ở đâu ra?","x":9.1,"y":3,"w":34.4,"tail":"bc"},{"who":"ong","en":"Dari sapi.","vi":"Từ con bò.","x":61.8,"y":3,"w":28.5,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"ask","pose":"down","fx":["q"],"age":5,"s":1.5,"y":437.14,"x":140}],"say":[{"who":"bin","en":"Terus mi dari mana? Dari pohon mi?","vi":"Còn mì gói ở đâu ra? Cây mì gói hả ông?","x":11.0,"y":3,"w":48.0,"tail":"bc"}]}],"phrases":[{"en":"Itu apa?","vi":"Kia là gì?","note":""},{"en":"bertelur","vi":"đẻ trứng","note":"Tiền tố <b>ber-<\/b> + danh từ."},{"en":"dari mana","vi":"từ đâu","note":""},{"en":"ayam betina","vi":"gà mái","note":"<b>jantan<\/b> = trống."}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “Kia là gì?”?","opts":["ayam betina","Itu apa?","dari mana"],"a":1,"why":"<b>Itu apa?<\/b> = Kia là gì?"},{"q":"Câu nào có nghĩa “đẻ trứng”?","opts":["dari mana","Itu apa?","bertelur"],"a":2,"why":"<b>bertelur<\/b> = đẻ trứng"},{"q":"Câu nào có nghĩa “từ đâu”?","opts":["bertelur","ayam betina","dari mana"],"a":2,"why":"<b>dari mana<\/b> = từ đâu"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

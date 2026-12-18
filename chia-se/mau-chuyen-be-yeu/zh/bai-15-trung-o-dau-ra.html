@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 15 · 鸡蛋是从哪儿来的？ · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 15: 鸡蛋是从哪儿来的？ — Trứng ở đâu ra?. Truyện tranh hội thoại tiếng Hoa (phổ thông) về gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-15-trung-o-dau-ra.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-15-trung-o-dau-ra.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-15-trung-o-dau-ra.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-15-trung-o-dau-ra.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 15 · Bin 5 tuổi · Mười vạn câu hỏi vì sao</span>
+    <h1 lang="zh-CN">鸡蛋是从哪儿来的？ <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Trứng ở đâu ra?</div>
+    <p class="lead">Về quê chơi với ông bà nội, Bin lần đầu thấy con gà mái thật. Và thấy… trứng còn ấm.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-14-ban-moi-nha-ben.html" lang="zh-CN">← 认识一下苏苏！</a><a class="pill" href="bai-16-mat-trang-di-theo.html" lang="zh-CN">月亮跟着我走！ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":5,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"hen","name":"Gà mái","role":""},{"who":"bin","name":"Bin","role":"5 tuổi","age":5},{"who":"ong","name":"Ông nội","role":""}],"panels":[{"bg":"countryside","chars":[{"who":"hen","expr":"happy","s":0.8,"y":292,"x":300,"flip":true},{"who":"bin","expr":"curious","pose":"point","fx":["q"],"age":5,"s":0.765,"y":305,"x":105}],"say":[{"who":"bin","en":"爷爷，那是什么？","vi":"Ông ơi, con gì vậy?","rom":"yé yé, nà shì shén me?","x":6.1,"y":3,"w":40.2,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"ong","expr":"happy","pose":"point","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"shock","pose":"down","age":5,"s":0.765,"y":305,"x":105},{"who":"prop","name":"egg","x":330.0,"y":292.0,"s":1}],"say":[{"who":"ong","en":"那是母鸡。你看，它刚下了个蛋！","vi":"Con gà mái đó. Coi kìa, nó mới đẻ một quả trứng!","rom":"nà shì mǔ jī. nǐ kàn, tā gāng xià le gè dàn!","x":54.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"shock","pose":"down","age":5,"s":1.5,"y":437.14,"x":140}],"say":[{"who":"bin","en":"鸡蛋是鸡生的？！不是超市里来的吗？","vi":"Trứng từ con gà ra hả?! Không phải từ chợ hả ông?","rom":"jī dàn shì jī shēng de?! bú shì chāo shì lǐ lái de ma?","x":11.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"ong","expr":"laugh","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ong","en":"超市的蛋也是鸡下的呀，傻孩子！","vi":"Ngoài chợ cũng lấy từ con gà mà, cái thằng!","rom":"chāo shì de dàn yě shì jī xià de ya, shǎ hái zi!","x":43.8,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"think","pose":"down","age":5,"s":0.765,"y":305,"x":105},{"who":"ong","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"那牛奶是从哪儿来的？","vi":"Vậy sữa ở đâu ra?","rom":"nà niú nǎi shì cóng nǎ ér lái de?","x":10.2,"y":3,"w":32.1,"tail":"bc"},{"who":"ong","en":"从奶牛那儿来的。","vi":"Từ con bò.","rom":"cóng nǎi niú nà ér lái de.","x":55.9,"y":3,"w":40.2,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"bin","expr":"ask","pose":"down","fx":["q"],"age":5,"s":1.5,"y":437.14,"x":140}],"say":[{"who":"bin","en":"那面条呢？是面条树上长的吗？","vi":"Còn mì gói ở đâu ra? Cây mì gói hả ông?","rom":"nà miàn tiáo ne? shì miàn tiáo shù shàng zhǎng de ma?","x":14.4,"y":3,"w":41.2,"tail":"bc"}]}],"phrases":[{"en":"那是什么？","vi":"Cái kia là gì?","note":"","rom":"nà shì shén me?"},{"en":"下蛋","vi":"đẻ trứng","note":"","rom":"xià dàn"},{"en":"从哪儿来的？","vi":"Từ đâu ra?","note":"","rom":"cóng nǎ ér lái de?"},{"en":"傻孩子","vi":"đứa bé ngốc","note":"Ông bà gọi cháu thân mật, không phải chê.","rom":"shǎ hái zi"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “Cái kia là gì?”?","opts":["傻孩子","那是什么？","从哪儿来的？"],"a":1,"why":"<b>那是什么？<\/b> <i>nà shì shén me?<\/i> = Cái kia là gì?"},{"q":"Câu nào có nghĩa “đẻ trứng”?","opts":["从哪儿来的？","那是什么？","下蛋"],"a":2,"why":"<b>下蛋<\/b> <i>xià dàn<\/i> = đẻ trứng"},{"q":"Câu nào có nghĩa “Từ đâu ra?”?","opts":["下蛋","傻孩子","从哪儿来的？"],"a":2,"why":"<b>从哪儿来的？<\/b> <i>cóng nǎ ér lái de?<\/i> = Từ đâu ra?"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

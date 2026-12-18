@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 77 · Selamat tinggal, SD · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 77: Selamat tinggal, SD — Tạm biệt trường tiểu học. Truyện tranh hội thoại tiếng Indonesia về gia đình Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-77-tot-nghiep-tieu-hoc.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-77-tot-nghiep-tieu-hoc.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-77-tot-nghiep-tieu-hoc.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-77-tot-nghiep-tieu-hoc.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 77 · Bin 10 tuổi · Lớp Năm</span>
+    <h1 lang="id">Selamat tinggal, SD <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Tạm biệt trường tiểu học</div>
+    <p class="lead">Lễ tổng kết lớp Năm. Bin nhận giấy khen. Người khóc nhiều nhất trong hội trường không phải là học sinh.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-76-su-di-xa.html" lang="id">← Aku bakal kangen, Su</a><a class="pill" href="bai-78-ngay-dau-cap-hai.html" lang="id">Turunin aku di tikungan aja →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","age":10,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"teacher","name":"Cô giáo","role":""},{"who":"bin","name":"Bin","role":"10 tuổi","age":10},{"who":"mom","name":"Mẹ","role":""},{"who":"dad","name":"Bố","role":""},{"who":"na","name":"Na","role":"em gái, 3 tuổi","age":3}],"panels":[{"bg":"school","chars":[{"who":"teacher","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"proud","pose":"fold","outfit":"school","age":10,"s":0.89,"y":360,"x":105},{"who":"prop","name":"paper","text":"★","x":230.0,"y":200.0,"s":1}],"say":[{"who":"teacher","en":"Selamat, Bin. Lima tahun ini kamu tumbuh banyak sekali.","vi":"Chúc mừng Bin. Năm năm qua con đã trưởng thành nhiều lắm.","x":45.5,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"school","chars":[{"who":"mom","expr":"cry","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"mom","en":"Bayiku… hari pertama sekolah dia masih kecil banget…","vi":"Con tôi… ngày đầu đi học nó nhỏ xíu…","x":40.4,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"deadpan","pose":"down","outfit":"school","fx":["sweat"],"age":10,"s":0.89,"y":360,"x":105},{"who":"mom","expr":"cry","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"Ma, udah dong. Semua orang lihat.","vi":"Mẹ ơi, thôi mà. Mọi người đang nhìn kìa.","x":2.2,"y":3,"w":48.0,"tail":"bc"},{"who":"mom","en":"Mama nggak bisa nahan!","vi":"Mẹ không kìm được!","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"school","chars":[{"who":"dad","expr":"teary","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"shock","pose":"down","outfit":"school","age":10,"s":0.89,"y":360,"x":105}],"say":[{"who":"bin","en":"Pa? Papa juga nangis?","vi":"Bố? Bố cũng khóc hả?","x":9.1,"y":3,"w":34.4,"tail":"bc"},{"who":"dad","en":"Nggak. Kelilipan. Dua-duanya.","vi":"Không. Có gì bay vô mắt. Cả hai mắt.","x":54.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"smile","pose":"down","outfit":"school","age":10,"s":1.5,"y":516.34,"x":140}],"say":[{"who":"bin","en":"Ingat hari pertamaku? Aku nangis, “Mama, jangan pergi!” Sekarang aku yang bilang, “Ma, nggak apa-apa.”","vi":"Nhớ ngày đầu con đi học không? Con khóc “Mẹ ơi đừng đi!”. Giờ con mới là người nói “Mẹ ơi, không sao đâu.”","x":6.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"school","chars":[{"who":"mom","expr":"happy","pose":"down","fx":["heart"],"s":0.95,"y":380,"x":104},{"who":"bin","expr":"happy","pose":"down","outfit":"school","age":10,"s":0.89,"y":360,"x":205},{"who":"dad","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"na","expr":"happy","age":3,"s":0.7,"y":294,"x":250,"flip":true}],"say":[{"who":"mom","en":"Pelukan bareng!","vi":"Ôm tập thể nào!","x":6.9,"y":3,"w":38.2,"tail":"bc"},{"who":"bin","en":"Iya… tapi sebentar aja!","vi":"Dạ… mà ôm nhanh thôi nha!","x":61.4,"y":3,"w":36.6,"tail":"bl"}]}],"phrases":[{"en":"SD","vi":"trường tiểu học","note":"Viết tắt của Sekolah Dasar."},{"en":"nggak bisa nahan","vi":"không kìm được","note":""},{"en":"kelilipan","vi":"bụi bay vô mắt","note":"Từ đúng một chữ cho “có gì bay vô mắt”!"},{"en":"Pelukan bareng!","vi":"Ôm tập thể!","note":""}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “trường tiểu học”?","opts":["nggak bisa nahan","Pelukan bareng!","SD"],"a":2,"why":"<b>SD<\/b> = trường tiểu học"},{"q":"Câu nào có nghĩa “không kìm được”?","opts":["nggak bisa nahan","kelilipan","SD"],"a":0,"why":"<b>nggak bisa nahan<\/b> = không kìm được"},{"q":"Câu nào có nghĩa “bụi bay vô mắt”?","opts":["SD","Pelukan bareng!","kelilipan"],"a":2,"why":"<b>kelilipan<\/b> = bụi bay vô mắt"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

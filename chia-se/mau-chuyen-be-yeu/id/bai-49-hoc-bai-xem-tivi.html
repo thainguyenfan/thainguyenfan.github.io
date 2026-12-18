@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 49 · Belajar sambil nonton TV · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 49: Belajar sambil nonton TV — Vừa học vừa xem tivi. Truyện tranh hội thoại tiếng Indonesia về gia đình Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-49-hoc-bai-xem-tivi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-49-hoc-bai-xem-tivi.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-49-hoc-bai-xem-tivi.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-49-hoc-bai-xem-tivi.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 49 · Bin 8 tuổi · Khăn quàng đỏ</span>
+    <h1 lang="id">Belajar sambil nonton TV <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Vừa học vừa xem tivi</div>
+    <p class="lead">Mai kiểm tra chính tả. Bin khẳng định mình học tốt hơn khi… tivi đang chiếu hoạt hình.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-48-da-banh-trong-hem.html" lang="id">← Main bola di gang</a><a class="pill" href="bai-50-meo-muop-de-con.html" lang="id">Anak-anak Mướp →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","age":8,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"8 tuổi","age":8},{"who":"mom","name":"Mẹ","role":""},{"who":"muc","name":"Mực","role":"chó"}],"panels":[{"bg":"living","chars":[{"who":"bin","expr":"happy","pose":"down","outfit":"school","age":8,"s":0.84,"y":338,"x":105},{"who":"prop","name":"tv","x":210.0,"y":240.0,"s":1},{"who":"prop","name":"book","x":150.0,"y":292.0,"s":1},{"who":"mom","expr":"stern","pose":"hip","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"mom","en":"Bin, besok ada dikte. Matikan TV-nya.","vi":"Bin, mai con kiểm tra. Tắt tivi đi.","x":45.5,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"sly","pose":"down","age":8,"s":1.5,"y":484.66,"x":140}],"say":[{"who":"bin","en":"Tapi Ma, aku belajar lebih bagus kalau ada suara. Kata ilmuwan.","vi":"Nhưng mẹ ơi, con học tốt hơn khi có tiếng ồn. Các nhà khoa học nói vậy.","x":6.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"sly","pose":"hip","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"happy","pose":"down","age":8,"s":0.84,"y":338,"x":105}],"say":[{"who":"mom","en":"Oh ya? Oke. Coba eja “gajah.”","vi":"Vậy hả? Được. “Con voi” đánh vần sao?","x":54.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"think","pose":"down","fx":["sweat"],"age":8,"s":1.5,"y":484.66,"x":140}],"say":[{"who":"bin","en":"G-A-J… Tunggu, kartunnya lagi seru!","vi":"E-L-E… Khoan, phim đang tới đoạn hay!","x":9.9,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"stern","pose":"point","fx":["anger"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"tv","x":300.0,"y":240.0,"s":1}],"say":[{"who":"mom","en":"Matikan.","vi":"Tắt.","x":63.7,"y":3,"w":24.6,"tail":"bc"}]},{"bg":"table","chars":[{"who":"bin","expr":"deadpan","pose":"down","outfit":"school","age":8,"s":0.84,"y":338,"x":105},{"who":"prop","name":"book","x":200.0,"y":250.0,"s":1},{"who":"muc","expr":"sleepy","s":0.82,"y":292,"x":300,"flip":true}],"say":[{"who":"bin","en":"G-A-J-A-H. Gajah. …Oke, kalau sepi lebih gampang. Mungkin ilmuwannya salah.","vi":"E-L-E-P-H-A-N-T. Voi. …Ừm, yên tĩnh hơn thật. Chắc khoa học sai rồi.","x":2,"y":3,"w":64,"tail":"bc"}]}],"phrases":[{"en":"dikte","vi":"chính tả","note":""},{"en":"Matikan TV-nya.","vi":"Tắt TV đi.","note":""},{"en":"Coba eja…","vi":"Đánh vần thử…","note":""},{"en":"lagi seru","vi":"đang hay","note":""}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “chính tả”?","opts":["Coba eja…","dikte","Matikan TV-nya."],"a":1,"why":"<b>dikte<\/b> = chính tả"},{"q":"Câu nào có nghĩa “Tắt TV đi.”?","opts":["Coba eja…","dikte","Matikan TV-nya."],"a":2,"why":"<b>Matikan TV-nya.<\/b> = Tắt TV đi."},{"q":"Câu nào có nghĩa “Đánh vần thử…”?","opts":["dikte","Matikan TV-nya.","Coba eja…"],"a":2,"why":"<b>Coba eja…<\/b> = Đánh vần thử…"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

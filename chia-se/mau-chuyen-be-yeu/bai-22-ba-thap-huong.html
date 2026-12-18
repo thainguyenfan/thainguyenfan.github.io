@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22 · Who is Great-Grandpa? · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 22: Who is Great-Grandpa? — Ông cố là ai vậy bà?. Truyện tranh hội thoại tiếng Anh tự nhiên về gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-22-ba-thap-huong.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-22-ba-thap-huong.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-22-ba-thap-huong.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="id/bai-22-ba-thap-huong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 22 · Bin 5 tuổi · Mười vạn câu hỏi vì sao</span>
+    <h1 lang="en">Who is Great-Grandpa? <span class="lvl" lang="vi">A1</span></h1>
+    <div class="vi-title">Ông cố là ai vậy bà?</div>
+    <p class="lead">Ngày giỗ, bà nội thắp hương trước bàn thờ. Bin hỏi về người trong tấm ảnh đen trắng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật trong nhà, ngoài ngõ. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-21-sinh-nhat-cua-muc.html" lang="en">← A birthday cake for Mực</a><a class="pill" href="bai-23-ngay-dau-di-hoc.html" lang="en">First day of school →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":5,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ba","name":"Bà nội","role":""},{"who":"bin","name":"Bin","role":"5 tuổi","age":5}],"panels":[{"bg":"living","chars":[{"who":"ba","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"curious","pose":"point","fx":["q"],"age":5,"s":0.765,"y":305,"x":105}],"say":[{"who":"bin","en":"Grandma, who's that man in the photo?","vi":"Bà ơi, ông trong hình là ai vậy?","x":2,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"ba","expr":"smile","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ba","en":"That's your great-grandpa. My father.","vi":"Đó là ông cố của con. Ba của bà.","x":39.2,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"curious","pose":"down","age":5,"s":0.765,"y":305,"x":105},{"who":"ba","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"Where is he now?","vi":"Giờ ông ở đâu?","x":6.1,"y":3,"w":40.2,"tail":"bc"},{"who":"ba","en":"He passed away a long time ago. Today we remember him.","vi":"Ông mất lâu rồi. Hôm nay mình tưởng nhớ ông.","x":47.8,"y":26.3,"w":50.2,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"think","pose":"down","age":5,"s":1.5,"y":437.14,"x":140}],"say":[{"who":"bin","en":"Does he like oranges? There are lots of oranges for him.","vi":"Ông thích cam không? Có nhiều cam cho ông quá.","x":8.8,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"living","chars":[{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"bin","expr":"smile","pose":"fold","age":5,"s":0.765,"y":305,"x":105}],"say":[{"who":"ba","en":"He loved oranges. Now fold your arms and say hello to him.","vi":"Ông thích cam lắm. Giờ khoanh tay chào ông đi con.","x":43.3,"y":3,"w":54.7,"tail":"bc"},{"who":"bin","en":"Hello, Great-Grandpa. I'm Bin. I'm five.","vi":"Con chào ông cố. Con là Bin. Con năm tuổi.","x":2,"y":32.7,"w":54.7,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"ask","pose":"down","age":5,"s":0.765,"y":305,"x":105},{"who":"ba","expr":"happy","pose":"down","fx":["heart"],"s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"Can I have an orange after he's done?","vi":"Ông ăn xong con ăn một trái được không?","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"ba","en":"Of course, sweetie.","vi":"Được chứ con.","x":60.0,"y":3,"w":32.1,"tail":"bc"}]}],"phrases":[{"en":"great-grandpa","vi":"ông cố","note":"<b>great-<\/b> thêm một đời: <i>great-grandma<\/i> = bà cố."},{"en":"He passed away.","vi":"Ông mất rồi.","note":"Cách nói nhẹ nhàng của <i>died<\/i>."},{"en":"remember someone","vi":"tưởng nhớ ai","note":"<i>Today we remember him.<\/i>"},{"en":"a long time ago","vi":"lâu lắm rồi","note":"Câu mở đầu nhiều chuyện kể."},{"en":"after he's done","vi":"sau khi ông xong","note":"<b>be done<\/b> = xong."}],"vs":[{"vn":"Ông mất rồi.","bad":"Grandpa lost already.","good":"He passed away."},{"vn":"Hôm nay đám giỗ.","bad":"Today is death party.","good":"Today is a memorial day for Great-Grandpa."}],"culture":["<b>Đám giỗ<\/b> là ngày tưởng nhớ người đã mất. Khi giải thích cho người nước ngoài: <i lang=\"en\">It's a death anniversary. We cook a big meal and remember our ancestors.<\/i> Tổ tiên là <b>ancestors<\/b>."],"quiz":[{"q":"“Ông mất rồi” nói nhẹ nhàng:","opts":["He lost.","He passed away.","He went out."],"a":1,"why":"<b>pass away<\/b>."},{"q":"“Ông cố” là:","opts":["old grandpa","great-grandpa","grandpa-grandpa"],"a":1,"why":"<b>great-grandpa<\/b>."},{"q":"“Tổ tiên” là:","opts":["old people","ancestors","grand family"],"a":1,"why":"<b>ancestors<\/b>."}]};
+</script>
+<script src="truyen.js"></script>
+</body>
+</html>

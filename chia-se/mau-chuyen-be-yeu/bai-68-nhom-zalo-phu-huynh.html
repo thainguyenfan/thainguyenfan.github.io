@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 68 · Mom joined the group chat · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 68: Mom joined the group chat — Mẹ vào nhóm phụ huynh. Truyện tranh hội thoại tiếng Anh tự nhiên về gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-68-nhom-zalo-phu-huynh.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-68-nhom-zalo-phu-huynh.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-68-nhom-zalo-phu-huynh.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="id/bai-68-nhom-zalo-phu-huynh.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 68 · Bin 10 tuổi · Lớp Năm</span>
+    <h1 lang="en">Mom joined the group chat <span class="lvl" lang="vi">B1</span></h1>
+    <div class="vi-title">Mẹ vào nhóm phụ huynh</div>
+    <p class="lead">Lớp Bin có nhóm chat phụ huynh. Mẹ hăng hái tham gia. Và mọi chuyện nhỏ của Bin bỗng thành tin tức của cả lớp.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật trong nhà, ngoài ngõ. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-67-nam-phut-nua-thoi.html" lang="en">← Just five more minutes</a><a class="pill" href="bai-69-di-bien.html" lang="en">Our trip to the beach →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":10,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"mom","name":"Mẹ","role":""},{"who":"bin","name":"Bin","role":"10 tuổi","age":10},{"who":"su","name":"Su","role":"bạn nhà bên","age":10}],"panels":[{"bg":"living","chars":[{"who":"mom","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"phone","x":260.0,"y":200.0,"s":1},{"who":"bin","expr":"curious","pose":"down","age":10,"s":0.89,"y":360,"x":105}],"say":[{"who":"mom","en":"Look! I'm in your class's parents' group chat now!","vi":"Coi nè! Giờ mẹ ở trong nhóm chat phụ huynh lớp con rồi!","x":34,"y":3,"w":64,"tail":"bc"},{"who":"bin","en":"Oh no. Please don't post anything.","vi":"Ôi không. Mẹ đừng đăng gì nha.","x":2.2,"y":26.3,"w":48.0,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"happy","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"mom","en":"I just shared a cute photo of you sleeping with your teddy bear.","vi":"Mẹ vừa chia sẻ tấm ảnh con ôm gấu bông ngủ dễ thương lắm.","x":35.9,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"shock","pose":"down","fx":["sweat"],"age":10,"s":1.5,"y":516.34,"x":140}],"say":[{"who":"bin","en":"MOM! Everybody's going to see it!","vi":"MẸ! Cả lớp sẽ thấy đó!","x":11.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"school","chars":[{"who":"su","expr":"laugh","pose":"down","outfit":"school","age":10,"s":0.89,"y":360,"x":300,"flip":true},{"who":"bin","expr":"teary","pose":"down","outfit":"school","age":10,"s":0.89,"y":360,"x":105}],"say":[{"who":"su","en":"Nice teddy bear, Bin! What's his name?","vi":"Gấu bông đẹp đó Bin! Nó tên gì?","x":45.5,"y":3,"w":52.5,"tail":"bc"},{"who":"bin","en":"…Mr. Fluffy.","vi":"…Ông Bông.","x":10.1,"y":26.3,"w":32.4,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"stern","pose":"down","age":10,"s":0.89,"y":360,"x":105},{"who":"mom","expr":"worried","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"Mom, can we make a deal? Ask me before you post photos of me.","vi":"Mẹ, mình thoả thuận nha? Hỏi con trước khi đăng ảnh con.","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"mom","en":"That's fair. I'm sorry, sweetie.","vi":"Công bằng. Mẹ xin lỗi con.","x":52.3,"y":32.7,"w":45.7,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"sly","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"smile","pose":"down","age":10,"s":0.89,"y":360,"x":105},{"who":"prop","name":"phone","x":260.0,"y":200.0,"s":1}],"say":[{"who":"mom","en":"So… can I post a photo of your ten in math?","vi":"Vậy… mẹ đăng ảnh bài toán mười điểm của con được không?","x":38.7,"y":3,"w":59.3,"tail":"bc"},{"who":"bin","en":"…That one, yes.","vi":"…Cái đó thì được.","x":7.1,"y":26.3,"w":38.2,"tail":"bc"}]}],"phrases":[{"en":"group chat","vi":"nhóm chat","note":"<i>the parents' group chat<\/i>."},{"en":"post something","vi":"đăng (lên mạng)","note":"<b>post<\/b> = đăng bài, đăng ảnh."},{"en":"share a photo","vi":"chia sẻ ảnh","note":"<b>share<\/b>."},{"en":"make a deal","vi":"thoả thuận","note":"<i>Can we make a deal?<\/i>"},{"en":"That's fair.","vi":"Vậy là công bằng.","note":"Đồng ý với đề nghị hợp lý."}],"vs":[{"vn":"Đừng đăng lên mạng nha!","bad":"Don't put on net!","good":"Please don't post that!"},{"vn":"Mình thoả thuận đi.","bad":"We agree a deal.","good":"Let's make a deal."}],"culture":["Việc bố mẹ đăng nhiều ảnh con lên mạng có tên tiếng Anh: <b>sharenting<\/b> (share + parenting). Nhiều trẻ ở Anh/Mỹ muốn được hỏi ý kiến trước."],"quiz":[{"q":"“Đăng ảnh lên mạng”:","opts":["put photo up net","post a photo","send photo up"],"a":1,"why":"<b>post<\/b>."},{"q":"“Vậy là công bằng”:","opts":["That's fare.","That's fair.","That's free."],"a":1,"why":"<b>fair<\/b>."},{"q":"Bố mẹ đăng nhiều ảnh con gọi là:","opts":["posting kids","sharenting","parentpost"],"a":1,"why":"<b>sharenting<\/b>."}]};
+</script>
+<script src="truyen.js"></script>
+</body>
+</html>

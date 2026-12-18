@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 57 · The piggy bank · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 57: The piggy bank — Con heo đất. Truyện tranh hội thoại tiếng Anh tự nhiên về gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-57-heo-dat.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-57-heo-dat.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-57-heo-dat.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="id/bai-57-heo-dat.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 57 · Bin 9 tuổi · Lớp Bốn</span>
+    <h1 lang="en">The piggy bank <span class="lvl" lang="vi">A2–B1</span></h1>
+    <div class="vi-title">Con heo đất</div>
+    <p class="lead">Bin nuôi heo đất cả năm để mua xe điều khiển. Ngày đập heo, Bin phát hiện vài điều bất ngờ.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật trong nhà, ngoài ngõ. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-56-khong-can-tay.html" lang="en">← Look, no hands!</a><a class="pill" href="bai-58-tai-sao-tai-sao.html" lang="en">Why, why, why? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":9,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"9 tuổi","age":9},{"who":"mom","name":"Mẹ","role":""},{"who":"na","name":"Na","role":"em gái, 2.5 tuổi","age":2.5}],"panels":[{"bg":"bedroom","chars":[{"who":"bin","expr":"happy","pose":"point","age":9,"s":0.865,"y":349,"x":105},{"who":"prop","name":"candy","x":200.0,"y":240.0,"s":1},{"who":"mom","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"Mommy, I've been saving for a whole year. It's time to break the piggy bank!","vi":"Mẹ ơi, con để dành cả năm rồi. Tới lúc đập heo!","x":2,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"stern","pose":"up","age":9,"s":1.5,"y":500.5,"x":140}],"say":[{"who":"bin","en":"SMASH!","vi":"BỐP!","kind":"sfx","x":55.8,"y":47.2,"tail":"none","script":true}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"curious","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"mom","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"paper","text":"$","x":200.0,"y":292.0,"s":1}],"say":[{"who":"bin","en":"One hundred… two hundred… and a button? And a candy wrapper?","vi":"Một trăm… hai trăm… và một cái nút áo? Và giấy gói kẹo?","x":2,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"na","expr":"sly","age":2.5,"s":0.7,"y":294,"x":300,"flip":true},{"who":"bin","expr":"shock","pose":"down","age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"na","en":"Na help! Na put money!","vi":"Na giúp! Na bỏ tiền!","x":57.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"bin","expr":"deadpan","pose":"down","age":9,"s":1.5,"y":500.5,"x":140}],"say":[{"who":"bin","en":"Thanks, Na. Very… generous.","vi":"Cảm ơn Na. Rất… hào phóng.","x":14.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"mom","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"think","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"na","expr":"happy","age":2.5,"s":0.7,"y":294,"x":205}],"say":[{"who":"mom","en":"You saved enough, Bin! I'm proud of you.","vi":"Con để dành đủ rồi Bin! Mẹ tự hào về con.","x":43.3,"y":3,"w":54.7,"tail":"bc"},{"who":"bin","en":"And Na saved me a button. I'll keep it. For luck.","vi":"Còn Na để dành cho con một cái nút. Con giữ nó. Làm bùa may mắn.","x":2,"y":26.3,"w":64,"tail":"bc"}]}],"phrases":[{"en":"I've been saving for…","vi":"Con để dành suốt…","note":"<b>save (up) for<\/b> = để dành tiền mua."},{"en":"piggy bank","vi":"con heo đất","note":"Ở Anh/Mỹ cũng là hình con heo!"},{"en":"break the piggy bank","vi":"đập heo","note":"Ngày nay nhiều heo có nắp, không cần đập."},{"en":"generous","vi":"hào phóng","note":"Dùng mỉa nhẹ trong truyện."},{"en":"for luck","vi":"để lấy may","note":"<i>Keep it for luck.<\/i>"}],"vs":[{"vn":"Nuôi heo đất.","bad":"Feed pig soil.","good":"Save money in a piggy bank."},{"vn":"Con để dành mua xe.","bad":"I keep money buy car.","good":"I'm saving up for a car."}],"culture":["Trẻ em Anh/Mỹ thường được <b>allowance<\/b> (Mỹ) hay <b>pocket money<\/b> (Anh): tiền tiêu vặt hằng tuần, đôi khi đổi bằng việc nhà (<b>chores<\/b>)."],"quiz":[{"q":"“Để dành tiền mua”:","opts":["keep money for","save up for","store for"],"a":1,"why":"<b>save up for<\/b>."},{"q":"Tiền tiêu vặt kiểu Mỹ:","opts":["small money","allowance","pocket coin"],"a":1,"why":"Mỹ <b>allowance<\/b>, Anh <b>pocket money<\/b>."},{"q":"“Hào phóng”:","opts":["generous","general","genius"],"a":0,"why":"<b>generous<\/b>."}]};
+</script>
+<script src="truyen.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 63 · 替娜娜打掩护 · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 63: 替娜娜打掩护 — Che giấu cho em. Truyện tranh hội thoại tiếng Hoa (phổ thông) về gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-63-che-cho-em.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-63-che-cho-em.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-63-che-cho-em.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-63-che-cho-em.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 63 · Bin 9 tuổi · Lớp Bốn</span>
+    <h1 lang="zh-CN">替娜娜打掩护 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Che giấu cho em</div>
+    <p class="lead">Na làm vỡ ly. Na nhìn Bin bằng đôi mắt long lanh. Bin nhớ lại ngày mình làm vỡ bình hoa của bà.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-62-ngay-bi-om.html" lang="zh-CN">← 生病的一天</a><a class="pill" href="bai-64-don-nha-don-tet.html" lang="zh-CN">过年大扫除 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":9,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"na","name":"Na","role":"em gái, 2.5 tuổi","age":2.5},{"who":"bin","name":"Bin","role":"9 tuổi","age":9},{"who":"mom","name":"Mẹ","role":""}],"panels":[{"bg":"kitchen","chars":[{"who":"na","expr":"teary","age":2.5,"s":0.7,"y":294,"x":205},{"who":"prop","name":"cup","rot":80.0,"x":250.0,"y":292.0,"s":1}],"say":[{"who":"na","en":"哐啷！","vi":"XOẢNG!","kind":"sfx","x":63.4,"y":48.5,"tail":"none","script":true}]},{"bg":"kitchen","chars":[{"who":"na","expr":"teary","age":2.5,"s":1.5,"y":398.05,"x":200}],"say":[{"who":"na","en":"哥哥……娜娜错了……别告诉妈妈……","vi":"Anh Bin… Na xin lỗi… Đừng nói mẹ…","rom":"gē gē…… nà nà cuò le…… bié gào sù mā mā……","x":29.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"kitchen","chars":[{"who":"bin","expr":"think","pose":"down","age":9,"s":1.5,"y":500.5,"x":140}],"say":[{"who":"bin","en":"嗯。我可以说是我打碎的。可是……","vi":"Ừm. Anh có thể nhận là anh làm. Nhưng…","rom":"ń. wǒ kě yǐ shuō shì wǒ dǎ suì de. kě shì……","x":13.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"kitchen","chars":[{"who":"bin","expr":"smile","pose":"down","age":9,"s":0.865,"y":349,"x":105},{"who":"na","expr":"teary","age":2.5,"s":0.7,"y":294,"x":300,"flip":true}],"say":[{"who":"bin","en":"娜娜，还记得奶奶说的吗？说实话才更勇敢。哥哥陪你去。","vi":"Na, nhớ bà nói gì không? Nói thật mới là dũng cảm. Anh đi cùng em.","rom":"nà nà, hái jì de nǎi nǎi shuō de ma? shuō shí huà cái gèng yǒng gǎn. gē gē péi nǐ qù.","x":2,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"kitchen","chars":[{"who":"mom","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"na","expr":"teary","age":2.5,"s":0.7,"y":294,"x":205},{"who":"bin","expr":"smile","pose":"down","age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"na","en":"妈妈，娜娜把杯子打碎了。对不起。","vi":"Mẹ ơi, Na làm vỡ ly. Xin lỗi.","rom":"mā mā, nà nà bǎ bēi zi dǎ suì le. duì bù qǐ.","x":28.4,"y":3,"w":45.7,"tail":"bc"},{"who":"mom","en":"谢谢你告诉妈妈，娜娜。有没有受伤？","vi":"Cảm ơn con đã nói với mẹ, Na. Con có bị đứt tay không?","rom":"xiè xiè nǐ gào sù mā mā, nà nà. yǒu méi yǒu shòu shāng?","x":50.0,"y":26.3,"w":48.0,"tail":"bc"}]},{"bg":"kitchen","chars":[{"who":"mom","expr":"happy","pose":"down","fx":["heart"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"proud","pose":"down","age":9,"s":0.865,"y":349,"x":105}],"say":[{"who":"mom","en":"也谢谢你，斌斌。你是个好哥哥。","vi":"Và cảm ơn con, Bin. Con là anh hai tốt.","rom":"yě xiè xiè nǐ, bīn bīn. nǐ shì gè hǎo gē gē.","x":54.3,"y":3,"w":43.4,"tail":"bc"},{"who":"bin","en":"我是跟最厉害的人学的。奶奶。","vi":"Con học từ người giỏi nhất. Bà nội.","rom":"wǒ shì gēn zuì lì hài de rén xué de. nǎi nǎi.","x":5.6,"y":26.3,"w":41.2,"tail":"bc"}]}],"phrases":[{"en":"别告诉妈妈","vi":"đừng nói mẹ","note":"","rom":"bié gào sù mā mā"},{"en":"陪你去","vi":"đi cùng em","note":"","rom":"péi nǐ qù"},{"en":"受伤","vi":"bị thương","note":"","rom":"shòu shāng"},{"en":"最厉害的人","vi":"người giỏi nhất","note":"","rom":"zuì lì hài de rén"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “đừng nói mẹ”?","opts":["陪你去","最厉害的人","别告诉妈妈"],"a":2,"why":"<b>别告诉妈妈<\/b> <i>bié gào sù mā mā<\/i> = đừng nói mẹ"},{"q":"Câu nào có nghĩa “đi cùng em”?","opts":["别告诉妈妈","受伤","陪你去"],"a":2,"why":"<b>陪你去<\/b> <i>péi nǐ qù<\/i> = đi cùng em"},{"q":"Câu nào có nghĩa “bị thương”?","opts":["陪你去","最厉害的人","受伤"],"a":2,"why":"<b>受伤<\/b> <i>shòu shāng<\/i> = bị thương"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>

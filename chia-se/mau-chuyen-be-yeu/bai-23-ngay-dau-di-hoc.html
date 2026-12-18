@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 23 · First day of school · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 23: First day of school — Ngày đầu đi học. Truyện tranh hội thoại tiếng Anh tự nhiên về gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-23-ngay-dau-di-hoc.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-23-ngay-dau-di-hoc.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-23-ngay-dau-di-hoc.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="id/bai-23-ngay-dau-di-hoc.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 23 · Bin 6 tuổi · Vào lớp Một</span>
+    <h1 lang="en">First day of school <span class="lvl" lang="vi">A1–A2</span></h1>
+    <div class="vi-title">Ngày đầu đi học</div>
+    <p class="lead">Cặp mới, áo trắng mới, trường mới. Bin rất tự tin… cho tới lúc mẹ quay lưng đi về.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật trong nhà, ngoài ngõ. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-22-ba-thap-huong.html" lang="en">← Who is Great-Grandpa?</a><a class="pill" href="bai-24-co-giao-noi.html" lang="en">My teacher said so! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":6,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"bin","name":"Bin","role":"6 tuổi","age":6},{"who":"mom","name":"Mẹ","role":""},{"who":"teacher","name":"Cô giáo","role":""}],"panels":[{"bg":"school","chars":[{"who":"bin","expr":"happy","pose":"up","outfit":"school","age":6,"s":0.79,"y":316,"x":105},{"who":"prop","name":"backpack","x":60.0,"y":292.0,"s":1},{"who":"mom","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"Bye, Mommy! I'm a big boy now!","vi":"Mẹ về đi! Giờ con lớn rồi!","x":4.6,"y":3,"w":43.4,"tail":"bc"},{"who":"mom","en":"I'm so proud of you!","vi":"Mẹ tự hào về con lắm!","x":60.0,"y":3,"w":32.1,"tail":"bc"}]},{"bg":"school","chars":[{"who":"mom","expr":"happy","pose":"wave","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"smile","pose":"down","outfit":"school","age":6,"s":0.79,"y":316,"x":105}],"say":[{"who":"mom","en":"See you at four o'clock!","vi":"Bốn giờ mẹ đón nha!","x":57.7,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"teary","pose":"down","outfit":"school","age":6,"s":1.5,"y":452.98,"x":140}],"say":[{"who":"bin","en":"Wait… Mommy…","vi":"Khoan… mẹ ơi…","x":18.8,"y":3,"w":32.4,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"cry","pose":"up","outfit":"school","age":6,"s":0.79,"y":316,"x":205}],"say":[{"who":"bin","en":"MOMMY, DON'T GO!","vi":"MẸ ƠI ĐỪNG ĐI!","kind":"shout","x":31.1,"y":3,"w":40.2,"tail":"bc"}]},{"bg":"classroom","chars":[{"who":"teacher","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"teary","pose":"down","outfit":"school","age":6,"s":0.79,"y":316,"x":105}],"say":[{"who":"teacher","en":"Hi, Bin. I'm Miss Hoa. Do you like drawing?","vi":"Chào Bin. Cô là cô Hoa. Con thích vẽ không?","x":38.7,"y":3,"w":59.3,"tail":"bc"},{"who":"bin","en":"…A little.","vi":"…Hơi hơi.","x":12.0,"y":26.3,"w":28.5,"tail":"bc"}]},{"bg":"school","chars":[{"who":"mom","expr":"shock","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"happy","pose":"up","outfit":"school","age":6,"s":0.79,"y":316,"x":105}],"say":[{"who":"mom","en":"How was your first day, sweetie?","vi":"Ngày đầu đi học sao con?","x":52.3,"y":3,"w":45.7,"tail":"bc"},{"who":"bin","en":"Great! Can I stay longer tomorrow?","vi":"Vui lắm! Mai con ở lại lâu hơn được không?","x":2.2,"y":26.3,"w":48.0,"tail":"bc"}]}],"phrases":[{"en":"I'm a big boy now!","vi":"Giờ con lớn rồi!","note":"Trẻ Anh/Mỹ hay tự hào nói <b>big boy / big girl<\/b>."},{"en":"I'm so proud of you!","vi":"Mẹ tự hào về con!","note":"<b>proud of<\/b> + người."},{"en":"See you at four o'clock!","vi":"Bốn giờ gặp lại!","note":"<b>See you at<\/b> + giờ."},{"en":"How was your first day?","vi":"Ngày đầu thế nào?","note":"Câu hỏi quen thuộc sau giờ học: <i>How was school?<\/i>"},{"en":"stay longer","vi":"ở lại lâu hơn","note":"<b>longer<\/b> là so sánh hơn của <i>long<\/i>."}],"vs":[{"vn":"Ngày đầu đi học vui không con?","bad":"First day go school fun no?","good":"How was your first day?"},{"vn":"Mẹ đón con lúc bốn giờ.","bad":"Mom catch you four hour.","good":"I'll pick you up at four."}],"culture":["Ở Mỹ, ngày khai giảng gọi là <b>the first day of school<\/b>, bố mẹ hay chụp ảnh con cầm tấm bảng ghi lớp mấy. Ở Việt Nam có <b>lễ khai giảng<\/b> ngày 5/9 với tiếng trống trường."],"quiz":[{"q":"“Mẹ tự hào về con” là:","opts":["I'm proud for you.","I'm proud of you.","I'm proud you."],"a":1,"why":"<b>proud of<\/b>."},{"q":"Hỏi con sau giờ học:","opts":["How is school went?","How was school?","What school?"],"a":1,"why":"<b>How was school?<\/b>"},{"q":"“Đón con” là:","opts":["catch you","pick you up","take you"],"a":1,"why":"<b>pick up<\/b>."}]};
+</script>
+<script src="truyen.js"></script>
+</body>
+</html>

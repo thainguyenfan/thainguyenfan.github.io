@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 47 · 입에 넣으면 안 돼! · Mẩu chuyện bé yêu</title>
+<meta name="description" content="Mẩu chuyện bé yêu, bài 47: 입에 넣으면 안 돼! — Đừng bỏ vô miệng!. Truyện tranh hội thoại tiếng Hàn về gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện bé yêu</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-47-dung-bo-vo-mieng.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-47-dung-bo-vo-mieng.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-47-dung-bo-vo-mieng.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../id/bai-47-dung-bo-vo-mieng.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 47 · Bin 8 tuổi · Khăn quàng đỏ</span>
+    <h1 lang="ko">입에 넣으면 안 돼! <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Đừng bỏ vô miệng!</div>
+    <p class="lead">Na bò khắp nhà và cho mọi thứ vào miệng. Bin được giao trông em. Bin bỗng nói y chang… mẹ.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-46-tieng-dau-tien.html" lang="ko">← 나의 첫 마디</a><a class="pill" href="bai-48-da-banh-trong-hem.html" lang="ko">골목 축구 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":8,"names":{"bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ba":"Bà nội","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"na","name":"Na","role":"em gái, 1.5 tuổi","age":1.5},{"who":"bin","name":"Bin","role":"8 tuổi","age":8},{"who":"mom","name":"Mẹ","role":""}],"panels":[{"bg":"living","chars":[{"who":"na","expr":"curious","age":1.5,"s":0.7,"y":294,"x":205},{"who":"prop","name":"slipper","x":250.0,"y":292.0,"s":1},{"who":"bin","expr":"shock","pose":"point","age":8,"s":0.84,"y":338,"x":105}],"say":[{"who":"bin","en":"나야! 안 돼! 입에 넣지 마! 그거 아빠 슬리퍼야!","vi":"Na! Không! Đừng bỏ vô miệng! Dép của bố đó!","rom":"naya! an dwae! ibe neochi ma! geugeo appa seulripeoya!","x":2,"y":3,"w":64,"tail":"bc"}]},{"bg":"living","chars":[{"who":"na","expr":"happy","age":1.5,"s":0.7,"y":294,"x":205},{"who":"bin","expr":"stern","pose":"point","age":8,"s":0.84,"y":338,"x":105}],"say":[{"who":"bin","en":"퉤 해! 지지! 더러워!","vi":"Nhả ra! Dơ! Bẩn!","rom":"twe hae! jiji! deoreowo!","x":9.1,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"living","chars":[{"who":"na","expr":"curious","age":1.5,"s":0.7,"y":294,"x":205},{"who":"prop","name":"ball","x":250.0,"y":292.0,"s":1},{"who":"bin","expr":"worried","pose":"down","fx":["sweat"],"age":8,"s":0.84,"y":338,"x":105}],"say":[{"who":"bin","en":"공도 안 돼!","vi":"Trái banh cũng không được!","rom":"gongdo an dwae!","x":10.1,"y":3,"w":32.2,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"stern","pose":"hip","age":8,"s":1.5,"y":484.66,"x":140}],"say":[{"who":"bin","en":"셋 센다! 하나… 둘…","vi":"Anh đếm tới ba nha! Một… hai…","rom":"set senda! hana… dul…","x":18.9,"y":3,"w":32.1,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"laugh","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"shock","pose":"down","age":8,"s":0.84,"y":338,"x":105}],"say":[{"who":"mom","en":"하하! 엄마랑 똑같네!","vi":"Haha! Con nói y chang mẹ!","rom":"haha! eommarang ttokgatne!","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"deadpan","pose":"down","age":8,"s":0.84,"y":338,"x":105},{"who":"na","expr":"happy","age":1.5,"s":0.7,"y":294,"x":205},{"who":"mom","expr":"laugh","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"둘 반…","vi":"Hai rưỡi…","rom":"dul ban…","x":15.4,"y":3,"w":21.6,"tail":"bc"},{"who":"mom","en":"어머. 그것까지 배웠구나.","vi":"Thôi rồi. Con học luôn cả cái đó.","rom":"eomeo. geugeotkkaji baewotguna.","x":56.5,"y":3,"w":38.9,"tail":"bc"}]}],"phrases":[{"en":"입에 넣지 마!","vi":"Đừng bỏ vô miệng!","note":"","rom":"ibe neochi ma!"},{"en":"지지!","vi":"Dơ!","note":"Từ nói với em bé: đồ dơ.","rom":"jiji!"},{"en":"-도 안 돼","vi":"cũng không được","note":"","rom":"-do an dwae"},{"en":"똑같네!","vi":"Y chang!","note":"","rom":"ttokgatne!"}],"vs":[],"culture":[],"quiz":[{"q":"Câu nào có nghĩa “Đừng bỏ vô miệng!”?","opts":["입에 넣지 마!","지지!","-도 안 돼"],"a":0,"why":"<b>입에 넣지 마!<\/b> <i>ibe neochi ma!<\/i> = Đừng bỏ vô miệng!"},{"q":"Câu nào có nghĩa “Dơ!”?","opts":["똑같네!","지지!","입에 넣지 마!"],"a":1,"why":"<b>지지!<\/b> <i>jiji!<\/i> = Dơ!"},{"q":"Câu nào có nghĩa “cũng không được”?","opts":["입에 넣지 마!","-도 안 돼","똑같네!"],"a":1,"why":"<b>-도 안 돼<\/b> <i>-do an dwae<\/i> = cũng không được"}]};
+</script>
+<script src="../truyen.js"></script>
+</body>
+</html>
