@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đề tổng hợp · TOEIC Part 5 · Nguyen Phan</title>
+<meta name="description" content="Đề TOEIC Part 5 tổng hợp, bốc ngẫu nhiên từ mọi dạng, tính giờ 20 giây một câu, chấm điểm và thống kê theo dạng.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700;7..72,800&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="toeic.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<div class="row">
+<div class="main">
+  <header class="hero" data-bg="⏱">
+    <span class="kicker"><a href="../">Chia sẻ</a> · <a href="./">TOEIC Part 5</a> · Đề tổng hợp</span>
+    <h1>Đề tổng hợp tính giờ</h1>
+    <p class="lead">Câu hỏi bốc ngẫu nhiên, trải đều 20 dạng, mỗi lần làm là một đề mới. Đồng hồ cho 20 giây một câu, đúng nhịp đề thi thật. Bài chỉ chấm khi bạn nộp, giống phòng thi.</p>
+    <ul class="meta"><li><span>Ngân hàng</span><b>300 câu</b></li><li><span>Nhịp</span><b>20 giây / câu</b></li><li><span>Sau khi nộp</span><b>lời giải + thống kê theo dạng</b></li></ul>
+  </header>
+
+  <section class="card" id="exam">
+    <div id="ex-setup">
+      <h2><small>Chọn độ dài</small>Bạn muốn làm bao nhiêu câu?</h2>
+      <div class="task__bar">
+        <button class="btn" type="button" data-n="15">15 câu · 5 phút</button>
+        <button class="btn btn--main" type="button" data-n="30">30 câu · 10 phút (như đề thật)</button>
+        <button class="btn" type="button" data-n="45">45 câu · 15 phút</button>
+      </div>
+      <p id="ex-best"></p>
+    </div>
+    <div id="ex-run" hidden>
+      <h2><small>Đang làm bài</small>Chọn đáp án rồi bấm Nộp bài</h2>
+      <div class="statbar"><span>Đã chọn <b id="ex-count">0</b></span><span class="spacer"></span><span class="clock" id="ex-clock">10:00</span><button class="btn btn--main" id="ex-submit" type="button">Nộp bài</button><div class="meter"><i id="ex-meter"></i></div></div>
+    </div>
+    <div id="ex-result" class="result" hidden>
+      <h2><small>Kết quả</small>Điểm của bạn</h2>
+      <div class="result__big" id="ex-score"></div>
+      <p id="ex-note"></p>
+      <h3>Theo từng dạng (yếu nhất ở trên)</h3>
+      <div class="bars" id="ex-bars"></div>
+      <div class="task__bar"><button class="btn btn--main" id="ex-again" type="button">Làm đề mới</button></div>
+      <h3>Lời giải từng câu</h3>
+    </div>
+    <div class="p5" id="ex-qs" hidden></div>
+  </section>
+  <nav class="pager" aria-label="Chuyển bài"><a href="./">← Mục lục</a><a href="bai-01-tu-loai-theo-vi-tri.html">Dạng 1 · Từ loại: nhìn vị trí, không cần dịch →</a></nav>
+  <p class="foot">Câu hỏi do AI Claude soạn theo cấu trúc đề TOEIC Reading Part 5, không sao chép từ đề thi thật. Có góp ý xin gửi về <a href="mailto:thainguyenfan@gmail.com">thainguyenfan@gmail.com</a>.</p>
+</div>
+<aside class="rail" aria-label="Giao diện"><div class="rail__in">
+  <a class="theme-btn" href="./" aria-label="Về mục lục TOEIC Part 5" title="Mục lục"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+  <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+</div></aside>
+</div>
+</div>
+<script src="bank.js?v=1"></script>
+<script src="toeic.js?v=1"></script>
+</body>
+</html>
