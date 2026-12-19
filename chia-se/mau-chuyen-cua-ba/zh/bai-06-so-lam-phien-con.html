@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 6 · 我怕给你添麻烦 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 6: 我怕给你添麻烦 — Mẹ sợ làm phiền con. Truyện tranh hội thoại tiếng Hoa (phổ thông) về hai bà và con cháu trong một gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-06-so-lam-phien-con.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-06-so-lam-phien-con.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-06-so-lam-phien-con.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-06-so-lam-phien-con.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-06-so-lam-phien-con.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-06-so-lam-phien-con.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 6 · Con của bà</span>
+    <h1 lang="zh-CN">我怕给你添麻烦 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Mẹ sợ làm phiền con</div>
+    <p class="lead">Bà ngoại té trong nhà tắm, giấu suốt hai tuần. Đến khi con gái biết chuyện, cả hai mẹ con đều giận, và đều thương.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-05-con-re.html" lang="zh-CN">← 多了一个儿子</a><a class="pill" href="bai-07-luat-cua-ba.html" lang="zh-CN">外婆家的规矩 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"lan","name":"Cô Lan","role":"hàng xóm"},{"who":"mom","name":"Mẹ","role":"con gái bà ngoại"}],"panels":[{"bg":"bath","chars":[{"who":"ngoai","expr":"teary","pose":"hip","fx":["stars"],"s":0.95,"y":336,"x":200}],"say":[{"who":"ngoai","en":"哎哟……没事。没事。","vi":"Ui da… Không sao. Không sao.","rom":"āi yō…… méi shì. méi shì.","x":27.9,"y":3,"w":44.1,"tail":"bc"}]},{"bg":"living","chars":[{"who":"ngoai","expr":"smile","pose":"call","s":0.95,"y":336,"x":104}],"say":[{"who":"ngoai","en":"我？我好着呢！就是有点累。","vi":"Mẹ hả? Mẹ khỏe! Chỉ hơi mệt chút thôi.","rom":"wǒ? wǒ hǎo zhe ne! jiù shì yǒu diǎn lèi.","x":6.6,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"lan","expr":"worried","pose":"down","s":0.95,"y":404,"x":304,"flip":true},{"who":"mom","expr":"shock","pose":"down","s":0.95,"y":380,"x":104}],"say":[{"who":"lan","en":"你妈妈的膝盖好点没有？她一瘸一拐两个星期了。","vi":"Đầu gối mẹ em đỡ chưa? Bác đi cà nhắc hai tuần nay rồi đó.","rom":"nǐ mā mā de xī gài hǎo diǎn méi yǒu? tā yī qué yī guǎi liǎng gè xīng qī le.","x":38.7,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"angry","pose":"down","fx":["anger"],"s":0.95,"y":406,"x":304,"flip":true},{"who":"ngoai","expr":"worried","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"mom","en":"两个星期！您怎么不告诉我？","vi":"Hai tuần! Sao mẹ không nói con?","rom":"liǎng gè xīng qī! nín zěn me bù gào sù wǒ?","x":56.5,"y":3,"w":38.9,"tail":"bc"},{"who":"ngoai","en":"你那么忙。我怕给你添麻烦。","vi":"Con bận quá mà. Mẹ sợ làm phiền con.","rom":"nǐ nà me máng. wǒ pà gěi nǐ tiān má fán.","x":6.6,"y":15,"w":38.9,"tail":"bc"}]},{"bg":"living","chars":[{"who":"mom","expr":"cry","pose":"down","s":1.32,"y":440,"x":262,"flip":true}],"say":[{"who":"mom","en":"我小时候每天晚上都把您吵醒。那是添麻烦吗？","vi":"Hồi nhỏ, đêm nào con cũng kêu mẹ dậy. Con có làm phiền mẹ không?","rom":"wǒ xiǎo shí hòu měi tiān wǎn shàng dōu bǎ nín chǎo xǐng. nà shì tiān má fán ma?","x":37.0,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"living","chars":[{"who":"ngoai","expr":"teary","pose":"down","s":0.95,"y":362,"x":200},{"who":"mom","expr":"love","pose":"down","s":0.95,"y":406,"x":304,"flip":true}],"say":[{"who":"ngoai","en":"从来不是。一次也不是。","vi":"Không. Chưa một lần.","rom":"cóng lái bú shì. yī cì yě bú shì.","x":32.8,"y":3,"w":34.4,"tail":"bc"},{"who":"mom","en":"那现在轮到您了。您就麻烦麻烦我吧，妈。","vi":"Vậy tới lượt mẹ đó. Mẹ cứ phiền con đi. Con xin mẹ.","rom":"nà xiàn zài lún dào nín le. nín jiù má fán má fán wǒ ba, mā.","x":45.5,"y":73,"w":52.5,"tail":"tc"}]}],"phrases":[{"en":"添麻烦","vi":"làm phiền","note":"Nhờ ai xong nói: <b>给您添麻烦了<\/b>.","rom":"tiān má fán"},{"en":"一瘸一拐","vi":"đi cà nhắc","note":"<b>一…一…<\/b> tả động tác lặp đi lặp lại.","rom":"yī qué yī guǎi"},{"en":"轮到您了。","vi":"Tới lượt mẹ.","note":"<b>轮到<\/b> = đến lượt.","rom":"lún dào nín le."}],"vs":[],"culture":["Cha mẹ Trung Quốc thường <b>“报喜不报忧”<\/b>: chỉ báo tin vui, giấu tin buồn. Con cái ở xa cũng làm y hệt."],"quiz":[{"q":"Câu nào có nghĩa “làm phiền”?","opts":["一瘸一拐","轮到您了。","添麻烦"],"a":2,"why":"<b>添麻烦<\/b> <i>tiān má fán<\/i> = làm phiền"},{"q":"Câu nào có nghĩa “đi cà nhắc”?","opts":["一瘸一拐","轮到您了。","添麻烦"],"a":0,"why":"<b>一瘸一拐<\/b> <i>yī qué yī guǎi<\/i> = đi cà nhắc"},{"q":"Câu nào có nghĩa “Tới lượt mẹ.”?","opts":["添麻烦","轮到您了。","一瘸一拐"],"a":1,"why":"<b>轮到您了。<\/b> <i>lún dào nín le.<\/i> = Tới lượt mẹ."}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

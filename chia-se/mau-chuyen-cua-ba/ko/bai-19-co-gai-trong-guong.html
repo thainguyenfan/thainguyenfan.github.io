@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 19 · 거울 속의 소녀 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 19: 거울 속의 소녀 — Cô gái trong gương. Truyện tranh hội thoại tiếng Hàn về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-19-co-gai-trong-guong.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-19-co-gai-trong-guong.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-19-co-gai-trong-guong.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-19-co-gai-trong-guong.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-19-co-gai-trong-guong.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-19-co-gai-trong-guong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 19 · Bà tuổi mười sáu</span>
+    <h1 lang="ko">거울 속의 소녀 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Cô gái trong gương</div>
+    <p class="lead">Bà ngoại soi gương kiếm cọng tóc bạc, lại gặp một cô gái mười sáu tuổi. Cô này nói chuyện không nể nang gì hết.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-18-neu-me-quen-con.html" lang="ko">← 내가 널 잊으면</a><a class="pill" href="bai-20-la-thu-trong-hop-banh.html" lang="ko">쿠키 통 속의 편지 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"mai","name":"Mai (bà ngoại)","role":"16 tuổi"}],"panels":[{"bg":"bedroom","chars":[{"who":"prop","name":"mirror","back":true,"x":285.0,"y":290.0,"s":1},{"who":"ngoai","expr":"deadpan","pose":"down","s":0.95,"y":336,"x":104}],"say":[{"who":"ngoai","en":"저 할머니는 누구야? 왜 내 잠옷을 입고 있어?","vi":"Bà già nào kia, sao lại mặc đồ bộ của tôi?","rom":"jeo halmeonineun nuguya? wae nae jamoseul ipgo isseo?","x":2,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"pink","chars":[{"who":"mai","expr":"laugh","pose":"hip","fx":["sparkle"],"s":0.95,"y":362,"x":200}],"say":[{"who":"mai","en":"저기요? 나 아직 여기 있거든요!","vi":"Ê nha? Em vẫn còn ở trong này đó nha!","rom":"jeogiyo? na ajik yeogi itgeodeunyo!","x":26,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"pink","chars":[{"who":"mai","expr":"ask","pose":"point","s":0.95,"y":388,"x":304,"flip":true},{"who":"ngoai","expr":"smile","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"mai","en":"그래서 우리 유명한 가수 됐어요?","vi":"Sao, mình có thành ca sĩ nổi tiếng không?","rom":"geuraeseo uri yumyeonghan gasu dwaesseoyo?","x":50.0,"y":3,"w":48.0,"tail":"bc"},{"who":"ngoai","en":"닭들 앞에서 노래해. 걔네가 열성 팬이야.","vi":"Mình hát cho gà nghe. Tụi nó hâm mộ lắm.","rom":"dakdeul apeseo noraehae. gyaenega yeolseong paeniya.","x":2,"y":65,"w":59.3,"tail":"tc"}]},{"bg":"pink","chars":[{"who":"mai","expr":"curious","pose":"down","fx":["blush"],"s":1.32,"y":424,"x":262,"flip":true}],"say":[{"who":"mai","en":"그럼 잘생긴 사람이랑 결혼했어요?","vi":"Rồi mình có lấy được ai đẹp trai không?","rom":"geureom jalsaenggin saramirang gyeolhonhaesseoyo?","x":40.4,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"pink","chars":[{"who":"ngoai","expr":"love","pose":"down","fx":["blush"],"s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"아주 잘생겼지. 근데 코 고는 소리가 탱크였어.","vi":"Đẹp lắm. Mà ngáy như máy ghe.","rom":"aju jalsaenggyeotji. geunde ko goneun soriga taengkeuyeosseo.","x":3.1,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"prop","name":"mirror","back":true,"x":285.0,"y":290.0,"s":1},{"who":"ngoai","expr":"happy","pose":"up","shades":true,"fx":["music"],"s":0.95,"y":336,"x":200}],"say":[{"who":"mai","en":"근데 왜 가만히 서 있어요? 음악 틀어요. 우리 겨우 열여섯이잖아요!","vi":"Vậy còn đứng đó chi? Mở nhạc lên đi. Mình mới mười sáu mà!","kind":"note","rom":"geunde wae gamanhi seo isseoyo? eumak teureoyo. uri gyeou yeoryeoseosijanayo!","x":3,"y":3,"w":76.0,"tail":"none"}]}],"phrases":[{"en":"나 아직 여기 있거든요!","vi":"Em vẫn còn ở đây nha!","note":"<b>-거든요<\/b> thêm giọng cãi lại dễ thương.","rom":"na ajik yeogi itgeodeunyo!"},{"en":"코를 골다","vi":"ngáy","note":"Người Hàn ví tiếng ngáy to với xe tăng (<b>탱크<\/b>).","rom":"koreul golda"},{"en":"음악 틀어요.","vi":"Mở nhạc lên đi.","note":"<b>틀다<\/b> dùng cho nhạc, tivi, vòi nước, quạt.","rom":"eumak teureoyo."}],"vs":[],"culture":["Tuổi trẻ tiếng Hàn là <b>청춘<\/b> (thanh xuân). Có câu <b>“마음은 이팔청춘”<\/b>: lòng vẫn mười sáu xuân xanh. 이팔 = 2 × 8 = 16, đúng tuổi của Mai!"],"quiz":[{"q":"Câu nào có nghĩa “Em vẫn còn ở đây nha!”?","opts":["코를 골다","나 아직 여기 있거든요!","음악 틀어요."],"a":1,"why":"<b>나 아직 여기 있거든요!<\/b> <i>na ajik yeogi itgeodeunyo!<\/i> = Em vẫn còn ở đây nha!"},{"q":"Câu nào có nghĩa “ngáy”?","opts":["음악 틀어요.","코를 골다","나 아직 여기 있거든요!"],"a":1,"why":"<b>코를 골다<\/b> <i>koreul golda<\/i> = ngáy"},{"q":"Câu nào có nghĩa “Mở nhạc lên đi.”?","opts":["음악 틀어요.","나 아직 여기 있거든요!","코를 골다"],"a":0,"why":"<b>음악 틀어요.<\/b> <i>eumak teureoyo.<\/i> = Mở nhạc lên đi."}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

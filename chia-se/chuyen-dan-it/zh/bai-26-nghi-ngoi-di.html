@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 26 · 照顾好自己 · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 26: 照顾好自己 — Nghỉ ngơi đi em. Truyện tranh hội thoại tiếng Hoa (phổ thông) công sở về dân IT Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-26-nghi-ngoi-di.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-26-nghi-ngoi-di.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-26-nghi-ngoi-di.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-26-nghi-ngoi-di.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-26-nghi-ngoi-di.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-26-nghi-ngoi-di.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 26 · Senior · Lên làm anh</span>
+    <h1 lang="zh-CN">照顾好自己 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Nghỉ ngơi đi em</div>
+    <p class="lead">Ba tháng liền làm tới khuya, Nguyen mệt rã rời mà không nhận ra. Anh Tuấn thì nhận ra.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật ở công ty. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-25-xin-tang-luong.html" lang="zh-CN">← 能聊聊我的薪资吗？</a><a class="pill" href="bai-27-lan-dau-thuyet-trinh.html" lang="zh-CN">我来共享一下屏幕 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"night","chars":[{"who":"nguyen","expr":"sleepy","pose":"type","fx":["gloom"],"outfit":"senior","s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","x":330.0,"y":252.0,"s":1},{"who":"prop","name":"clock","text":"11:00","x":70.0,"y":110.0,"s":1}],"say":[{"who":"nguyen","en":"再修一个bug就好……","vi":"Thêm một con bug nữa thôi…","kind":"think","say":"再修一个问题就好……","rom":"zài xiū yí gè bug jiù hǎo……","x":29.8,"y":3,"w":40.5,"tail":"bc","script":true}]},{"bg":"night","chars":[{"who":"tuan","expr":"worried","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"sleepy","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"喂，你还好吗？最近看你很累。","vi":"Này, em ổn không? Dạo này trông em kiệt sức.","rom":"wèi, nǐ hái hǎo ma? zuì jìn kàn nǐ hěn lèi.","x":5.4,"y":3,"w":41.2,"tail":"bc"},{"who":"nguyen","en":"我没事。就有点累。","vi":"Em ổn mà. Chỉ hơi mệt thôi.","rom":"wǒ méi shì. jiù yǒu diǎn lèi.","x":53.9,"y":3,"w":44.1,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"talk","pose":"point","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"sad","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"你连续三个月待到半夜。这不叫“有点累”，这叫过劳。","vi":"Ba tháng nay em ở đây tới nửa đêm. Đó không phải “hơi mệt”. Đó là kiệt sức.","rom":"nǐ lián xù sān gè yuè dài dào bàn yè. zhè bù jiào\"yǒu diǎn lèi\", zhè jiào guò láo.","x":2,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"smile","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"teary","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"休一周假。项目不会塌。身体最重要。","vi":"Nghỉ một tuần đi. Dự án không sập đâu. Sức khoẻ của em là trên hết.","rom":"xiū yī zhōu jiǎ. xiàng mù bú huì tā. shēn tǐ zuì zhòng yào.","x":2,"y":3,"w":48.0,"tail":"bc"},{"who":"nguyen","en":"可万一出问题怎么办？","vi":"Nhưng lỡ có gì hỏng thì sao anh?","rom":"kě wàn yī chū wèn tí zěn me bàn?","x":60.0,"y":3,"w":32.1,"tail":"bc"},{"who":"tuan","en":"那我来修。我也是资深的，记得吗？","vi":"Thì anh sửa. Anh cũng là senior mà, nhớ không?","rom":"nà wǒ lái xiū. wǒ yě shì zī shēn de, jì de ma?","x":3.1,"y":26.3,"w":45.7,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"nguyen","expr":"happy","pose":"up","fx":["sparkle"],"outfit":"senior","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"新鲜空气……没有电脑……都忘了这种感觉有多好。","vi":"Không khí trong lành… không laptop… quên mất cảm giác này dễ chịu thế nào.","rom":"xīn xiān kōng qì…… méi yǒu diàn nǎo…… dōu wàng le zhè zhǒng gǎn jué yǒu duō hǎo.","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"happy","pose":"wave","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"tuan","expr":"happy","pose":"hold","item":"mug","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"我回来了！感觉像重新活过来了。谢谢你一直关心我。","vi":"Em về rồi! Em thấy như được làm người mới. Cảm ơn anh đã để ý tới em.","rom":"wǒ huí lái le! gǎn jué xiàng chóng xīn huó guò lái le. xiè xiè nǐ yì zhí guān xīn wǒ.","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"tuan","en":"队友不就是干这个的嘛。","vi":"Đồng đội là để làm vậy mà.","rom":"duì yǒu bù jiù shì gàn zhè ge de ma.","x":58.8,"y":26.3,"w":34.4,"tail":"bc"}]}],"phrases":[{"en":"你还好吗？","vi":"Bạn ổn không?","note":"Hỏi thăm khi thấy ai đó mệt.","rom":"nǐ hái hǎo ma?"},{"en":"最近看你很累。","vi":"Dạo này thấy bạn rất mệt.","note":"Nhận xét nhẹ nhàng.","rom":"zuì jìn kàn nǐ hěn lèi."},{"en":"过劳","vi":"làm việc quá sức","note":"Giới trẻ cũng nói <b>倦怠<\/b> (burnout).","rom":"guò láo"},{"en":"身体最重要。","vi":"Sức khoẻ là quan trọng nhất.","note":"Lời quan tâm.","rom":"shēn tǐ zuì zhòng yào."},{"en":"谢谢你一直关心我。","vi":"Cảm ơn anh luôn quan tâm em.","note":"Lời cảm ơn chân thành.","rom":"xiè xiè nǐ yì zhí guān xīn wǒ."}],"vs":[],"culture":["Giới trẻ Trung Quốc từng lan truyền trào lưu “<b>躺平<\/b>” (nằm thẳng – không cày cuốc nữa) như phản ứng với văn hoá làm việc quá sức. Câu “<b>身体是革命的本钱<\/b>” (sức khoẻ là vốn liếng của cách mạng) được dùng để khuyên nhau nghỉ ngơi."],"quiz":[{"q":"Câu nào có nghĩa “Bạn ổn không?”?","opts":["你还好吗？","身体最重要。","过劳"],"a":0,"why":"<b>你还好吗？<\/b> <i>nǐ hái hǎo ma?<\/i> = Bạn ổn không?"},{"q":"Câu nào có nghĩa “Dạo này thấy bạn rất mệt.”?","opts":["谢谢你一直关心我。","过劳","最近看你很累。"],"a":2,"why":"<b>最近看你很累。<\/b> <i>zuì jìn kàn nǐ hěn lèi.<\/i> = Dạo này thấy bạn rất mệt."},{"q":"Câu nào có nghĩa “làm việc quá sức”?","opts":["谢谢你一直关心我。","最近看你很累。","过劳"],"a":2,"why":"<b>过劳<\/b> <i>guò láo<\/i> = làm việc quá sức"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

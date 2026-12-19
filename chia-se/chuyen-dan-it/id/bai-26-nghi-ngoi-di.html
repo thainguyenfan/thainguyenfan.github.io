@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 26 · Jaga diri ya · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 26: Jaga diri ya — Nghỉ ngơi đi em. Truyện tranh hội thoại tiếng Indonesia công sở về dân IT Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-26-nghi-ngoi-di.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-26-nghi-ngoi-di.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-26-nghi-ngoi-di.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-26-nghi-ngoi-di.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-26-nghi-ngoi-di.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-26-nghi-ngoi-di.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 26 · Senior · Lên làm anh</span>
+    <h1 lang="id">Jaga diri ya <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Nghỉ ngơi đi em</div>
+    <p class="lead">Ba tháng liền làm tới khuya, Nguyen mệt rã rời mà không nhận ra. Anh Tuấn thì nhận ra.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật ở kantor. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-25-xin-tang-luong.html" lang="id">← Boleh ngobrol soal gaji?</a><a class="pill" href="bai-27-lan-dau-thuyet-trinh.html" lang="id">Aku share screen ya →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"night","chars":[{"who":"nguyen","expr":"sleepy","pose":"type","fx":["gloom"],"outfit":"senior","s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","x":330.0,"y":252.0,"s":1},{"who":"prop","name":"clock","text":"11:00","x":70.0,"y":110.0,"s":1}],"say":[{"who":"nguyen","en":"Satu bug lagi aja…","vi":"Thêm một con bug nữa thôi…","kind":"think","x":28.9,"y":3,"w":42.3,"tail":"bc","script":true}]},{"bg":"night","chars":[{"who":"tuan","expr":"worried","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"sleepy","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"Eh, kamu nggak apa-apa? Akhir-akhir ini kamu kelihatan capek banget.","vi":"Này, em ổn không? Dạo này trông em kiệt sức.","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"nguyen","en":"Aku nggak apa-apa. Cuma agak capek.","vi":"Em ổn mà. Chỉ hơi mệt thôi.","x":47.8,"y":32.7,"w":50.2,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"talk","pose":"point","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"sad","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"Udah tiga bulan kamu di sini sampai tengah malam. Itu bukan “agak capek”. Itu burnout.","vi":"Ba tháng nay em ở đây tới nửa đêm. Đó không phải “hơi mệt”. Đó là kiệt sức.","x":2,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"smile","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"teary","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"Ambil cuti seminggu. Proyeknya nggak bakal runtuh. Kesehatanmu nomor satu.","vi":"Nghỉ một tuần đi. Dự án không sập đâu. Sức khoẻ của em là trên hết.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"nguyen","en":"Tapi kalau ada yang rusak gimana?","vi":"Nhưng lỡ có gì hỏng thì sao anh?","x":50.0,"y":32.7,"w":48.0,"tail":"bc"},{"who":"tuan","en":"Ya aku yang benerin. Aku juga senior, inget?","vi":"Thì anh sửa. Anh cũng là senior mà, nhớ không?","x":2,"y":56.0,"w":59.3,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"nguyen","expr":"happy","pose":"up","fx":["sparkle"],"outfit":"senior","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"Udara segar… nggak ada laptop… lupa rasanya senyaman ini.","vi":"Không khí trong lành… không laptop… quên mất cảm giác này dễ chịu thế nào.","x":23.8,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"happy","pose":"wave","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"tuan","expr":"happy","pose":"hold","item":"mug","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Aku balik! Rasanya kayak jadi orang baru. Makasih udah perhatian sama aku.","vi":"Em về rồi! Em thấy như được làm người mới. Cảm ơn anh đã để ý tới em.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"tuan","en":"Namanya juga satu tim.","vi":"Đồng đội là để làm vậy mà.","x":58.8,"y":32.7,"w":34.4,"tail":"bc"}]}],"phrases":[{"en":"Kamu nggak apa-apa?","vi":"Bạn ổn không?","note":"Hỏi thăm."},{"en":"Kelihatan capek banget.","vi":"Trông mệt quá.","note":"<b>capek<\/b> = mệt."},{"en":"Cuma agak capek.","vi":"Chỉ hơi mệt thôi.","note":"Câu “ổn mà” quen thuộc."},{"en":"Kesehatanmu nomor satu.","vi":"Sức khoẻ của bạn là số một.","note":"Lời quan tâm."},{"en":"Makasih udah perhatian.","vi":"Cảm ơn đã quan tâm.","note":"<b>perhatian<\/b> = sự quan tâm."}],"vs":[],"culture":["Dân văn phòng Jakarta hay đi <b>healing<\/b> – từ lóng chỉ chuyến đi xa thành phố để “chữa lành” tinh thần, thường về vùng núi hay biển. Câu “<b>Namanya juga…<\/b>” (đã gọi là… thì) dùng để nói điều hiển nhiên."],"quiz":[{"q":"Câu nào có nghĩa “Bạn ổn không?”?","opts":["Kamu nggak apa-apa?","Kesehatanmu nomor satu.","Cuma agak capek."],"a":0,"why":"<b>Kamu nggak apa-apa?<\/b> = Bạn ổn không?"},{"q":"Câu nào có nghĩa “Trông mệt quá.”?","opts":["Makasih udah perhatian.","Cuma agak capek.","Kelihatan capek banget."],"a":2,"why":"<b>Kelihatan capek banget.<\/b> = Trông mệt quá."},{"q":"Câu nào có nghĩa “Chỉ hơi mệt thôi.”?","opts":["Makasih udah perhatian.","Kelihatan capek banget.","Cuma agak capek."],"a":2,"why":"<b>Cuma agak capek.<\/b> = Chỉ hơi mệt thôi."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22 · Tell me about yourself · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 22: Tell me about yourself — Lần đầu ngồi ghế phỏng vấn. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-22-phong-van-ung-vien.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-22-phong-van-ung-vien.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-22-phong-van-ung-vien.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-22-phong-van-ung-vien.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-22-phong-van-ung-vien.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-22-phong-van-ung-vien.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 22 · Senior · Lên làm anh</span>
+    <h1 lang="en">Tell me about yourself <span class="lvl" lang="vi">B1–B2</span></h1>
+    <div class="vi-title">Lần đầu ngồi ghế phỏng vấn</div>
+    <p class="lead">Nguyen được mời phỏng vấn ứng viên Vy. Lần đầu ngồi phía bên kia bàn, Nguyen còn run hơn cả ứng viên.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-21-co-de-tu.html" lang="en">← Feel free to ask me anything</a><a class="pill" href="bai-23-su-co-ba-gio-sang.html" lang="en">Production is down! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"vy","name":"Vy","role":"lập trình viên mới","outfit":null},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"nguyen","expr":"worried","pose":"fold","fx":["sweat"],"outfit":"senior","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"Calm down. You're the interviewer this time.","vi":"Bình tĩnh. Lần này mình là người phỏng vấn mà.","kind":"think","x":21.6,"y":3,"w":56.7,"tail":"bc","script":true}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"worried","pose":"fold","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Hi Vy, thanks for coming in. Could you tell me a bit about yourself?","vi":"Chào Vy, cảm ơn em đã tới. Em giới thiệu một chút về bản thân nhé?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"vy","en":"Sure. I graduated last year, and I've been building web apps for about a year.","vi":"Dạ. Em tốt nghiệp năm ngoái, và đã làm ứng dụng web được khoảng một năm.","x":43.3,"y":32.7,"w":54.7,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"curious","pose":"hold","item":"notebook","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"talk","pose":"point","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"What's a project you're proud of?","vi":"Dự án nào em tự hào nhất?","x":2,"y":3,"w":48.0,"tail":"bc"},{"who":"vy","en":"A website for my mom's bakery. Orders went up thirty percent!","vi":"Trang web cho tiệm bánh của mẹ em. Đơn hàng tăng ba mươi phần trăm!","x":41.0,"y":26.3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"think","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Nice! Tell me about a time you made a mistake.","vi":"Hay đó! Kể cho anh nghe một lần em mắc lỗi.","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"vy","en":"Once, I deleted the whole menu by mistake. I told my mom right away, and we fixed it together.","vi":"Có lần em lỡ xoá hết thực đơn. Em báo mẹ liền, và hai mẹ con cùng sửa.","x":34.2,"y":26.3,"w":63.8,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"happy","pose":"down","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"ask","pose":"fold","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Great answer. Do you have any questions for us?","vi":"Câu trả lời hay. Em có câu hỏi gì cho tụi anh không?","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"vy","en":"Yes. What's the team culture like?","vi":"Dạ có. Văn hoá của đội như thế nào ạ?","x":50.0,"y":26.3,"w":48.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"proud","pose":"hold","item":"none","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","x":104.0,"y":270.0,"s":1.1},{"who":"vy","expr":"shock","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Well… we help each other a lot. And we have ducks.","vi":"À… tụi anh giúp nhau nhiều lắm. Và tụi anh có vịt.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"vy","en":"…Ducks?","vi":"…Vịt ạ?","x":71.5,"y":3,"w":22.6,"tail":"bl"}]}],"phrases":[{"en":"Thanks for coming in.","vi":"Cảm ơn bạn đã tới.","note":"Câu mở đầu buổi phỏng vấn."},{"en":"Could you tell me a bit about yourself?","vi":"Bạn giới thiệu một chút về bản thân nhé?","note":"Câu hỏi đầu tiên gần như buổi phỏng vấn nào cũng có."},{"en":"I've been … for about a year.","vi":"Tôi đã… được khoảng một năm.","note":"Hiện tại hoàn thành tiếp diễn cho kinh nghiệm đang kéo dài."},{"en":"What's a project you're proud of?","vi":"Dự án nào bạn tự hào nhất?","note":"Câu hỏi mở để ứng viên kể chuyện."},{"en":"Tell me about a time you…","vi":"Kể tôi nghe một lần bạn…","note":"Câu hỏi hành vi (<i>behavioral question<\/i>)."},{"en":"Do you have any questions for us?","vi":"Bạn có câu hỏi gì cho chúng tôi không?","note":"Luôn chuẩn bị 1–2 câu hỏi khi đi phỏng vấn!"},{"en":"What's the team culture like?","vi":"Văn hoá đội như thế nào?","note":"<b>What's … like?<\/b> = … như thế nào?"}],"vs":[{"vn":"Em tên Vy, 22 tuổi, quê Đồng Nai.","bad":"My name is Vy, 22 years old, hometown Dong Nai.","good":"I'm a web developer with a year of experience, and I love building things people use."},{"vn":"Em không có câu hỏi gì ạ.","bad":"I don't have question.","good":"Yes! What does a typical day look like for the team?"}],"culture":["Phỏng vấn ở công ty nước ngoài thường không hỏi tuổi, quê, tình trạng hôn nhân; ở nhiều nước hỏi vậy còn vi phạm luật. Hãy giới thiệu bằng <b>kinh nghiệm và điều mình làm được<\/b>. Trả lời câu hỏi hành vi theo khung <b>STAR<\/b>: tình huống, nhiệm vụ, hành động, kết quả."],"quiz":[{"q":"Câu giới thiệu bản thân tốt nhất khi phỏng vấn:","opts":["I'm 22 and single.","I'm a web developer with a year of experience in React.","My hometown is beautiful."],"a":1,"why":"Tập trung vào kinh nghiệm."},{"q":"Cuối buổi, nhà tuyển dụng hỏi “Any questions for us?”. Bạn nên:","opts":["Say “No, thanks.”","Ask about the team or the role","Ask about their salary first"],"a":1,"why":"Hỏi về đội nhóm, công việc cho thấy bạn quan tâm thật."},{"q":"“What's the team ___?” (văn hoá đội thế nào)","opts":["culture how","culture like","like culture"],"a":1,"why":"<b>What's … like?<\/b>"}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

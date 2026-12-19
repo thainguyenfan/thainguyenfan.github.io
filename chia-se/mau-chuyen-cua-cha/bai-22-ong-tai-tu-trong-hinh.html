@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22 · Who&#x27;s this movie star? · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 22: Who&#x27;s this movie star? — Ông tài tử trong hình. Truyện tranh hội thoại tiếng Anh tự nhiên về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-22-ong-tai-tu-trong-hinh.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-22-ong-tai-tu-trong-hinh.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-22-ong-tai-tu-trong-hinh.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-22-ong-tai-tu-trong-hinh.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-22-ong-tai-tu-trong-hinh.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-22-ong-tai-tu-trong-hinh.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 22 · Tóc bạc phơ · Mít 5 tuổi · cha 67 tuổi</span>
+    <h1 lang="en">Who&#x27;s this movie star? <span class="lvl" lang="vi">B1–B2</span></h1>
+    <div class="vi-title">Ông tài tử trong hình</div>
+    <p class="lead">Mít lục trong ngăn tủ ra một tấm hình cũ. Trong hình có một người đàn ông rất đẹp trai mà Mít chưa gặp bao giờ.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">2 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-21-cha-biet-hat.html" lang="en">← The lullaby</a><a class="pill" href="bai-23-cuon-so-duoi-day-hop.html" lang="en">The notebook in the toolbox →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"mit","name":"Mít","role":"con của Bin","age":5.0},{"who":"cha","name":"Cha","role":"tên Nam","age":67.0}],"panels":[{"bg":"room","s":2.0,"ch":109.04,"chars":[{"who":"mit","age":5.0,"expr":"ask","turn":0.5,"pose":"offer","x":158},{"who":"prop","name":"photo","x":198.0,"y":248.0,"s":0.95},{"who":"cha","age":67.0,"top":"#8A9A8E","expr":"calm","turn":-0.5,"gy":0.5,"chair":1,"x":288}],"say":[{"who":"mit","en":"Grandpa, who's this movie star?","vi":"Ông nội ơi, ông tài tử này là ai vậy?","x":15.4,"y":3,"w":48.2,"tail":"bc"}]},{"bg":"room","s":3.7,"ch":158.85,"chars":[{"who":"cha","age":67.0,"top":"#8A9A8E","expr":"held","glasses":1.0,"turn":-0.2,"gy":0.6,"x":200}],"say":[{"who":"cha","en":"…Someone I used to know.","vi":"…Một người ông từng quen.","x":30.8,"y":3,"w":38.5,"tail":"bc"}]},{"bg":"bath","s":3.0,"ch":150.1,"chars":[{"who":"cha","age":67.0,"top":"#8A9A8E","expr":"sad","pose":"cheek","turn":0.4,"x":200}],"say":[{"who":"ke","en":"That night he looked in the mirror for a long time.","vi":"Đêm đó cha nhìn vô gương rất lâu.","kind":"note","x":3,"y":3,"w":58.0,"tail":"none"}]},{"bg":"stage","s":1.5,"ch":116.67,"chars":[{"who":"cha","age":67.0,"top":"#8A9A8E","back":1,"x":120.0,"turn":0.42},{"who":"cha","age":31.0,"top":"#6B4226","expr":"grin","pose":"strum","cloth":"jacket","turn":-0.3,"x":286.0}],"say":[{"who":"ke","en":"First the guitar went. Then the hair. Then thirty-six years.","vi":"Cây đàn đi trước. Rồi tới mái tóc. Rồi ba mươi sáu năm.","kind":"note","x":3,"y":3,"w":66.9,"tail":"none"}]},{"bg":"balcony","s":2.0,"ch":130.0,"chars":[{"who":"mit","age":5.0,"expr":"think","turn":0.5,"x":158},{"who":"cha","age":67.0,"top":"#8A9A8E","expr":"soft","turn":-0.5,"gy":0.5,"chair":1,"x":288}],"say":[{"who":"mit","en":"Where did he go?","vi":"Ông đó đi đâu rồi?","x":18.3,"y":3,"w":42.4,"tail":"bc"},{"who":"cha","en":"He went to work.","vi":"Ổng đi làm rồi.","x":22,"y":27,"w":42.4,"tail":"br"}]},{"bg":"balcony","s":2.6,"ch":118.28,"chars":[{"who":"cha","age":67.0,"top":"#8A9A8E","expr":"moved","turn":-0.5,"tilt":-8.0,"chair":1,"pose":"lap","x":226.0},{"who":"mit","age":5.0,"expr":"joy","turn":0.5,"tilt":8.0,"up":14.0,"tear":0.0,"over":1,"rh":"238:263.1","x":138.0}],"say":[{"who":"mit","en":"I think you're still handsome.","vi":"Con thấy ông nội vẫn còn đẹp trai.","x":12.9,"y":3,"w":45.8,"tail":"bc"},{"who":"cha","en":"…Hm.","vi":"…Ừm.","x":62,"y":3,"w":17.3,"tail":"bl"}]}],"lesson":{"t":"Chàng trai trong hình không biến mất. Cha đem anh ta đổi lấy một gia đình.","b":"Mỗi nếp nhăn của cha là một hóa đơn đã trả: học phí, tiền gạo, đôi giày mới của con. Cha không già đi một cách tự nhiên. Cha già đi vì mình."},"hid":{"say":"“Một người ông từng quen.”","truth":"Hôm sau cha ra tiệm hớt tóc, kêu thợ chải lại kiểu ngày xưa. Không ai trong nhà dám cười. Mít khen ba lần."},"todo":"Phóng to tấm hình cha hồi trẻ, đóng khung, treo ngay phòng khách.","phrases":[{"en":"movie star","vi":"tài tử, ngôi sao màn bạc","note":"Người Anh hay nói <b>film star<\/b>."},{"en":"Someone I used to know.","vi":"Một người tôi từng quen.","note":"Cũng là tên một bài hát nổi tiếng."},{"en":"Where did he go?","vi":"Ông đó đi đâu rồi?","note":"Hỏi người vừa biến mất."},{"en":"You're still handsome.","vi":"Ông vẫn còn đẹp trai.","note":"<b>still<\/b> = vẫn còn. Đừng nói <i>You were handsome<\/i>!"}],"vs":[{"vn":"Hồi trẻ ông đẹp trai lắm.","bad":"Young time he beautiful boy very.","good":"He was quite the looker in his day."}],"culture":["<b>“in his day”<\/b> = hồi thời của ổng. Khen một ông cụ: <b>“I bet you were a heartbreaker!”<\/b> (Hồi đó chắc bác làm tan nát nhiều trái tim lắm.) Đảm bảo cụ cười cả buổi."],"quiz":[{"q":"Khen mà không làm người ta buồn:","opts":["You were pretty before.","You're still beautiful.","You're beautiful for old."],"a":1,"why":"<b>still<\/b> là chữ quan trọng nhất."},{"q":"“Chìa khóa của tôi đâu mất rồi?”","opts":["Where my keys gone did?","Where is go my keys?","Where did my keys go?"],"a":2,"why":"<b>Where did … go?<\/b>"}]};
+</script>
+<script src="ve.js?v=1"></script>
+<script src="truyen.js?v=1"></script>
+</body>
+</html>

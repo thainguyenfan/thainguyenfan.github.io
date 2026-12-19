@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 3 · ห้องของลูกยังอยู่ · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 3: ห้องของลูกยังอยู่ — Căn phòng mẹ để dành. Truyện tranh hội thoại tiếng Thái về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-03-can-phong-de-danh.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-03-can-phong-de-danh.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-03-can-phong-de-danh.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-03-can-phong-de-danh.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-03-can-phong-de-danh.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-03-can-phong-de-danh.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 3 · Con của bà</span>
+    <h1 lang="th">ห้องของลูกยังอยู่ <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Căn phòng mẹ để dành</div>
+    <p class="lead">Con gái lấy chồng mười lăm năm rồi. Bà vẫn quét phòng mỗi tuần, vẫn để nguyên tấm hình ca sĩ trên tường.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật trong gia đình. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-02-thung-do-que.html" lang="th">← กล่องจากบ้านนอก</a><a class="pill" href="bai-04-can-luoi-ba-cai.html" lang="th">ย่ากัดลิ้นสามที →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"mom","name":"Mẹ","role":"con gái bà ngoại"}],"panels":[{"bg":"bedroom","chars":[{"who":"ngoai","expr":"smile","pose":"hold","s":0.95,"y":336,"x":104},{"who":"prop","name":"broom","x":170.0,"y":290.0,"s":1}],"say":[{"who":"ngoai","en":"ลูกย้ายออกไปสิบห้าปีแล้ว ฉันยังกวาดห้องให้ทุกวันอาทิตย์","vi":"Nó dọn đi mười lăm năm rồi. Chủ nhật nào tôi cũng quét phòng nó.","kind":"note","x":3,"y":3,"w":50.0,"tail":"none"}]},{"bg":"bedroom","chars":[{"who":"ba","expr":"talk","pose":"point","s":0.95,"y":362,"x":304,"flip":true},{"who":"ngoai","expr":"deadpan","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"ba","en":"มาย ปล่อยเช่าสิ! ได้เงินใช้ด้วย","vi":"Mai à, cho thuê đi! Kiếm được chút tiền đó.","x":56.5,"y":3,"w":38.9,"tail":"bc"},{"who":"ngoai","en":"ห้องไม่ได้ว่างนะเซน ลูกแค่… ออกไปข้างนอก","vi":"Đâu có trống, Sen. Nó chỉ… đi vắng thôi.","x":2,"y":17,"w":50.2,"tail":"bc"}]},{"bg":"gate","chars":[{"who":"mom","expr":"sad","pose":"wave","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"suitcase","x":225.0,"y":292.0,"s":1}],"say":[{"who":"mom","en":"แม่คะ? หนูขอค้างสุดสัปดาห์นี้ได้ไหม? หนูคนเดียวค่ะ","vi":"Mẹ ơi? Cho con ở lại cuối tuần nha? Mình con thôi.","x":43.3,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"gate","chars":[{"who":"ngoai","expr":"worried","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"ตาแดงเชียว อย่าถาม ทำกับข้าวดีกว่า","vi":"Mắt đỏ hoe. Đừng hỏi. Nấu cơm đi.","kind":"think","x":14.1,"y":3,"w":41.7,"tail":"bc","script":true}]},{"bg":"night","chars":[{"who":"mom","expr":"teary","pose":"down","s":0.95,"y":380,"x":200}],"say":[{"who":"mom","en":"ผ้าห่มผืนเดิม กลิ่นเดิม เรากลับไปสิบสองขวบอีกแล้ว","vi":"Vẫn cái mền đó. Vẫn mùi đó. Con lại mười hai tuổi rồi.","x":22.6,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"night","chars":[{"who":"ngoai","expr":"love","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"mom","expr":"sleepy","pose":"down","fx":["zzz"],"s":0.95,"y":380,"x":104}],"say":[{"who":"ngoai","en":"นอนเถอะลูก เรื่องอะไรก็ช่าง ไว้กินข้าวเช้าก่อนค่อยว่ากัน","vi":"Ngủ đi con. Chuyện gì thì cũng để sáng mai ăn sáng rồi tính.","x":36.5,"y":3,"w":61.5,"tail":"bc"}]}],"phrases":[{"en":"ปล่อยเช่า","rom":"plɔ̀i châo","vi":"cho thuê","note":"<b>เช่า<\/b> = thuê, <b>ปล่อย<\/b> = thả ra."},{"en":"ขอค้างได้ไหม?","rom":"khɔ̌ɔ kháang dâai mái","vi":"Cho con ngủ lại được không?","note":"<b>ขอ…ได้ไหม<\/b>: xin phép lịch sự."},{"en":"ไว้ค่อยว่ากัน","rom":"wái khɔ̂i wâa kan","vi":"Để rồi tính sau","note":"Câu dỗ dành khi chuyện chưa cần giải quyết ngay."}],"vs":[],"culture":["Ở nhiều vùng quê Thái, con rể về ở nhà vợ, nên con gái ít khi dọn đi xa mẹ. Dịp <b>สงกรานต์<\/b> (Tết té nước) ai đi xa cũng về nhà."],"quiz":[{"q":"Câu nào có nghĩa “cho thuê”?","opts":["ขอค้างได้ไหม?","ไว้ค่อยว่ากัน","ปล่อยเช่า"],"a":2,"why":"<b>ปล่อยเช่า<\/b> <i>plɔ̀i châo<\/i> = cho thuê"},{"q":"Câu nào có nghĩa “Cho con ngủ lại được không?”?","opts":["ขอค้างได้ไหม?","ปล่อยเช่า","ไว้ค่อยว่ากัน"],"a":0,"why":"<b>ขอค้างได้ไหม?<\/b> <i>khɔ̌ɔ kháang dâai mái<\/i> = Cho con ngủ lại được không?"},{"q":"Câu nào có nghĩa “Để rồi tính sau”?","opts":["ปล่อยเช่า","ไว้ค่อยว่ากัน","ขอค้างได้ไหม?"],"a":1,"why":"<b>ไว้ค่อยว่ากัน<\/b> <i>wái khɔ̂i wâa kan<\/i> = Để rồi tính sau"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

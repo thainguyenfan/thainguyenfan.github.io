@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 13 · Can we push the deadline? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 13: Can we push the deadline? — Xin dời hạn chót. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-13-xin-them-thoi-gian.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-13-xin-them-thoi-gian.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-13-xin-them-thoi-gian.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-13-xin-them-thoi-gian.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-13-xin-them-thoi-gian.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-13-xin-them-thoi-gian.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 13 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="en">Can we push the deadline? <span class="lvl" lang="vi">B1</span></h1>
+    <div class="vi-title">Xin dời hạn chót</div>
+    <p class="lead">Hạn chót là thứ Tư, mà Nguyen mới làm được nửa. Cậu tập trước với vịt cách xin thêm thời gian sao cho đàng hoàng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-12-hoi-lai-yeu-cau.html" lang="en">← Just to clarify…</a><a class="pill" href="bai-14-hop-online-tat-mic.html" lang="en">You&#x27;re on mute! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"desk","chars":[{"who":"nguyen","expr":"talk","s":0.95,"y":380,"x":104},{"who":"duck","expr":"curious","x":260.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"Okay Duck, practice. “Thao, I'm sorry, I'm dead. The deadline killed me.”","vi":"Rồi Vịt, tập nè. “Chị Thảo ơi, em chết rồi. Hạn chót giết em rồi.”","x":2,"y":3,"w":64,"tail":"bc"},{"who":"duck","en":"…Quack.","vi":"…Quác.","kind":"sfx","x":69.2,"y":50.6,"tail":"none","script":true}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"think","s":0.95,"y":380,"x":104},{"who":"duck","expr":"deadpan","x":260.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"Too dramatic? Okay. Say the problem, the reason, and a new plan.","vi":"Kịch quá hả? Được. Nói vấn đề, lý do, và kế hoạch mới.","x":2,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"talk","pose":"fold","s":0.95,"y":380,"x":104},{"who":"thao","expr":"curious","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Thao, do you have a sec? I won't be able to finish by Wednesday.","vi":"Chị Thảo, chị có chút thời gian không? Em không kịp xong trước thứ Tư.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"thao","en":"Oh. What happened?","vi":"Ồ. Có chuyện gì vậy?","x":53.9,"y":32.7,"w":44.1,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"thao","expr":"think","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"The client added two new screens. I need two more days. Can we push it to Friday?","vi":"Khách thêm hai màn hình mới. Em cần thêm hai ngày. Mình dời sang thứ Sáu được không chị?","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"thao","en":"Hmm. Can you deliver the main part by Wednesday?","vi":"Hmm. Em giao phần chính trước thứ Tư được không?","x":34.2,"y":39.0,"w":63.8,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"happy","pose":"down","s":0.95,"y":380,"x":104},{"who":"thao","expr":"happy","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Yes, that works. I'll send the rest by Friday.","vi":"Dạ được. Phần còn lại em gửi trước thứ Sáu.","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"thao","en":"Deal. Thanks for flagging it early.","vi":"Chốt. Cảm ơn em báo sớm.","x":47.8,"y":26.3,"w":50.2,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"proud","pose":"fold","fx":["sparkle"],"s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","x":260.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"See, Duck? No one died.","vi":"Thấy chưa Vịt? Không ai chết hết.","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"duck","en":"Quack!","vi":"Quác!","kind":"sfx","x":69.2,"y":50.6,"tail":"none","script":true}]}],"phrases":[{"en":"Do you have a sec?","vi":"Anh/chị có chút thời gian không?","note":"<b>sec<\/b> = second. Thân mật, dùng trong văn phòng."},{"en":"I won't be able to finish by…","vi":"Tôi không kịp xong trước…","note":"<b>by + thời điểm<\/b> = trước, chậm nhất là."},{"en":"I need two more days.","vi":"Tôi cần thêm hai ngày.","note":"Nói con số cụ thể thay vì “thêm chút nữa”."},{"en":"Can we push it to Friday?","vi":"Mình dời sang thứ Sáu được không?","note":"<b>push (back)<\/b> = dời lại. Ngược lại: <b>bring forward<\/b> = đẩy sớm lên."},{"en":"That works.","vi":"Vậy được.","note":"Đồng ý một phương án."},{"en":"Thanks for flagging it early.","vi":"Cảm ơn đã báo sớm.","note":"<b>flag<\/b> = nêu ra, cảnh báo một vấn đề."},{"en":"deliver","vi":"bàn giao","note":"<i>We'll deliver the first version on Monday.<\/i>"}],"vs":[{"vn":"Em xin dời deadline.","bad":"I want to delay deadline.","good":"Could we push the deadline to Friday?"},{"vn":"Khách đổi requirement liên tục.","bad":"Customer change requirement continuous.","good":"The client keeps changing the requirements."}],"culture":["Công thức xin dời hạn chót: <b>vấn đề + lý do + phương án<\/b>. Đề xuất giao một phần trước (<i lang=\"en\">partial delivery<\/i>) cho thấy bạn có trách nhiệm. Báo càng sớm càng tốt; báo vào chiều hạn chót là tệ nhất."],"quiz":[{"q":"“Can we push the meeting to 3 p.m.?” nghĩa là:","opts":["Huỷ họp","Dời họp sang 3 giờ chiều","Họp nhanh lên"],"a":1,"why":"<b>push to<\/b> = dời sang."},{"q":"Câu xin dời hạn chót chuyên nghiệp nhất:","opts":["I can't. Sorry.","The scope grew, so I need two more days. Could we move it to Friday?","Deadline is too short, boss."],"a":1,"why":"Có lý do + đề xuất cụ thể."},{"q":"“I'll finish it ___ Friday.” (chậm nhất thứ Sáu)","opts":["until","by","in"],"a":1,"why":"<b>by<\/b> = trước/chậm nhất; <b>until<\/b> = kéo dài đến."}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

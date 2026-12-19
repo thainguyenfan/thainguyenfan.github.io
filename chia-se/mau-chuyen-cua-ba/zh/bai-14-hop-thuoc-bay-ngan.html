@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 14 · 比比谁的病多 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 14: 比比谁的病多 — Thi xem ai bệnh nhiều hơn. Truyện tranh hội thoại tiếng Hoa (phổ thông) về hai bà và con cháu trong một gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-14-hop-thuoc-bay-ngan.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-14-hop-thuoc-bay-ngan.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-14-hop-thuoc-bay-ngan.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-14-hop-thuoc-bay-ngan.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-14-hop-thuoc-bay-ngan.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-14-hop-thuoc-bay-ngan.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 14 · Tuổi già của bà</span>
+    <h1 lang="zh-CN">比比谁的病多 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Thi xem ai bệnh nhiều hơn</div>
+    <p class="lead">Hai bà ngồi uống trà, bày hộp thuốc ra bàn như hai tay chơi bài. Ai bệnh nhiều hơn người đó thắng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-13-ham-rang-trong-ly.html" lang="zh-CN">← 我的牙呢？</a><a class="pill" href="bai-15-ba-gio-sang.html" lang="zh-CN">凌晨三点，睡不着 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"}],"panels":[{"bg":"porch","chars":[{"who":"ngoai","expr":"proud","pose":"down","s":0.95,"y":362,"x":104},{"who":"ba","expr":"proud","pose":"down","s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"pillbox","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ngoai","en":"高血压。一天两片药。","vi":"Cao huyết áp. Ngày hai viên.","rom":"gāo xuè yā. yī tiān liǎng piàn yào.","x":9.9,"y":3,"w":32.1,"tail":"bc"},{"who":"ba","en":"哈！老寒腿。一天三片，外加药膏。","vi":"Ha! Đau khớp. Ba viên, cộng một tuýp dầu.","rom":"hā! lǎo hán tuǐ. yī tiān sān piàn, wài jiā yào gāo.","x":52.3,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ngoai","expr":"sly","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"我这腰预报下雨，比电视还准。","vi":"Lưng tôi dự báo mưa còn trúng hơn ti vi.","rom":"wǒ zhè yāo yù bào xià yǔ, bǐ diàn shì hái zhǔn.","x":14.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ba","expr":"stern","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ba","en":"医生都能叫出我的名字了。","vi":"Bác sĩ gọi tôi bằng tên luôn rồi đó, quen quá mà.","rom":"yī shēng dōu néng jiào chū wǒ de míng zì le.","x":47.2,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ngoai","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104},{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"teapot","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ngoai","en":"行，你赢了！奖品是什么？","vi":"Rồi, bà thắng! Giải thưởng là gì?","rom":"xíng, nǐ yíng le! jiǎng pǐn shì shén me?","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"ba","en":"星期一再去看一次医生。","vi":"Thứ Hai đi khám tiếp.","rom":"xīng qī yī zài qù kàn yī cì yī shēng.","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ngoai","expr":"sad","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"阿莲……下次你陪我去好吗？我不喜欢一个人等。","vi":"Sen nè… lần sau bà đi với tôi nha? Tôi không thích ngồi chờ một mình.","rom":"ā lián…… xià cì nǐ péi wǒ qù hǎo ma? wǒ bù xǐ huān yí gè rén děng.","x":6.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"hospital","chars":[{"who":"ngoai","expr":"smile","pose":"down","x":84.0,"y":336.0,"s":0.95},{"who":"ba","expr":"love","pose":"down","x":192.0,"y":336.0,"s":0.95}],"say":[{"who":"ba","en":"我这不是来了吗？还带了瓜子。","vi":"Thì tôi ngồi đây rồi nè. Tôi có đem hột dưa nữa.","rom":"wǒ zhè bú shì lái le ma? hái dài le guā zi.","x":27.4,"y":3,"w":41.2,"tail":"bc"}]}],"phrases":[{"en":"你赢了！","vi":"Bà thắng!","note":"<b>赢<\/b> thắng, <b>输<\/b> thua. <b>我认输<\/b> = tôi chịu thua.","rom":"nǐ yíng le!"},{"en":"你陪我去好吗？","vi":"Bà đi với tôi nha?","note":"<b>陪<\/b> = đi cùng, ở bên cho có bạn. Một chữ rất ấm.","rom":"nǐ péi wǒ qù hǎo ma?"},{"en":"我这不是来了吗？","vi":"Thì tôi tới rồi đây nè!","note":"Câu hỏi ngược, nghĩa là khẳng định.","rom":"wǒ zhè bú shì lái le ma?"}],"vs":[],"culture":["<b>老寒腿<\/b> (chân lạnh lâu năm) là cách dân gian gọi bệnh đau khớp. Còn <b>瓜子<\/b> (hột dưa) là thứ không thể thiếu khi các bà ngồi tám chuyện."],"quiz":[{"q":"Câu nào có nghĩa “Bà thắng!”?","opts":["你陪我去好吗？","你赢了！","我这不是来了吗？"],"a":1,"why":"<b>你赢了！<\/b> <i>nǐ yíng le!<\/i> = Bà thắng!"},{"q":"Câu nào có nghĩa “Bà đi với tôi nha?”?","opts":["你赢了！","我这不是来了吗？","你陪我去好吗？"],"a":2,"why":"<b>你陪我去好吗？<\/b> <i>nǐ péi wǒ qù hǎo ma?<\/i> = Bà đi với tôi nha?"},{"q":"Câu nào có nghĩa “Thì tôi tới rồi đây nè!”?","opts":["你赢了！","你陪我去好吗？","我这不是来了吗？"],"a":2,"why":"<b>我这不是来了吗？<\/b> <i>wǒ zhè bú shì lái le ma?<\/i> = Thì tôi tới rồi đây nè!"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

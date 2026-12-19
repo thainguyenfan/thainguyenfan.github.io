@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 10 · 幼儿园门口 · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 10: 幼儿园门口 — Cổng trường. Truyện tranh hội thoại tiếng Hoa (phổ thông) về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-10-cong-truong.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-10-cong-truong.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-10-cong-truong.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-10-cong-truong.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-10-cong-truong.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-10-cong-truong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 10 · Buông tay lần đầu · Bin 4 tuổi · mẹ 34 tuổi</span>
+    <h1 lang="zh-CN">幼儿园门口 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Cổng trường</div>
+    <p class="lead">Con khóc mười phút. Mẹ khóc cả buổi sáng. Chỉ một trong hai người chịu nhận.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-09-tieng-goi-dau-tien.html" lang="zh-CN">← 第一个词</a><a class="pill" href="bai-11-ao-mua-mot-nguoi.html" lang="zh-CN">一件雨衣 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":34.0},{"who":"bin","name":"Bin","role":"con trai","age":4.0},{"who":"lan","name":"Cô Lan","role":"hàng xóm","age":49.0}],"panels":[{"bg":"school","s":1.9,"ch":83.84,"chars":[{"who":"me","age":34.0,"top":"#9DB7C9","expr":"soft","kneel":1,"turn":0.6,"over":1,"rh":"262:231.5","lh":"216:249.5","x":158},{"who":"bin","age":4.0,"expr":"wail","turn":-0.5,"x":242}],"say":[{"who":"bin","en":"别走！妈妈别走！","vi":"Mẹ đừng đi! Mẹ đừng đi mà!","rom":"bié zǒu! mā mā bié zǒu!","x":39.3,"y":3,"w":42.4,"tail":"bc"}]},{"bg":"school","s":3.7,"ch":144.35,"chars":[{"who":"me","age":34.0,"top":"#9DB7C9","expr":"bitter","turn":0.4,"mc":5.0,"x":200}],"say":[{"who":"me","en":"四点，妈妈就在这儿。说好了。","vi":"Bốn giờ mẹ đứng ngay đây. Mẹ hứa.","rom":"sì diǎn, mā mā jiù zài zhè ér. shuō hǎo le.","x":28.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"school","s":1.5,"ch":94.67,"chars":[{"who":"bin","age":4.0,"back":1,"x":242,"turn":-0.42},{"who":"prop","name":"bag","x":244.0,"y":212.0,"s":0.55},{"who":"me","age":34.0,"top":"#9DB7C9","expr":"sad","pose":"reach","turn":0.6,"x":112}],"say":[{"who":"me","en":"先松手的是他。我还没准备好。","vi":"Con buông tay trước. Mẹ thì chưa kịp.","kind":"note","rom":"xiān sōng shǒu de shì tā. wǒ hái méi zhǔn bèi hǎo.","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"field","s":2.25,"ch":123.87,"chars":[{"who":"me","age":34.0,"top":"#9DB7C9","expr":"tears","pose":"cover","turn":0.3,"x":200}],"say":[{"who":"me","en":"我没事。沙子进眼睛了。","vi":"Tôi có sao đâu. Bụi thôi mà.","kind":"small","rom":"wǒ méi shì. shā zi jìn yǎn jīng le.","x":35.4,"y":3,"w":29.3,"tail":"bc"}]},{"bg":"field","s":2.25,"ch":130.4,"chars":[{"who":"lan","age":49.0,"expr":"smile","pose":"offer","x":158,"turn":0.42},{"who":"me","age":34.0,"top":"#9DB7C9","expr":"tears","pose":"heart","turn":-0.4,"x":288}],"say":[{"who":"lan","en":"孩子哭五分钟。我们要哭五年。","vi":"Tụi nó khóc năm phút là nín. Còn mình thì năm năm.","rom":"hái zi kū wǔ fēn zhōng. wǒ men yào kū wǔ nián.","x":17.8,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"school","s":1.9,"ch":83.84,"chars":[{"who":"bin","age":4.0,"expr":"laugh","up":0.0,"pose":"reach","turn":0.5,"rh":"232:231.5","x":158},{"who":"me","age":34.0,"top":"#9DB7C9","expr":"joy","kneel":1,"turn":-0.5,"pose":"offer","lh":"215:241.5","x":242}],"say":[{"who":"bin","en":"你真的来了！","vi":"Mẹ quay lại rồi!","rom":"nǐ zhēn de lái le!","x":22.5,"y":3,"w":34.0,"tail":"bc"},{"who":"me","en":"我一直都会来。","vi":"Lúc nào cũng vậy.","rom":"wǒ yì zhí dū huì lái.","x":59.8,"y":3,"w":38.2,"tail":"bl"}]}],"lesson":{"t":"Làm mẹ là học cách buông tay, từng chút một, suốt đời.","b":"Cổng mẫu giáo là lần buông tay đầu tiên, sau này còn nhiều lần nữa. Con can đảm bước đi được là nhờ biết chắc phía sau có người đứng đúng chỗ cũ, đúng giờ đã hứa."},"todo":"Hứa với mẹ một giờ cụ thể mình sẽ gọi, rồi gọi đúng giờ đó.","phrases":[{"en":"说好了。","vi":"Hứa rồi nha.","note":"Động từ + <b>好了<\/b> = đã thống nhất.","rom":"shuō hǎo le."},{"en":"先松手的是他。","vi":"Người buông tay trước là con.","note":"<b>松手<\/b> = buông tay.","rom":"xiān sōng shǒu de shì tā."},{"en":"沙子进眼睛了。","vi":"Cát bay vô mắt thôi.","note":"Câu chối khóc kinh điển.","rom":"shā zi jìn yǎn jīng le."}],"vs":[],"culture":["Long Ứng Đài viết trong <b>《目送》<\/b>: cha mẹ và con cái là duyên phận <b>nhìn theo bóng lưng nhau xa dần<\/b>. Câu này học sinh Hoa nào cũng biết."],"quiz":[{"q":"Câu nào có nghĩa “Hứa rồi nha.”?","opts":["先松手的是他。","沙子进眼睛了。","说好了。"],"a":2,"why":"<b>说好了。<\/b> <i>shuō hǎo le.<\/i> = Hứa rồi nha."},{"q":"Câu nào có nghĩa “Người buông tay trước là con.”?","opts":["说好了。","沙子进眼睛了。","先松手的是他。"],"a":2,"why":"<b>先松手的是他。<\/b> <i>xiān sōng shǒu de shì tā.<\/i> = Người buông tay trước là con."},{"q":"Câu nào có nghĩa “Cát bay vô mắt thôi.”?","opts":["沙子进眼睛了。","说好了。","先松手的是他。"],"a":0,"why":"<b>沙子进眼睛了。<\/b> <i>shā zi jìn yǎn jīng le.<\/i> = Cát bay vô mắt thôi."}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

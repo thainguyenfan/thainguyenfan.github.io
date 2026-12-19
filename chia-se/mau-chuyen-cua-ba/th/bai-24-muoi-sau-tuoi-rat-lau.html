@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 24 · สิบหกมานานมากแล้ว · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 24: สิบหกมานานมากแล้ว — Mười sáu tuổi, rất lâu rồi. Truyện tranh hội thoại tiếng Thái về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-24-muoi-sau-tuoi-rat-lau.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-24-muoi-sau-tuoi-rat-lau.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-24-muoi-sau-tuoi-rat-lau.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-24-muoi-sau-tuoi-rat-lau.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-24-muoi-sau-tuoi-rat-lau.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-24-muoi-sau-tuoi-rat-lau.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 24 · Bà tuổi mười sáu</span>
+    <h1 lang="th">สิบหกมานานมากแล้ว <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Mười sáu tuổi, rất lâu rồi</div>
+    <p class="lead">Hai bà mượn áo dài trắng, mượn xe đạp, rủ cả nhà ra bờ sông chụp hình. Có hai cô gái cũng tới.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật trong gia đình. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-23-dem-karaoke.html" lang="th">← ไมค์อยู่ในมือย่า</a><a class="pill" href="../#th">Tất cả mẩu chuyện →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"bin","name":"Bin","role":"cháu trai, 11 tuổi","age":11},{"who":"na","name":"Na","role":"cháu gái, 4 tuổi","age":4},{"who":"mai","name":"Mai (bà ngoại)","role":"16 tuổi"},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"mom","name":"Mẹ","role":"con gái bà ngoại"},{"who":"dad","name":"Bố","role":"con trai bà nội"}],"panels":[{"bg":"river","chars":[{"who":"ngoai","expr":"happy","pose":"down","hair":"#B678D6","nonla":true,"s":0.95,"y":362,"x":104},{"who":"ba","expr":"laugh","pose":"hip","shades":true,"s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"bike","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ba","en":"ครั้งสุดท้ายที่ขี่คันนี้ เราลงไปอยู่ในแม่น้ำ","vi":"Lần cuối hai đứa chạy chiếc này là chạy thẳng xuống sông.","x":52.3,"y":3,"w":45.7,"tail":"bc"},{"who":"ngoai","en":"ก็เธอเป็นคนขี่!","vi":"Bà lái chứ ai!","x":10.3,"y":17,"w":31.4,"tail":"bc"}]},{"bg":"river","chars":[{"who":"bin","expr":"happy","pose":"point","age":11,"x":90.0,"y":371.0,"s":0.915},{"who":"na","expr":"laugh","pose":"up","age":4,"x":216.0,"y":294.0,"s":0.7,"flip":true},{"who":"prop","name":"camera","x":310.0,"y":250.0,"s":1.4}],"say":[{"who":"bin","en":"โอเคครับ ยาย ย่า ทำตัวตามสบายนะครับ!","vi":"Rồi, hai bà cứ tự nhiên nha!","x":2,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"old-river","chars":[{"who":"mai","expr":"laugh","pose":"up","s":0.95,"y":388,"x":104},{"who":"sen","expr":"laugh","pose":"up","s":0.95,"y":388,"x":304,"flip":true},{"who":"prop","name":"bike","x":205.0,"y":292.0,"s":1}],"say":[{"who":"mai","en":"สัญญานะ แก่แล้วเราก็ยังเป็นเพื่อนกัน?","vi":"Hứa già rồi vẫn chơi với nhau nha?","x":4.3,"y":6,"w":43.4,"tail":"bc"},{"who":"sen","en":"ให้ลูกเราแต่งงานกันเลย เธอจะได้หนีไม่พ้น!","vi":"Cho con tụi mình cưới nhau luôn. Khỏi trốn!","x":47.8,"y":70,"w":50.2,"tail":"tc"}]},{"bg":"river","chars":[{"who":"mom","expr":"love","pose":"down","s":0.95,"y":406,"x":104},{"who":"dad","expr":"shock","pose":"down","s":0.95,"y":406,"x":304,"flip":true}],"say":[{"who":"dad","en":"เดี๋ยว แม่สองคนวางแผนเรื่องเราเหรอครับ?","vi":"Khoan. Hai mẹ SẮP ĐẶT tụi con hả?","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"mom","en":"ว่าแล้วเชียว","vi":"Biết ngay mà.","x":12.3,"y":17,"w":27.4,"tail":"bc"}]},{"bg":"pink","chars":[{"who":"ngoai","expr":"love","pose":"down","flower":true,"x":138.0,"y":362.0,"s":0.95},{"who":"mai","expr":"love","pose":"down","fx":["heart"],"x":262.0,"y":388.0,"s":0.95,"flip":true}],"say":[{"who":"mai","en":"กลัวแก่ไหม?","vi":"Lúc già đi, bà có sợ không?","x":51.9,"y":3,"w":27.3,"tail":"bc"},{"who":"ngoai","en":"กลัวสิ แต่ดูสิ ฉันยังเก็บเธอไว้ได้","vi":"Có. Nhưng coi nè, bà vẫn giữ được con.","x":10,"y":17,"w":38.9,"tail":"bc"}]},{"bg":"sunset","chars":[{"who":"ngoai","expr":"laugh","pose":"up","flower":true,"s":0.95,"y":336,"x":104},{"who":"ba","expr":"laugh","pose":"up","shades":true,"s":0.95,"y":336,"x":304,"flip":true},{"who":"na","expr":"laugh","pose":"up","age":4,"s":0.7,"y":294,"x":205}],"say":[{"who":"ngoai","en":"ฉันไม่ได้แก่ ฉันแค่อายุสิบหกมานานมากแล้ว","vi":"Tôi đâu có già. Tôi chỉ mười sáu tuổi, lâu thiệt lâu rồi.","kind":"note","x":3,"y":3,"w":40,"tail":"none"}]}],"phrases":[{"en":"ทำตัวตามสบาย","rom":"tham tua taam sà-baai","vi":"Cứ tự nhiên","note":"Cũng dùng khi mời khách vào nhà."},{"en":"สัญญานะ?","rom":"sǎn-yaa ná","vi":"Hứa nha?","note":"Trẻ Thái hứa bằng cách ngoéo tay: <b>เกี่ยวก้อย<\/b>."},{"en":"ว่าแล้วเชียว","rom":"wâa lɛ́ɛo chiao","vi":"Biết ngay mà","note":"Nói khi điều mình ngờ thành thật."}],"vs":[],"culture":["Hai nhà thông gia, người Thái gọi nhau là <b>ดอง<\/b>, quan hệ là <b>เกี่ยวดองกัน<\/b>. Chữ <b>ดอง<\/b> này viết giống “muối dưa”, nên hay bị đem ra đùa."],"quiz":[{"q":"Câu nào có nghĩa “Cứ tự nhiên”?","opts":["ทำตัวตามสบาย","สัญญานะ?","ว่าแล้วเชียว"],"a":0,"why":"<b>ทำตัวตามสบาย<\/b> <i>tham tua taam sà-baai<\/i> = Cứ tự nhiên"},{"q":"Câu nào có nghĩa “Hứa nha?”?","opts":["ว่าแล้วเชียว","ทำตัวตามสบาย","สัญญานะ?"],"a":2,"why":"<b>สัญญานะ?<\/b> <i>sǎn-yaa ná<\/i> = Hứa nha?"},{"q":"Câu nào có nghĩa “Biết ngay mà”?","opts":["ว่าแล้วเชียว","ทำตัวตามสบาย","สัญญานะ?"],"a":0,"why":"<b>ว่าแล้วเชียว<\/b> <i>wâa lɛ́ɛo chiao<\/i> = Biết ngay mà"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

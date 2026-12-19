@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22 · Nggak ada lagi yang kupanggil Mama · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 22: Nggak ada lagi yang kupanggil Mama — Không còn ai để gọi “Mẹ ơi”. Truyện tranh hội thoại tiếng Indonesia về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-22-khong-con-ai-de-goi-me.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-22-khong-con-ai-de-goi-me.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-22-khong-con-ai-de-goi-me.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-22-khong-con-ai-de-goi-me.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-22-khong-con-ai-de-goi-me.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-22-khong-con-ai-de-goi-me.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 22 · Mẹ thành bà · Ba tháng sau ngày bà ngoại mất · mẹ 59 tuổi</span>
+    <h1 lang="id">Nggak ada lagi yang kupanggil Mama <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Không còn ai để gọi “Mẹ ơi”</div>
+    <p class="lead">Mười hai giờ trưa. Ba mươi năm qua, giờ này điện thoại nhà luôn reo. Hôm nay mẹ ngồi đợi một cuộc gọi không tới nữa.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-21-chiec-cuc-ao.html" lang="id">← Kancing terakhir</a><a class="pill" href="bai-23-gio-con-hieu-roi.html" lang="id">Sekarang aku ngerti →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":59.0},{"who":"ngoai","name":"Bà ngoại","role":"mẹ của mẹ","age":70.0},{"who":"bin","name":"Bin","role":"con trai","age":29.0}],"panels":[{"bg":"room","s":2.0,"ch":91.37,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"sad","chair":1,"pose":"lap","turn":-0.3,"gx":-0.4,"gy":0.3,"x":200},{"who":"prop","name":"phone","x":300.0,"y":278.0,"s":0.9}],"say":[{"who":"me","en":"Jam dua belas siang. Tiga puluh tahun, jam segini telepon berbunyi.","vi":"Mười hai giờ trưa. Ba mươi năm, trưa nào điện thoại cũng reo.","kind":"note","x":3,"y":3,"w":73.9,"tail":"none"}]},{"bg":"altar","s":2.0,"ch":125.67,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"tears","turn":-0.6,"pose":"hearts","x":318.0}],"say":[{"who":"me","en":"Ma, aku udah makan. Cuma mau bilang itu.","vi":"Mẹ ơi, con ăn rồi. Con chỉ muốn nói mẹ biết vậy thôi.","x":40.1,"y":3,"w":57.9,"tail":"br"}]},{"bg":"old-kitchen","s":2.25,"ch":127.04,"chars":[{"who":"ngoai","age":70.0,"expr":"smile","pose":"phone","turn":0.3,"x":200}],"say":[{"who":"ngoai","en":"Udah makan belum?","vi":"Con ăn cơm chưa?","x":27.8,"y":3,"w":44.5,"tail":"bc"}]},{"bg":"altar","s":3.7,"ch":141.07,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"cry","turn":-0.4,"tilt":-8.0,"x":285.0}],"say":[{"who":"me","en":"Umurku lima puluh sembilan. Hari ini aku yatim piatu.","vi":"Mẹ năm mươi chín tuổi. Và hôm nay mẹ thành đứa trẻ mồ côi.","kind":"note","x":3,"y":3,"w":60.0,"tail":"none"}]},{"bg":"dusk","s":2.25,"ch":130.12,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"shock","pose":"phone","turn":0.3,"tear":2.0,"x":200}],"say":[{"who":"me","en":"Kriiing!","vi":"Reng reng!","kind":"sfx","x":60.4,"y":23.7,"tail":"none","script":true},{"who":"me","en":"Halo…?","vi":"A lô…?","x":34,"y":3,"w":21.5,"tail":"br"}]},{"bg":"balcony","s":2.25,"ch":140.4,"chars":[{"who":"bin","age":29.0,"top":"#7C93A8","expr":"soft","pose":"phone","turn":-0.3,"x":200}],"say":[{"who":"bin","en":"Ma? Udah jam dua belas. Udah makan belum?","vi":"Mẹ ơi? Mười hai giờ rồi. Mẹ ăn cơm chưa?","x":19.9,"y":3,"w":60.3,"tail":"bc"}]},{"bg":"room","s":3.7,"ch":141.07,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"joy","pose":"phone","turn":0.2,"x":200}],"say":[{"who":"me","en":"Pertanyaan yang sama. Jam yang sama. Ternyata Mama sudah mengajari kami semua.","vi":"Cũng câu đó. Cũng giờ đó. Thì ra bà đã dạy hết cho cả nhà mình.","kind":"note","x":3,"y":3,"w":80,"tail":"none"}]}],"lesson":{"t":"Mẹ đi rồi, nhưng cách mẹ thương thì ở lại.","b":"Ai rồi cũng có ngày không còn ai để gọi “Mẹ ơi”. Mẹ của mình cũng từng là con của ai đó, và nỗi nhớ của mẹ cũng cần người hỏi han. Câu hỏi nhỏ mỗi trưa có thể đi qua ba thế hệ."},"todo":"Nếu mẹ còn, gọi ngay bây giờ. Nếu mẹ không còn, hãy hỏi một người lớn tuổi quanh bạn: “Ăn cơm chưa?”","phrases":[{"en":"Cuma mau bilang itu.","vi":"Chỉ muốn nói vậy thôi.","note":"<b>cuma<\/b> = chỉ."},{"en":"jam segini","vi":"giờ này","note":"<b>segini<\/b> = cỡ này."},{"en":"Ternyata…","vi":"Thì ra…","note":"Chợt hiểu một điều."}],"vs":[],"culture":["Chia buồn nói <b>“Turut berduka cita”<\/b>. Người Hồi giáo làm lễ <b>tahlilan<\/b> vào ngày 7, 40, 100 sau khi mất, gần giống cúng thất, cúng trăm ngày của mình."],"quiz":[{"q":"Câu nào có nghĩa “Chỉ muốn nói vậy thôi.”?","opts":["Cuma mau bilang itu.","Ternyata…","jam segini"],"a":0,"why":"<b>Cuma mau bilang itu.<\/b> = Chỉ muốn nói vậy thôi."},{"q":"Câu nào có nghĩa “giờ này”?","opts":["jam segini","Ternyata…","Cuma mau bilang itu."],"a":0,"why":"<b>jam segini<\/b> = giờ này"},{"q":"Câu nào có nghĩa “Thì ra…”?","opts":["Ternyata…","jam segini","Cuma mau bilang itu."],"a":0,"why":"<b>Ternyata…<\/b> = Thì ra…"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

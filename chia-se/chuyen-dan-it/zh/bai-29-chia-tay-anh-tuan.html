@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 29 · 保持联系！ · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 29: 保持联系！ — Chia tay anh Tuấn. Truyện tranh hội thoại tiếng Hoa (phổ thông) công sở về dân IT Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-29-chia-tay-anh-tuan.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-29-chia-tay-anh-tuan.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-29-chia-tay-anh-tuan.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-29-chia-tay-anh-tuan.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-29-chia-tay-anh-tuan.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-29-chia-tay-anh-tuan.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 29 · Senior · Lên làm anh</span>
+    <h1 lang="zh-CN">保持联系！ <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Chia tay anh Tuấn</div>
+    <p class="lead">Anh Tuấn nhận việc ở nước ngoài. Ngày cuối cùng, cả đội tiễn anh, và Nguyen nhận lại một món quà rất quen.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật ở công ty. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-28-hop-retro.html" lang="zh-CN">← 哪里可以做得更好？</a><a class="pill" href="bai-30-ngay-dau-lan-nua.html" lang="zh-CN">再一次，欢迎加入 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"bao","name":"Bảo","role":"thực tập sinh","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null},{"who":"coba","name":"Cô Ba","role":"cô lao công","outfit":null}],"panels":[{"bg":"office","chars":[{"who":"tuan","expr":"sad","pose":"hold","item":"box","s":0.95,"y":380,"x":200}],"say":[{"who":"tuan","en":"那个……今天是我最后一天。","vi":"Vậy là… hôm nay là ngày cuối của anh.","rom":"nà ge…… jīn tiān shì wǒ zuì hòu yī tiān.","x":31.7,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"office","chars":[{"who":"linh","expr":"teary","pose":"down","s":0.95,"y":380,"x":104},{"who":"bao","expr":"teary","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"thao","expr":"sad","pose":"hold","item":"cake","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"linh","en":"我们会很想你的！","vi":"Tụi em sẽ nhớ anh lắm!","rom":"wǒ men huì hěn xiǎng nǐ de!","x":5.9,"y":3,"w":40.2,"tail":"bc"},{"who":"thao","en":"很荣幸和你共事。祝你在新加坡一切顺利！","vi":"Rất vui đã được làm việc với anh. Chúc anh may mắn ở Singapore!","rom":"hěn róng xìng hé nǐ gòng shì. zhù nǐ zài xīn jiā pō yī qiè shùn lì!","x":45.5,"y":26.3,"w":52.5,"tail":"br"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"smile","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"teary","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"俊哥，谢谢你做的一切。你教我怎么修bug……也教我怎么做个好队友。","vi":"Cảm ơn anh vì tất cả, anh Tuấn. Anh dạy em sửa bug… và dạy em làm một đồng đội tốt.","say":"俊哥，谢谢你做的一切。你教我怎么修问题……也教我怎么做个好队友。","rom":"jùn gē, xiè xiè nǐ zuò de yī qiè. nǐ jiào wǒ zěn me xiū bug…… yě jiào wǒ zěn me zuò gè hǎo duì yǒu.","x":41.0,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"happy","pose":"give","s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","fx":["sparkle"],"x":196.0,"y":214.0,"s":1.2},{"who":"nguyen","expr":"shock","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"这个给你。最初的那只鸭子。我师傅当年送我的。","vi":"Anh muốn em giữ cái này. Con vịt đầu tiên. Con mà người kèm anh đã tặng anh.","rom":"zhè ge gěi nǐ. zuì chū de nà zhǐ yā zi. wǒ shī fù dāng nián sòng wǒ de.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"nguyen","en":"我会好好保管的。我保证。","vi":"Em sẽ giữ gìn nó cẩn thận. Em hứa.","rom":"wǒ huì hǎo hǎo bǎo guǎn de. wǒ bǎo zhèng.","x":57.7,"y":26.3,"w":36.6,"tail":"bc"}]},{"bg":"lobby","chars":[{"who":"tuan","pose":"wave","item":"box","s":0.95,"y":380,"x":104},{"who":"nguyen","pose":"wave","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"coba","expr":"teary","pose":"hold","s":0.95,"y":366,"x":330,"flip":true}],"say":[{"who":"tuan","en":"保持联系，好吗？随时给我发消息。","vi":"Giữ liên lạc nha. Nhắn anh lúc nào cũng được.","rom":"bǎo chí lián xì, hǎo ma? suí shí gěi wǒ fā xiāo xī.","x":3.1,"y":3,"w":45.7,"tail":"bc"},{"who":"nguyen","en":"一定！别失联啊！","vi":"Chắc chắn rồi. Đừng biến mất nha anh!","rom":"yí dìng! bié shī lián a!","x":55.9,"y":3,"w":40.2,"tail":"bc"},{"who":"coba","en":"到了新加坡也要擦脚！","vi":"Mà qua Singapore nhớ chùi chân nha!","kind":"small","rom":"dào le xīn jiā pō yě yào cā jiǎo!","x":69.5,"y":26.3,"w":26.1,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"smile","pose":"fold","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"duck","expr":"smile","x":280.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"好了，小黄鸭。现在就剩我们俩了。","vi":"Vậy đó, Vịt. Giờ chỉ còn tao với mày.","rom":"hǎo le, xiǎo huáng yā. xiàn zài jiù shèng wǒ men liǎ le.","x":3.1,"y":3,"w":45.7,"tail":"bc"},{"who":"duck","en":"嘎。","vi":"Quác.","kind":"sfx","x":74.2,"y":59.0,"tail":"none","script":true}]}],"phrases":[{"en":"今天是我最后一天。","vi":"Hôm nay là ngày cuối của tôi.","note":"Báo nghỉ việc.","rom":"jīn tiān shì wǒ zuì hòu yī tiān."},{"en":"我们会很想你的！","vi":"Chúng tôi sẽ rất nhớ anh!","note":"Lời chia tay.","rom":"wǒ men huì hěn xiǎng nǐ de!"},{"en":"很荣幸和你共事。","vi":"Rất vinh dự được làm việc cùng anh.","note":"Trang trọng.","rom":"hěn róng xìng hé nǐ gòng shì."},{"en":"我会好好保管的。","vi":"Tôi sẽ giữ gìn cẩn thận.","note":"<b>保管<\/b> = cất giữ.","rom":"wǒ huì hǎo hǎo bǎo guǎn de."},{"en":"保持联系！","vi":"Giữ liên lạc nhé!","note":"Đáp: <b>一定！<\/b> (Nhất định!)","rom":"bǎo chí lián xì!"}],"vs":[],"culture":["Ở Trung Quốc, người nghỉ việc thường mời cả nhóm ăn một bữa chia tay (<b>散伙饭<\/b>). Thành ngữ “<b>天下没有不散的筵席<\/b>” (không có bữa tiệc nào không tàn) được dùng để an ủi nhau khi chia xa."],"quiz":[{"q":"Câu nào có nghĩa “Hôm nay là ngày cuối của tôi.”?","opts":["我会好好保管的。","今天是我最后一天。","保持联系！"],"a":1,"why":"<b>今天是我最后一天。<\/b> <i>jīn tiān shì wǒ zuì hòu yī tiān.<\/i> = Hôm nay là ngày cuối của tôi."},{"q":"Câu nào có nghĩa “Chúng tôi sẽ rất nhớ anh!”?","opts":["我们会很想你的！","保持联系！","很荣幸和你共事。"],"a":0,"why":"<b>我们会很想你的！<\/b> <i>wǒ men huì hěn xiǎng nǐ de!<\/i> = Chúng tôi sẽ rất nhớ anh!"},{"q":"Câu nào có nghĩa “Rất vinh dự được làm việc cùng anh.”?","opts":["很荣幸和你共事。","保持联系！","我会好好保管的。"],"a":0,"why":"<b>很荣幸和你共事。<\/b> <i>hěn róng xìng hé nǐ gòng shì.<\/i> = Rất vinh dự được làm việc cùng anh."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

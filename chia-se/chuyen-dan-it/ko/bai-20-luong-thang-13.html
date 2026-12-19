@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 20 · 새해 복 많이 받으세요! · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 20: 새해 복 많이 받으세요! — Lương tháng mười ba. Truyện tranh hội thoại tiếng Hàn công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-20-luong-thang-13.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-20-luong-thang-13.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-20-luong-thang-13.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-20-luong-thang-13.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-20-luong-thang-13.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-20-luong-thang-13.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 20 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="ko">새해 복 많이 받으세요! <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Lương tháng mười ba</div>
+    <p class="lead">Gần Tết, cả văn phòng nói chuyện thưởng Tết, mở app ngân hàng liên tục. Rồi “ting ting” vang lên khắp nơi.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật ở công ty. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-19-tiec-tat-nien.html" lang="ko">← 올 한 해 수고 많으셨습니다!</a><a class="pill" href="bai-21-co-de-tu.html" lang="ko">뭐든 편하게 물어봐 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"coba","name":"Cô Ba","role":"cô lao công","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"tet","chars":[{"who":"linh","expr":"curious","pose":"hold","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"hold","item":"phone","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"설 보너스 소식 있어요?","vi":"Có tin gì về thưởng Tết chưa?","rom":"seol boneoseu sosik isseoyo?","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"nguyen","en":"아직이요. 은행 앱을 50번은 새로고침했어요.","vi":"Chưa. Mình mở lại app ngân hàng năm mươi lần rồi.","say":"아직이요. 은행 앱을 오십 번은 새로고침했어요.","rom":"ajigiyo. eunhaeng aebeul 50beoneun saerogochimhaesseoyo.","x":36.5,"y":26.3,"w":61.5,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"linh","expr":"shock","pose":"hold","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"shock","pose":"hold","item":"phone","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"띵동!","vi":"Ting ting!","kind":"sfx","x":39.4,"y":32.6,"tail":"none","script":true},{"who":"nguyen","en":"띵동!","vi":"Ting ting!","kind":"sfx","x":83.0,"y":32.6,"tail":"none","script":true}]},{"bg":"tet","chars":[{"who":"nguyen","expr":"love","pose":"hold","item":"phone","fx":["sparkle"],"s":0.95,"y":380,"x":104},{"who":"linh","expr":"happy","pose":"up","fx":["sparkle"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"13월 월급 들어왔다!","vi":"Lương tháng mười ba về rồi!","say":"십삼월 월급 들어왔다!","rom":"13wol wolgeup deureowatda!","x":58.8,"y":3,"w":34.4,"tail":"bc"},{"who":"nguyen","en":"세상에서 제일 좋은 소리!","vi":"Âm thanh hay nhất quả đất!","rom":"sesangeseo jeil joeun sori!","x":6.6,"y":26.3,"w":38.9,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"thao","expr":"happy","pose":"give","item":"envelope","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"thao","en":"그리고 이건 제가 주는 작은 세뱃돈이에요. 새해 복 많이 받아요!","vi":"Còn đây là chút lì xì của chị. Chúc mừng năm mới!","rom":"geurigo igeon jega juneun jageun sebaetdonieyo. saehae bok mani badayo!","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"nguyen","en":"감사합니다! 새해에도 건강하시고 행복하세요!","vi":"Em cảm ơn! Chúc chị năm mới sức khoẻ và hạnh phúc!","rom":"gamsahapnida! saehaeedo geonganghasigo haengbokhaseyo!","x":34.2,"y":32.7,"w":63.8,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"coba","expr":"happy","pose":"hold","s":0.95,"y":366,"x":104},{"who":"nguyen","expr":"happy","pose":"give","item":"envelope","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"이모님, 새해 복 많이 받으세요! 이거 받으세요.","vi":"Chúc mừng năm mới cô Ba! Con gửi cô.","rom":"imonim, saehae bok mani badeuseyo! igeo badeuseyo.","x":34,"y":3,"w":64,"tail":"bc"},{"who":"coba","en":"어머, 착하기도 하지! 코드가 술술 잘 돌아가길!","vi":"Ôi, con ngoan quá! Chúc code của con chạy êm ru!","rom":"eomeo, chakhagido haji! kodeuga sulsul jal doragagil!","x":2,"y":26.3,"w":64,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"nguyen","expr":"laugh","pose":"down","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":200},{"who":"tuan","expr":"happy","pose":"down","item":"mug","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"다들 연휴 잘 보내! 설 지나고 보자.","vi":"Nghỉ Tết vui nhé mọi người! Hẹn gặp sau Tết.","rom":"dadeul yeonhyu jal bonae! seol jinago boja.","x":45.5,"y":3,"w":52.5,"tail":"bc"},{"who":"nguyen","en":"팀장님도요! 즐거운 명절 보내세요!","vi":"Anh cũng vậy! Nghỉ Tết vui vẻ nha!","rom":"timjangnimdoyo! jeulgeoun myeongjeol bonaeseyo!","x":2,"y":26.3,"w":50.2,"tail":"bc"}]}],"phrases":[{"en":"소식 있어요?","vi":"Có tin gì chưa?","note":"Hỏi tin mới.","rom":"sosik isseoyo?"},{"en":"새해 복 많이 받으세요!","vi":"Chúc mừng năm mới!","note":"Nghĩa đen: “Năm mới nhận thật nhiều phúc”.","rom":"saehae bok mani badeuseyo!"},{"en":"세뱃돈","vi":"tiền mừng tuổi","note":"Ở Hàn, người lớn cho trẻ sau khi trẻ lạy chào (<b>세배<\/b>).","rom":"sebaetdon"},{"en":"건강하시고 행복하세요!","vi":"Chúc sức khoẻ và hạnh phúc!","note":"Lời chúc dễ dùng nhất.","rom":"geonganghasigo haengbokhaseyo!"},{"en":"즐거운 명절 보내세요!","vi":"Chúc kỳ nghỉ Tết vui vẻ!","note":"<b>명절<\/b> = ngày lễ truyền thống (Tết, Trung thu).","rom":"jeulgeoun myeongjeol bonaeseyo!"}],"vs":[],"culture":["Hàn Quốc cũng ăn Tết âm lịch (<b>설날<\/b>). Nhiều công ty Hàn thưởng <b>설 보너스<\/b> hoặc quà Tết (<b>선물 세트<\/b>). “Lương tháng 13” ở Hàn gọi đùa là <b>13월의 월급<\/b>, nhưng thật ra là tiền hoàn thuế cuối năm (<b>연말정산<\/b>)!"],"quiz":[{"q":"Câu nào có nghĩa “Có tin gì chưa?”?","opts":["소식 있어요?","새해 복 많이 받으세요!","건강하시고 행복하세요!"],"a":0,"why":"<b>소식 있어요?<\/b> <i>sosik isseoyo?<\/i> = Có tin gì chưa?"},{"q":"Câu nào có nghĩa “Chúc mừng năm mới!”?","opts":["건강하시고 행복하세요!","새해 복 많이 받으세요!","소식 있어요?"],"a":1,"why":"<b>새해 복 많이 받으세요!<\/b> <i>saehae bok mani badeuseyo!<\/i> = Chúc mừng năm mới!"},{"q":"Câu nào có nghĩa “tiền mừng tuổi”?","opts":["건강하시고 행복하세요!","세뱃돈","즐거운 명절 보내세요!"],"a":1,"why":"<b>세뱃돈<\/b> <i>sebaetdon<\/i> = tiền mừng tuổi"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

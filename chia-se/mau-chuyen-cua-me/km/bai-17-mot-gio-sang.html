@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 17 · ខកខានទូរស័ព្ទដប់មួយដង · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 17: ខកខានទូរស័ព្ទដប់មួយដង — Mười một cuộc gọi nhỡ. Truyện tranh hội thoại tiếng Khmer về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#km"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-17-mot-gio-sang.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-17-mot-gio-sang.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-17-mot-gio-sang.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-17-mot-gio-sang.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-17-mot-gio-sang.html" aria-current="page" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-17-mot-gio-sang.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 17 · Cánh cửa đóng · Bin 16 tuổi · mẹ 46 tuổi</span>
+    <h1 lang="km">ខកខានទូរស័ព្ទដប់មួយដង <span class="lvl" lang="vi">Tiếng Khmer</span></h1>
+    <div class="vi-title">Mười một cuộc gọi nhỡ</div>
+    <p class="lead">“Mẹ đừng gọi nữa được không?” Con cúp máy. Một giờ sáng, đầu hẻm vẫn còn một bóng người đứng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Campuchia nói thật trong gia đình. Có phiên âm, bấm loa để nghe (nếu máy có giọng Khmer).</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-16-dia-trai-cay.html" lang="km">← ផ្លែឈើមួយចាន</a><a class="pill" href="bai-18-truoc-cong-truong-thi.html" lang="km">មុខមណ្ឌលប្រឡង →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"km","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bin","name":"Bin","role":"con trai","age":16.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":46.0}],"panels":[{"bg":"market","s":2.25,"ch":144.13,"chars":[{"who":"bin","age":16.0,"top":"#4F5D78","expr":"angry","pose":"phone","turn":0.3,"x":200}],"say":[{"who":"bin","en":"ម៉ាក់ ឈប់ទូរស័ព្ទទៀត! កូនខ្មាសគេ!","vi":"Mẹ, đừng gọi nữa! Quê con quá!","x":27.1,"y":3,"w":45.8,"tail":"bc"}]},{"bg":"knight","s":2.25,"ch":132.67,"chars":[{"who":"me","age":46.0,"top":"#93809E","expr":"sad","pose":"text","turn":0.2,"nod":0.4,"x":200}],"say":[{"who":"me","en":"ខ្ញុំសរសេរ “ម៉ាក់បារម្ភ”។ ខ្ញុំលុប។ ខ្ញុំសរសេរ “ចាស”។","vi":"Mẹ gõ “Mẹ lo quá”. Rồi xóa. Rồi gõ “Ừ”.","kind":"note","x":3,"y":3,"w":51.8,"tail":"none"}]},{"bg":"street","s":1.2,"ch":103.5,"chars":[{"who":"me","age":46.0,"top":"#93809E","expr":"worried","pose":"fold","turn":-0.4,"x":200}],"say":[{"who":"me","en":"ម៉ោងដប់ពីរ។ ដប់ពីរកន្លះ។ ម៉ោងមួយ។","vi":"Mười hai giờ. Mười hai rưỡi. Một giờ.","kind":"note","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"street","s":3.7,"ch":161.7,"chars":[{"who":"bin","age":16.0,"top":"#4F5D78","expr":"shock","turn":-0.4,"up":10.0,"x":200}],"say":[{"who":"bin","en":"នោះ… ម៉ាក់ពាក់ស្បែកជើងផ្ទះចេញមកឬ?","vi":"Kia là… Mẹ mang dép trong nhà ra đây hả?","kind":"think","x":29.2,"y":3,"w":41.6,"tail":"bc","script":true}]},{"bg":"street","s":1.8,"ch":148.67,"chars":[{"who":"me","age":46.0,"top":"#93809E","expr":"bitter","turn":0.5,"rh":"236:274.0","x":158},{"who":"bin","age":16.0,"top":"#4F5D78","expr":"sad","turn":-0.5,"x":288}],"say":[{"who":"bin","en":"ហេតុអីម៉ាក់មិនស្ដីឱ្យកូន?","vi":"Sao mẹ không la con?","x":55.1,"y":3,"w":33.7,"tail":"bc"},{"who":"me","en":"កូនមកវិញគឺល្អហើយ។ ញ៉ាំអីហើយឬនៅ?","vi":"Con về rồi là được. Ăn gì chưa?","x":6,"y":19,"w":45.8,"tail":"br"}]},{"bg":"knight","s":2.0,"ch":140.65,"chars":[{"who":"bin","age":16.0,"top":"#4F5D78","expr":"tears","turn":0.5,"gy":0.4,"pose":"hold","x":158},{"who":"prop","name":"table","x":200.0,"y":292.0},{"who":"prop","name":"bowl","x":160.0,"y":268.0},{"who":"me","age":46.0,"top":"#93809E","expr":"tender","turn":-0.5,"pose":"cheek","x":288}],"say":[{"who":"bin","en":"សុំទោសម៉ាក់។ លើកក្រោយកូនលើកទូរស័ព្ទ។","vi":"Con xin lỗi. Lần sau con nghe máy.","x":15.4,"y":3,"w":48.2,"tail":"bc"}]}],"lesson":{"t":"Nỗi lo của mẹ không phải là sự kiểm soát. Nó là tình thương chưa tìm được chỗ ngồi.","b":"Mười một cuộc gọi nhỡ nghe thì phiền. Nhưng ở đầu dây bên kia là một người đứng ngoài hẻm, tưởng tượng ra đủ chuyện xấu nhất. Chỉ cần một tin “con về trễ, con vẫn ổn” là mẹ ngủ được."},"todo":"Nhắn cho mẹ một tin không có lý do gì hết: “Con vẫn ổn.”","phrases":[{"en":"ម៉ាក់បារម្ភ","rom":"mak barom","vi":"Mẹ lo","note":"<b>បារម្ភ<\/b> = lo lắng."},{"en":"កូនខ្មាសគេ","rom":"kon khmas ke","vi":"Con mắc cỡ với người ta","note":"<b>ខ្មាស<\/b> = xấu hổ."},{"en":"កន្លះ","rom":"konlah","vi":"rưỡi","note":"<b>ដប់ពីរកន្លះ<\/b> = mười hai rưỡi."}],"vs":[],"culture":["Phụ nữ Khmer đáp “dạ” là <b>ចាស<\/b>, đàn ông đáp là <b>បាទ<\/b>. Dùng sai là cả nhà cười."],"quiz":[{"q":"Câu nào có nghĩa “Mẹ lo”?","opts":["ម៉ាក់បារម្ភ","កូនខ្មាសគេ","កន្លះ"],"a":0,"why":"<b>ម៉ាក់បារម្ភ<\/b> <i>mak barom<\/i> = Mẹ lo"},{"q":"Câu nào có nghĩa “Con mắc cỡ với người ta”?","opts":["កន្លះ","ម៉ាក់បារម្ភ","កូនខ្មាសគេ"],"a":2,"why":"<b>កូនខ្មាសគេ<\/b> <i>kon khmas ke<\/i> = Con mắc cỡ với người ta"},{"q":"Câu nào có nghĩa “rưỡi”?","opts":["ម៉ាក់បារម្ភ","កូនខ្មាសគេ","កន្លះ"],"a":2,"why":"<b>កន្លះ<\/b> <i>konlah<\/i> = rưỡi"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 15 · 출근하는 척 · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 15: 출근하는 척 — Vẫn đi làm đúng giờ. Truyện tranh hội thoại tiếng Hàn về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-15-van-di-lam-dung-gio.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-15-van-di-lam-dung-gio.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-15-van-di-lam-dung-gio.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-15-van-di-lam-dung-gio.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-15-van-di-lam-dung-gio.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-15-van-di-lam-dung-gio.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 15 · Im lặng · Bin 15, Na 11 tuổi · cha 47 tuổi</span>
+    <h1 lang="ko">출근하는 척 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Vẫn đi làm đúng giờ</div>
+    <p class="lead">Sáng nào cha cũng mặc áo đi làm, xách cà mèn, ra khỏi nhà đúng sáu giờ. Chỉ là chỗ làm đã đóng cửa từ tháng Ba.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-14-ba-chu-mot-ngay.html" lang="ko">← 하루 세 마디</a><a class="pill" href="bai-16-tam-muoi-cay-so.html" lang="ko">팔십 킬로미터 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":45.0},{"who":"cha","name":"Cha","role":"tên Nam","age":47.0},{"who":"na","name":"Na","role":"con gái","age":11.0}],"panels":[{"bg":"dawn","s":2.25,"ch":149.4,"chars":[{"who":"me","age":45.0,"top":"#C9A46B","expr":"smile","turn":0.5,"pose":"offer","x":158},{"who":"prop","name":"lunch","x":208.0,"y":222.0,"s":0.9},{"who":"cha","age":47.0,"cloth":"work","top":"#5F7C93","expr":"calm","turn":-0.4,"x":288}],"say":[{"who":"me","en":"다녀와요.","vi":"Anh đi làm nha.","rom":"danyeowayo.","x":24.9,"y":3,"w":29.3,"tail":"bc"},{"who":"cha","en":"음.","vi":"Ừ.","rom":"eum.","x":64.1,"y":3,"w":15.8,"tail":"bc"}]},{"bg":"site","s":1.4,"ch":119.86,"chars":[{"who":"cha","age":47.0,"cloth":"work","top":"#5F7C93","back":1,"x":200,"turn":0.18}],"say":[{"who":"ke","en":"현장은 삼월에 문을 닫았다. 아버지는 아무에게도 말하지 않았다.","vi":"Công trường đóng cửa từ tháng Ba. Cha không nói với ai.","kind":"note","rom":"hyeonjangeun samwore muneul dadatda. abeojineun amuegedo malhaji anatda.","x":3,"y":3,"w":72.8,"tail":"none"}],"sil":1},{"bg":"nroad","s":1.7,"ch":132.0,"chars":[{"who":"cha","age":47.0,"cloth":"jacket","top":"#4E6B57","expr":"spent","helmet":"#3E5C7A","turn":0.2,"x":200},{"who":"prop","name":"motof","x":200.0,"y":298.0,"s":1.15}],"say":[{"who":"ke","en":"우리를 아는 사람이 없는 먼 동네에서 오토바이 택시를 몰았다.","vi":"Cha chạy xe ôm cách nhà ba quận, chỗ không ai quen biết.","kind":"note","rom":"urireul aneun sarami eopneun meon dongneeseo otobai taeksireul moratda.","x":3,"y":3,"w":70.7,"tail":"none"}]},{"bg":"park","s":1.6,"ch":98.59,"chars":[{"who":"na","age":11.0,"expr":"shock","turn":0.5,"x":112},{"who":"cha","age":47.0,"cloth":"jacket","top":"#4E6B57","expr":"sleep","chair":1,"tilt":10.0,"nod":0.6,"turn":-0.2,"x":242},{"who":"prop","name":"moto","x":330.0,"y":290.0,"s":0.95}],"say":[{"who":"na","en":"아빠…?","vi":"Cha…?","kind":"think","rom":"appa…?","x":17.1,"y":3,"w":21.8,"tail":"bc","script":true}]},{"bg":"park","s":2.0,"ch":105.38,"chars":[{"who":"na","age":11.0,"expr":"bitter","pose":"offer","turn":0.5,"x":158},{"who":"prop","name":"tea","x":200.0,"y":250.0,"s":0.9},{"who":"cha","age":47.0,"cloth":"jacket","top":"#4E6B57","expr":"sleep","chair":1,"tilt":10.0,"nod":0.6,"turn":-0.3,"x":288}],"say":[{"who":"na","en":"나 아무것도 못 봤어.","vi":"Con không thấy gì hết nha.","kind":"small","rom":"na amugeotdo mot bwasseo.","x":24.9,"y":3,"w":29.3,"tail":"bc"}]},{"bg":"knight","s":1.9,"ch":136.21,"chars":[{"who":"cha","age":47.0,"cloth":"work","top":"#5F7C93","expr":"gentle","turn":0.5,"x":158},{"who":"na","age":11.0,"expr":"soft","turn":-0.4,"gy":0.0,"x":288},{"who":"prop","name":"table","x":200.0,"y":292.0}],"say":[{"who":"cha","en":"오늘 누가 냉차를 두고 갔더라.","vi":"Bữa nay có ai để cho cha ly trà đá.","rom":"oneul nuga naengchareul dugo gatdeora.","x":15.4,"y":3,"w":48.2,"tail":"bc"},{"who":"na","en":"아빠 좋겠다.","vi":"Cha hên ghê.","rom":"appa joketda.","x":54,"y":27,"w":36.0,"tail":"bc"}]}],"lesson":{"t":"Giữ giùm cha chút tự trọng cũng là một cách thương.","b":"Na có thể chạy về mách mẹ, có thể ôm cha mà khóc. Em mười một tuổi, và em chọn để lại một ly trà. Có những lúc người ta không cần được cứu, chỉ cần ai đó biết mà vẫn kính trọng."},"hid":{"say":"“Ừ.”","truth":"Cha mất việc năm tháng. Cha chạy xe ôm từ sáu giờ sáng tới tối mịt, tiền đưa mẹ không thiếu đồng nào. Người để ly trà đá là Na."},"todo":"Đi xe ôm, xe công nghệ, nhớ hỏi một câu: “Chú ăn gì chưa?”","phrases":[{"en":"다녀와요.","vi":"Đi rồi về nha.","note":"Câu tiễn người ra khỏi nhà. Người đi nói <b>다녀올게<\/b>.","rom":"danyeowayo."},{"en":"아무것도 못 봤어.","vi":"Con không thấy gì hết.","note":"<b>못<\/b> = không thể.","rom":"amugeotdo mot bwasseo."},{"en":"좋겠다.","vi":"Sướng ghê.","note":"Khen kiểu ghen tị dễ thương.","rom":"joketda."}],"vs":[],"culture":["Sau khủng hoảng tài chính <b>IMF 1997<\/b>, rất nhiều ông cha Hàn mất việc vẫn mặc vest ra khỏi nhà mỗi sáng, rồi ngồi công viên hay leo núi tới chiều. Cả nước còn nhớ hình ảnh đó."],"quiz":[{"q":"Câu nào có nghĩa “Đi rồi về nha.”?","opts":["아무것도 못 봤어.","다녀와요.","좋겠다."],"a":1,"why":"<b>다녀와요.<\/b> <i>danyeowayo.<\/i> = Đi rồi về nha."},{"q":"Câu nào có nghĩa “Con không thấy gì hết.”?","opts":["좋겠다.","다녀와요.","아무것도 못 봤어."],"a":2,"why":"<b>아무것도 못 봤어.<\/b> <i>amugeotdo mot bwasseo.<\/i> = Con không thấy gì hết."},{"q":"Câu nào có nghĩa “Sướng ghê.”?","opts":["아무것도 못 봤어.","다녀와요.","좋겠다."],"a":2,"why":"<b>좋겠다.<\/b> <i>joketda.<\/i> = Sướng ghê."}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

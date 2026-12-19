@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 19 · สถานีขนส่ง · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 19: สถานีขนส่ง — Bến xe. Truyện tranh hội thoại tiếng Thái về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-19-ben-xe.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-19-ben-xe.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-19-ben-xe.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-19-ben-xe.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-19-ben-xe.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-19-ben-xe.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 19 · Tổ ấm trống · Bin 18 tuổi, đi học xa · mẹ 48 tuổi</span>
+    <h1 lang="th">สถานีขนส่ง <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Bến xe</div>
+    <p class="lead">Mẹ chuẩn bị ba thùng đồ, dặn bốn mươi điều, và quên mất điều quan trọng nhất.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật trong gia đình. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-18-truoc-cong-truong-thi.html" lang="th">← หน้าสนามสอบ</a><a class="pill" href="bai-20-cai-chen-thu-tu.html" lang="th">ชามใบที่สี่ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":48.0},{"who":"bin","name":"Bin","role":"con trai","age":18.0},{"who":"na","name":"Na","role":"con gái","age":11.0}],"panels":[{"bg":"room","s":1.9,"ch":140.21,"chars":[{"who":"me","age":48.0,"top":"#8FB0A4","expr":"talk","pose":"offer","turn":0.5,"x":158},{"who":"prop","name":"suitcase","x":212.0,"y":286.0,"s":1.1},{"who":"bin","age":18.0,"top":"#F0C45C","expr":"laugh","turn":-0.5,"x":288}],"say":[{"who":"me","en":"หม้อหุงข้าว น้ำปลา ยา ถุงเท้าสิบเอ็ดคู่","vi":"Nồi cơm điện. Nước mắm. Thuốc. Mười một đôi vớ.","x":15.4,"y":3,"w":48.2,"tail":"bc"},{"who":"bin","en":"แม่ ผมไปเรียนมหาลัย ไม่ได้ไปดวงจันทร์","vi":"Mẹ ơi, con đi đại học chứ đâu phải lên mặt trăng.","x":47.9,"y":55,"w":48.2,"tail":"tc"}]},{"bg":"bus","s":1.6,"ch":115.25,"chars":[{"who":"bin","age":18.0,"top":"#F0C45C","expr":"smile","turn":-0.4,"x":242},{"who":"prop","name":"suitcase","x":290.0,"y":288.0,"s":0.85},{"who":"me","age":48.0,"top":"#8FB0A4","expr":"bitter","turn":0.5,"rh":"232:184.0","lh":"222:199.0","x":158}],"say":[{"who":"me","en":"โทรหาแม่บ้างนะ ไม่ต้องทุกวัน ทุกวันก็ได้","vi":"Nhớ gọi cho mẹ. Không cần mỗi ngày đâu. Mà mỗi ngày cũng được.","x":6,"y":3,"w":48.2,"tail":"br"}]},{"bg":"bus","s":3.7,"ch":144.35,"chars":[{"who":"me","age":48.0,"top":"#8FB0A4","expr":"proud","turn":0.4,"mc":5.0,"x":200}],"say":[{"who":"me","en":"อย่าร้อง รอให้รถเลี้ยวก่อน","vi":"Đừng khóc. Đợi xe quẹo rồi hãy khóc.","kind":"think","x":32.6,"y":3,"w":34.8,"tail":"bc","script":true}]},{"bg":"road","s":1.5,"ch":108.67,"chars":[{"who":"me","age":48.0,"top":"#8FB0A4","back":1,"pose":"wave","x":158,"turn":0.42},{"who":"na","age":11.0,"back":1,"x":242,"turn":-0.42}],"say":[{"who":"me","en":"ฉันโบกมือจนรถเหลือแค่จุด แล้วฉันก็โบกมือให้จุดนั้น","vi":"Mẹ vẫy tới khi chiếc xe còn một chấm. Rồi mẹ vẫy cái chấm đó.","kind":"note","x":3,"y":3,"w":45.8,"tail":"none"}]},{"bg":"desk","s":2.25,"ch":143.6,"chars":[{"who":"bin","age":18.0,"top":"#F0C45C","expr":"shock","turn":0.2,"gy":0.5,"pose":"hold","x":200},{"who":"prop","name":"money","x":290.0,"y":262.0,"s":1.1},{"who":"prop","name":"note","x":108.0,"y":266.0,"s":0.9}],"say":[{"who":"bin","en":"“เผื่อฉุกเฉิน เผื่อซื้อมาม่าด้วย รักลูก แม่”","vi":"“Để phòng khi có chuyện. Và để ăn mì. Thương con, mẹ.”","x":24.7,"y":3,"w":50.6,"tail":"bc"}]},{"bg":"desk","s":3.7,"ch":161.7,"chars":[{"who":"bin","age":18.0,"top":"#F0C45C","expr":"tears","pose":"phone","turn":-0.3,"up":10.0,"x":200}],"say":[{"who":"bin","en":"แม่ครับ? ผมเพิ่งถึง คิดถึงแม่แล้ว","vi":"Mẹ ơi? Con vừa tới nơi. Con nhớ mẹ rồi.","x":29.5,"y":3,"w":41.0,"tail":"bc"}]}],"lesson":{"t":"Nuôi con lớn là nuôi cho con đủ sức rời khỏi mình.","b":"Không có công việc nào lạ như vậy: làm càng giỏi thì người ta càng đi xa. Mẹ khóc ở bến xe không phải vì tiếc, mà vì vừa thấy mình làm xong một việc rất lớn."},"todo":"Nếu đang ở xa, chụp cho mẹ xem bữa tối của bạn. Món gì cũng được, miễn là có ăn.","phrases":[{"en":"ทุกวันก็ได้","rom":"thúk wan gɔ̂ dâai","vi":"Mỗi ngày cũng được","note":"<b>ก็ได้<\/b> = cũng được."},{"en":"ผมเพิ่งถึง","rom":"phǒm phə̂ng thʉ̌ng","vi":"Con vừa tới","note":"<b>ถึง<\/b> = tới nơi."},{"en":"รักลูก","rom":"rák lûuk","vi":"Thương con","note":"Cuối thư: người viết thương người nhận."}],"vs":[],"culture":["Chào người đi xa, người Thái nói <b>“เดินทางปลอดภัยนะ”<\/b> (đi đường bình an), và cha mẹ hay buộc chỉ trắng <b>สายสิญจน์<\/b> vào cổ tay con."],"quiz":[{"q":"Câu nào có nghĩa “Mỗi ngày cũng được”?","opts":["ผมเพิ่งถึง","ทุกวันก็ได้","รักลูก"],"a":1,"why":"<b>ทุกวันก็ได้<\/b> <i>thúk wan gɔ̂ dâai<\/i> = Mỗi ngày cũng được"},{"q":"Câu nào có nghĩa “Con vừa tới”?","opts":["รักลูก","ผมเพิ่งถึง","ทุกวันก็ได้"],"a":1,"why":"<b>ผมเพิ่งถึง<\/b> <i>phǒm phə̂ng thʉ̌ng<\/i> = Con vừa tới"},{"q":"Câu nào có nghĩa “Thương con”?","opts":["รักลูก","ทุกวันก็ได้","ผมเพิ่งถึง"],"a":0,"why":"<b>รักลูก<\/b> <i>rák lûuk<\/i> = Thương con"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

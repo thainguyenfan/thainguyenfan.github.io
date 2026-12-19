@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 1 · หนุ่มหล่อที่สุดในซอย · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 1: หนุ่มหล่อที่สุดในซอย — Người đẹp trai nhất phố. Truyện tranh hội thoại tiếng Thái về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-01-nguoi-dep-trai-nhat-pho.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-01-nguoi-dep-trai-nhat-pho.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-01-nguoi-dep-trai-nhat-pho.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-01-nguoi-dep-trai-nhat-pho.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-01-nguoi-dep-trai-nhat-pho.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-01-nguoi-dep-trai-nhat-pho.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 1 · Người hào hoa · Trước khi có con · cha 31 tuổi</span>
+    <h1 lang="th">หนุ่มหล่อที่สุดในซอย <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Người đẹp trai nhất phố</div>
+    <p class="lead">Tóc chải sáp, áo khoác da, cây đàn ghi-ta. Hồi đó ba trăm người ngồi im nghe cha hát. Rồi một buổi sáng, mẹ nói một câu, và cha không tìm ra được chữ nào.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật trong gia đình. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="../#th">← Tất cả mẩu chuyện</a><a class="pill" href="bai-02-cay-dan.html" lang="th">กีตาร์ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"cha","name":"Cha","role":"tên Nam","age":31.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":29.0}],"panels":[{"bg":"stage","s":1.9,"ch":146.47,"chars":[{"who":"cha","age":31.0,"cloth":"jacket","top":"#6B4226","expr":"grin","pose":"strum","turn":0.2,"x":200}],"say":[{"who":"ke","en":"ก่อนผมเกิด พ่อเป็นหนุ่มที่หล่อที่สุดในซอย","vi":"Trước khi có con, cha là người đẹp trai nhất phố.","kind":"note","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"stage","s":3.7,"ch":161.7,"chars":[{"who":"cha","age":31.0,"cloth":"jacket","top":"#6B4226","expr":"grin","turn":0.35,"tilt":5.0,"x":200}],"say":[{"who":"ke","en":"สาว ๆ ครึ่งหนึ่งมาฟังเพลง อีกครึ่งซื่อสัตย์กว่านั้น","vi":"Nửa số con gái tới nghe nhạc. Nửa còn lại thì thành thật.","kind":"note","x":3,"y":3,"w":44.7,"tail":"none"}]},{"bg":"room","s":2.25,"ch":151.33,"chars":[{"who":"me","age":29.0,"top":"#E9A79B","expr":"bitter","pose":"heart","turn":0.5,"x":158},{"who":"cha","age":31.0,"cloth":"shirt","top":"#F4EFE6","expr":"soft","turn":-0.4,"x":288}],"say":[{"who":"me","en":"พี่นาม ฉันท้องแล้วนะ","vi":"Anh Nam. Em có thai rồi.","x":18.6,"y":3,"w":41.8,"tail":"bc"}]},{"bg":"warm","s":3.7,"ch":161.7,"chars":[{"who":"cha","age":31.0,"cloth":"shirt","top":"#F4EFE6","expr":"shock","turn":-0.2,"tear":1.0,"x":200}],"say":[{"who":"ke","en":"เขาร้องเพลงให้คนสามร้อยคนฟังได้ แต่เช้าวันนั้นเขาหาคำไม่เจอสักคำ","vi":"Cha hát được cho ba trăm người nghe. Sáng đó, cha không tìm ra một chữ.","kind":"note","x":3,"y":3,"w":61.5,"tail":"none"}]},{"bg":"kitchen","s":2.25,"ch":151.33,"chars":[{"who":"me","age":29.0,"top":"#E9A79B","expr":"ask","turn":0.5,"x":158},{"who":"cha","age":31.0,"cloth":"shirt","top":"#F4EFE6","expr":"awk","turn":-0.4,"pose":"neck","x":288}],"say":[{"who":"me","en":"พูดอะไรหน่อยสิ","vi":"Anh nói gì đi chứ.","x":22.9,"y":3,"w":33.1,"tail":"bc"},{"who":"cha","en":"…กินข้าวหรือยัง?","vi":"…Em ăn gì chưa?","x":58,"y":3,"w":35.1,"tail":"bc"}]},{"bg":"balcony","s":4.6,"ch":165.26,"chars":[{"who":"cha","age":31.0,"cloth":"shirt","top":"#F4EFE6","expr":"moved","turn":0.3,"shake":1,"x":200}],"say":[{"who":"ke","en":"แล้วเขาก็เดินออกไปที่ระเบียง ไม่ให้แม่เห็น","vi":"Rồi cha bước ra ban công, để mẹ đừng thấy.","kind":"note","x":3,"y":3,"w":40.6,"tail":"none"}]}],"lesson":{"t":"Có người thương bằng lời. Có người thương bằng một câu hỏi về bữa cơm.","b":"Đừng vội nghĩ người im lặng là người không cảm thấy gì. Có khi cảm xúc lớn quá, đi qua không lọt cổ họng, nên nó rẽ sang một câu khác dễ nói hơn."},"hid":{"say":"“Em ăn gì chưa?”","truth":"Cha ra ban công khóc vì mừng. Suốt ba mươi năm, chỉ có chậu cây ngoài đó biết."},"todo":"Hỏi cha: “Hồi nghe tin có con, cha nói câu gì đầu tiên?” Rồi hỏi mẹ xem có đúng không.","phrases":[{"en":"ฉันท้องแล้วนะ","rom":"chǎn thɔ́ɔng lɛ́ɛo ná","vi":"Em có thai rồi","note":"<b>ท้อง<\/b> = bụng, cũng là mang thai."},{"en":"พูดอะไรหน่อยสิ","rom":"phûut à-rai nɔ̀i sì","vi":"Nói gì đi chứ","note":"<b>หน่อยสิ<\/b> = chút đi mà, giục nhẹ."},{"en":"กินข้าวหรือยัง","rom":"gin khâao rʉ̌ʉ yang","vi":"Ăn cơm chưa?","note":"<b>หรือยัง<\/b> = chưa?"}],"vs":[],"culture":["Vợ Thái thường gọi chồng là <b>พี่<\/b> (anh), y như tiếng Việt. Và câu <b>กินข้าวหรือยัง<\/b> cũng là lời chào, hỏi được mọi giờ trong ngày."],"quiz":[{"q":"Câu nào có nghĩa “Em có thai rồi”?","opts":["ฉันท้องแล้วนะ","กินข้าวหรือยัง","พูดอะไรหน่อยสิ"],"a":0,"why":"<b>ฉันท้องแล้วนะ<\/b> <i>chǎn thɔ́ɔng lɛ́ɛo ná<\/i> = Em có thai rồi"},{"q":"Câu nào có nghĩa “Nói gì đi chứ”?","opts":["พูดอะไรหน่อยสิ","ฉันท้องแล้วนะ","กินข้าวหรือยัง"],"a":0,"why":"<b>พูดอะไรหน่อยสิ<\/b> <i>phûut à-rai nɔ̀i sì<\/i> = Nói gì đi chứ"},{"q":"Câu nào có nghĩa “Ăn cơm chưa?”?","opts":["พูดอะไรหน่อยสิ","กินข้าวหรือยัง","ฉันท้องแล้วนะ"],"a":1,"why":"<b>กินข้าวหรือยัง<\/b> <i>gin khâao rʉ̌ʉ yang<\/i> = Ăn cơm chưa?"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

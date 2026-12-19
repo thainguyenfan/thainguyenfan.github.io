@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 24 · 좋은 아이디어지만… · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 24: 좋은 아이디어지만… — Nói “không” với khách cho khéo. Truyện tranh hội thoại tiếng Hàn công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-24-noi-khong-voi-khach.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-24-noi-khong-voi-khach.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-24-noi-khong-voi-khach.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-24-noi-khong-voi-khach.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-24-noi-khong-voi-khach.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-24-noi-khong-voi-khach.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 24 · Senior · Lên làm anh</span>
+    <h1 lang="ko">좋은 아이디어지만… <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Nói “không” với khách cho khéo</div>
+    <p class="lead">Mr. Park muốn thêm mười tính năng ngay trước ngày ra mắt. Nguyen không thể đồng ý, nhưng cũng không thể làm khách phật lòng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật ở công ty. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-23-su-co-ba-gio-sang.html" lang="ko">← 서비스 장애 발생!</a><a class="pill" href="bai-25-xin-tang-luong.html" lang="ko">연봉 얘기 좀 할 수 있을까요? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"park","name":"Mr. Park","role":"khách hàng Hàn Quốc","outfit":null},{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"park","expr":"happy","pose":"point","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"fold","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"park","en":"좋은 소식! 기능 열 개 더 넣고 싶어요. 오픈 전에. 다음 주 월요일까지!","vi":"Tin vui! Tôi muốn thêm mười tính năng. Trước khi ra mắt. Thứ Hai tới!","rom":"joeun sosik! gineung yeol gae deo neoko sipeoyo. opeun jeone. daeum ju woryoilkkaji!","x":2,"y":3,"w":64,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"shock","pose":"down","fx":["sweat"],"outfit":"senior","s":1.32,"y":440,"x":200}],"say":[{"who":"nguyen","en":"열 개?! 월요일까지?! 침착하자. “불가능”이라고 하지 말자.","vi":"Mười?! Trước thứ Hai?! Bình tĩnh. Đừng nói “không thể”.","kind":"think","rom":"yeol gae?! woryoilkkaji?! chimchakhaja. “bulganeung”irago haji malja.","x":22.7,"y":3,"w":54.6,"tail":"bc","script":true}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"park","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"다 좋은 아이디어입니다. 다만, 월요일까지 열 개를 모두 넣으면 품질이 걱정됩니다.","vi":"Đó là những ý tưởng hay. Tuy nhiên, tôi e là không thể thêm cả mười trước thứ Hai mà không ảnh hưởng chất lượng.","rom":"da joeun aidieoipnida. daman, woryoilkkaji yeol gaereul modu neoeumyeon pumjiri geokjeongdoepnida.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"park","en":"음. 그렇군요.","vi":"Hmm. Tôi hiểu.","rom":"eum. geureokunyo.","x":57.8,"y":39.0,"w":36.4,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"park","expr":"think","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"이렇게 하면 어떨까요? 월요일엔 예정대로 오픈하고, 가장 중요한 세 개는 2차에 넣는 거죠.","vi":"Hay thế này: mình ra mắt thứ Hai như kế hoạch, rồi thêm ba tính năng quan trọng nhất ở giai đoạn hai?","say":"이렇게 하면 어떨까요? 월요일엔 예정대로 오픈하고, 가장 중요한 세 개는 이 차에 넣는 거죠.","rom":"ireoke hamyeon eotteolkkayo? woryoiren yejeongdaero opeunhago, gajang jungyohan se gaeneun 2chae neonneun geojyo.","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"park","en":"어떤 세 개요?","vi":"Ba cái nào?","rom":"eotteon se gaeyo?","x":57.8,"y":39.0,"w":36.4,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"smile","pose":"hold","item":"notebook","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"park","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"그건 부장님이 정해 주세요. 목록을 같이 보시죠.","vi":"Cái đó tuỳ anh. Mình cùng xem danh sách nhé.","rom":"geugeon bujangnimi jeonghae juseyo. mokrogeul gati bosijyo.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"park","en":"좋아요. 솔직하게 말해 줘서 고마워요.","vi":"Được. Tôi trân trọng sự thẳng thắn của cậu.","rom":"joayo. soljikhage malhae jwoseo gomawoyo.","x":43.3,"y":26.3,"w":54.7,"tail":"bc"}]},{"bg":"office","chars":[{"who":"thao","expr":"laugh","pose":"hold","item":"tablet","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"proud","pose":"fold","fx":["sparkle"],"outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"thao","en":"거절했는데 고맙다는 말을 들었네요. 어떻게 한 거예요?","vi":"Em từ chối, mà khách còn cảm ơn. Sao em làm được vậy?","rom":"geojeolhaetneunde gomapdaneun mareul deureotneyo. eotteoke han geoyeyo?","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"nguyen","en":"“네, 나중에요”라고 했죠.","vi":"Em nói “có, nhưng để sau”.","rom":"“ne, najungeyo”rago haetjyo.","x":56.5,"y":3,"w":38.9,"tail":"bc"}]}],"phrases":[{"en":"다만, …","vi":"Có điều…","note":"Mở đầu ý phản đối một cách nhẹ nhàng.","rom":"daman, …"},{"en":"품질이 걱정됩니다.","vi":"Tôi lo về chất lượng.","note":"Lý do vì lợi ích của khách.","rom":"pumjiri geokjeongdoepnida."},{"en":"이렇게 하면 어떨까요?","vi":"Làm thế này thì sao ạ?","note":"Đề xuất phương án khác.","rom":"ireoke hamyeon eotteolkkayo?"},{"en":"2차","vi":"giai đoạn 2","note":"<b>1차, 2차<\/b> = đợt 1, đợt 2.","rom":"2cha"},{"en":"솔직하게 말해 줘서 고마워요.","vi":"Cảm ơn đã nói thẳng.","note":"Lời ghi nhận sự trung thực.","rom":"soljikhage malhae jwoseo gomawoyo."}],"vs":[],"culture":["Người Hàn ít khi nói thẳng “안 돼요” (không được) với khách. Họ dùng <b>어려울 것 같습니다<\/b> (e là khó), <b>검토해 보겠습니다<\/b> (chúng tôi sẽ xem xét). Hiểu đúng: “검토해 보겠습니다” nhiều khi nghĩa là… không."],"quiz":[{"q":"Câu nào có nghĩa “Có điều…”?","opts":["2차","솔직하게 말해 줘서 고마워요.","다만, …"],"a":2,"why":"<b>다만, …<\/b> <i>daman, …<\/i> = Có điều…"},{"q":"Câu nào có nghĩa “Tôi lo về chất lượng.”?","opts":["솔직하게 말해 줘서 고마워요.","품질이 걱정됩니다.","2차"],"a":1,"why":"<b>품질이 걱정됩니다.<\/b> <i>pumjiri geokjeongdoepnida.<\/i> = Tôi lo về chất lượng."},{"q":"Câu nào có nghĩa “Làm thế này thì sao ạ?”?","opts":["이렇게 하면 어떨까요?","품질이 걱정됩니다.","다만, …"],"a":0,"why":"<b>이렇게 하면 어떨까요?<\/b> <i>ireoke hamyeon eotteolkkayo?<\/i> = Làm thế này thì sao ạ?"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

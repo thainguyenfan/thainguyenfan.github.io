@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 2 · Ada kendala? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 2: Ada kendala? — Họp đứng buổi sáng. Truyện tranh hội thoại tiếng Indonesia công sở về dân IT Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-02-hop-dung-buoi-sang.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-02-hop-dung-buoi-sang.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-02-hop-dung-buoi-sang.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-02-hop-dung-buoi-sang.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-02-hop-dung-buoi-sang.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-02-hop-dung-buoi-sang.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 2 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="id">Ada kendala? <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Họp đứng buổi sáng</div>
+    <p class="lead">Họp đứng mười lăm phút mỗi sáng: hôm qua làm gì, hôm nay làm gì, có vướng gì không. Nguyen chuẩn bị kỹ lắm… kỹ quá mức cần thiết.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật ở kantor. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-01-ngay-dau-di-lam.html" lang="id">← Selamat bergabung!</a><a class="pill" href="bai-03-ba-tieng-va-dau-cham-phay.html" lang="id">Lagi sibuk nggak? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"bug","name":"Bug","role":"con bug","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"tuan","expr":"talk","pose":"point","item":"mug","s":0.95,"y":380,"x":104},{"who":"linh","expr":"smile","pose":"down","s":0.95,"y":380,"x":200},{"who":"nguyen","expr":"smile","pose":"fold","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"Pagi semua! Stand-up singkat ya. Linh duluan.","vi":"Chào buổi sáng cả nhà! Họp đứng nhanh nhé. Linh nói trước đi.","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"linh","en":"Kemarin aku tes halaman login. Hari ini tes pendaftaran. Nggak ada kendala.","vi":"Hôm qua mình test trang đăng nhập. Hôm nay test đăng ký. Không vướng gì.","x":18.0,"y":26.3,"w":64,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","fx":["sparkle"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"paper","text":"1/12","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"Oke! Kemarin, jam 8.05, aku nyalain laptop. Jam 8.07, aku baca README. Jam 8.12…","vi":"Dạ! Hôm qua, lúc 8 giờ 5, em mở laptop. 8 giờ 7, em đọc README. 8 giờ 12…","say":"Oke! Kemarin, jam delapan lewat lima, aku nyalain laptop. Jam delapan lewat tujuh, aku baca ridmi. Jam delapan lewat dua belas…","x":22.6,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"tuan","expr":"sleepy","pose":"down","item":"mug","fx":["zzz"],"s":0.95,"y":380,"x":104},{"who":"linh","expr":"deadpan","pose":"fold","s":0.95,"y":380,"x":250,"flip":true},{"who":"thao","expr":"deadpan","pose":"hold","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"linh","en":"Halaman 1 dari 12…","vi":"Trang 1 trên 12…","kind":"small","say":"Halaman satu dari dua belas…","x":44.6,"y":3,"w":35.8,"tail":"bc"},{"who":"thao","en":"Dia masih cerita soal kemarin?","vi":"Cậu ấy vẫn đang kể hôm qua à?","kind":"small","x":62.7,"y":21.4,"w":35.3,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"tuan","expr":"talk","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"worried","pose":"fold","fx":["sweat"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"Nguyen, singkat aja. Udah ngerjain apa, mau ngerjain apa, ada kendala atau nggak?","vi":"Nguyen, nói ngắn thôi em. Đã làm gì, sắp làm gì, có vướng gì không?","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"nguyen","en":"Siap, Mas. Maaf!","vi":"Dạ em hiểu rồi. Xin lỗi anh!","x":55.9,"y":39.0,"w":40.2,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"proud","pose":"down","s":1.32,"y":440,"x":200}],"say":[{"who":"nguyen","en":"Kemarin: benerin satu bug. Hari ini: benerin bug lain. Kendala: bug itu.","vi":"Hôm qua: sửa một con bug. Hôm nay: sửa con bug khác. Vướng: chính con bug đó.","x":18.1,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"tuan","expr":"laugh","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":200},{"who":"nguyen","expr":"happy","pose":"fold","s":0.95,"y":380,"x":304,"flip":true},{"who":"bug","expr":"sly","x":360.0,"y":256.0,"s":0.7,"flip":true}],"say":[{"who":"tuan","en":"Sempurna. Soal bug-nya kita bahas terpisah.","vi":"Hoàn hảo. Chuyện con bug mình bàn riêng sau.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"bug","en":"Hehe!","vi":"Hí hí!","kind":"sfx","x":84.0,"y":54.6,"tail":"none","script":true}]}],"phrases":[{"en":"Stand-up singkat ya.","vi":"Họp đứng nhanh nhé.","note":"Dân IT Indonesia dùng nguyên từ tiếng Anh."},{"en":"Nggak ada kendala.","vi":"Không có vướng mắc.","note":"<b>kendala<\/b> = trở ngại. <b>nggak<\/b> = <i>tidak<\/i> (văn nói)."},{"en":"Singkat aja.","vi":"Ngắn gọn thôi.","note":"Nhắc khéo khi ai đó kể dài."},{"en":"Siap!","vi":"Rõ! / Sẵn sàng!","note":"Câu nhận việc cực phổ biến ở văn phòng Indonesia."},{"en":"Kita bahas terpisah.","vi":"Mình bàn riêng sau.","note":"<b>terpisah<\/b> = riêng ra."}],"vs":[],"culture":["“<b>Siap!<\/b>” (sẵn sàng) là câu trả lời quen thuộc nhất khi nhận việc ở Indonesia, gốc từ cách nói trong quân đội. Kèm chữ <b>Mas/Mbak/Pak<\/b> phía sau cho lịch sự: <i>Siap, Pak!<\/i>"],"quiz":[{"q":"Câu nào có nghĩa “Họp đứng nhanh nhé.”?","opts":["Stand-up singkat ya.","Kita bahas terpisah.","Nggak ada kendala."],"a":0,"why":"<b>Stand-up singkat ya.<\/b> = Họp đứng nhanh nhé."},{"q":"Câu nào có nghĩa “Không có vướng mắc.”?","opts":["Kita bahas terpisah.","Nggak ada kendala.","Stand-up singkat ya."],"a":1,"why":"<b>Nggak ada kendala.<\/b> = Không có vướng mắc."},{"q":"Câu nào có nghĩa “Ngắn gọn thôi.”?","opts":["Singkat aja.","Stand-up singkat ya.","Nggak ada kendala."],"a":0,"why":"<b>Singkat aja.<\/b> = Ngắn gọn thôi."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

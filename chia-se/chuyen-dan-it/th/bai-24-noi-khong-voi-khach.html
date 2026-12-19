@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 24 · ไอเดียดีนะครับ แต่… · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 24: ไอเดียดีนะครับ แต่… — Nói “không” với khách cho khéo. Truyện tranh hội thoại tiếng Thái công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-24-noi-khong-voi-khach.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-24-noi-khong-voi-khach.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-24-noi-khong-voi-khach.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-24-noi-khong-voi-khach.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-24-noi-khong-voi-khach.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-24-noi-khong-voi-khach.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 24 · Senior · Lên làm anh</span>
+    <h1 lang="th">ไอเดียดีนะครับ แต่… <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Nói “không” với khách cho khéo</div>
+    <p class="lead">Mr. Park muốn thêm mười tính năng ngay trước ngày ra mắt. Nguyen không thể đồng ý, nhưng cũng không thể làm khách phật lòng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật ở công ty. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-23-su-co-ba-gio-sang.html" lang="th">← ระบบล่ม!</a><a class="pill" href="bai-25-xin-tang-luong.html" lang="th">ขอคุยเรื่องเงินเดือนหน่อย →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"park","name":"Mr. Park","role":"khách hàng Hàn Quốc","outfit":null},{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"park","expr":"happy","pose":"point","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"fold","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"park","en":"ข่าวดี! ผมอยากได้อีกสิบฟีเจอร์ ก่อนเปิดตัว วันจันทร์หน้า!","vi":"Tin vui! Tôi muốn thêm mười tính năng. Trước khi ra mắt. Thứ Hai tới!","x":2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"shock","pose":"down","fx":["sweat"],"outfit":"senior","s":1.32,"y":440,"x":200}],"say":[{"who":"nguyen","en":"สิบ?! วันจันทร์?! ใจเย็น อย่าพูดว่า “เป็นไปไม่ได้”","vi":"Mười?! Trước thứ Hai?! Bình tĩnh. Đừng nói “không thể”.","kind":"think","x":22.7,"y":3,"w":54.6,"tail":"bc","script":true}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"park","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"ไอเดียดีทั้งนั้นเลยครับ แต่ต้องขออภัยจริง ๆ เราไม่สามารถเพิ่มสิบฟีเจอร์ก่อนวันจันทร์ได้โดยไม่กระทบคุณภาพครับ","vi":"Đó là những ý tưởng hay. Tuy nhiên, tôi e là không thể thêm cả mười trước thứ Hai mà không ảnh hưởng chất lượng.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"park","en":"อืม ผมเข้าใจ","vi":"Hmm. Tôi hiểu.","x":68.6,"y":3,"w":29.4,"tail":"bl"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"park","expr":"think","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"ถ้าแบบนี้ดีไหมครับ เปิดตัววันจันทร์ตามแผน แล้วสามฟีเจอร์ที่สำคัญที่สุดไว้เฟสสอง?","vi":"Hay thế này: mình ra mắt thứ Hai như kế hoạch, rồi thêm ba tính năng quan trọng nhất ở giai đoạn hai?","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"park","en":"สามตัวไหนล่ะ?","vi":"Ba cái nào?","x":66.6,"y":3,"w":31.4,"tail":"bl"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"smile","pose":"hold","item":"notebook","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"park","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"ให้คุณปาร์คเป็นคนเลือกครับ เรามาดูรายการด้วยกัน","vi":"Cái đó tuỳ anh. Mình cùng xem danh sách nhé.","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"park","en":"โอเค ผมชอบที่คุณพูดตรง ๆ","vi":"Được. Tôi trân trọng sự thẳng thắn của cậu.","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"office","chars":[{"who":"thao","expr":"laugh","pose":"hold","item":"tablet","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"proud","pose":"fold","fx":["sparkle"],"outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"thao","en":"ปฏิเสธเขาแล้วเขายังขอบคุณอีก ทำได้ยังไง?","vi":"Em từ chối, mà khách còn cảm ơn. Sao em làm được vậy?","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"nguyen","en":"ผมบอกว่า “ได้ แต่ทีหลัง” ครับ","vi":"Em nói “có, nhưng để sau”.","x":57.7,"y":3,"w":36.6,"tail":"bc"}]}],"phrases":[{"en":"ต้องขออภัยจริง ๆ","rom":"tɔ̂ng khɔ̌ɔ à-phai jing jing","vi":"Thật lòng xin lỗi","note":"Lời từ chối mềm, trang trọng."},{"en":"โดยไม่กระทบคุณภาพ","rom":"dooi mâi krà-thóp khun-ná-phâap","vi":"mà không ảnh hưởng chất lượng","note":"Lý do vì lợi ích khách."},{"en":"ถ้าแบบนี้ดีไหม?","rom":"thâa bɛ̀ɛp níi dii mǎi?","vi":"Thế này có được không?","note":"Đề xuất phương án khác."},{"en":"เฟสสอง","rom":"fées sɔ̌ɔng","vi":"giai đoạn hai","note":"Cách nói “để sau” chuyên nghiệp."},{"en":"พูดตรง ๆ","rom":"phûut trong trong","vi":"nói thẳng","note":"<i>ผมชอบที่คุณพูดตรง ๆ<\/i>."}],"vs":[],"culture":["Người Thái rất ngại nói <b>ไม่<\/b> (không) thẳng thừng vì sợ mất lòng (<b>เกรงใจ<\/b>). Thay vào đó họ nói “<b>ขอคิดดูก่อน<\/b>” (để suy nghĩ đã). Kèm một phương án cụ thể giúp lời từ chối nghe như lời hợp tác."],"quiz":[{"q":"Câu nào có nghĩa “Thật lòng xin lỗi”?","opts":["เฟสสอง","พูดตรง ๆ","ต้องขออภัยจริง ๆ"],"a":2,"why":"<b>ต้องขออภัยจริง ๆ<\/b> <i>tɔ̂ng khɔ̌ɔ à-phai jing jing<\/i> = Thật lòng xin lỗi"},{"q":"Câu nào có nghĩa “mà không ảnh hưởng chất lượng”?","opts":["พูดตรง ๆ","โดยไม่กระทบคุณภาพ","เฟสสอง"],"a":1,"why":"<b>โดยไม่กระทบคุณภาพ<\/b> <i>dooi mâi krà-thóp khun-ná-phâap<\/i> = mà không ảnh hưởng chất lượng"},{"q":"Câu nào có nghĩa “Thế này có được không?”?","opts":["ถ้าแบบนี้ดีไหม?","โดยไม่กระทบคุณภาพ","ต้องขออภัยจริง ๆ"],"a":0,"why":"<b>ถ้าแบบนี้ดีไหม?<\/b> <i>thâa bɛ̀ɛp níi dii mǎi?<\/i> = Thế này có được không?"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

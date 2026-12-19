@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 12 · Biar jelas ya… · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 12: Biar jelas ya… — Hỏi lại cho chắc. Truyện tranh hội thoại tiếng Indonesia công sở về dân IT Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-12-hoi-lai-yeu-cau.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-12-hoi-lai-yeu-cau.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-12-hoi-lai-yeu-cau.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-12-hoi-lai-yeu-cau.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-12-hoi-lai-yeu-cau.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-12-hoi-lai-yeu-cau.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 12 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="id">Biar jelas ya… <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Hỏi lại cho chắc</div>
+    <p class="lead">Khách hàng Mr. Park muốn logo “to hơn nhưng nhỏ hơn”. Nguyen học cách hỏi lại thật khéo để hiểu khách thật sự muốn gì.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật ở kantor. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-11-uoc-luong-bao-lau.html" lang="id">← Butuh berapa lama?</a><a class="pill" href="bai-13-xin-them-thoi-gian.html" lang="id">Deadline-nya bisa diundur? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"park","name":"Mr. Park","role":"khách hàng Hàn Quốc","outfit":null},{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"park","expr":"talk","pose":"point","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"hold","item":"notebook","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"park","en":"Saya mau logonya lebih besar. Tapi juga lebih kecil. Dan bikin lebih “nendang”!","vi":"Tôi muốn logo to hơn. Nhưng cũng nhỏ hơn. Và làm nó nổi bật lên!","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"nguyen","en":"…Lebih besar dan lebih kecil?","vi":"…Vừa to vừa nhỏ?","kind":"small","x":58.4,"y":3,"w":35.3,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"think","fx":["q"],"s":1.32,"y":440,"x":200}],"say":[{"who":"nguyen","en":"Jangan panik. Tanya aja.","vi":"Đừng hoảng. Hỏi lại.","kind":"think","x":32.4,"y":3,"w":35.3,"tail":"bc","script":true}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"fold","s":0.95,"y":380,"x":104},{"who":"park","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Biar jelas, Pak, maksudnya lebih besar di desktop dan lebih kecil di HP?","vi":"Cho tôi hỏi lại cho rõ, ý anh là to hơn trên máy tính và nhỏ hơn trên điện thoại?","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"park","en":"Hmm… iya! Betul sekali!","vi":"Hmm… đúng! Chính xác!","x":57.7,"y":32.7,"w":36.6,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"park","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Terus “nendang” itu, bisa lebih spesifik, Pak? Warnanya lebih cerah?","vi":"Còn “nổi bật”, anh nói cụ thể hơn được không? Màu sáng hơn?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"park","en":"Iya, lebih merah. Kayak kimchi!","vi":"Đúng, đỏ hơn. Như kim chi!","x":52.3,"y":32.7,"w":45.7,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"smile","pose":"hold","item":"notebook","s":0.95,"y":380,"x":104},{"who":"park","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Saya pastikan saya paham ya: besar di desktop, kecil di HP, lebih merah. Betul, Pak?","vi":"Để tôi chắc mình hiểu đúng: to hơn trên máy tính, nhỏ hơn trên điện thoại, đỏ hơn. Đúng không ạ?","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"park","en":"Sempurna! Kamu lebih ngerti saya daripada istri saya.","vi":"Tuyệt! Cậu hiểu tôi hơn cả vợ tôi.","x":47.8,"y":39.0,"w":50.2,"tail":"bc"}]},{"bg":"office","chars":[{"who":"thao","expr":"laugh","pose":"hold","item":"tablet","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"proud","pose":"down","fx":["sparkle"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"thao","en":"Bagus! Nanti aku kirim email ringkasan ke beliau, biar ada hitam di atas putih.","vi":"Giỏi lắm! Chị gửi anh ấy email tóm tắt để có giấy trắng mực đen.","x":2,"y":3,"w":54.7,"tail":"bc"}]}],"phrases":[{"en":"Biar jelas, maksudnya…?","vi":"Cho rõ, ý anh là…?","note":"Hỏi lại khi yêu cầu mơ hồ."},{"en":"Bisa lebih spesifik?","vi":"Có thể cụ thể hơn không?","note":"Lịch sự với khách."},{"en":"Saya pastikan saya paham ya.","vi":"Để tôi chắc mình hiểu đúng.","note":"Rồi nhắc lại ý chính."},{"en":"Betul sekali!","vi":"Chính xác!","note":"Đồng ý hoàn toàn."},{"en":"Hitam di atas putih","vi":"giấy trắng mực đen","note":"Thành ngữ y hệt tiếng Việt!"}],"vs":[],"culture":["Với khách hàng, người Indonesia dùng <b>saya<\/b> (tôi) và gọi khách là <b>Bapak/Ibu<\/b>, gọi người vắng mặt bằng <b>beliau<\/b> (ngài ấy) để tỏ kính trọng. Thành ngữ “hitam di atas putih” giống hệt “giấy trắng mực đen” của Việt Nam."],"quiz":[{"q":"Câu nào có nghĩa “Cho rõ, ý anh là…?”?","opts":["Betul sekali!","Biar jelas, maksudnya…?","Bisa lebih spesifik?"],"a":1,"why":"<b>Biar jelas, maksudnya…?<\/b> = Cho rõ, ý anh là…?"},{"q":"Câu nào có nghĩa “Có thể cụ thể hơn không?”?","opts":["Saya pastikan saya paham ya.","Bisa lebih spesifik?","Betul sekali!"],"a":1,"why":"<b>Bisa lebih spesifik?<\/b> = Có thể cụ thể hơn không?"},{"q":"Câu nào có nghĩa “Để tôi chắc mình hiểu đúng.”?","opts":["Saya pastikan saya paham ya.","Betul sekali!","Hitam di atas putih"],"a":0,"why":"<b>Saya pastikan saya paham ya.<\/b> = Để tôi chắc mình hiểu đúng."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

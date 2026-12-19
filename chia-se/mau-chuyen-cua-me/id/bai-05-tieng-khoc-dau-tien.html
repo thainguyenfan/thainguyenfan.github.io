@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 5 · Tangis pertama · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 5: Tangis pertama — Tiếng khóc đầu tiên. Truyện tranh hội thoại tiếng Indonesia về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-05-tieng-khoc-dau-tien.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-05-tieng-khoc-dau-tien.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-05-tieng-khoc-dau-tien.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-05-tieng-khoc-dau-tien.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-05-tieng-khoc-dau-tien.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-05-tieng-khoc-dau-tien.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 5 · Đẻ đau · 5 giờ 12 phút sáng · Bin chào đời</span>
+    <h1 lang="id">Tangis pertama <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Tiếng khóc đầu tiên</div>
+    <p class="lead">Có một tiếng khóc mà cả đời mẹ nghe xong chỉ muốn cười.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-04-muoi-bon-tieng.html" lang="id">← Empat belas jam</a><a class="pill" href="bai-06-khong-ai-hoi-me.html" lang="id">Nggak ada yang nanya aku →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bo","name":"Bố","role":"tên Nam","age":32.0},{"who":"nurse","name":"Cô hộ sinh","role":"","age":34.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":30.0}],"panels":[{"bg":"corridor","s":2.25,"ch":114,"chars":[{"who":"bo","age":32.0,"expr":"shock","pose":"hearts","turn":0.2,"tear":1.0,"x":200}],"say":[{"who":"bin","en":"Oeee!","vi":"Oa oa!","kind":"sfx","x":57.0,"y":21.9,"tail":"none","script":true}]},{"bg":"hospital","s":2.25,"ch":130.4,"chars":[{"who":"nurse","age":34.0,"expr":"smile","pose":"cradle","wrap":"#E8F0F4","bexpr":"wail","x":158,"turn":0.42}],"say":[{"who":"nurse","en":"Laki-laki! Tiga koma dua kilo, suaranya kencang.","vi":"Con trai nha! Ba ký hai, la to lắm.","x":7.5,"y":3,"w":64,"tail":"bc"}]},{"bg":"hospital","s":3.7,"ch":144.35,"chars":[{"who":"me","age":30.0,"top":"#CFE0E4","cloth":"gown","style":"messy","expr":"joy","turn":-0.35,"tilt":-8.0,"x":200}],"say":[{"who":"me","en":"Empat belas jam sakit. Hilang. Sumpah, kayak keluar sendiri dari kamar.","vi":"Mười bốn tiếng đau. Biến mất. Thề là nó bước ra khỏi phòng luôn.","kind":"note","x":3,"y":3,"w":77.9,"tail":"none"}]},{"bg":"hospital","s":3.0,"ch":142.3,"chars":[{"who":"me","age":30.0,"top":"#CFE0E4","cloth":"gown","style":"messy","expr":"joy","pose":"cradle","turn":-0.5,"tilt":-10.0,"nod":0.6,"wrap":"#E8F0F4","mc":4.0,"x":200}],"say":[{"who":"me","en":"Hai. Aku mamamu. Mama juga baru pertama kali.","vi":"Chào con. Mẹ là mẹ của con. Mẹ mới làm lần đầu.","x":16.1,"y":3,"w":64,"tail":"bc"}]},{"bg":"warm","s":2.25,"ch":114,"chars":[{"who":"art","name":"finger","x":190.0,"y":170.0,"s":1.0,"age":30.0}],"say":[{"who":"me","en":"Dia cuma pegang satu jari. Tapi seluruh diriku ikut terpegang.","vi":"Con chỉ nắm một ngón tay. Mà giữ trọn cả đời mẹ.","kind":"note","x":3,"y":3,"w":68.9,"tail":"none"}]},{"bg":"dawn","s":2.25,"ch":140.4,"chars":[{"who":"bo","age":32.0,"expr":"joy","over":1,"rh":"250:289.4","tilt":10.0,"x":112,"turn":0.42},{"who":"me","age":30.0,"top":"#CFE0E4","cloth":"gown","style":"messy","expr":"tender","pose":"cradle","turn":-0.4,"tilt":-8.0,"nod":0.5,"wrap":"#E8F0F4","x":242}],"say":[{"who":"bo","en":"Hidungnya mirip kamu.","vi":"Con giống cái mũi của em.","x":11.4,"y":3,"w":36.1,"tail":"bc"},{"who":"me","en":"Suaranya mirip kamu.","vi":"Còn cái miệng la thì giống anh.","x":50,"y":3,"w":33.7,"tail":"bl"}]}],"lesson":{"t":"Không ai sinh ra đã biết làm mẹ.","b":"Ngày con chào đời cũng là ngày một người mẹ chào đời. Mẹ cũng mới, cũng vụng, cũng sợ. Khi nghĩ lại những lần mẹ sai, mình nhớ giùm: đó cũng là lần đầu của mẹ."},"todo":"Viết cho mẹ một dòng: “Mẹ làm lần đầu mà mẹ làm tốt lắm.”","phrases":[{"en":"Mama juga baru pertama kali.","vi":"Mẹ cũng mới lần đầu.","note":"<b>baru<\/b> = mới, <b>pertama kali<\/b> = lần đầu."},{"en":"Hidungnya mirip kamu.","vi":"Mũi nó giống em.","note":"<b>mirip<\/b> = giống."},{"en":"Sumpah!","vi":"Thề luôn!","note":"Nhấn mạnh trong văn nói."}],"vs":[],"culture":["Với người Hồi giáo Indonesia, người cha đọc khẽ lời <b>azan<\/b> vào tai em bé vừa sinh. Ngày thứ bảy có lễ <b>akikah<\/b>, cắt tóc và đặt tên."],"quiz":[{"q":"Câu nào có nghĩa “Mẹ cũng mới lần đầu.”?","opts":["Sumpah!","Hidungnya mirip kamu.","Mama juga baru pertama kali."],"a":2,"why":"<b>Mama juga baru pertama kali.<\/b> = Mẹ cũng mới lần đầu."},{"q":"Câu nào có nghĩa “Mũi nó giống em.”?","opts":["Sumpah!","Hidungnya mirip kamu.","Mama juga baru pertama kali."],"a":1,"why":"<b>Hidungnya mirip kamu.<\/b> = Mũi nó giống em."},{"q":"Câu nào có nghĩa “Thề luôn!”?","opts":["Hidungnya mirip kamu.","Mama juga baru pertama kali.","Sumpah!"],"a":2,"why":"<b>Sumpah!<\/b> = Thề luôn!"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

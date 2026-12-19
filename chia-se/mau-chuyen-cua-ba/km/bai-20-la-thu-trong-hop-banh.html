@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 20 · សំបុត្រក្នុងកំប៉ុងនំ · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 20: សំបុត្រក្នុងកំប៉ុងនំ — Lá thư trong hộp bánh. Truyện tranh hội thoại tiếng Khmer về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#km"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-20-la-thu-trong-hop-banh.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-20-la-thu-trong-hop-banh.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-20-la-thu-trong-hop-banh.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-20-la-thu-trong-hop-banh.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-20-la-thu-trong-hop-banh.html" aria-current="page" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-20-la-thu-trong-hop-banh.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 20 · Bà tuổi mười sáu</span>
+    <h1 lang="km">សំបុត្រក្នុងកំប៉ុងនំ <span class="lvl" lang="vi">Tiếng Khmer</span></h1>
+    <div class="vi-title">Lá thư trong hộp bánh</div>
+    <p class="lead">Na mở hộp bánh bơ, mong gặp bánh. Trong đó là kim chỉ, như mọi nhà. Nhưng dưới đáy còn một lá thư.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Campuchia nói thật trong gia đình. Có phiên âm, bấm loa để nghe (nếu máy có giọng Khmer).</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-19-co-gai-trong-guong.html" lang="km">← ក្មេងស្រីក្នុងកញ្ចក់</a><a class="pill" href="bai-21-tron-ngu-trua.html" lang="km">លួចទៅមើលកុន →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"km","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"na","name":"Na","role":"cháu gái, 4 tuổi","age":4},{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"bin","name":"Bin","role":"cháu trai, 11 tuổi","age":11},{"who":"long","name":"Anh Long","role":"ông ngoại hồi trẻ"},{"who":"mai","name":"Mai (bà ngoại)","role":"16 tuổi"}],"panels":[{"bg":"living","chars":[{"who":"na","expr":"happy","pose":"up","age":4,"s":0.7,"y":294,"x":105},{"who":"prop","name":"tin","x":215.0,"y":292.0,"s":1}],"say":[{"who":"na","en":"នំ!","vi":"Bánh quy!","x":19.2,"y":3,"w":14.1,"tail":"bc"}]},{"bg":"living","chars":[{"who":"na","expr":"teary","pose":"down","age":4,"s":0.7,"y":294,"x":105},{"who":"prop","name":"tin","x":190.0,"y":292.0,"s":1},{"who":"prop","name":"sewing","x":260.0,"y":292.0,"s":1},{"who":"ngoai","expr":"laugh","pose":"down","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"na","en":"យាយ កំប៉ុងនេះកុហក។","vi":"Bà ơi, cái hộp này nói dối.","x":5.2,"y":3,"w":42.1,"tail":"bc"},{"who":"ngoai","en":"កុហកទាំងអស់ហើយចៅ។ គ្មានលើកលែងទេ។","vi":"Hộp nào cũng vậy đó con. Không chừa cái nào.","x":52.3,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"living","chars":[{"who":"bin","expr":"sly","pose":"hold","age":11,"s":0.915,"y":371,"x":105},{"who":"prop","name":"letter","x":190.0,"y":190.0,"s":1},{"who":"ngoai","expr":"shock","pose":"up","fx":["blush"],"s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"bin","en":"“ជូនចំពោះម៉ៃ ព្រោះតែស្នាមញញឹមរបស់អ្នក ខ្ញុំជិះកង់បុកដើមឈើ។” ឡុងជាអ្នកណា?!","vi":"“Mai thân mến, vì nụ cười của Mai mà tôi đạp xe tông vô gốc cây.” Long là ai?!","x":2,"y":3,"w":57.7,"tail":"bc"}]},{"bg":"old-river","chars":[{"who":"long","expr":"shock","pose":"up","fx":["stars"],"x":250.0,"y":366.0,"s":0.95,"flip":true},{"who":"prop","name":"bike","x":320.0,"y":292.0,"s":1},{"who":"mai","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"ngoai","en":"គាត់កំពុងមើលខ្ញុំ។ ដើមឈើមិនបានមើលគាត់ទេ។","vi":"Ổng mải nhìn tôi. Còn cái cây thì đâu có nhìn ổng.","kind":"note","x":3,"y":6,"w":43.2,"tail":"none"}]},{"bg":"old-river","chars":[{"who":"long","expr":"worried","pose":"hold","fx":["blush"],"s":1.32,"y":424,"x":262,"flip":true}],"say":[{"who":"long","en":"ខ្ញុំ អឺ… សរសេរអ្វីមួយជូនអ្នក។ កុំទាន់អានឥឡូវណា។","vi":"Tôi, ờ… tôi có viết cho Mai cái này. Đừng đọc bây giờ nha.","x":35.9,"y":60,"w":59.3,"tail":"tc"}]},{"bg":"living","chars":[{"who":"ngoai","expr":"love","pose":"hold","s":0.95,"y":362,"x":200},{"who":"prop","name":"letter","x":245.0,"y":210.0,"s":1},{"who":"na","expr":"love","pose":"down","age":4,"s":0.7,"y":294,"x":105}],"say":[{"who":"na","en":"ចុះយាយសរសេរតបទេ?","vi":"Bà có viết trả lời không?","x":5.2,"y":3,"w":42.1,"tail":"bc"},{"who":"ngoai","en":"តែមួយឃ្លា៖ “ដើរមើលផ្លូវផង។” តែយាយនៅតែរៀបការជាមួយគាត់។","vi":"Có một câu thôi: “Đi đứng ngó đường giùm cái.” Rồi bà cũng lấy ổng.","say":"តែមួយឃ្លា ដើរមើលផ្លូវផង។ តែយាយនៅតែរៀបការជាមួយគាត់។","x":47.0,"y":61,"w":51.0,"tail":"tl"}]}],"phrases":[{"en":"កុហក","rom":"kohok","vi":"nói dối","note":"Cùng gốc với <b>โกหก<\/b> (koo-hòk) của Thái."},{"en":"ព្រោះតែ","rom":"proh tae","vi":"chỉ vì, tại vì","note":"Đổ lỗi ngọt ngào cho nụ cười."},{"en":"ដើរមើលផ្លូវផង","rom":"daer meul phlov phong","vi":"Đi đứng ngó đường giùm","note":"<b>ផង<\/b> = với, giùm."}],"vs":[],"culture":["Mối tình đầu là <b>ស្នេហាដំបូង<\/b>. Ngày xưa trai gái Khmer gặp nhau dịp <b>ចូលឆ្នាំខ្មែរ<\/b> (Tết Khmer tháng Tư), chơi ném khăn <b>ចោលឈូង<\/b>."],"quiz":[{"q":"Câu nào có nghĩa “nói dối”?","opts":["កុហក","ព្រោះតែ","ដើរមើលផ្លូវផង"],"a":0,"why":"<b>កុហក<\/b> <i>kohok<\/i> = nói dối"},{"q":"Câu nào có nghĩa “chỉ vì, tại vì”?","opts":["ដើរមើលផ្លូវផង","កុហក","ព្រោះតែ"],"a":2,"why":"<b>ព្រោះតែ<\/b> <i>proh tae<\/i> = chỉ vì, tại vì"},{"q":"Câu nào có nghĩa “Đi đứng ngó đường giùm”?","opts":["ព្រោះតែ","ដើរមើលផ្លូវផង","កុហក"],"a":1,"why":"<b>ដើរមើលផ្លូវផង<\/b> <i>daer meul phlov phong<\/i> = Đi đứng ngó đường giùm"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

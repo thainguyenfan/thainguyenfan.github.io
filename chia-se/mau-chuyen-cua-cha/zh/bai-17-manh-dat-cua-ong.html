@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 17 · 爷爷的地 · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 17: 爷爷的地 — Mảnh đất của ông nội. Truyện tranh hội thoại tiếng Hoa (phổ thông) về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-17-manh-dat-cua-ong.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-17-manh-dat-cua-ong.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-17-manh-dat-cua-ong.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-17-manh-dat-cua-ong.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-17-manh-dat-cua-ong.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-17-manh-dat-cua-ong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 17 · Tiễn con · Bin 18 tuổi, đậu đại học · cha 50 tuổi</span>
+    <h1 lang="zh-CN">爷爷的地 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Mảnh đất của ông nội</div>
+    <p class="lead">Con đậu đại học ở thành phố. Học phí bằng hai năm lương của cha. Cha nói: “Soạn đồ đi.”</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-16-tam-muoi-cay-so.html" lang="zh-CN">← 八十公里</a><a class="pill" href="bai-18-chiec-xe-sau-xe-do.html" lang="zh-CN">客车后面的摩托车 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bin","name":"Bin","role":"con trai","age":18.0},{"who":"cha","name":"Cha","role":"tên Nam","age":50.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":48.0}],"panels":[{"bg":"room","s":1.9,"ch":142.21,"chars":[{"who":"bin","age":18.0,"top":"#F0C45C","expr":"worried","pose":"offer","turn":0.5,"x":158},{"who":"prop","name":"letter","x":200.0,"y":206.0,"s":0.8},{"who":"cha","age":50.0,"top":"#5A6B78","expr":"stern","turn":-0.5,"gy":0.3,"x":288}],"say":[{"who":"bin","en":"我考上了。可是学费……","vi":"Con đậu rồi. Mà học phí, cha ơi…","rom":"wǒ kǎo shàng le. kě shì xué fèi……","x":22.6,"y":3,"w":33.7,"tail":"bc"},{"who":"cha","en":"收拾行李。","vi":"Soạn đồ đi.","rom":"shōu shí xíng lǐ.","x":58,"y":3,"w":29.9,"tail":"bc"}]},{"bg":"field","s":1.4,"ch":108.29,"chars":[{"who":"cha","age":50.0,"top":"#5A6B78","back":1,"x":200,"turn":0.18}],"say":[{"who":"ke","en":"他回了一天乡下。","vi":"Cha về quê một ngày.","kind":"note","rom":"tā huí le yī tiān xiāng xià.","x":3,"y":3,"w":34.6,"tail":"none"}]},{"bg":"dusk","s":2.25,"ch":114,"chars":[{"who":"art","name":"palm","x":200.0,"y":186.0,"s":1.05,"soil":1.0}],"say":[{"who":"ke","en":"那块地，我们家种了三代。","vi":"Ba đời nhà mình làm trên mảnh ruộng đó.","kind":"note","rom":"nà kuài dì, wǒ men jiā zhòng le sān dài.","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"field","s":3.6,"ch":118.0,"chars":[{"who":"cha","age":50.0,"top":"#5A6B78","expr":"broken","kneel":1,"turn":-0.2,"shake":1,"x":200}],"say":[{"who":"cha","en":"爸，对不起。","vi":"Con xin lỗi cha.","kind":"small","rom":"bà, duì bù qǐ.","x":36.2,"y":3,"w":27.5,"tail":"bc"}]},{"bg":"kitchen","s":2.25,"ch":149.4,"chars":[{"who":"me","age":48.0,"top":"#8FB0A4","expr":"tears","turn":0.5,"x":158},{"who":"cha","age":50.0,"top":"#5A6B78","expr":"calm","turn":-0.2,"gx":0.6,"x":288}],"say":[{"who":"me","en":"你那么喜欢那块地。","vi":"Anh thương mảnh đất đó lắm mà.","rom":"nǐ nà me xǐ huān nà kuài dì.","x":23.9,"y":3,"w":31.3,"tail":"bc"},{"who":"cha","en":"全是草。","vi":"Toàn cỏ không à.","rom":"quán shì cǎo.","x":59.1,"y":3,"w":25.7,"tail":"bc"}]},{"bg":"room","s":1.9,"ch":142.21,"chars":[{"who":"cha","age":50.0,"top":"#5A6B78","expr":"stern","turn":0.5,"pose":"offer","x":158},{"who":"prop","name":"money","x":206.0,"y":230.0,"s":0.75},{"who":"bin","age":18.0,"top":"#F0C45C","expr":"joy","turn":-0.4,"tear":0.0,"x":288}],"say":[{"who":"cha","en":"发奖金了。","vi":"Cha được thưởng.","rom":"fā jiǎng jīn le.","x":24.6,"y":3,"w":29.9,"tail":"bc"},{"who":"bin","en":"真的？太好了，爸！","vi":"Thiệt hả? Đã quá cha!","rom":"zhēn de? tài hǎo le, bà!","x":56.4,"y":3,"w":31.3,"tail":"bc"}]},{"bg":"bus","s":3.7,"ch":151.35,"chars":[{"who":"bin","age":36.0,"top":"#8FA1B8","expr":"broken","turn":-0.2,"pose":"brow","x":200}],"say":[{"who":"ke","en":"这句话，我信了十八年。","vi":"Con tin câu đó suốt mười tám năm.","kind":"note","rom":"zhè jù huà, wǒ xìn le shí bā nián.","x":3,"y":3,"w":45.1,"tail":"none"}]}],"lesson":{"t":"Cha cũng từng là con của một người cha.","b":"Ngày đó cha phải chọn giữa quá khứ của ông nội và tương lai của con. Cha chọn con, rồi một mình đi xin lỗi. Tiền học không phải con số trên tờ giấy báo. Nó có mùi đất."},"hid":{"say":"“Cha được thưởng.”","truth":"Cha bán mảnh ruộng ba đời để lại. Trước khi ký, cha quỳ xuống giữa ruộng xin lỗi ông nội. Cha giữ lại một nắm đất, gói trong khăn."},"todo":"Hỏi cha về ông nội. Nhiều người cha chỉ mềm giọng khi kể về cha của mình.","phrases":[{"en":"我考上了。","vi":"Con đậu rồi.","note":"<b>考上<\/b> = thi đậu; <b>没考上<\/b> = rớt.","rom":"wǒ kǎo shàng le."},{"en":"收拾行李。","vi":"Soạn đồ đi.","note":"<b>收拾<\/b> = dọn, xếp gọn.","rom":"shōu shí xíng lǐ."},{"en":"发奖金了。","vi":"Được thưởng rồi.","note":"<b>发<\/b> = phát; <b>发工资<\/b> = phát lương.","rom":"fā jiǎng jīn le."}],"vs":[],"culture":["Thi đại học là <b>高考<\/b>. Nhiều gia đình nông thôn dốc hết của cải cho một đứa con đi học, gọi là <b>砸锅卖铁也要供你读书<\/b>: đập nồi bán sắt cũng nuôi con ăn học."],"quiz":[{"q":"Câu nào có nghĩa “Con đậu rồi.”?","opts":["我考上了。","收拾行李。","发奖金了。"],"a":0,"why":"<b>我考上了。<\/b> <i>wǒ kǎo shàng le.<\/i> = Con đậu rồi."},{"q":"Câu nào có nghĩa “Soạn đồ đi.”?","opts":["发奖金了。","我考上了。","收拾行李。"],"a":2,"why":"<b>收拾行李。<\/b> <i>shōu shí xíng lǐ.<\/i> = Soạn đồ đi."},{"q":"Câu nào có nghĩa “Được thưởng rồi.”?","opts":["我考上了。","收拾行李。","发奖金了。"],"a":2,"why":"<b>发奖金了。<\/b> <i>fā jiǎng jīn le.<\/i> = Được thưởng rồi."}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

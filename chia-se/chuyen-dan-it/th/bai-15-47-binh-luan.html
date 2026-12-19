@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 15 · ติชมที่โค้ด ไม่ใช่ที่ตัวเรา · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 15: ติชมที่โค้ด ไม่ใช่ที่ตัวเรา — 47 bình luận. Truyện tranh hội thoại tiếng Thái công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-15-47-binh-luan.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-15-47-binh-luan.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-15-47-binh-luan.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-15-47-binh-luan.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-15-47-binh-luan.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-15-47-binh-luan.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 15 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="th">ติชมที่โค้ด ไม่ใช่ที่ตัวเรา <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">47 bình luận</div>
+    <p class="lead">Nguyen gửi code để anh Tuấn duyệt và nhận về… 47 bình luận. Cậu buồn suốt buổi chiều, cho tới khi anh Tuấn nói một câu.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật ở công ty. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-14-hop-online-tat-mic.html" lang="th">← ปิดไมค์อยู่!</a><a class="pill" href="bai-16-mua-ngap-duong.html" lang="th">ขอโทษที่มาสาย! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"desk","chars":[{"who":"nguyen","expr":"shock","pose":"down","fx":["sweat"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","text":"47","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"สี่สิบเจ็ดคอมเมนต์?! เขาเกลียดผมแน่ ๆ","vi":"Bốn mươi bảy bình luận?! Ảnh ghét mình rồi.","kind":"think","x":28.1,"y":3,"w":43.8,"tail":"bc","script":true}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"sad","pose":"type","fx":["gloom"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"“Nit: เว้นวรรคตรงนี้” “คิดชื่อสั้นกว่านี้ได้ไหม?” “พิมพ์ผิด”","vi":"“Nhỏ thôi: thêm dấu cách chỗ này.” “Em đã nghĩ tới tên ngắn hơn chưa?” “Sai chính tả.”","kind":"think","say":"นิต: เว้นวรรคตรงนี้ คิดชื่อสั้นกว่านี้ได้ไหม? พิมพ์ผิด","x":20.0,"y":3,"w":60,"tail":"bc","script":true}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"smile","pose":"hold","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"sad","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"ดูหงอย ๆ นะ เพราะรีวิวเหรอ?","vi":"Trông em buồn. Vì vụ review hả?","x":6.6,"y":3,"w":38.9,"tail":"bc"},{"who":"nguyen","en":"ครับ… โค้ดผมแย่ขนาดนั้นเลยเหรอครับพี่?","vi":"Dạ… Code em tệ vậy sao anh?","x":52.3,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"talk","pose":"point","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"ไม่เลย! ส่วนใหญ่เรื่องเล็กน้อยทั้งนั้น จำไว้นะ เราติชมที่โค้ด ไม่ใช่ที่ตัวคน","vi":"Không hề! Toàn chuyện nhỏ thôi. Nhớ nè: góp ý là cho code, không phải cho em.","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"nguyen","en":"ได้ยินแบบนี้โล่งใจเลยครับ","vi":"Nghe vậy em thấy nhẹ lòng hơn.","x":60.0,"y":3,"w":32.1,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"sly","pose":"point","s":0.95,"y":380,"x":104},{"who":"tuan","expr":"shock","pose":"down","item":"mug","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"อ้อ ผมก็รีวิวโค้ดพี่ด้วยนะครับ บรรทัด 12 อาจแครชถ้าลิสต์ว่าง","vi":"Mà nhân tiện, em cũng review code anh. Dòng 12 có thể sập nếu danh sách rỗng.","say":"อ้อ ผมก็รีวิวโค้ดพี่ด้วยนะครับ บรรทัดสิบสอง อาจแครชถ้าลิสต์ว่าง","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"tuan","en":"โอ้โห! ตาดีมาก!","vi":"Ồ! Bắt lỗi hay đó!","x":58.4,"y":28.7,"w":35.3,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"tuan","expr":"laugh","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"proud","pose":"fold","fx":["sparkle"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"เห็นไหม? รีวิวเก่งกว่าพี่แล้ว","vi":"Thấy chưa? Em review còn giỏi hơn anh rồi.","x":8.8,"y":3,"w":34.4,"tail":"bc"},{"who":"nguyen","en":"Nit: พี่ลืมเว้นวรรคครับ","vi":"Nhỏ thôi: anh quên dấu cách.","say":"นิต: พี่ลืมเว้นวรรคครับ","x":52.6,"y":3,"w":45.4,"tail":"bc"}]}],"phrases":[{"en":"ดูหงอย ๆ","rom":"duu ngɔ̌i ngɔ̌i","vi":"trông ỉu xìu","note":"Hỏi thăm khi thấy ai buồn."},{"en":"แย่ขนาดนั้นเลยเหรอ?","rom":"yɛ̂ɛ khà-nàat nán ləəi rə̌ə?","vi":"Tệ đến thế sao?","note":"Tự ti một chút."},{"en":"ติชมที่โค้ด ไม่ใช่ที่ตัวคน","rom":"tì-chom thîi khóot, mâi châi thîi tua khon","vi":"Góp ý code, không phải con người","note":"<b>ติชม<\/b> = chê và khen, góp ý."},{"en":"โล่งใจ","rom":"lôong-jai","vi":"nhẹ lòng","note":"<i>ได้ยินแบบนี้โล่งใจเลย<\/i>."},{"en":"ตาดีมาก!","rom":"taa dii mâak!","vi":"Tinh mắt lắm!","note":"Khen người phát hiện lỗi."}],"vs":[],"culture":["Văn hoá giữ thể diện khiến người Thái ngại chê thẳng trên code review. Nhiều nhóm dùng từ nhẹ như <b>ลองดู…ไหม<\/b> (thử… xem sao) và luôn kèm lời cảm ơn."],"quiz":[{"q":"Câu nào có nghĩa “trông ỉu xìu”?","opts":["ติชมที่โค้ด ไม่ใช่ที่ตัวคน","ดูหงอย ๆ","โล่งใจ"],"a":1,"why":"<b>ดูหงอย ๆ<\/b> <i>duu ngɔ̌i ngɔ̌i<\/i> = trông ỉu xìu"},{"q":"Câu nào có nghĩa “Tệ đến thế sao?”?","opts":["ติชมที่โค้ด ไม่ใช่ที่ตัวคน","ดูหงอย ๆ","แย่ขนาดนั้นเลยเหรอ?"],"a":2,"why":"<b>แย่ขนาดนั้นเลยเหรอ?<\/b> <i>yɛ̂ɛ khà-nàat nán ləəi rə̌ə?<\/i> = Tệ đến thế sao?"},{"q":"Câu nào có nghĩa “Góp ý code, không phải con người”?","opts":["โล่งใจ","แย่ขนาดนั้นเลยเหรอ?","ติชมที่โค้ด ไม่ใช่ที่ตัวคน"],"a":2,"why":"<b>ติชมที่โค้ด ไม่ใช่ที่ตัวคน<\/b> <i>tì-chom thîi khóot, mâi châi thîi tua khon<\/i> = Góp ý code, không phải con người"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

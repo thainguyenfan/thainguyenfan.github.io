@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 8 · On his shoulders · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 8: On his shoulders — Trên vai cha. Truyện tranh hội thoại tiếng Anh tự nhiên về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-08-tren-vai-cha.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-08-tren-vai-cha.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-08-tren-vai-cha.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-08-tren-vai-cha.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-08-tren-vai-cha.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-08-tren-vai-cha.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 8 · Mồ hôi · Đêm hội · Bin 5 tuổi · cha 37 tuổi</span>
+    <h1 lang="en">On his shoulders <span class="lvl" lang="vi">A2–B1</span></h1>
+    <div class="vi-title">Trên vai cha</div>
+    <p class="lead">Đêm đó con thấy cả bầu trời. Con không thấy cái vai đang đỡ con.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">2 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-07-cha-an-roi.html" lang="en">← I already ate</a><a class="pill" href="bai-09-chiec-xe-go.html" lang="en">The wooden truck →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bin","name":"Bin","role":"con trai","age":5.0},{"who":"cha","name":"Cha","role":"tên Nam","age":37.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":35.0}],"panels":[{"bg":"street","s":1.9,"ch":128.21,"chars":[{"who":"bin","age":5.0,"expr":"sad","turn":0.4,"gy":-0.6,"x":158},{"who":"cha","age":37.0,"top":"#5F7C93","expr":"calm","turn":-0.5,"gy":0.6,"x":288}],"say":[{"who":"bin","en":"I can't see anything!","vi":"Con không thấy gì hết!","x":21.4,"y":3,"w":36.1,"tail":"bc"},{"who":"cha","en":"Up.","vi":"Lên đây.","x":64.3,"y":3,"w":15.3,"tail":"bc"}]},{"bg":"street","s":1.5,"ch":159.83,"chars":[{"who":"bin","age":5.0,"expr":"laugh","sit":1,"up":146.0,"turn":0.1,"x":200.0},{"who":"cha","age":37.0,"top":"#5F7C93","expr":"half","rider":"#4B6E98","x":200.0,"turn":0.18}],"say":[{"who":"bin","en":"I can see everything!","vi":"Con thấy hết trơn luôn!","x":31.9,"y":3,"w":36.1,"tail":"bc"}]},{"bg":"stage","s":2.1,"ch":176.0,"chars":[{"who":"bin","age":5.0,"expr":"joy","sit":1,"up":146.0,"turn":0.3,"pose":"wave","tear":0.0,"x":200.0},{"who":"cha","age":37.0,"top":"#5F7C93","expr":"pain","rider":"#4B6E98","x":200.0,"turn":0.18}],"say":[{"who":"ke","en":"The lions, the drums, the fireworks. Two whole hours.","vi":"Múa lân, trống, pháo hoa. Trọn hai tiếng đồng hồ.","kind":"note","x":3,"y":3,"w":60.0,"tail":"none"}]},{"bg":"street","s":3.4,"ch":155.88,"chars":[{"who":"cha","age":37.0,"top":"#5F7C93","expr":"spent","turn":0.1,"sweat":1.0,"rider":"#4B6E98","mc":2.0,"x":200}],"say":[{"who":"bin","en":"Are you tired, Dad?","vi":"Cha mệt không cha?","x":38.0,"y":4.0,"w":33.7,"tail":"bc"},{"who":"cha","en":"No.","vi":"Không.","x":42.4,"y":61,"w":15.3,"tail":"tc"}]},{"bg":"site","s":1.8,"ch":144.67,"chars":[{"who":"cha","age":37.0,"top":"#5F7C93","expr":"pain","turn":0.3,"helmet":"#F2C230","cloth":"tank","shake":1,"dust":1.0,"lean":4.0,"x":200},{"who":"prop","name":"cement","x":264.0,"y":134.0,"s":1.0}],"say":[{"who":"ke","en":"That same day he'd carried forty bags of cement. On that same shoulder.","vi":"Cùng ngày hôm đó, cha đã vác bốn mươi bao xi măng. Cũng trên cái vai đó.","kind":"note","x":3,"y":3,"w":77.9,"tail":"none"}]},{"bg":"night","s":2.2,"ch":146.18,"chars":[{"who":"me","age":35.0,"top":"#D9908A","expr":"sad","turn":0.6,"rh":"236:280.0","over":1,"x":158},{"who":"cha","age":37.0,"top":"#5F7C93","expr":"spent","turn":-0.3,"cloth":"tank","x":242}],"say":[{"who":"me","en":"Your shoulder's bleeding.","vi":"Vai anh chảy máu rồi nè.","x":19.0,"y":3,"w":41.0,"tail":"bc"},{"who":"cha","en":"Shh. He saw the whole sky.","vi":"Suỵt. Con nó thấy được cả bầu trời.","kind":"small","x":62,"y":3,"w":33.3,"tail":"bl"}]}],"lesson":{"t":"Con thấy xa được như vậy là vì có người đứng dưới chịu nặng.","b":"Mỗi đứa trẻ từng được kiệu trên vai đều nhớ pháo hoa. Ít ai nhớ người kiệu mình đã đứng bao lâu. Khi bạn nhìn thấy được điều gì cha mẹ chưa từng thấy, hãy nhớ bạn đang đứng trên đâu."},"hid":{"say":"“Không.”","truth":"Cha vừa vác bốn mươi bao xi măng xong. Đêm đó mẹ phải gỡ lớp áo dính vô vai cha ra."},"todo":"Tìm tấm hình cha cõng hoặc kiệu bạn. Gửi cho cha, không cần ghi gì.","phrases":[{"en":"I can't see anything!","vi":"Con không thấy gì hết!","note":"Phủ định dùng <b>anything<\/b>, khẳng định dùng <b>everything<\/b>."},{"en":"Up.","vi":"Lên đây.","note":"Tiếng trẻ con xin bế cũng là <b>Up!<\/b>"},{"en":"two whole hours","vi":"trọn hai tiếng","note":"<b>whole<\/b> nhấn mạnh: đủ cả, không thiếu phút nào."},{"en":"Are you tired?","vi":"Cha mệt không?","note":"Và câu trả lời của mọi ông cha: <b>No.<\/b>"}],"vs":[{"vn":"Kiệu con lên vai đi cha!","bad":"Carry me on your shoulder up father!","good":"Give me a shoulder ride! / Put me on your shoulders!"}],"culture":["Kiệu trên vai là <b>a shoulder ride<\/b>, cõng trên lưng là <b>a piggyback ride<\/b>. Chữ “piggyback” không liên quan gì tới con heo: nó đọc trại từ <i>pick-a-pack<\/i>."],"quiz":[{"q":"“Tôi không hiểu gì hết”:","opts":["I don't understand everything.","I don't understand anything.","I understand no thing all."],"a":1,"why":"<i>not… everything<\/i> nghĩa là “không hiểu hết”, khác hẳn!"},{"q":"“Cõng con đi cha!”","opts":["Give me a pig ride!","Give me a piggyback ride!","Take my back!"],"a":1,"why":"<b>piggyback ride<\/b> = cõng trên lưng."}]};
+</script>
+<script src="ve.js?v=1"></script>
+<script src="truyen.js?v=1"></script>
+</body>
+</html>

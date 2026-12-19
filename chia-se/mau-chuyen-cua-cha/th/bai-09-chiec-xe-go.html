@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 9 · รถบรรทุกไม้ · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 9: รถบรรทุกไม้ — Chiếc xe gỗ. Truyện tranh hội thoại tiếng Thái về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-09-chiec-xe-go.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-09-chiec-xe-go.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-09-chiec-xe-go.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-09-chiec-xe-go.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-09-chiec-xe-go.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-09-chiec-xe-go.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 9 · Mồ hôi · Bin 6 tuổi · cha 38 tuổi</span>
+    <h1 lang="th">รถบรรทุกไม้ <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Chiếc xe gỗ</div>
+    <p class="lead">Con xin một chiếc xe đồ chơi. Cha nói đúng một chữ: “Không.” Con khóc suốt đường về. Cha không giải thích.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật trong gia đình. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-08-tren-vai-cha.html" lang="th">← บ่าของพ่อ</a><a class="pill" href="bai-10-nguoi-dan-ong-ngoai-cong.html" lang="th">ผู้ชายหน้าโรงเรียน →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bin","name":"Bin","role":"con trai","age":6.0},{"who":"cha","name":"Cha","role":"tên Nam","age":38.0}],"panels":[{"bg":"toys","s":1.8,"ch":130.67,"chars":[{"who":"bin","age":6.0,"expr":"joy","turn":0.3,"pose":"offer","gy":-0.4,"tear":0.0,"x":158},{"who":"cha","age":38.0,"cloth":"work","top":"#5F7C93","expr":"stern","turn":-0.5,"pose":"fold","x":288}],"say":[{"who":"bin","en":"คันนั้น! ซื้อให้หน่อย นะ นะ นะ!","vi":"Chiếc đó đó! Đi mà cha, đi mà, đi mà!","x":19.0,"y":3,"w":41.0,"tail":"bc"},{"who":"cha","en":"ไม่ได้","vi":"Không.","x":63.1,"y":3,"w":17.8,"tail":"bc"}]},{"bg":"market","s":1.8,"ch":130.67,"chars":[{"who":"cha","age":38.0,"cloth":"work","top":"#5F7C93","back":1,"x":242,"turn":-0.42},{"who":"bin","age":6.0,"expr":"cry","turn":0.4,"x":110.0}],"say":[{"who":"ke","en":"เขาไม่อธิบาย ผมเลยสรุปว่าเขาไม่รักผม","vi":"Cha không giải thích. Con tự kết luận là cha không thương con.","kind":"note","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"dusk","s":2.25,"ch":114,"chars":[{"who":"art","name":"palm","x":200.0,"y":186.0,"s":1.05,"coin":1.0}],"say":[{"who":"ke","en":"รถคันนั้นเท่ากับค่าแรงสี่วัน เขานับเงินสองรอบ","vi":"Chiếc xe bằng bốn ngày công của cha. Cha đã đếm tiền hai lần.","kind":"note","x":3,"y":3,"w":42.7,"tail":"none"}]},{"bg":"knight","s":1.8,"ch":106.0,"chars":[{"who":"cha","age":38.0,"cloth":"tank","top":"#5F7C93","expr":"gentle","turn":0.2,"nod":0.7,"gy":0.8,"pose":"offer","x":200},{"who":"prop","name":"table","x":200.0,"y":290.0},{"who":"prop","name":"wood","x":220.0,"y":268.0,"s":1.2}],"say":[{"who":"cha","en":"แกรก… แกรก…","vi":"sột… sột…","kind":"sfx","x":58.8,"y":2,"tail":"none","script":true}]},{"bg":"dawn","s":2.0,"ch":128.0,"chars":[{"who":"bin","age":6.0,"expr":"joy","turn":0.5,"gy":0.5,"pose":"offer","tear":0.0,"x":158},{"who":"prop","name":"truck","x":190.0,"y":272.0,"s":1.1},{"who":"cha","age":38.0,"cloth":"work","top":"#5F7C93","expr":"awk","turn":0.6,"x":330}],"say":[{"who":"bin","en":"ใครทำให้?","vi":"Ai làm cái này vậy cha?","x":26.3,"y":3,"w":26.4,"tail":"bc"},{"who":"cha","en":"เก็บได้","vi":"Cha nhặt được.","x":72.5,"y":3,"w":20.0,"tail":"bc"}]},{"bg":"room","s":3.0,"ch":147.8,"chars":[{"who":"bin","age":36.0,"expr":"onetear","turn":0.2,"gy":0.8,"nod":0.5,"top":"#8FA1B8","x":200},{"who":"prop","name":"truck","x":200.0,"y":284.0,"s":1.5}],"say":[{"who":"ke","en":"ลูกสาวผมมีของเล่นเต็มห้อง ผมก็ยังมีแค่รถคันนี้คันเดียว","vi":"Con gái con giờ có cả nhà đồ chơi. Con thì vẫn chỉ có một chiếc xe này.","kind":"note","x":3,"y":3,"w":48.9,"tail":"none"}]}],"lesson":{"t":"Một chữ “không” có thể là chữ khó nói nhất của người nghèo.","b":"Cha không nói “cha không có tiền”, vì cha không muốn con sáu tuổi đã biết lo. Cha chịu để con giận. Nhiều khi cha mẹ chọn bị ghét một chút, để con được làm con nít thêm một chút."},"hid":{"say":"“Cha nhặt được.”","truth":"Cha xin gỗ vụn ở công trường, đẽo ba đêm liền. Dưới gầm xe có khắc hai chữ nhỏ xíu: “Cho Bin”."},"todo":"Nhớ lại một lần bị cha nói “không”. Thử đoán lý do mà cha không nói ra.","phrases":[{"en":"ซื้อให้หน่อย","rom":"sʉ́ʉ hâi nɔ̀i","vi":"Mua cho con đi","note":"Động từ + <b>ให้หน่อย<\/b> = làm giùm chút."},{"en":"ไม่ได้","rom":"mâi dâai","vi":"Không được","note":"Từ chối gọn."},{"en":"เก็บได้","rom":"gèp dâai","vi":"Nhặt được","note":"<b>เก็บ<\/b> = lượm, cất giữ."}],"vs":[],"culture":["Lương công nhật là <b>ค่าแรง<\/b>, trả theo ngày. Cộng tiền bằng “ngày công” là cách các ông cha Thái nhìn mọi món đồ: cái này hai ngày, cái kia bốn ngày."],"quiz":[{"q":"Câu nào có nghĩa “Mua cho con đi”?","opts":["เก็บได้","ซื้อให้หน่อย","ไม่ได้"],"a":1,"why":"<b>ซื้อให้หน่อย<\/b> <i>sʉ́ʉ hâi nɔ̀i<\/i> = Mua cho con đi"},{"q":"Câu nào có nghĩa “Không được”?","opts":["เก็บได้","ไม่ได้","ซื้อให้หน่อย"],"a":1,"why":"<b>ไม่ได้<\/b> <i>mâi dâai<\/i> = Không được"},{"q":"Câu nào có nghĩa “Nhặt được”?","opts":["ซื้อให้หน่อย","เก็บได้","ไม่ได้"],"a":1,"why":"<b>เก็บได้<\/b> <i>gèp dâai<\/i> = Nhặt được"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 20 · 네 번째 그릇 · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 20: 네 번째 그릇 — Cái chén thứ tư. Truyện tranh hội thoại tiếng Hàn về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-20-cai-chen-thu-tu.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-20-cai-chen-thu-tu.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-20-cai-chen-thu-tu.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-20-cai-chen-thu-tu.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-20-cai-chen-thu-tu.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-20-cai-chen-thu-tu.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 20 · Tổ ấm trống · Ba tháng sau · mẹ 49 tuổi</span>
+    <h1 lang="ko">네 번째 그릇 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Cái chén thứ tư</div>
+    <p class="lead">Mẹ dọn bốn cái chén. Nhà còn ba người. Không ai nói gì, cũng không ai cất cái chén đi.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-19-ben-xe.html" lang="ko">← 버스 터미널</a><a class="pill" href="bai-21-chiec-cuc-ao.html" lang="ko">마지막 단추 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":49.0},{"who":"bo","name":"Bố","role":"tên Nam","age":51.0},{"who":"na","name":"Na","role":"con gái","age":12.0},{"who":"bin","name":"Bin","role":"con trai","age":19.0}],"panels":[{"bg":"kitchen","s":2.25,"ch":125.47,"chars":[{"who":"me","age":49.0,"top":"#B0A1B8","expr":"calm","pose":"hold","turn":0.2,"gy":0.5,"apron":1.0,"x":200},{"who":"prop","name":"table","x":200.0,"y":292.0},{"who":"prop","name":"bowl0","x":104.0,"y":268.0,"s":0.9},{"who":"prop","name":"bowl0","x":168.0,"y":268.0,"s":0.9},{"who":"prop","name":"bowl0","x":232.0,"y":268.0,"s":0.9},{"who":"prop","name":"bowl0","x":296.0,"y":268.0,"s":0.9}],"say":[{"who":"me","en":"하나, 둘, 셋, 넷. 손은 아직도 그 아이를 센다.","vi":"Một, hai, ba, bốn. Hai tay mẹ vẫn còn đếm con.","kind":"note","rom":"hana, dul, set, net. soneun ajikdo geu aireul senda.","x":3,"y":3,"w":55.6,"tail":"none"}]},{"bg":"knight","s":1.9,"ch":133.84,"chars":[{"who":"bo","age":51.0,"expr":"sad","turn":0.4,"gy":0.4,"x":112},{"who":"me","age":49.0,"top":"#B0A1B8","expr":"sad","turn":0.3,"gy":0.6,"gx":0.5,"x":200},{"who":"na","age":12.0,"expr":"worried","turn":-0.4,"x":330},{"who":"prop","name":"table","x":200.0,"y":292.0},{"who":"prop","name":"bowl0","x":262.0,"y":268.0,"s":0.9}],"say":[{"who":"na","en":"엄마… 하나 남아.","vi":"Mẹ… dư một cái rồi.","rom":"eomma… hana nama.","x":52.9,"y":3,"w":45.1,"tail":"bc"}]},{"bg":"knight","s":3.7,"ch":144.35,"chars":[{"who":"me","age":49.0,"top":"#B0A1B8","expr":"bitter","turn":-0.3,"x":200}],"say":[{"who":"me","en":"그냥 둬. 거기서 배고플지도 모르잖아.","vi":"Để đó đi con. Biết đâu anh con ở bển đang đói.","rom":"geunyang dwo. geogiseo baegopeuljido moreujana.","x":21.1,"y":3,"w":57.9,"tail":"bc"}]},{"bg":"dusk","s":2.25,"ch":125.47,"chars":[{"who":"me","age":49.0,"top":"#B0A1B8","expr":"sad","pose":"text","turn":0.2,"nod":0.5,"gy":0.6,"x":200}],"say":[{"who":"me","en":"“바쁘니?”라고 보냈다. 하고 싶은 말은 그게 아니었다.","vi":"Mẹ nhắn: “Con bận không?” Ý mẹ đâu phải vậy.","kind":"note","rom":"“bappeuni?”rago bonaetda. hago sipeun mareun geuge anieotda.","x":3,"y":3,"w":62.0,"tail":"none"}]},{"bg":"desk","s":2.25,"ch":148.93,"chars":[{"who":"bin","age":19.0,"top":"#F0C45C","expr":"ask","pose":"phone","turn":-0.3,"x":200}],"say":[{"who":"bin","en":"엄마! 생선조림 어떻게 해? 내 건 지금 타고 있어!","vi":"Mẹ ơi! Cá kho mẹ làm sao vậy? Nồi của con đang cháy nè.","rom":"eomma! saengseonjorim eotteoke hae? nae geon jigeum tago isseo!","x":23.2,"y":3,"w":53.6,"tail":"bc"}]},{"bg":"knight","s":2.25,"ch":125.47,"chars":[{"who":"me","age":49.0,"top":"#B0A1B8","expr":"laugh","pose":"phone","turn":0.3,"tear":1.0,"x":200}],"say":[{"who":"me","en":"두 시간을 통화했다. 육백 킬로미터를 사이에 두고 같이 밥을 먹었다.","vi":"Hai mẹ con nói hai tiếng đồng hồ. Ăn chung một bữa, cách nhau sáu trăm cây số.","kind":"note","rom":"du siganeul tonghwahaetda. yukbaek kilromiteoreul saie dugo gati babeul meogeotda.","x":3,"y":3,"w":77.1,"tail":"none"}]}],"lesson":{"t":"“Con bận không?” thường có nghĩa là “mẹ nhớ con”.","b":"Mẹ ít khi nói thẳng. Mẹ hỏi thời tiết, hỏi ăn gì, gửi hình con mèo. Học nghe được câu nằm dưới câu nói là một trong những điều tử tế nhất mình làm được cho mẹ."},"todo":"Gọi cho mẹ hỏi cách nấu một món, kể cả khi bạn đã biết nấu.","phrases":[{"en":"하나 남아.","vi":"Dư một cái.","note":"<b>남다<\/b> = còn dư, còn lại.","rom":"hana nama."},{"en":"그냥 둬.","vi":"Để đó đi.","note":"<b>두다<\/b> = để yên.","rom":"geunyang dwo."},{"en":"바쁘니?","vi":"Con bận không?","note":"<b>-니?<\/b> người lớn hỏi người nhỏ, dịu dàng.","rom":"bappeuni?"}],"vs":[],"culture":["Cơm mẹ nấu là <b>집밥<\/b>. Người Hàn xa nhà không nói “thèm cơm” mà nói <b>“엄마 밥 먹고 싶다”<\/b>: muốn ăn cơm của mẹ."],"quiz":[{"q":"Câu nào có nghĩa “Dư một cái.”?","opts":["하나 남아.","그냥 둬.","바쁘니?"],"a":0,"why":"<b>하나 남아.<\/b> <i>hana nama.<\/i> = Dư một cái."},{"q":"Câu nào có nghĩa “Để đó đi.”?","opts":["바쁘니?","하나 남아.","그냥 둬."],"a":2,"why":"<b>그냥 둬.<\/b> <i>geunyang dwo.<\/i> = Để đó đi."},{"q":"Câu nào có nghĩa “Con bận không?”?","opts":["그냥 둬.","바쁘니?","하나 남아."],"a":1,"why":"<b>바쁘니?<\/b> <i>bappeuni?<\/i> = Con bận không?"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

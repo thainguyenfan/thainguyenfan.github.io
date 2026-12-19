@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 4 · 점심 뭐 먹지? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 4: 점심 뭐 먹지? — Trưa nay ăn gì?. Truyện tranh hội thoại tiếng Hàn công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-04-trua-nay-an-gi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-04-trua-nay-an-gi.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-04-trua-nay-an-gi.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-04-trua-nay-an-gi.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-04-trua-nay-an-gi.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-04-trua-nay-an-gi.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 4 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="ko">점심 뭐 먹지? <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Trưa nay ăn gì?</div>
+    <p class="lead">Mười hai giờ trưa, câu hỏi khó nhất trong ngày xuất hiện. Không ai chịu chọn, và cả nhóm sắp chết đói.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật ở công ty. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-03-ba-tieng-va-dau-cham-phay.html" lang="ko">← 잠깐 시간 되세요?</a><a class="pill" href="bai-05-email-dau-tien.html" lang="ko">질문 하나만요 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null},{"who":"coba","name":"Cô Ba","role":"cô lao công","outfit":null}],"panels":[{"bg":"office","chars":[{"who":"linh","expr":"happy","pose":"wave","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"점심 먹으러 갈래요?","vi":"Đi ăn trưa không?","rom":"jeomsim meogeureo galraeyo?","x":8.8,"y":3,"w":34.4,"tail":"bc"},{"who":"nguyen","en":"좋아요, 저도 낄게요!","vi":"Ok, cho mình theo với!","rom":"joayo, jeodo kkilgeyo!","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"office","chars":[{"who":"linh","expr":"ask","pose":"point","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"think","s":0.95,"y":380,"x":250,"flip":true},{"who":"tuan","expr":"smile","pose":"hold","item":"mug","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"linh","en":"뭐 먹고 싶어요?","vi":"Bạn đang thèm món gì?","rom":"mwo meokgo sipeoyo?","x":5.7,"y":3,"w":40.6,"tail":"bc"},{"who":"nguyen","en":"저는 아무거나 괜찮아요.","vi":"Mình sao cũng được. Gì cũng ok.","rom":"jeoneun amugeona gwaenchanayo.","x":54.7,"y":3,"w":38.9,"tail":"bl"},{"who":"tuan","en":"나도. 린 씨가 골라.","vi":"Anh cũng vậy. Em chọn đi.","rom":"nado. rin ssiga golra.","x":63.6,"y":26.3,"w":34.4,"tail":"bc"}]},{"bg":"office","chars":[{"who":"linh","expr":"stern","pose":"hip","fx":["anger"],"s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"worried","pose":"shrug","s":0.95,"y":380,"x":250,"flip":true},{"who":"tuan","expr":"worried","pose":"shrug","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"linh","en":"쌀국수?","vi":"Phở?","rom":"ssalguksu?","x":14.2,"y":3,"w":23.7,"tail":"bc"},{"who":"nguyen","en":"음, 어제 쌀국수 먹었어요.","vi":"Hmm, hôm qua mình ăn phở rồi.","rom":"eum, eoje ssalguksu meogeosseoyo.","x":41.9,"y":3,"w":41.2,"tail":"bc"},{"who":"tuan","en":"오늘은 너무 덥잖아.","vi":"Nay nóng quá.","rom":"oneureun neomu deopjana.","x":63.6,"y":26.3,"w":34.4,"tail":"bc"}]},{"bg":"office","chars":[{"who":"linh","expr":"angry","pose":"panic","fx":["anger"],"s":0.95,"y":380,"x":104}],"say":[{"who":"linh","en":"그럼 뭐요?! 벌써 12시 반이에요!","vi":"Vậy ăn gì?! 12 rưỡi rồi đó!","say":"그럼 뭐요?! 벌써 열두 시 반이에요!","rom":"geureom mwoyo?! beolsseo 12si banieyo!","x":2,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"lobby","chars":[{"who":"coba","expr":"stern","pose":"hold","s":0.95,"y":366,"x":104},{"who":"nguyen","expr":"shock","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"linh","expr":"shock","pose":"down","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"coba","en":"길 건너 껌땀. 가. 지금.","vi":"Cơm tấm bên kia đường. Đi. Liền.","rom":"gil geonneo kkeomttam. ga. jigeum.","x":6.6,"y":3,"w":38.9,"tail":"bc"},{"who":"nguyen","en":"네, 알겠습니다!","vi":"Dạ vâng ạ!","kind":"small","rom":"ne, algetseupnida!","x":55.9,"y":3,"w":32.9,"tail":"bl"}]},{"bg":"cafe","chars":[{"who":"nguyen","expr":"happy","pose":"hold","item":"coffee","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":200},{"who":"tuan","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"banhmi","back":true,"x":220.0,"y":286.0,"s":1}],"say":[{"who":"tuan","en":"인생 점심이다. 내일도 여기 올까?","vi":"Bữa trưa ngon nhất đời. Mai ăn chỗ này nữa nha?","rom":"insaeng jeomsimida. naeildo yeogi olkka?","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"linh","en":"콜!","vi":"Chốt!","rom":"kol!","x":42.4,"y":26.3,"w":15.3,"tail":"bc"}]}],"phrases":[{"en":"점심 먹으러 갈래요?","vi":"Đi ăn trưa không?","note":"<b>-(으)러 가다<\/b> = đi để làm gì.","rom":"jeomsim meogeureo galraeyo?"},{"en":"저도 낄게요!","vi":"Cho tôi theo với!","note":"<b>끼다<\/b> = chen vào, tham gia.","rom":"jeodo kkilgeyo!"},{"en":"아무거나 괜찮아요.","vi":"Gì cũng được.","note":"Câu “quốc dân” khi chọn món, và cũng là câu khiến người hỏi bực nhất!","rom":"amugeona gwaenchanayo."},{"en":"콜!","vi":"Chốt!","note":"Từ lóng từ tiếng Anh “call”, nghĩa là đồng ý.","rom":"kol!"}],"vs":[],"culture":["Ở Hàn, ăn trưa với cả nhóm (<b>팀 점심<\/b>) rất phổ biến, và người lớn tuổi hoặc cấp trên thường mời. Câu hỏi “점심 뭐 먹지?” (Trưa nay ăn gì?) được gọi đùa là câu hỏi khó nhất của dân văn phòng."],"quiz":[{"q":"Câu nào có nghĩa “Đi ăn trưa không?”?","opts":["점심 먹으러 갈래요?","콜!","저도 낄게요!"],"a":0,"why":"<b>점심 먹으러 갈래요?<\/b> <i>jeomsim meogeureo galraeyo?<\/i> = Đi ăn trưa không?"},{"q":"Câu nào có nghĩa “Cho tôi theo với!”?","opts":["저도 낄게요!","콜!","점심 먹으러 갈래요?"],"a":0,"why":"<b>저도 낄게요!<\/b> <i>jeodo kkilgeyo!<\/i> = Cho tôi theo với!"},{"q":"Câu nào có nghĩa “Gì cũng được.”?","opts":["점심 먹으러 갈래요?","아무거나 괜찮아요.","콜!"],"a":1,"why":"<b>아무거나 괜찮아요.<\/b> <i>amugeona gwaenchanayo.<\/i> = Gì cũng được."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

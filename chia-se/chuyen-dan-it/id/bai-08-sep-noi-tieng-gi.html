@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 8 · Maksudnya apa? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 8: Maksudnya apa? — Sếp nói tiếng gì vậy trời?. Truyện tranh hội thoại tiếng Indonesia công sở về dân IT Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-08-sep-noi-tieng-gi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-08-sep-noi-tieng-gi.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-08-sep-noi-tieng-gi.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-08-sep-noi-tieng-gi.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-08-sep-noi-tieng-gi.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-08-sep-noi-tieng-gi.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 8 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="id">Maksudnya apa? <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Sếp nói tiếng gì vậy trời?</div>
+    <p class="lead">Chị Thảo nói rất trôi chảy… bằng toàn những cụm từ “văn phòng”. Nguyen ghi chép mà như giải mật mã.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật ở kantor. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-07-may-em-chay-binh-thuong.html" lang="id">← Di laptopku jalan kok</a><a class="pill" href="bai-09-deploy-chieu-thu-sau.html" lang="id">Selamat berakhir pekan! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"thao","expr":"talk","pose":"point","item":"tablet","s":0.95,"y":380,"x":200}],"say":[{"who":"thao","en":"Ini kita bahas lagi nanti. Kabarin aku EOD, dan FYI, ini ASAP.","vi":"Mình quay lại chuyện này sau. Nhắn chị cuối ngày, và để em biết, việc này gấp.","say":"Ini kita bahas lagi nanti. Kabarin aku i o di, dan ef wai ai, ini a sap.","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"worried","pose":"hold","item":"notebook","fx":["q"],"s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"EOD? FYI? ASAP?… Ini bahasa apa?","vi":"Vòng tròn? Ping? EOD? FYI? ASAP?… Tiếng Anh đó hả?","kind":"think","say":"I o di? Ef wai ai? A sap?… Ini bahasa apa?","x":28.1,"y":3,"w":43.8,"tail":"bc","script":true}]},{"bg":"pantry","chars":[{"who":"nguyen","expr":"ask","pose":"down","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"hold","item":"coffee","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Linh, mau tanya. “EOD” itu maksudnya apa?","vi":"Linh, hỏi nhanh. “EOD” nghĩa là gì?","say":"Linh, mau tanya. I o di itu maksudnya apa?","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"linh","en":"Akhir hari kerja. ASAP itu “secepatnya”. FYI itu “sekadar info”.","vi":"Cuối ngày. ASAP là “càng sớm càng tốt”. FYI là “để bạn biết”.","say":"Akhir hari kerja. A sap itu secepatnya. Ef wai ai itu sekadar info.","x":38.7,"y":26.3,"w":59.3,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"linh","expr":"talk","pose":"point","item":"coffee","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"hold","item":"notebook","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"Terus “kabarin” itu ya cuma “kirim pesan”.","vi":"Còn “ping me” chỉ là “nhắn tin cho tôi”.","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"nguyen","en":"Oh, gitu! Sekarang ngerti.","vi":"À, ra vậy! Giờ thì hiểu rồi.","x":56.5,"y":26.3,"w":38.9,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"talk","fx":["sparkle"],"s":0.95,"y":380,"x":104},{"who":"thao","expr":"shock","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Mbak Thao, FYI, aku kabarin EOD, ASAP! Kita bahas lagi nanti!","vi":"Chị Thảo, để chị biết, em sẽ nhắn chị cuối ngày, càng sớm càng tốt! Mình quay lại sau nha!","say":"Mbak Thao, ef wai ai, aku kabarin i o di, a sap! Kita bahas lagi nanti!","x":2,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"office","chars":[{"who":"thao","expr":"deadpan","pose":"hold","item":"tablet","s":0.95,"y":380,"x":200},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"thao","en":"…Sempurna. Mungkin.","vi":"…Hoàn hảo. Chắc vậy.","x":34.0,"y":3,"w":32.1,"tail":"bc"}]}],"phrases":[{"en":"Kita bahas lagi nanti.","vi":"Mình bàn lại sau.","note":"Hoãn một chủ đề."},{"en":"Kabarin aku.","vi":"Báo cho tôi nhé.","note":"<b>kabarin<\/b> = <i>kabari<\/i> (báo tin)."},{"en":"Secepatnya","vi":"càng sớm càng tốt","note":"Tương đương ASAP."},{"en":"Sekadar info","vi":"chỉ để biết","note":"Tương đương FYI."},{"en":"Maksudnya apa?","vi":"Ý là gì vậy?","note":"Hỏi nghĩa từ lạ."}],"vs":[],"culture":["Dân văn phòng Jakarta nói xen tiếng Anh rất nhiều, kiểu “<b>bahasa Jaksel<\/b>” (tiếng Nam Jakarta): <i>which is, literally, basically, so far so good<\/i>… Hiện tượng này vừa phổ biến vừa hay bị trêu."],"quiz":[{"q":"Câu nào có nghĩa “Mình bàn lại sau.”?","opts":["Maksudnya apa?","Secepatnya","Kita bahas lagi nanti."],"a":2,"why":"<b>Kita bahas lagi nanti.<\/b> = Mình bàn lại sau."},{"q":"Câu nào có nghĩa “Báo cho tôi nhé.”?","opts":["Kita bahas lagi nanti.","Sekadar info","Kabarin aku."],"a":2,"why":"<b>Kabarin aku.<\/b> = Báo cho tôi nhé."},{"q":"Câu nào có nghĩa “càng sớm càng tốt”?","opts":["Secepatnya","Kabarin aku.","Sekadar info"],"a":0,"why":"<b>Secepatnya<\/b> = càng sớm càng tốt"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

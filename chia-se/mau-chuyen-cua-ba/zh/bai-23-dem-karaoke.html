@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 23 · 外婆奶奶是麦霸 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 23: 外婆奶奶是麦霸 — Đêm karaoke, bà giữ micro. Truyện tranh hội thoại tiếng Hoa (phổ thông) về hai bà và con cháu trong một gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-23-dem-karaoke.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-23-dem-karaoke.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-23-dem-karaoke.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-23-dem-karaoke.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-23-dem-karaoke.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-23-dem-karaoke.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 23 · Bà tuổi mười sáu</span>
+    <h1 lang="zh-CN">外婆奶奶是麦霸 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Đêm karaoke, bà giữ micro</div>
+    <p class="lead">Cả nhà đi hát mừng sinh nhật bà nội. Bà nói chỉ hát một bài. Đó là chuyện của mười bảy bài trước.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-22-toc-tim.html" lang="zh-CN">← 紫头发，怕什么</a><a class="pill" href="bai-24-muoi-sau-tuoi-rat-lau.html" lang="zh-CN">十六岁，很久很久了 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"dad","name":"Bố","role":"con trai bà nội"},{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"bin","name":"Bin","role":"cháu trai, 11 tuổi","age":11},{"who":"mom","name":"Mẹ","role":"con gái bà ngoại"},{"who":"na","name":"Na","role":"cháu gái, 4 tuổi","age":4},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"mai","name":"Mai (bà ngoại)","role":"16 tuổi"}],"panels":[{"bg":"karaoke","chars":[{"who":"ba","expr":"worried","pose":"hold","s":0.95,"y":336,"x":200},{"who":"dad","expr":"happy","pose":"up","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"ba","en":"哎呀，我不会唱。那……就唱一首吧。","vi":"Thôi, mẹ đâu biết hát. Mà… chắc một bài thôi ha.","rom":"āi yā, wǒ bú huì chàng. nà…… jiù chàng yī shǒu ba.","x":27.1,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"karaoke","chars":[{"who":"ba","expr":"laugh","pose":"up","shades":true,"fx":["music"],"s":0.95,"y":362,"x":104},{"who":"ngoai","expr":"laugh","pose":"up","flower":true,"fx":["music"],"s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"mic","x":205.0,"y":220.0,"s":1.6}],"say":[{"who":"ngoai","en":"十七首歌以后……","vi":"Mười bảy bài sau…","kind":"note","rom":"shí qī shǒu gē yǐ hòu……","x":3,"y":3,"w":31.1,"tail":"none"},{"who":"ba","en":"下一首，献给在座的所有女士！","vi":"BÀI TIẾP THEO XIN TẶNG CHỊ EM PHỤ NỮ!","rom":"xià yī shǒu, xiàn gěi zài zuò de suǒ yǒu nǚ shì!","x":5.4,"y":65,"w":41.2,"tail":"tc"}]},{"bg":"karaoke","chars":[{"who":"bin","expr":"deadpan","pose":"fold","age":11,"s":0.915,"y":371,"x":105},{"who":"dad","expr":"sleepy","pose":"down","fx":["zzz"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bin","en":"我两个小时前就点歌了。","vi":"Con đăng ký bài cách đây hai tiếng rồi.","rom":"wǒ liǎng gè xiǎo shí qián jiù diǎn gē le.","x":9.1,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"karaoke","chars":[{"who":"prop","name":"score","x":200.0,"y":290.0,"s":1.25},{"who":"mom","expr":"shock","pose":"down","x":76.0,"y":380.0,"s":0.95},{"who":"na","expr":"laugh","pose":"up","age":4,"x":330.0,"y":294.0,"s":0.7,"flip":true}],"say":[{"who":"mom","en":"一百分？！机器肯定坏了。","vi":"Một trăm điểm?! Máy hư rồi.","rom":"yì bǎi fēn?! jī qì kěn dìng huài le.","x":2,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"old-yard","chars":[{"who":"sen","expr":"happy","pose":"hold","s":0.95,"y":362,"x":104},{"who":"mai","expr":"love","pose":"up","s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"radio","x":205.0,"y":292.0,"s":1}],"say":[{"who":"sen","en":"我们想进戏班子。爸爸们不答应。我们就唱给鸭子听。","vi":"Hồi đó hai đứa đòi theo đoàn hát. Ba không cho. Nên tụi tôi hát cho vịt nghe.","kind":"note","rom":"wǒ men xiǎng jìn xì bān zi. bà bà men bù dā yìng. wǒ men jiù chàng gěi yā zi tīng.","x":3,"y":6,"w":55.0,"tail":"none"}]},{"bg":"karaoke","chars":[{"who":"ba","expr":"love","pose":"up","flower":true,"fx":["heart"],"s":0.95,"y":362,"x":160},{"who":"ngoai","expr":"love","pose":"up","flower":true,"s":0.95,"y":362,"x":250,"flip":true}],"say":[{"who":"ba","en":"这就是我们没能站上的舞台，阿梅。","vi":"Đây là cái sân khấu tụi mình chưa từng có đó Mai.","rom":"zhè jiù shì wǒ men méi néng zhàn shàng de wǔ tái, ā méi.","x":17.1,"y":3,"w":45.7,"tail":"bc"},{"who":"ngoai","en":"那你可千万别把麦克风放下！","vi":"Vậy thì cấm bà buông micro!","rom":"nà nǐ kě qiān wàn bié bǎ mài kè fēng fàng xià!","x":43.0,"y":65,"w":38.9,"tail":"tc"}]}],"phrases":[{"en":"麦霸","vi":"người giành micro","note":"<b>麦<\/b> = mic, <b>霸<\/b> = bá chủ. Đi hát nhóm nào cũng có một người.","rom":"mài bà"},{"en":"献给…","vi":"xin tặng…","note":"Câu ca sĩ giới thiệu bài hát.","rom":"xiàn gěi…"},{"en":"千万别…","vi":"tuyệt đối đừng…","note":"Dặn dò mạnh, giọng thân tình.","rom":"qiān wàn bié…"}],"vs":[],"culture":["Karaoke người Hoa gọi là <b>KTV<\/b>. Chọn bài là <b>点歌<\/b>, cùng chữ <b>点<\/b> với gọi món <b>点菜<\/b>."],"quiz":[{"q":"Câu nào có nghĩa “người giành micro”?","opts":["献给…","千万别…","麦霸"],"a":2,"why":"<b>麦霸<\/b> <i>mài bà<\/i> = người giành micro"},{"q":"Câu nào có nghĩa “xin tặng…”?","opts":["献给…","千万别…","麦霸"],"a":0,"why":"<b>献给…<\/b> <i>xiàn gěi…<\/i> = xin tặng…"},{"q":"Câu nào có nghĩa “tuyệt đối đừng…”?","opts":["千万别…","献给…","麦霸"],"a":0,"why":"<b>千万别…<\/b> <i>qiān wàn bié…<\/i> = tuyệt đối đừng…"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

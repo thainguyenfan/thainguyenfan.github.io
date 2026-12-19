@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22 · 紫头发，怕什么 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 22: 紫头发，怕什么 — Hai bà đi nhuộm tóc tím. Truyện tranh hội thoại tiếng Hoa (phổ thông) về hai bà và con cháu trong một gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-22-toc-tim.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-22-toc-tim.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-22-toc-tim.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-22-toc-tim.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-22-toc-tim.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-22-toc-tim.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 22 · Bà tuổi mười sáu</span>
+    <h1 lang="zh-CN">紫头发，怕什么 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Hai bà đi nhuộm tóc tím</div>
+    <p class="lead">Hai bà đi tiệm định nhuộm đen cho lịch sự. Ba tiếng sau, cả xóm đứng hình.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-21-tron-ngu-trua.html" lang="zh-CN">← 午睡时溜出去看电影</a><a class="pill" href="bai-23-dem-karaoke.html" lang="zh-CN">外婆奶奶是麦霸 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"mai","name":"Mai (bà ngoại)","role":"16 tuổi"},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"lan","name":"Cô Lan","role":"hàng xóm"},{"who":"na","name":"Na","role":"cháu gái, 4 tuổi","age":4}],"panels":[{"bg":"cafe","chars":[{"who":"ngoai","expr":"think","pose":"hold","s":0.95,"y":336,"x":104},{"who":"ba","expr":"happy","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"prop","name":"milktea","x":205.0,"y":240.0,"s":1}],"say":[{"who":"ba","en":"又染黑的？我们又不是去面试。","vi":"Lại nhuộm đen hả? Tụi mình có đi xin việc đâu.","rom":"yòu rǎn hēi de? wǒ men yòu bú shì qù miàn shì.","x":55.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"cafe","chars":[{"who":"ngoai","expr":"worried","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"别人会怎么说？","vi":"Rồi người ta nói sao?","rom":"bié rén huì zěn me shuō?","x":16.9,"y":3,"w":36.3,"tail":"bc"}]},{"bg":"old-street","chars":[{"who":"mai","expr":"sad","pose":"down","s":0.95,"y":362,"x":104},{"who":"sen","expr":"stern","pose":"hip","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"ngoai","en":"十六岁那年我想要一条红裙子。我也这么问，结果穿了白的。","vi":"Năm mười sáu tôi thích cái đầm đỏ. Tôi cũng hỏi câu đó, rồi mặc đồ trắng.","kind":"note","rom":"shí liù suì nà nián wǒ xiǎng yào yī tiáo hóng qún zi. wǒ yě zhè me wèn, jié guǒ chuān le bái de.","x":3,"y":6,"w":61.0,"tail":"none"}]},{"bg":"cafe","chars":[{"who":"ngoai","expr":"stern","pose":"down","fx":["anger"],"s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"我操心“别人”五十年了。没有一个替我交过电费。","vi":"Tôi lo “người ta” năm chục năm rồi. Có ai trả tiền điện cho tôi đâu.","rom":"wǒ cāo xīn\"bié rén\"wǔ shí nián le. méi yǒu yí gè tì wǒ jiāo guò diàn fèi.","x":5.4,"y":3,"w":59.3,"tail":"bc"}]},{"bg":"gate","chars":[{"who":"ngoai","expr":"proud","pose":"down","shades":true,"hair":"#B678D6","fx":["sparkle"],"x":66.0,"y":336.0,"s":0.95},{"who":"ba","expr":"laugh","pose":"wave","shades":true,"hair":"#F48FB1","x":172.0,"y":336.0,"s":0.95},{"who":"lan","expr":"shock","pose":"up","x":318.0,"y":404.0,"s":0.95,"flip":true}],"say":[{"who":"lan","en":"那是……你们……哇！","vi":"Phải… Hai bác đó hả… TRỜI ƠI!","rom":"nà shì…… nǐ men…… wa!","x":57.8,"y":3,"w":40.2,"tail":"bc"}]},{"bg":"living","chars":[{"who":"na","expr":"love","pose":"up","fx":["heart"],"age":4,"s":0.7,"y":294,"x":105},{"who":"ngoai","expr":"laugh","pose":"down","hair":"#B678D6","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"na","en":"外婆，您变成独角兽了！","vi":"Bà ơi, bà biến thành kỳ lân rồi!","rom":"wài pó, nín biàn chéng dú jiǎo shòu le!","x":9.1,"y":3,"w":34.4,"tail":"bc"},{"who":"ngoai","en":"早该变了。","vi":"Cũng tới lúc rồi.","rom":"zǎo gāi biàn le.","x":61.8,"y":3,"w":28.5,"tail":"bc"}]}],"phrases":[{"en":"别人会怎么说？","vi":"Người ta nói sao?","note":"<b>别人<\/b> = người khác, thiên hạ.","rom":"bié rén huì zěn me shuō?"},{"en":"我们又不是去面试。","vi":"Mình có đi phỏng vấn đâu.","note":"<b>又不是…<\/b>: có phải… đâu mà.","rom":"wǒ men yòu bú shì qù miàn shì."},{"en":"早该变了。","vi":"Đáng lẽ phải đổi từ lâu rồi.","note":"<b>早该…了<\/b> = đáng lẽ sớm hơn.","rom":"zǎo gāi biàn le."}],"vs":[],"culture":["Sĩ diện tiếng Hoa là <b>面子<\/b> (thể diện). Các bà đi nhảy quảng trường (<b>广场舞<\/b>) mỗi tối, đồ rực rỡ, loa to, thì đã bỏ chữ ấy ở nhà."],"quiz":[{"q":"Câu nào có nghĩa “Người ta nói sao?”?","opts":["别人会怎么说？","早该变了。","我们又不是去面试。"],"a":0,"why":"<b>别人会怎么说？<\/b> <i>bié rén huì zěn me shuō?<\/i> = Người ta nói sao?"},{"q":"Câu nào có nghĩa “Mình có đi phỏng vấn đâu.”?","opts":["我们又不是去面试。","早该变了。","别人会怎么说？"],"a":0,"why":"<b>我们又不是去面试。<\/b> <i>wǒ men yòu bú shì qù miàn shì.<\/i> = Mình có đi phỏng vấn đâu."},{"q":"Câu nào có nghĩa “Đáng lẽ phải đổi từ lâu rồi.”?","opts":["早该变了。","我们又不是去面试。","别人会怎么说？"],"a":0,"why":"<b>早该变了。<\/b> <i>zǎo gāi biàn le.<\/i> = Đáng lẽ phải đổi từ lâu rồi."}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 12 · 나머지 일 점은? · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 12: 나머지 일 점은? — Còn một điểm nữa đâu?. Truyện tranh hội thoại tiếng Hàn về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-12-con-mot-diem-nua-dau.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-12-con-mot-diem-nua-dau.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-12-con-mot-diem-nua-dau.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-12-con-mot-diem-nua-dau.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-12-con-mot-diem-nua-dau.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-12-con-mot-diem-nua-dau.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 12 · Nghiêm · Bin 11 tuổi · cha 43 tuổi</span>
+    <h1 lang="ko">나머지 일 점은? <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Còn một điểm nữa đâu?</div>
+    <p class="lead">Con chạy một mạch về nhà, giơ bài kiểm tra chín điểm. Cha nhìn, rồi hỏi một câu làm con ghét điểm chín suốt một năm.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-11-cay-roi.html" lang="ko">← 회초리</a><a class="pill" href="bai-13-truot-chan.html" lang="ko">미끄러졌어 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bin","name":"Bin","role":"con trai","age":11.0},{"who":"cha","name":"Cha","role":"tên Nam","age":43.0},{"who":"tu","name":"Chú Tư","role":"bạn thợ","age":45.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":41.0}],"panels":[{"bg":"knight","s":1.9,"ch":132.21,"chars":[{"who":"bin","age":11.0,"expr":"laugh","pose":"offer","turn":0.5,"x":158},{"who":"prop","name":"paper9","x":196.0,"y":216.0,"s":0.8},{"who":"cha","age":43.0,"cloth":"work","top":"#5F7C93","expr":"stern","turn":-0.5,"gy":0.3,"x":288}],"say":[{"who":"bin","en":"십 점 만점에 구 점이야!","vi":"Chín trên mười nè cha!","rom":"sip jeom manjeome gu jeomiya!","x":19.0,"y":3,"w":41.0,"tail":"bc"},{"who":"cha","en":"나머지 일 점은?","vi":"Còn một điểm nữa đâu?","rom":"nameoji il jeomeun?","x":50.6,"y":43,"w":42.8,"tail":"tc"}]},{"bg":"knight","s":3.7,"ch":144.35,"chars":[{"who":"bin","age":11.0,"expr":"tears","turn":-0.3,"up":20.0,"mc":-4.0,"x":200}],"say":[{"who":"ke","en":"나는 집까지 한 번도 안 쉬고 뛰어왔었다.","vi":"Con đã chạy một mạch từ trường về.","kind":"note","rom":"naneun jipkkaji han beondo an swigo ttwieowasseotda.","x":3,"y":3,"w":49.1,"tail":"none"}]},{"bg":"site","s":1.7,"ch":116.0,"chars":[{"who":"cha","age":43.0,"cloth":"work","top":"#5F7C93","expr":"laugh","turn":0.5,"helmet":"#F2C230","pose":"offer","x":158},{"who":"prop","name":"paper9","x":210.0,"y":196.0,"s":0.75},{"who":"tu","age":45.0,"expr":"smile","turn":-0.5,"helmet":"#E9EDF0","x":288}],"say":[{"who":"cha","en":"내 아들이야. 구 점!","vi":"Con trai tao. Chín điểm!","rom":"nae adeuriya. gu jeom!","x":46,"y":3,"w":36.1,"tail":"bl"},{"who":"tu","en":"아침 먹을 때도 보여 줬잖아, 남아.","vi":"Hồi sáng mày khoe rồi, Nam ơi.","rom":"achim meogeul ttaedo boyeo jwotjana, nama.","x":44.9,"y":41,"w":53.1,"tail":"tc"}]},{"bg":"room","s":2.25,"ch":130.4,"chars":[{"who":"me","age":41.0,"top":"#C9A46B","expr":"smile","turn":0.5,"pose":"offer","x":158},{"who":"bin","age":11.0,"expr":"shock","turn":-0.5,"up":8.0,"x":288}],"say":[{"who":"me","en":"아빠 지갑 한번 봐 봐.","vi":"Con coi trong bóp của cha đi.","rom":"appa jigap hanbeon bwa bwa.","x":20.2,"y":3,"w":38.5,"tail":"bc"}]},{"bg":"dusk","s":2.25,"ch":114,"chars":[{"who":"prop","name":"folded9","x":200.0,"y":262.0,"s":2.9}],"say":[{"who":"ke","en":"여덟 번 접혀서 천처럼 부드러웠다. 일 년을 품고 다닌 거였다.","vi":"Gấp làm tám, mềm như vải. Cha mang theo suốt một năm.","kind":"note","rom":"yeodeol beon jeophyeoseo cheoncheoreom budeureowotda. il nyeoneul pumgo danin geoyeotda.","x":3,"y":3,"w":70.7,"tail":"none"}]},{"bg":"knight","s":1.9,"ch":134.21,"chars":[{"who":"bin","age":11.0,"expr":"proud","pose":"offer","turn":0.5,"x":158},{"who":"cha","age":43.0,"cloth":"work","top":"#5F7C93","expr":"half","turn":-0.4,"gx":0.4,"x":288}],"say":[{"who":"bin","en":"나 오늘 십 점 맞았어.","vi":"Bữa nay con được mười.","rom":"na oneul sip jeom majasseo.","x":20.2,"y":3,"w":38.5,"tail":"bc"},{"who":"cha","en":"음. 식기 전에 먹어.","vi":"Ừ. Ăn đi kẻo nguội.","rom":"eum. sikgi jeone meogeo.","x":61.9,"y":3,"w":36.1,"tail":"bl"}]}],"lesson":{"t":"Có những lời khen đi vòng. Nó tới tai cả thế giới, chỉ sót lại mỗi mình con.","b":"Cha nghĩ khen thì con sẽ tự mãn. Nhưng con không đọc được suy nghĩ của cha, con chỉ nghe được câu hỏi. Nếu bạn là cha: khen con trước mặt con. Nếu bạn là con: thử hỏi bạn của cha xem cha kể gì về mình."},"hid":{"say":"“Còn một điểm nữa đâu?”","truth":"Cha khoe bài chín điểm đó với cả công trường, hai lần trong một ngày, rồi cất trong bóp suốt một năm."},"todo":"Khen một người trong nhà, nói thẳng với họ, không thêm chữ “nhưng”.","phrases":[{"en":"십 점 만점에 구 점","vi":"chín trên mười","note":"<b>만점<\/b> = điểm tối đa.","rom":"sip jeom manjeome gu jeom"},{"en":"보여 줬잖아.","vi":"Cho coi rồi mà.","note":"<b>-잖아<\/b> = …mà, nhắc chuyện đã biết.","rom":"boyeo jwotjana."},{"en":"식기 전에 먹어.","vi":"Ăn đi kẻo nguội.","note":"<b>-기 전에<\/b> = trước khi.","rom":"sikgi jeone meogeo."}],"vs":[],"culture":["Người hay khoe con tiếng Hàn gọi là <b>아들 바보<\/b> (ngốc vì con trai) hay <b>딸 바보<\/b> (ngốc vì con gái). Là lời chọc ghẹo, mà ai cũng thích được gọi."],"quiz":[{"q":"Câu nào có nghĩa “chín trên mười”?","opts":["식기 전에 먹어.","십 점 만점에 구 점","보여 줬잖아."],"a":1,"why":"<b>십 점 만점에 구 점<\/b> <i>sip jeom manjeome gu jeom<\/i> = chín trên mười"},{"q":"Câu nào có nghĩa “Cho coi rồi mà.”?","opts":["보여 줬잖아.","식기 전에 먹어.","십 점 만점에 구 점"],"a":0,"why":"<b>보여 줬잖아.<\/b> <i>boyeo jwotjana.<\/i> = Cho coi rồi mà."},{"q":"Câu nào có nghĩa “Ăn đi kẻo nguội.”?","opts":["식기 전에 먹어.","십 점 만점에 구 점","보여 줬잖아."],"a":0,"why":"<b>식기 전에 먹어.<\/b> <i>sikgi jeone meogeo.<\/i> = Ăn đi kẻo nguội."}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

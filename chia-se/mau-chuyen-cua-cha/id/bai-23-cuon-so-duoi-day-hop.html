@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 23 · Buku di kotak perkakas · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 23: Buku di kotak perkakas — Cuốn sổ dưới đáy hộp đồ nghề. Truyện tranh hội thoại tiếng Indonesia về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-23-cuon-so-duoi-day-hop.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-23-cuon-so-duoi-day-hop.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-23-cuon-so-duoi-day-hop.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-23-cuon-so-duoi-day-hop.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-23-cuon-so-duoi-day-hop.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-23-cuon-so-duoi-day-hop.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 23 · Tóc bạc phơ · Bin 36 tuổi · cha 68 tuổi</span>
+    <h1 lang="id">Buku di kotak perkakas <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Cuốn sổ dưới đáy hộp đồ nghề</div>
+    <p class="lead">Con đi tìm cây búa. Con tìm thấy cha.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật trong gia đình. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-22-ong-tai-tu-trong-hinh.html" lang="id">← Bintang film ini siapa?</a><a class="pill" href="bai-24-toi-luot-con.html" lang="id">Giliranku →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bin","name":"Bin","role":"con trai","age":36.0},{"who":"cha","name":"Cha","role":"tên Nam","age":50.0}],"panels":[{"bg":"room","s":1.8,"ch":89.0,"chars":[{"who":"bin","age":36.0,"top":"#8FA1B8","expr":"calm","kneel":1,"turn":0.4,"gy":0.6,"pose":"offer","x":158},{"who":"prop","name":"tools","x":230.0,"y":284.0,"s":1.3}],"say":[{"who":"bin","en":"Pak, palunya di mana?","vi":"Cha ơi, cây búa đâu?","x":21.4,"y":3,"w":36.1,"tail":"bc"}]},{"bg":"warm","s":2.25,"ch":114,"chars":[{"who":"prop","name":"notebook","x":200.0,"y":250.0,"s":2.3}],"say":[{"who":"bin","en":"“3 Mei. Jual gitar. Rumah sakit.”","vi":"“3 tháng 5. Bán đàn. Tiền nhà thương.”","x":24.7,"y":3,"w":50.6,"tail":"bc"}]},{"bg":"room","s":3.4,"ch":158.09,"chars":[{"who":"bin","age":36.0,"top":"#8FA1B8","expr":"shock","turn":0.1,"gy":0.7,"nod":0.4,"tear":1.0,"x":200}],"say":[{"who":"bin","en":"“9 Nov. Anakku dapat sembilan. Kuceritakan ke semua orang.”","vi":"“9 tháng 11. Con được chín điểm. Khoe hết mọi người.”","x":19.6,"y":3,"w":60.9,"tail":"bc"}]},{"bg":"old-road","s":1.5,"ch":128.67,"chars":[{"who":"cha","age":50.0,"top":"#5A6B78","expr":"broken","helmet":"#3E5C7A","turn":0.1,"x":200},{"who":"prop","name":"motof","x":200.0,"y":296.0,"s":1.05}],"say":[{"who":"ke","en":"“2 Sept. Dia berangkat. Ikut di belakang bus.”","vi":"“2 tháng 9. Con đi. Chạy theo xe.”","kind":"note","x":3,"y":3,"w":53.0,"tail":"none"}]},{"bg":"warm","s":2.25,"ch":114,"chars":[{"who":"prop","name":"blankbook","x":200.0,"y":250.0,"s":2.3}],"say":[{"who":"ke","en":"Halaman terakhir berjudul “Yang mau kubilang ke anakku.” Kosong. Cuma ada bekas penghapus.","vi":"Trang cuối ghi: “Những điều muốn nói với con.” Bên dưới để trống. Chỉ có vết tẩy.","kind":"note","x":3,"y":3,"w":80,"tail":"none"}]},{"bg":"room","s":2.0,"ch":138.0,"chars":[{"who":"bin","age":36.0,"top":"#8FA1B8","expr":"cry","turn":0.5,"pose":"hold","x":158},{"who":"cha","age":68.0,"top":"#8A9A8E","expr":"calm","turn":-0.4,"x":288}],"say":[{"who":"bin","en":"Kenapa Bapak nggak pernah cerita?","vi":"Sao cha không bao giờ kể cho tụi con?","x":14.2,"y":3,"w":50.6,"tail":"bc"},{"who":"cha","en":"Cerita apa?","vi":"Kể gì?","x":56.0,"y":51,"w":32.0,"tail":"tc"}]},{"bg":"room","s":4.2,"ch":158.29,"chars":[{"who":"cha","age":68.0,"top":"#8A9A8E","expr":"onetear","turn":-0.4,"gx":-0.3,"shake":1,"x":200}],"say":[{"who":"ke","en":"Dia sungguh mengira itu nggak penting untuk diceritakan.","vi":"Cha thật lòng nghĩ mấy chuyện đó không đáng nhắc tới.","kind":"note","x":3,"y":3,"w":63.0,"tail":"none"}]}],"lesson":{"t":"Cha không giấu để được khen. Cha giấu để con được nhẹ.","b":"Cuốn sổ đó không viết cho ai đọc. Cha ghi lại để nhớ ngày nào con cao thêm, ngày nào con buồn. Người ta nói tình thương là điều nói ra. Cha thì coi đó là sổ công việc: ngày nào cũng phải làm, làm xong thì ghi, không cần ai ký."},"hid":{"say":"“Kể gì?”","truth":"Ba mươi sáu năm, bốn trăm dòng, không có một chữ “mệt”. Trang nào cũng có tên con."},"todo":"Viết ra ba điều muốn nói với cha. Đừng tẩy. Gửi luôn một điều.","phrases":[{"en":"Palunya di mana?","vi":"Cây búa đâu?","note":"<b>-nya<\/b> = cái đó, cả hai cùng biết."},{"en":"Cerita apa?","vi":"Kể gì?","note":"<b>cerita<\/b> = kể, câu chuyện."},{"en":"bekas penghapus","vi":"vết tẩy","note":"<b>bekas<\/b> = dấu vết, đồ cũ."}],"vs":[],"culture":["Phim <b>Nanti Kita Cerita tentang Hari Ini<\/b> (2020) kể một gia đình có người cha giấu nỗi đau hai mươi năm để “cả nhà được vui”. Rất nhiều khán giả về gọi cho cha."],"quiz":[{"q":"Câu nào có nghĩa “Cây búa đâu?”?","opts":["Cerita apa?","bekas penghapus","Palunya di mana?"],"a":2,"why":"<b>Palunya di mana?<\/b> = Cây búa đâu?"},{"q":"Câu nào có nghĩa “Kể gì?”?","opts":["Cerita apa?","bekas penghapus","Palunya di mana?"],"a":0,"why":"<b>Cerita apa?<\/b> = Kể gì?"},{"q":"Câu nào có nghĩa “vết tẩy”?","opts":["bekas penghapus","Cerita apa?","Palunya di mana?"],"a":0,"why":"<b>bekas penghapus<\/b> = vết tẩy"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22 · Ceritakan tentang dirimu · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 22: Ceritakan tentang dirimu — Lần đầu ngồi ghế phỏng vấn. Truyện tranh hội thoại tiếng Indonesia công sở về dân IT Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-22-phong-van-ung-vien.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-22-phong-van-ung-vien.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-22-phong-van-ung-vien.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-22-phong-van-ung-vien.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-22-phong-van-ung-vien.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-22-phong-van-ung-vien.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 22 · Senior · Lên làm anh</span>
+    <h1 lang="id">Ceritakan tentang dirimu <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Lần đầu ngồi ghế phỏng vấn</div>
+    <p class="lead">Nguyen được mời phỏng vấn ứng viên Vy. Lần đầu ngồi phía bên kia bàn, Nguyen còn run hơn cả ứng viên.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật ở kantor. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-21-co-de-tu.html" lang="id">← Tanya aja, santai</a><a class="pill" href="bai-23-su-co-ba-gio-sang.html" lang="id">Production down! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"vy","name":"Vy","role":"lập trình viên mới","outfit":null},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"nguyen","expr":"worried","pose":"fold","fx":["sweat"],"outfit":"senior","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"Tenang. Kali ini aku yang wawancara.","vi":"Bình tĩnh. Lần này mình là người phỏng vấn mà.","kind":"think","x":25.9,"y":3,"w":48.1,"tail":"bc","script":true}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"worried","pose":"fold","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Hai Vy, makasih udah datang. Boleh ceritakan sedikit tentang dirimu?","vi":"Chào Vy, cảm ơn em đã tới. Em giới thiệu một chút về bản thân nhé?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"vy","en":"Tentu. Saya lulus tahun lalu, dan sudah sekitar setahun membuat aplikasi web.","vi":"Dạ. Em tốt nghiệp năm ngoái, và đã làm ứng dụng web được khoảng một năm.","x":43.3,"y":32.7,"w":54.7,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"curious","pose":"hold","item":"notebook","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"talk","pose":"point","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Proyek apa yang paling kamu banggakan?","vi":"Dự án nào em tự hào nhất?","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"vy","en":"Website toko roti ibu saya. Pesanannya naik tiga puluh persen!","vi":"Trang web cho tiệm bánh của mẹ em. Đơn hàng tăng ba mươi phần trăm!","x":41.0,"y":26.3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"think","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Keren! Ceritakan saat kamu pernah bikin kesalahan.","vi":"Hay đó! Kể cho anh nghe một lần em mắc lỗi.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"vy","en":"Pernah saya nggak sengaja hapus seluruh menu. Saya langsung bilang ke ibu, terus kami perbaiki bareng.","vi":"Có lần em lỡ xoá hết thực đơn. Em báo mẹ liền, và hai mẹ con cùng sửa.","x":41.0,"y":26.3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"happy","pose":"down","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"vy","expr":"ask","pose":"fold","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Jawaban yang bagus. Ada pertanyaan buat kami?","vi":"Câu trả lời hay. Em có câu hỏi gì cho tụi anh không?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"vy","en":"Ada. Budaya timnya seperti apa?","vi":"Dạ có. Văn hoá của đội như thế nào ạ?","x":52.3,"y":26.3,"w":45.7,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"proud","pose":"hold","item":"none","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","x":104.0,"y":270.0,"s":1.1},{"who":"vy","expr":"shock","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Hmm… kami saling bantu banget. Dan kami punya bebek.","vi":"À… tụi anh giúp nhau nhiều lắm. Và tụi anh có vịt.","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"vy","en":"…Bebek?","vi":"…Vịt ạ?","x":64.7,"y":3,"w":22.6,"tail":"bc"}]}],"phrases":[{"en":"Makasih udah datang.","vi":"Cảm ơn đã tới.","note":"Mở đầu phỏng vấn."},{"en":"Boleh ceritakan sedikit tentang dirimu?","vi":"Kể một chút về bản thân nhé?","note":"Câu hỏi số một."},{"en":"Sudah sekitar setahun…","vi":"Đã được khoảng một năm…","note":"<b>sudah<\/b> + thời gian."},{"en":"Ada pertanyaan buat kami?","vi":"Có câu hỏi gì cho chúng tôi không?","note":"Luôn chuẩn bị câu hỏi!"},{"en":"Budaya timnya seperti apa?","vi":"Văn hoá đội thế nào?","note":"<b>seperti apa<\/b> = như thế nào."}],"vs":[],"culture":["Khi phỏng vấn ở Indonesia, ứng viên dùng <b>saya<\/b> và nói khá trang trọng, còn người phỏng vấn trẻ có thể dùng <b>kamu<\/b> cho thân thiện. Câu hỏi về <b>gaji yang diharapkan<\/b> (mức lương mong muốn) gần như luôn xuất hiện."],"quiz":[{"q":"Câu nào có nghĩa “Cảm ơn đã tới.”?","opts":["Makasih udah datang.","Budaya timnya seperti apa?","Ada pertanyaan buat kami?"],"a":0,"why":"<b>Makasih udah datang.<\/b> = Cảm ơn đã tới."},{"q":"Câu nào có nghĩa “Kể một chút về bản thân nhé?”?","opts":["Boleh ceritakan sedikit tentang dirimu?","Ada pertanyaan buat kami?","Budaya timnya seperti apa?"],"a":0,"why":"<b>Boleh ceritakan sedikit tentang dirimu?<\/b> = Kể một chút về bản thân nhé?"},{"q":"Câu nào có nghĩa “Đã được khoảng một năm…”?","opts":["Budaya timnya seperti apa?","Sudah sekitar setahun…","Makasih udah datang."],"a":1,"why":"<b>Sudah sekitar setahun…<\/b> = Đã được khoảng một năm…"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

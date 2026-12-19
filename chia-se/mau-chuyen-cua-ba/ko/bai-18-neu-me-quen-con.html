@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 18 · 내가 널 잊으면 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 18: 내가 널 잊으면 — Nếu mai mốt mẹ quên con. Truyện tranh hội thoại tiếng Hàn về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-18-neu-me-quen-con.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-18-neu-me-quen-con.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-18-neu-me-quen-con.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-18-neu-me-quen-con.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-18-neu-me-quen-con.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-18-neu-me-quen-con.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 18 · Tuổi già của bà</span>
+    <h1 lang="ko">내가 널 잊으면 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Nếu mai mốt mẹ quên con</div>
+    <p class="lead">Bà nội để chìa khóa trong tủ lạnh. Cả nhà cười. Chỉ có bà là cười không nổi.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-17-cai-ghe-trong.html" lang="ko">← 빈 의자</a><a class="pill" href="bai-19-co-gai-trong-guong.html" lang="ko">거울 속의 소녀 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"dad","name":"Bố","role":"con trai bà nội"},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"bobe","name":"Bố hồi nhỏ","role":"con trai bà nội","age":7}],"panels":[{"bg":"kitchen","chars":[{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104},{"who":"dad","expr":"laugh","pose":"hold","s":0.95,"y":406,"x":304,"flip":true}],"say":[{"who":"dad","en":"엄마, 열쇠가 왜 냉장고에 있어요?","vi":"Mẹ ơi, sao chìa khóa của mẹ nằm trong tủ lạnh?","rom":"eomma, yeolsoega wae naengjanggoe isseoyo?","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"ba","en":"신선하라고!","vi":"Để cho nó tươi!","rom":"sinseonharago!","x":9.9,"y":15,"w":32.2,"tail":"bc"}]},{"bg":"night","chars":[{"who":"ba","expr":"sad","pose":"down","s":0.95,"y":336,"x":200},{"who":"prop","name":"note","x":260.0,"y":200.0,"s":1},{"who":"prop","name":"note","x":310.0,"y":180.0,"s":1}],"say":[{"who":"ba","en":"나도 웃었다. 그러고는 식구들 이름을 쪽지에 적었다. 혹시 모르니까.","vi":"Tôi cũng cười. Rồi tôi viết tên từng đứa lên giấy. Phòng khi.","kind":"note","rom":"nado useotda. geureogoneun sikgudeul ireumeul jjokjie jeogeotda. hoksi moreunikka.","x":3,"y":3,"w":77.1,"tail":"none"}]},{"bg":"night","chars":[{"who":"dad","expr":"worried","pose":"down","s":0.95,"y":406,"x":104},{"who":"ba","expr":"sad","pose":"down","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"dad","en":"엄마… 이게 다 뭐예요?","vi":"Mẹ… mấy cái này là gì vậy?","rom":"eomma… ige da mwoyeyo?","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"ba","en":"언젠가 네 이름을 잊어버리면 어떡하니?","vi":"Lỡ mai mốt mẹ quên tên con thì sao?","rom":"eonjenga ne ireumeul ijeobeorimyeon eotteokhani?","x":43.3,"y":65,"w":54.7,"tail":"tc"}]},{"bg":"old-street","chars":[{"who":"sen","expr":"smile","pose":"down","hair":"#3B2A26","s":0.95,"y":388,"x":104},{"who":"bobe","expr":"worried","pose":"down","outfit":"school","age":7,"s":0.815,"y":327,"x":300,"flip":true}],"say":[{"who":"bobe","en":"엄마, 집에 오는 길을 잊어버리면 어떡해요?","vi":"Mẹ ơi, lỡ con quên đường về nhà thì sao?","rom":"eomma, jibe oneun gireul ijeobeorimyeon eotteokhaeyo?","x":36.5,"y":6,"w":61.5,"tail":"bc"},{"who":"sen","en":"그럼 엄마가 찾으러 갈게. 매번.","vi":"Thì mẹ đi kiếm con. Lần nào cũng vậy.","rom":"geureom eommaga chajeureo galge. maebeon.","x":2,"y":70,"w":48.0,"tail":"tc"}]},{"bg":"night","chars":[{"who":"dad","expr":"love","pose":"down","s":1.32,"y":440,"x":140}],"say":[{"who":"dad","en":"그럼 제가 찾으러 갈게요, 엄마. 매번.","vi":"Thì con đi kiếm mẹ. Lần nào cũng vậy.","rom":"geureom jega chajeureo galgeyo, eomma. maebeon.","x":7.6,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"dad","expr":"happy","pose":"wave","x":310.0,"y":382.0,"s":0.95,"flip":true},{"who":"ba","expr":"love","pose":"down","fx":["heart"],"x":78.0,"y":348.0,"s":0.95}],"say":[{"who":"ba","en":"다음 날 아침, 아들이 내 방문을 두드렸다.","vi":"Sáng hôm sau, nó gõ cửa phòng tôi.","kind":"note","rom":"daeum nal achim, adeuri nae bangmuneul dudeuryeotda.","x":3,"y":3,"w":50.2,"tail":"none"},{"who":"dad","en":"좋은 아침이에요! 저는 아들 남이에요. 잘생긴 아들이요.","vi":"Chào buổi sáng! Con là Nam, con trai mẹ. Đứa đẹp trai đó.","rom":"joeun achimieyo! jeoneun adeul namieyo. jalsaenggin adeuriyo.","x":40.3,"y":65,"w":57.7,"tail":"tc"}]}],"phrases":[{"en":"혹시 모르니까","vi":"phòng khi, biết đâu được","note":"Đứng cuối câu như “phòng hờ”.","rom":"hoksi moreunikka"},{"en":"잊어버리면 어떡해요?","vi":"Lỡ quên thì sao?","note":"<b>-(으)면 어떡해요?<\/b>: lỡ… thì làm sao?","rom":"ijeobeorimyeon eotteokhaeyo?"},{"en":"찾으러 갈게.","vi":"Mẹ sẽ đi kiếm con.","note":"<b>-(으)러 가다<\/b> = đi để làm gì.","rom":"chajeureo galge."}],"vs":[],"culture":["Sa sút trí tuệ là <b>치매<\/b>. Mỗi quận ở Hàn có trung tâm <b>치매안심센터<\/b>, người trên 60 tuổi được kiểm tra trí nhớ miễn phí."],"quiz":[{"q":"Câu nào có nghĩa “phòng khi, biết đâu được”?","opts":["혹시 모르니까","잊어버리면 어떡해요?","찾으러 갈게."],"a":0,"why":"<b>혹시 모르니까<\/b> <i>hoksi moreunikka<\/i> = phòng khi, biết đâu được"},{"q":"Câu nào có nghĩa “Lỡ quên thì sao?”?","opts":["찾으러 갈게.","잊어버리면 어떡해요?","혹시 모르니까"],"a":1,"why":"<b>잊어버리면 어떡해요?<\/b> <i>ijeobeorimyeon eotteokhaeyo?<\/i> = Lỡ quên thì sao?"},{"q":"Câu nào có nghĩa “Mẹ sẽ đi kiếm con.”?","opts":["잊어버리면 어떡해요?","찾으러 갈게.","혹시 모르니까"],"a":1,"why":"<b>찾으러 갈게.<\/b> <i>chajeureo galge.<\/i> = Mẹ sẽ đi kiếm con."}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

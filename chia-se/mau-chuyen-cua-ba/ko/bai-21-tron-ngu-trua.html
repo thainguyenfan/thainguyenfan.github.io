@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 21 · 낮잠 시간에 몰래 영화관 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 21: 낮잠 시간에 몰래 영화관 — Trốn ngủ trưa đi coi phim. Truyện tranh hội thoại tiếng Hàn về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-21-tron-ngu-trua.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-21-tron-ngu-trua.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-21-tron-ngu-trua.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-21-tron-ngu-trua.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-21-tron-ngu-trua.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-21-tron-ngu-trua.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 21 · Bà tuổi mười sáu</span>
+    <h1 lang="ko">낮잠 시간에 몰래 영화관 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Trốn ngủ trưa đi coi phim</div>
+    <p class="lead">Bin bị bắt quả tang chơi game dưới mền. Bố bắt bà nội phân xử. Bà nội bỗng nhớ ra một chuyện không nên kể.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-20-la-thu-trong-hop-banh.html" lang="ko">← 쿠키 통 속의 편지</a><a class="pill" href="bai-22-toc-tim.html" lang="ko">보라색 머리, 뭐 어때 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"dad","name":"Bố","role":"con trai bà nội"},{"who":"bin","name":"Bin","role":"cháu trai, 11 tuổi","age":11},{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"mai","name":"Mai (bà ngoại)","role":"16 tuổi"}],"panels":[{"bg":"bedroom","chars":[{"who":"dad","expr":"stern","pose":"hip","fx":["anger"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"bin","expr":"worried","pose":"down","age":11,"s":0.915,"y":371,"x":105},{"who":"ba","expr":"deadpan","pose":"down","s":0.95,"y":336,"x":200}],"say":[{"who":"dad","en":"이불 속에서 게임을 해! 엄마, 저도 저랬어요?","vi":"Trùm mền chơi game! Mẹ coi, hồi nhỏ con có vậy không?","rom":"ibul sogeseo geimeul hae! eomma, jeodo jeoraesseoyo?","x":34.2,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"bedroom","chars":[{"who":"ba","expr":"sly","pose":"down","s":1.32,"y":410,"x":200}],"say":[{"who":"ba","en":"넌 안 그랬지, 아들. 근데 네 엄마는…","vi":"Con thì không. Nhưng mẹ của con thì…","kind":"think","rom":"neon an geuraetji, adeul. geunde ne eommaneun…","x":24.9,"y":3,"w":50.3,"tail":"bc","script":true}]},{"bg":"old-yard","chars":[{"who":"sen","expr":"sly","pose":"point","s":0.95,"y":388,"x":104},{"who":"mai","expr":"worried","pose":"down","s":0.95,"y":388,"x":304,"flip":true}],"say":[{"who":"sen","en":"야! 다들 낮잠 자. 십 분 뒤에 영화 시작해!","vi":"Ê! Cả nhà ngủ trưa hết rồi. Mười phút nữa chiếu phim đó!","rom":"ya! dadeul natjam ja. sip bun dwie yeonghwa sijakhae!","x":2,"y":6,"w":61.5,"tail":"bc"},{"who":"mai","en":"엄마한테 걸리면 우린 죽었어!","vi":"Má tao mà bắt được là hai đứa tiêu!","rom":"eommahante geolrimyeon urin jugeosseo!","x":52.3,"y":70,"w":45.7,"tail":"tc"}]},{"bg":"old-cinema","chars":[{"who":"mai","expr":"cry","pose":"down","s":0.95,"y":362,"x":104},{"who":"sen","expr":"cry","pose":"down","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"sen","en":"우리는 영화 내내 울었다. 코미디였다. 그땐 눈물이 많았다.","vi":"Hai đứa khóc suốt phim. Mà đó là phim hài. Tại hồi đó dễ khóc.","kind":"note","rom":"urineun yeonghwa naenae ureotda. komidiyeotda. geuttaen nunmuri manatda.","x":3,"y":6,"w":67.4,"tail":"none"}]},{"bg":"old-yard","chars":[{"who":"mai","expr":"shock","pose":"down","fx":["sweat"],"s":0.95,"y":362,"x":104},{"who":"sen","expr":"shock","pose":"down","fx":["sweat"],"s":0.95,"y":362,"x":250,"flip":true},{"who":"prop","name":"broom","x":340.0,"y":292.0,"s":1}],"say":[{"who":"mai","en":"두 엄마가 대문 앞에서 기다리고 있었다. 같이. 빗자루 하나 들고.","vi":"Hai bà má đứng chờ ngoài cổng. Chung nhau một cây chổi.","kind":"note","rom":"du eommaga daemun apeseo gidarigo isseotda. gati. bitjaru hana deulgo.","x":3,"y":6,"w":73.9,"tail":"none"}]},{"bg":"bedroom","chars":[{"who":"ba","expr":"deadpan","pose":"hip","s":0.95,"y":362,"x":200},{"who":"bin","expr":"shock","pose":"down","age":11,"s":0.915,"y":371,"x":105},{"who":"dad","expr":"shock","pose":"down","s":0.95,"y":406,"x":304,"flip":true}],"say":[{"who":"ba","en":"휴대폰 이리 내, 빈. 내일 돌려줄게.","vi":"Đưa điện thoại đây Bin. Mai bà trả.","rom":"hyudaepon iri nae, bin. naeil dolryeojulge.","x":23.8,"y":3,"w":52.5,"tail":"bc"},{"who":"ba","en":"그리고 다음엔 이불 밑에 베개를 넣어 둬.","vi":"Lần sau nhớ nhét cái gối vô mền.","kind":"small","rom":"geurigo daeumen ibul mite begaereul neoeo dwo.","x":26,"y":73,"w":48,"tail":"tc"}]}],"phrases":[{"en":"몰래","vi":"lén lút","note":"<b>몰래 나가다<\/b> = lẻn ra ngoài.","rom":"molrae"},{"en":"걸리면 우린 죽었어!","vi":"Bị bắt là tiêu!","note":"<b>걸리다<\/b> ở đây = bị bắt quả tang.","rom":"geolrimyeon urin jugeosseo!"},{"en":"내일 돌려줄게.","vi":"Mai trả lại cho.","note":"<b>돌려주다<\/b> = trả lại.","rom":"naeil dolryeojulge."}],"vs":[],"culture":["Trốn học đi chơi tiếng Hàn là <b>땡땡이치다<\/b>. Ông bà nào cũng từng <b>땡땡이<\/b>, chỉ là ít ai chịu khai."],"quiz":[{"q":"Câu nào có nghĩa “lén lút”?","opts":["몰래","걸리면 우린 죽었어!","내일 돌려줄게."],"a":0,"why":"<b>몰래<\/b> <i>molrae<\/i> = lén lút"},{"q":"Câu nào có nghĩa “Bị bắt là tiêu!”?","opts":["걸리면 우린 죽었어!","몰래","내일 돌려줄게."],"a":0,"why":"<b>걸리면 우린 죽었어!<\/b> <i>geolrimyeon urin jugeosseo!<\/i> = Bị bắt là tiêu!"},{"q":"Câu nào có nghĩa “Mai trả lại cho.”?","opts":["몰래","내일 돌려줄게.","걸리면 우린 죽었어!"],"a":1,"why":"<b>내일 돌려줄게.<\/b> <i>naeil dolryeojulge.<\/i> = Mai trả lại cho."}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

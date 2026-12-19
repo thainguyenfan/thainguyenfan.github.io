@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 16 · ប៉ែតសិបគីឡូ · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 16: ប៉ែតសិបគីឡូ — Tám mươi cây số. Truyện tranh hội thoại tiếng Khmer về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#km"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-16-tam-muoi-cay-so.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-16-tam-muoi-cay-so.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-16-tam-muoi-cay-so.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-16-tam-muoi-cay-so.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-16-tam-muoi-cay-so.html" aria-current="page" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-16-tam-muoi-cay-so.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 16 · Tiễn con · Một giờ sáng · Bin 16 tuổi · cha 48 tuổi</span>
+    <h1 lang="km">ប៉ែតសិបគីឡូ <span class="lvl" lang="vi">Tiếng Khmer</span></h1>
+    <div class="vi-title">Tám mươi cây số</div>
+    <p class="lead">Đêm con đi chơi không bắt máy, con chỉ thấy mẹ đứng ở đầu hẻm. Con không biết còn một người nữa.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Campuchia nói thật trong gia đình. Có phiên âm, bấm loa để nghe (nếu máy có giọng Khmer).</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-15-van-di-lam-dung-gio.html" lang="km">← ចេញទៅធ្វើការ</a><a class="pill" href="bai-17-manh-dat-cua-ong.html" lang="km">ដីរបស់តា →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"km","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":46.0},{"who":"cha","name":"Cha","role":"tên Nam","age":48.0},{"who":"lan","name":"Cô Lan","role":"hàng xóm","age":56.0},{"who":"bin","name":"Bin","role":"con trai","age":16.0}],"panels":[{"bg":"street","s":1.8,"ch":142.67,"chars":[{"who":"me","age":46.0,"top":"#93809E","expr":"worried","turn":0.5,"pose":"text","x":158},{"who":"cha","age":48.0,"top":"#5A6B78","expr":"stern","turn":-0.4,"helmet":"#3E5C7A","x":288}],"say":[{"who":"me","en":"វាមិនលើកទូរស័ព្ទទេ។","vi":"Con không bắt máy.","x":16.6,"y":3,"w":45.7,"tail":"bc"},{"who":"cha","en":"ចូលផ្ទះទៅ។ ត្រជាក់។","vi":"Em vô nhà đi. Lạnh.","x":51.5,"y":51,"w":41.1,"tail":"tc"}]},{"bg":"nroad","s":1.8,"ch":144.67,"chars":[{"who":"cha","age":48.0,"top":"#5A6B78","expr":"worried","helmet":"#3E5C7A","turn":-0.2,"shake":1,"x":200},{"who":"prop","name":"motof","x":200.0,"y":298.0,"s":1.2}],"say":[{"who":"ke","en":"ម៉ាក់រង់ចាំនៅមាត់ផ្លូវ។ ប៉ាជិះម៉ូតូចេញទៅ។","vi":"Mẹ đứng đợi đầu hẻm. Cha lấy xe máy đi.","kind":"note","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"street","s":1.9,"ch":140.21,"chars":[{"who":"cha","age":48.0,"top":"#5A6B78","expr":"worried","turn":0.5,"helmet":"#3E5C7A","pose":"offer","x":158},{"who":"lan","age":56.0,"expr":"think","turn":-0.4,"x":288}],"say":[{"who":"cha","en":"កូនប្រុសខ្ញុំ។ ខ្ពស់។ ស្គម។ រឹងក្បាល។","vi":"Con trai tôi. Cao. Ốm nhom. Lì lắm.","x":15.4,"y":3,"w":48.2,"tail":"bc"}]},{"bg":"nroad","s":1.4,"ch":128.29,"chars":[{"who":"cha","age":48.0,"top":"#5A6B78","back":1,"helmet":"#3E5C7A","x":158,"turn":0.42},{"who":"prop","name":"moto","x":276.0,"y":290.0,"s":0.95}],"say":[{"who":"ke","en":"ម៉ោងមួយដប់នាទី គាត់ឃើញយើងពីចុងផ្លូវ។ គាត់រលត់ម៉ាស៊ីន ហើយរុញម៉ូតូមកផ្ទះ។","vi":"Một giờ mười, cha thấy hai mẹ con từ đầu đường. Cha tắt máy, dắt bộ xe về.","kind":"note","x":3,"y":3,"w":70.7,"tail":"none"}],"sil":1},{"bg":"knight","s":1.9,"ch":136.21,"chars":[{"who":"cha","age":48.0,"top":"#5A6B78","expr":"stern","turn":0.3,"pose":"hold","x":158},{"who":"bin","age":16.0,"top":"#4F5D78","expr":"sad","turn":-0.5,"x":288},{"who":"prop","name":"table","x":200.0,"y":290.0},{"who":"prop","name":"bowl0","x":236.0,"y":268.0}],"say":[{"who":"cha","en":"គុយទាវត្រជាក់អស់ហើយ។","vi":"Mì nguội rồi đó.","x":46,"y":3,"w":33.7,"tail":"bl"}]},{"bg":"dawn","s":3.7,"ch":157.73,"chars":[{"who":"bin","age":16.0,"top":"#4F5D78","expr":"shock","turn":0.3,"gy":0.6,"tear":1.0,"up":6.0,"x":200}],"say":[{"who":"ke","en":"ព្រឹកឡើង ខ្ញុំមើលម៉ូតូ។ វារត់អស់ប៉ែតសិបគីឡូ។","vi":"Sáng ra con coi đồng hồ xe. Đêm qua nó chạy tám mươi cây số.","kind":"note","x":3,"y":3,"w":44.2,"tail":"none"}]}],"lesson":{"t":"Có người chờ ở đầu hẻm, có người chạy khắp thành phố. Cả hai đều không ngủ.","b":"Con thấy mẹ lo vì mẹ để con thấy. Cha thì giấu. Không phải để tỏ ra cứng rắn, mà vì cha nghĩ con đã về, vậy là đủ, con không cần mang theo nỗi lo của cha."},"hid":{"say":"“Mì nguội rồi đó.”","truth":"Cha chạy tám mươi cây số, ghé hai bệnh viện, hỏi mười bốn người. Rồi cha vô nhà bằng cửa sau, làm như nãy giờ vẫn ngồi đó."},"todo":"Về trễ thì nhắn cả hai người. Đừng chỉ nhắn mẹ.","phrases":[{"en":"មិនលើកទូរស័ព្ទ","rom":"min leuk tourosap","vi":"không bắt máy","note":"<b>លើក<\/b> = nhấc."},{"en":"រឹងក្បាល","rom":"roeng kbal","vi":"cứng đầu","note":"Đúng từng chữ như tiếng Việt: cứng + đầu."},{"en":"ត្រជាក់អស់ហើយ","rom":"trocheak os haey","vi":"nguội hết rồi","note":"<b>ត្រជាក់<\/b> = lạnh, nguội."}],"vs":[],"culture":["Hủ tiếu Nam Vang chính là <b>គុយទាវភ្នំពេញ<\/b>. Bên đó bán từ sáng sớm, người đi làm đêm về cũng ghé."],"quiz":[{"q":"Câu nào có nghĩa “không bắt máy”?","opts":["ត្រជាក់អស់ហើយ","មិនលើកទូរស័ព្ទ","រឹងក្បាល"],"a":1,"why":"<b>មិនលើកទូរស័ព្ទ<\/b> <i>min leuk tourosap<\/i> = không bắt máy"},{"q":"Câu nào có nghĩa “cứng đầu”?","opts":["ត្រជាក់អស់ហើយ","រឹងក្បាល","មិនលើកទូរស័ព្ទ"],"a":1,"why":"<b>រឹងក្បាល<\/b> <i>roeng kbal<\/i> = cứng đầu"},{"q":"Câu nào có nghĩa “nguội hết rồi”?","opts":["រឹងក្បាល","ត្រជាក់អស់ហើយ","មិនលើកទូរស័ព្ទ"],"a":1,"why":"<b>ត្រជាក់អស់ហើយ<\/b> <i>trocheak os haey<\/i> = nguội hết rồi"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 11 · A map of wrinkles · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 11: A map of wrinkles — Bản đồ nếp nhăn. Truyện tranh hội thoại tiếng Anh tự nhiên về hai bà và con cháu trong một gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-11-ban-do-nep-nhan.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-11-ban-do-nep-nhan.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-11-ban-do-nep-nhan.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-11-ban-do-nep-nhan.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-11-ban-do-nep-nhan.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-11-ban-do-nep-nhan.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 11 · Cháu của bà</span>
+    <h1 lang="en">A map of wrinkles <span class="lvl" lang="vi">A2–B1</span></h1>
+    <div class="vi-title">Bản đồ nếp nhăn</div>
+    <p class="lead">Na sờ mặt bà ngoại và hỏi một câu thẳng như ruột ngựa. Bà trả lời bằng một tấm bản đồ.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-10-ba-hoc-nhan-tin.html" lang="en">← Grandma learns to text</a><a class="pill" href="bai-12-ba-khong-co-trong-hinh.html" lang="en">Who took this picture? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"na","name":"Na","role":"cháu gái, 4 tuổi","age":4},{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"}],"panels":[{"bg":"night","chars":[{"who":"na","expr":"curious","pose":"point","age":4,"s":0.7,"y":294,"x":105},{"who":"ngoai","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"na","en":"Grandma, why is your face folded?","vi":"Bà ơi, sao mặt bà bị xếp lại vậy?","x":2.2,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"night","chars":[{"who":"ngoai","expr":"laugh","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ngoai","en":"Those are wrinkles, sweetie. Each one has a story.","vi":"Đó là nếp nhăn đó con. Mỗi nếp là một câu chuyện.","x":33.5,"y":3,"w":64,"tail":"bc"}]},{"bg":"night","chars":[{"who":"na","expr":"ask","pose":"point","age":4,"s":0.7,"y":294,"x":105},{"who":"ngoai","expr":"love","pose":"down","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"na","en":"What about this one, by your eye?","vi":"Còn nếp này, ngay khóe mắt nè?","x":2.2,"y":3,"w":48.0,"tail":"bc"},{"who":"ngoai","en":"That's from laughing. Your mom was a very funny baby.","vi":"Cái đó do cười. Hồi nhỏ mẹ con mắc cười lắm.","x":44.8,"y":65,"w":53.2,"tail":"tc"}]},{"bg":"night","chars":[{"who":"ngoai","expr":"sad","pose":"down","noglasses":true,"s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ngoai","en":"And this one is from waiting. She came home late a lot.","vi":"Còn nếp này do chờ. Nó hay về trễ lắm.","x":37.8,"y":59,"w":55.5,"tail":"tc"}]},{"bg":"night","chars":[{"who":"na","expr":"think","pose":"down","age":4,"s":1.5,"y":421.3,"x":140}],"say":[{"who":"na","en":"Which one is mine?","vi":"Nếp nào là của con?","x":12.9,"y":3,"w":44.1,"tail":"bc"}]},{"bg":"night","chars":[{"who":"ngoai","expr":"love","pose":"hold","s":0.95,"y":362,"x":250,"flip":true},{"who":"na","expr":"love","pose":"hold","fx":["heart"],"age":4,"s":0.7,"y":294,"x":160}],"say":[{"who":"ngoai","en":"This new one, right here. You make me smile every day.","vi":"Nếp mới này nè. Ngày nào con cũng làm bà cười.","x":35.9,"y":3,"w":53.2,"tail":"bc"},{"who":"na","en":"I'll make you lots more!","vi":"Con sẽ làm cho bà thiệt nhiều nữa!","x":6,"y":33,"w":36.6,"tail":"br"}]}],"phrases":[{"en":"Each one has a story.","vi":"Mỗi nếp là một câu chuyện.","note":"<b>each one<\/b> đi với động từ số ít: <i>has<\/i>."},{"en":"What about this one?","vi":"Còn cái này thì sao?","note":"Hỏi tiếp món kế bên trong một loạt."},{"en":"It's from laughing.","vi":"Cái đó là do cười.","note":"<b>from + -ing<\/b>: nguyên nhân."},{"en":"Which one is mine?","vi":"Cái nào của con?","note":"<b>mine<\/b> = <i>my one<\/i>."}],"vs":[{"vn":"Sao mặt bà nhăn vậy?","bad":"Why face grandma wrinkle?","good":"Why do you have wrinkles?"},{"vn":"Nếp chân chim","bad":"chicken foot line","good":"crow's feet"}],"culture":["Việt Nam gọi nếp nhăn ở khóe mắt là <b>vết chân chim<\/b>. Tiếng Anh cũng vậy: <b>crow's feet<\/b> (chân quạ). Nếp nhăn do cười gọi là <i lang=\"en\">laugh lines<\/i>, nghe dễ thương hơn nhiều."],"quiz":[{"q":"Vết chân chim tiếng Anh là:","opts":["bird legs","crow's feet","chicken feet"],"a":1,"why":"<b>crow's feet<\/b> = chân quạ. <i>Chicken feet<\/i> là món chân gà."},{"q":"“Mỗi đứa có một cái” :","opts":["Each one have one.","Each one has one.","Each ones has one."],"a":1,"why":"<b>Each one + has<\/b>."},{"q":"“I'll make you lots more” ý Na là:","opts":["Con sẽ làm bà già đi.","Con sẽ vẽ lên mặt bà.","Con sẽ làm bà cười nhiều nữa."],"a":2,"why":"Nếp nhăn của Na là nếp cười."}]};
+</script>
+<script src="truyen.js?v=2"></script>
+</body>
+</html>

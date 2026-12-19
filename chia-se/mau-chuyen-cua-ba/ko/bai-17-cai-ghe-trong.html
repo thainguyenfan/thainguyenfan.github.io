@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 17 · 빈 의자 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 17: 빈 의자 — Cái ghế trống. Truyện tranh hội thoại tiếng Hàn về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-17-cai-ghe-trong.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-17-cai-ghe-trong.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-17-cai-ghe-trong.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-17-cai-ghe-trong.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-17-cai-ghe-trong.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-17-cai-ghe-trong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 17 · Tuổi già của bà</span>
+    <h1 lang="ko">빈 의자 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Cái ghế trống</div>
+    <p class="lead">Nhóm bạn cũ hẹn nhau uống trà mỗi tháng. Hồi đầu tám cái ghế. Tháng này còn ba, mà người tới chỉ có hai.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-16-noi-chuyen-voi-ong.html" lang="ko">← 할아버지와 이야기하기</a><a class="pill" href="bai-18-neu-me-quen-con.html" lang="ko">내가 널 잊으면 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"mai","name":"Mai (bà ngoại)","role":"16 tuổi"}],"panels":[{"bg":"yard","chars":[{"who":"ngoai","expr":"smile","pose":"down","s":0.95,"y":336,"x":104},{"who":"ba","expr":"smile","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"prop","name":"stool","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ngoai","en":"예전엔 의자가 여덟 개 필요했다. 지난달엔 세 개.","vi":"Hồi trước phải bày tám cái ghế. Tháng rồi còn ba.","kind":"note","rom":"yejeonen uijaga yeodeol gae piryohaetda. jinandaren se gae.","x":3,"y":3,"w":57.7,"tail":"none"}]},{"bg":"yard","chars":[{"who":"ba","expr":"sad","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ba","en":"호아 의자는 치울까?","vi":"Cất cái ghế của Hoa đi ha?","rom":"hoa uijaneun chiulkka?","x":48.3,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"yard","chars":[{"who":"ngoai","expr":"sad","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"아니. 그냥 둬. 원래 맨날 늦었잖아.","vi":"Đừng. Để đó. Bả lúc nào chẳng tới trễ.","rom":"ani. geunyang dwo. wonrae maennal neujeotjana.","x":8.8,"y":3,"w":52.5,"tail":"bc"}]},{"bg":"yard","chars":[{"who":"ngoai","expr":"smile","pose":"give","s":0.95,"y":336,"x":104},{"who":"ba","expr":"teary","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"prop","name":"stool","x":205.0,"y":292.0,"s":1},{"who":"prop","name":"cup","x":205.0,"y":248.0,"s":1}],"say":[{"who":"ngoai","en":"설탕 세 숟갈. 두 숟갈이라고 우겼지만 우린 다 알았지.","vi":"Ba muỗng đường. Bả nói hai, mà ai cũng biết tỏng.","rom":"seoltang se sutgal. du sutgarirago ugyeotjiman urin da aratji.","x":2,"y":3,"w":55.5,"tail":"bc"}]},{"bg":"old-yard","chars":[{"who":"sen","expr":"laugh","pose":"up","s":0.95,"y":362,"x":304,"flip":true},{"who":"mai","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"ba","en":"멋 부리다가 연못에 빠진 거 기억나?","vi":"Nhớ hồi bả làm điệu rồi té xuống ao không?","kind":"note","rom":"meot buridaga yeonmose ppajin geo gieokna?","x":3,"y":6,"w":43.7,"tail":"none"}]},{"bg":"sunset","chars":[{"who":"ngoai","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104},{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"stool","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ba","en":"우리가 아직도 그 얘기 하는 거 알면 펄펄 뛸 거야.","vi":"Bả mà biết mình còn kể chuyện này chắc tức lắm.","rom":"uriga ajikdo geu yaegi haneun geo almyeon peolpeol ttwil geoya.","x":44.8,"y":3,"w":53.2,"tail":"bc"},{"who":"ngoai","en":"좋아. 한 번 더 하자.","vi":"Tốt. Kể lại lần nữa đi.","rom":"joa. han beon deo haja.","x":6,"y":19,"w":34.4,"tail":"bc"}]}],"phrases":[{"en":"그냥 둬.","vi":"Cứ để đó.","note":"<b>두다<\/b> = để yên.","rom":"geunyang dwo."},{"en":"멋 부리다","vi":"làm điệu, ra vẻ","note":"Làm dáng rồi té ao là <b>멋 부리다가 빠지다<\/b>.","rom":"meot burida"},{"en":"펄펄 뛰다","vi":"nhảy dựng lên vì tức","note":"<b>펄펄<\/b> cũng tả nước sôi sùng sục.","rom":"peolpeol ttwida"}],"vs":[],"culture":["Khi chia buồn ở đám tang, người Hàn nói <b>“삼가 고인의 명복을 빕니다”<\/b>. Nếu không nhớ, cúi đầu im lặng cũng là đúng phép."],"quiz":[{"q":"Câu nào có nghĩa “Cứ để đó.”?","opts":["그냥 둬.","멋 부리다","펄펄 뛰다"],"a":0,"why":"<b>그냥 둬.<\/b> <i>geunyang dwo.<\/i> = Cứ để đó."},{"q":"Câu nào có nghĩa “làm điệu, ra vẻ”?","opts":["펄펄 뛰다","그냥 둬.","멋 부리다"],"a":2,"why":"<b>멋 부리다<\/b> <i>meot burida<\/i> = làm điệu, ra vẻ"},{"q":"Câu nào có nghĩa “nhảy dựng lên vì tức”?","opts":["그냥 둬.","멋 부리다","펄펄 뛰다"],"a":2,"why":"<b>펄펄 뛰다<\/b> <i>peolpeol ttwida<\/i> = nhảy dựng lên vì tức"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

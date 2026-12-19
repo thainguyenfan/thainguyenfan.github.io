@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 23 · ตอนนี้ผมเข้าใจแล้ว · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 23: ตอนนี้ผมเข้าใจแล้ว — Giờ con hiểu rồi. Truyện tranh hội thoại tiếng Thái về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-23-gio-con-hieu-roi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-23-gio-con-hieu-roi.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-23-gio-con-hieu-roi.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-23-gio-con-hieu-roi.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-23-gio-con-hieu-roi.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-23-gio-con-hieu-roi.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 23 · Mẹ thành bà · Mít 12 ngày tuổi · mẹ 60 tuổi</span>
+    <h1 lang="th">ตอนนี้ผมเข้าใจแล้ว <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Giờ con hiểu rồi</div>
+    <p class="lead">Ba giờ sáng, điện thoại reo. Đầu dây là một ông bố ba mươi tuổi, và một đứa bé đang khóc. Không rõ ai khóc to hơn.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật trong gia đình. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-22-khong-con-ai-de-goi-me.html" lang="th">← ไม่มีใครให้เรียกว่าแม่แล้ว</a><a class="pill" href="bai-24-lam-lai-tu-dau.html" lang="th">ถ้าย้อนกลับไปได้ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bin","name":"Bin","role":"con trai","age":30.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":60.0},{"who":"vy","name":"Vy","role":"vợ Bin","age":29.0}],"panels":[{"bg":"night","s":2.25,"ch":143.6,"chars":[{"who":"bin","age":30.0,"top":"#8FA1B8","expr":"tears","pose":"cradle","wrap":"#F7D6DC","bexpr":"wail","turn":0.1,"bag":1.0,"x":200}],"say":[{"who":"mit","en":"อุแว้!","vi":"Oa oa!","kind":"sfx","x":57.0,"y":28.7,"tail":"none","script":true},{"who":"bin","en":"แม่… ตอนนั้นแม่ทำได้ยังไง? ตั้งสองรอบ?","vi":"Mẹ ơi… hồi đó sao mẹ làm được? Tới hai lần?","x":25.9,"y":3,"w":48.2,"tail":"bc"}]},{"bg":"knight","s":2.25,"ch":133.04,"chars":[{"who":"me","age":60.0,"top":"#8AA7A0","expr":"laugh","pose":"phone","turn":0.3,"x":200}],"say":[{"who":"me","en":"แรก ๆ ก็เละเทะ แม่ไปเดี๋ยวนี้แหละ","vi":"Hồi đầu làm dở lắm. Mẹ qua liền.","x":27.1,"y":3,"w":45.8,"tail":"bc"}]},{"bg":"room","s":2.0,"ch":128.99,"chars":[{"who":"me","age":60.0,"top":"#8AA7A0","expr":"tender","turn":0.5,"pose":"offer","x":158},{"who":"vy","age":29.0,"top":"#C7B3CE","style":"messy","expr":"tired","chair":1,"pose":"lap","turn":-0.4,"bag":1.0,"x":288}],"say":[{"who":"me","en":"หลานน่ารักมาก แล้วหนูล่ะ เป็นยังไงบ้าง?","vi":"Cháu bà dễ thương lắm. Còn con, con sao rồi?","x":14.2,"y":3,"w":50.6,"tail":"bc"}]},{"bg":"room","s":3.7,"ch":145.74,"chars":[{"who":"me","age":60.0,"top":"#8AA7A0","expr":"tender","turn":0.6,"tilt":10.0,"over":1,"rh":"294:286.9","lh":"225:309.9","x":140.0},{"who":"vy","age":29.0,"top":"#C7B3CE","style":"messy","expr":"cry","turn":-0.6,"tilt":-18.0,"up":-9.0,"x":250.0}],"say":[{"who":"vy","en":"ทั้งอาทิตย์ไม่มีใครถามหนูแบบนี้เลย","vi":"Cả tuần nay chưa ai hỏi con câu đó.","x":36.6,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"night","s":2.2,"ch":62.0,"chars":[{"who":"vy","age":29.0,"top":"#C7B3CE","style":"messy","expr":"sleep","lie":1,"blanket":"#B59FC4","x":95.0,"y":226.0},{"who":"me","age":60.0,"top":"#8AA7A0","expr":"tender","pose":"cradle","sit":1,"turn":-0.5,"wrap":"#F7D6DC","x":296.0}],"say":[{"who":"me","en":"นอนเถอะ แม่ดูหลานให้ แม่ดูหนูด้วย","vi":"Con ngủ đi. Mẹ giữ cháu, mẹ giữ luôn con.","kind":"small","x":56.4,"y":3,"w":35.3,"tail":"bc"}]},{"bg":"dawn","s":2.2,"ch":154.18,"chars":[{"who":"bin","age":30.0,"top":"#8FA1B8","expr":"tears","turn":0.5,"over":1,"rh":"222:274.0","x":112},{"who":"me","age":60.0,"top":"#8AA7A0","expr":"soft","turn":-0.4,"pose":"cradle","wrap":"#F7D6DC","x":242}],"say":[{"who":"bin","en":"ผมไม่เคยขอบคุณแม่เลยสักเรื่อง","vi":"Con chưa bao giờ cảm ơn mẹ mấy chuyện đó.","x":7.5,"y":3,"w":41.0,"tail":"bc"},{"who":"me","en":"เมื่อกี้ก็ขอบคุณแล้วไง","vi":"Con vừa cảm ơn đó.","x":54,"y":3,"w":41.9,"tail":"bl"}]}],"lesson":{"t":"Có con rồi mới hiểu lòng mẹ. Nhưng đừng đợi tới lúc đó mới cảm ơn.","b":"Những gì bà ngoại từng làm cho mẹ, giờ mẹ làm cho con dâu. Lòng tốt của một người mẹ không trả ngược lại được, chỉ có thể truyền tiếp xuống. Và truyền tiếp chính là cách trả."},"todo":"Nói với mẹ: “Giờ con hiểu rồi.” Mẹ sẽ biết bạn nói chuyện gì.","phrases":[{"en":"แม่ทำได้ยังไง?","rom":"mɛ̂ɛ tham dâai yang-ngai","vi":"Sao mẹ làm được?","note":"<b>ยังไง<\/b> = thế nào."},{"en":"แล้วหนูล่ะ เป็นยังไงบ้าง?","rom":"lɛ́ɛo nǔu lâ bpen yang-ngai bâang","vi":"Còn con, con sao rồi?","note":"Hỏi thăm thật lòng."},{"en":"ไปเดี๋ยวนี้แหละ","rom":"bpai dǐao-níi lɛ̀","vi":"Đi ngay đây","note":"<b>เดี๋ยวนี้<\/b> = ngay bây giờ."}],"vs":[],"culture":["Lòng biết ơn và đền đáp cha mẹ là <b>กตัญญู<\/b>, đức tính người Thái coi trọng bậc nhất."],"quiz":[{"q":"Câu nào có nghĩa “Sao mẹ làm được?”?","opts":["แล้วหนูล่ะ เป็นยังไงบ้าง?","ไปเดี๋ยวนี้แหละ","แม่ทำได้ยังไง?"],"a":2,"why":"<b>แม่ทำได้ยังไง?<\/b> <i>mɛ̂ɛ tham dâai yang-ngai<\/i> = Sao mẹ làm được?"},{"q":"Câu nào có nghĩa “Còn con, con sao rồi?”?","opts":["แล้วหนูล่ะ เป็นยังไงบ้าง?","ไปเดี๋ยวนี้แหละ","แม่ทำได้ยังไง?"],"a":0,"why":"<b>แล้วหนูล่ะ เป็นยังไงบ้าง?<\/b> <i>lɛ́ɛo nǔu lâ bpen yang-ngai bâang<\/i> = Còn con, con sao rồi?"},{"q":"Câu nào có nghĩa “Đi ngay đây”?","opts":["ไปเดี๋ยวนี้แหละ","แล้วหนูล่ะ เป็นยังไงบ้าง?","แม่ทำได้ยังไง?"],"a":0,"why":"<b>ไปเดี๋ยวนี้แหละ<\/b> <i>bpai dǐao-níi lɛ̀<\/i> = Đi ngay đây"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

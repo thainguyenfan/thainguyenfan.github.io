@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 16 · Sorry, I&#x27;m running late! · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 16: Sorry, I&#x27;m running late! — Mưa ngập đường, trễ giờ họp. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-16-mua-ngap-duong.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-16-mua-ngap-duong.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-16-mua-ngap-duong.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-16-mua-ngap-duong.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-16-mua-ngap-duong.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-16-mua-ngap-duong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 16 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="en">Sorry, I&#x27;m running late! <span class="lvl" lang="vi">B1</span></h1>
+    <div class="vi-title">Mưa ngập đường, trễ giờ họp</div>
+    <p class="lead">Sài Gòn mưa như trút, đường ngập tới bánh xe. Nguyen vừa dắt xe vừa vào họp. Một bài học về cách báo trễ, và về sự tử tế.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-15-47-binh-luan.html" lang="en">← It&#x27;s about the code, not you</a><a class="pill" href="bai-17-xin-nghi-phep.html" lang="en">I&#x27;d like to take a day off →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null},{"who":"coba","name":"Cô Ba","role":"cô lao công","outfit":null}],"panels":[{"bg":"rain","chars":[{"who":"nguyen","expr":"worried","pose":"call","outfit":"rain","fx":["sweat"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"moto","x":300.0,"y":290.0,"s":1}],"say":[{"who":"nguyen","en":"Hi Thao, I'm running late. I'm stuck in a flood.","vi":"Chị Thảo, em bị trễ. Em kẹt trong đường ngập.","x":18.1,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"office","chars":[{"who":"thao","expr":"talk","pose":"call","s":0.95,"y":380,"x":200}],"say":[{"who":"thao","en":"Oh no! Stay safe. We'll start without you.","vi":"Trời ơi! Đi cẩn thận nha. Tụi chị bắt đầu trước.","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"rain","chars":[{"who":"nguyen","expr":"talk","pose":"call","outfit":"rain","s":0.95,"y":380,"x":200},{"who":"prop","name":"moto","x":300.0,"y":290.0,"s":1}],"say":[{"who":"nguyen","en":"Thanks. I'll be there in about thirty minutes. I'll join from my phone.","vi":"Cảm ơn chị. Khoảng ba mươi phút nữa em tới. Em vào họp bằng điện thoại.","x":18.1,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"call","chars":[{"who":"nguyen","expr":"talk","pose":"down","outfit":"rain","headset":true,"s":0.95,"y":380,"x":200},{"who":"tuan","expr":"shock","pose":"down","item":"mug","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"nguyen","en":"Hi everyone, sorry for the noise. Quick update: the login fix is done.","vi":"Chào mọi người, xin lỗi vì ồn. Báo nhanh: phần sửa đăng nhập xong rồi.","x":18.1,"y":3,"w":63.8,"tail":"bc"},{"who":"tuan","en":"Are you… swimming?","vi":"Em đang… bơi hả?","kind":"small","x":62.2,"y":32.7,"w":35.8,"tail":"bc"}]},{"bg":"lobby","chars":[{"who":"nguyen","expr":"sad","pose":"down","outfit":"rain","s":0.95,"y":380,"x":104},{"who":"coba","expr":"worried","pose":"hold","s":0.95,"y":366,"x":304,"flip":true}],"say":[{"who":"coba","en":"You're soaked! Here, use this towel. Sit down, I'll make you some ginger tea.","vi":"Ướt như chuột lột! Nè, khăn đây. Ngồi xuống, cô pha trà gừng cho.","x":43.3,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"happy","pose":"hold","item":"mug","s":0.95,"y":380,"x":104},{"who":"thao","expr":"smile","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Sorry I'm late, everyone. Did I miss anything?","vi":"Xin lỗi mọi người em tới trễ. Em có bỏ lỡ gì không?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"thao","en":"Just one thing: next time, work from home when it floods!","vi":"Chỉ một chuyện: lần sau ngập thì làm ở nhà nhé!","x":45.5,"y":26.3,"w":52.5,"tail":"bc"}]}],"phrases":[{"en":"I'm running late.","vi":"Tôi sẽ tới trễ.","note":"Báo trước khi trễ. Cụ thể hơn: <i>I'll be 15 minutes late.<\/i>"},{"en":"I'm stuck in…","vi":"Tôi đang kẹt ở…","note":"<i>stuck in traffic<\/i> (kẹt xe), <i>stuck in a flood<\/i> (kẹt đường ngập)."},{"en":"Stay safe.","vi":"Đi cẩn thận nhé.","note":"Lời chúc khi trời xấu, đường nguy hiểm."},{"en":"We'll start without you.","vi":"Chúng tôi bắt đầu trước nhé.","note":"Không giận đâu, chỉ để khỏi phí giờ mọi người."},{"en":"I'll be there in thirty minutes.","vi":"Ba mươi phút nữa tôi tới.","note":"<b>in + khoảng thời gian<\/b> = sau bao lâu nữa."},{"en":"Sorry I'm late.","vi":"Xin lỗi tôi tới trễ.","note":"Khi vừa tới. Hỏi tiếp: <b>Did I miss anything?<\/b>"},{"en":"Did I miss anything?","vi":"Tôi có bỏ lỡ gì không?","note":"Câu hỏi khi vào họp muộn."}],"vs":[{"vn":"Em bị kẹt xe quá trời.","bad":"I'm stuck car very much.","good":"I'm stuck in traffic."},{"vn":"Mưa quá em không đi được.","bad":"Rain too much I can't go.","good":"It's pouring here, so I'll work from home today."}],"culture":["Ở nhiều nước, đến trễ mà <b>không báo trước<\/b> mới là bất lịch sự; trễ vì mưa, kẹt xe ai cũng thông cảm. Nhắn sớm, nói thời gian dự kiến, và xin lỗi ngắn gọn khi tới: không cần giải thích dài."],"quiz":[{"q":"Bạn sắp trễ 10 phút, nhắn sếp:","opts":["I'm late 10 minutes before.","I'm running about 10 minutes late.","I come late."],"a":1,"why":"<b>running late<\/b> = đang bị trễ."},{"q":"Vào họp muộn, bạn hỏi:","opts":["What I lost?","Did I miss anything?","Where are we going?"],"a":1,"why":"Câu chuẩn."},{"q":"“I'll be there ___ twenty minutes.”","opts":["after","in","on"],"a":1,"why":"<b>in + thời gian<\/b> = sau từng ấy thời gian nữa."}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

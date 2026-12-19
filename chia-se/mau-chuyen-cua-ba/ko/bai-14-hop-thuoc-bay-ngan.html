@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 14 · 누가 누가 더 아프나 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 14: 누가 누가 더 아프나 — Thi xem ai bệnh nhiều hơn. Truyện tranh hội thoại tiếng Hàn về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-14-hop-thuoc-bay-ngan.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-14-hop-thuoc-bay-ngan.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-14-hop-thuoc-bay-ngan.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-14-hop-thuoc-bay-ngan.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-14-hop-thuoc-bay-ngan.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-14-hop-thuoc-bay-ngan.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 14 · Tuổi già của bà</span>
+    <h1 lang="ko">누가 누가 더 아프나 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Thi xem ai bệnh nhiều hơn</div>
+    <p class="lead">Hai bà ngồi uống trà, bày hộp thuốc ra bàn như hai tay chơi bài. Ai bệnh nhiều hơn người đó thắng.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-13-ham-rang-trong-ly.html" lang="ko">← 내 이빨 어디 갔어?</a><a class="pill" href="bai-15-ba-gio-sang.html" lang="ko">새벽 세 시, 눈이 말똥말똥 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"}],"panels":[{"bg":"porch","chars":[{"who":"ngoai","expr":"proud","pose":"down","s":0.95,"y":362,"x":104},{"who":"ba","expr":"proud","pose":"down","s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"pillbox","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ngoai","en":"고혈압. 하루에 약 두 알.","vi":"Cao huyết áp. Ngày hai viên.","rom":"gohyeorap. harue yak du al.","x":6.6,"y":3,"w":38.9,"tail":"bc"},{"who":"ba","en":"하! 무릎 관절염. 세 알에다 연고까지.","vi":"Ha! Đau khớp. Ba viên, cộng một tuýp dầu.","rom":"ha! mureup gwanjeoryeom. se areda yeongokkaji.","x":43.3,"y":65,"w":54.7,"tail":"tc"}]},{"bg":"porch","chars":[{"who":"ngoai","expr":"sly","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"비 오는 건 내 허리가 텔레비전보다 잘 맞혀.","vi":"Lưng tôi dự báo mưa còn trúng hơn ti vi.","rom":"bi oneun geon nae heoriga telrebijeonboda jal mathyeo.","x":4.2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ba","expr":"stern","pose":"down","s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ba","en":"우리 의사 선생님은 내 이름도 외웠어.","vi":"Bác sĩ gọi tôi bằng tên luôn rồi đó, quen quá mà.","rom":"uri uisa seonsaengnimeun nae ireumdo oewosseo.","x":38.1,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ngoai","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104},{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"teapot","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ngoai","en":"그래, 네가 이겼다! 상품은 뭐야?","vi":"Rồi, bà thắng! Giải thưởng là gì?","rom":"geurae, nega igyeotda! sangpumeun mwoya?","x":2,"y":3,"w":48.0,"tail":"bc"},{"who":"ba","en":"월요일에 또 진료 예약.","vi":"Thứ Hai đi khám tiếp.","rom":"woryoire tto jinryo yeyak.","x":57.7,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ngoai","expr":"sad","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"센… 다음엔 나랑 같이 가 줄래? 혼자 기다리는 거 싫어.","vi":"Sen nè… lần sau bà đi với tôi nha? Tôi không thích ngồi chờ một mình.","rom":"sen… daeumen narang gati ga julrae? honja gidarineun geo sireo.","x":7.2,"y":59,"w":55.5,"tail":"tc"}]},{"bg":"hospital","chars":[{"who":"ngoai","expr":"smile","pose":"down","x":84.0,"y":336.0,"s":0.95},{"who":"ba","expr":"love","pose":"down","x":192.0,"y":336.0,"s":0.95}],"say":[{"who":"ba","en":"벌써 와 있잖아. 해바라기씨도 가져왔어.","vi":"Thì tôi ngồi đây rồi nè. Tôi có đem hột dưa nữa.","rom":"beolsseo wa itjana. haebaragissido gajyeowasseo.","x":19.5,"y":3,"w":57.0,"tail":"bc"}]}],"phrases":[{"en":"네가 이겼다!","vi":"Bà thắng rồi!","note":"<b>이기다<\/b> thắng, <b>지다<\/b> thua. <b>졌다!<\/b> = tôi chịu thua.","rom":"nega igyeotda!"},{"en":"진료 예약","vi":"lịch hẹn khám","note":"<b>예약<\/b> = đặt trước, dùng cho cả nhà hàng, khách sạn.","rom":"jinryo yeyak"},{"en":"같이 가 줄래?","vi":"Đi với tôi nha?","note":"<b>-아/어 줄래?<\/b>: nhờ vả thân mật.","rom":"gati ga julrae?"}],"vs":[],"culture":["Thuốc viên đếm bằng <b>알<\/b>: 한 알, 두 알. Người Hàn cũng tin đau lưng, đau khớp là sắp mưa."],"quiz":[{"q":"Câu nào có nghĩa “Bà thắng rồi!”?","opts":["진료 예약","네가 이겼다!","같이 가 줄래?"],"a":1,"why":"<b>네가 이겼다!<\/b> <i>nega igyeotda!<\/i> = Bà thắng rồi!"},{"q":"Câu nào có nghĩa “lịch hẹn khám”?","opts":["네가 이겼다!","같이 가 줄래?","진료 예약"],"a":2,"why":"<b>진료 예약<\/b> <i>jinryo yeyak<\/i> = lịch hẹn khám"},{"q":"Câu nào có nghĩa “Đi với tôi nha?”?","opts":["네가 이겼다!","진료 예약","같이 가 줄래?"],"a":2,"why":"<b>같이 가 줄래?<\/b> <i>gati ga julrae?<\/i> = Đi với tôi nha?"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 10 · The man at the gate · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 10: The man at the gate — Người đàn ông ngoài cổng. Truyện tranh hội thoại tiếng Anh tự nhiên về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-10-nguoi-dan-ong-ngoai-cong.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-10-nguoi-dan-ong-ngoai-cong.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-10-nguoi-dan-ong-ngoai-cong.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-10-nguoi-dan-ong-ngoai-cong.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-10-nguoi-dan-ong-ngoai-cong.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-10-nguoi-dan-ong-ngoai-cong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 10 · Nghiêm · Bin 9 tuổi · cha 41 tuổi</span>
+    <h1 lang="en">The man at the gate <span class="lvl" lang="vi">A2–B1</span></h1>
+    <div class="vi-title">Người đàn ông ngoài cổng</div>
+    <p class="lead">Bạn hỏi: “Ai vậy?” Con nhìn người đàn ông lấm bụi xi măng bên chiếc xe máy cũ, rồi nói một câu mà ba mươi năm sau con vẫn còn nhớ.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">2 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-09-chiec-xe-go.html" lang="en">← The wooden truck</a><a class="pill" href="bai-11-cay-roi.html" lang="en">The cane →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"ban","name":"Su","role":"bạn học","age":9.0},{"who":"bin","name":"Bin","role":"con trai","age":9.0},{"who":"cha","name":"Cha","role":"tên Nam","age":41.0}],"panels":[{"bg":"school","s":1.6,"ch":105.25,"chars":[{"who":"ban","age":9.0,"expr":"ask","turn":0.4,"x":112},{"who":"bin","age":9.0,"top":"#FFFFFF","cloth":"school","expr":"awk","turn":-0.2,"x":158},{"who":"prop","name":"moto","x":320.0,"y":276.0,"s":1.0},{"who":"cha","age":41.0,"cloth":"work","top":"#5F7C93","dust":1.0,"expr":"half","turn":-0.5,"x":288}],"say":[{"who":"ban","en":"Who's that man?","vi":"Ông nào vậy?","x":7.9,"y":3,"w":40.3,"tail":"bc"}]},{"bg":"school","s":3.7,"ch":140.85,"chars":[{"who":"bin","age":9.0,"top":"#FFFFFF","cloth":"school","expr":"awk","turn":-0.3,"gx":-0.6,"up":24.0,"x":200}],"say":[{"who":"bin","en":"Nobody. He works for us.","vi":"Đâu có ai. Người làm thuê nhà mình đó.","x":30.8,"y":3,"w":38.5,"tail":"bc"}]},{"bg":"school","s":4.0,"ch":162.2,"chars":[{"who":"cha","age":41.0,"cloth":"work","top":"#5F7C93","dust":1.0,"expr":"held","turn":-0.3,"gx":-0.3,"x":200}],"say":[{"who":"ke","en":"He was close enough to hear.","vi":"Cha đứng đủ gần để nghe.","kind":"note","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"road","s":1.6,"ch":113.25,"chars":[{"who":"cha","age":41.0,"cloth":"work","top":"#5F7C93","dust":1.0,"expr":"stern","helmet":"#3E5C7A","turn":0.2,"x":200},{"who":"prop","name":"motof","x":200.0,"y":296.0,"s":1.1}],"say":[{"who":"cha","en":"Hungry?","vi":"Đói chưa?","x":58,"y":3,"w":23.6,"tail":"bl"},{"who":"ke","en":"That was all he said.","vi":"Cha chỉ nói có vậy.","kind":"note","x":3,"y":78.9,"w":43.4,"tail":"none"}]},{"bg":"park","s":1.6,"ch":125.25,"chars":[{"who":"cha","age":41.0,"cloth":"shirt","top":"#F4EFE6","dust":0.0,"expr":"calm","turn":-0.4,"x":242},{"who":"prop","name":"moto","x":110.0,"y":286.0,"s":1.0}],"say":[{"who":"ke","en":"From the next day, he waited around the corner. In a clean shirt.","vi":"Từ hôm sau, cha đợi ở góc đường. Mặc áo sạch.","kind":"note","x":3,"y":3,"w":71.9,"tail":"none"}]},{"bg":"school","s":1.9,"ch":128.21,"chars":[{"who":"ban","age":9.0,"expr":"smile","turn":0.4,"x":112},{"who":"bin","age":9.0,"top":"#FFFFFF","cloth":"school","expr":"proud","turn":0.3,"pose":"offer","x":200},{"who":"cha","age":41.0,"cloth":"shirt","top":"#F4EFE6","dust":0.0,"expr":"shock","turn":-0.5,"x":330}],"say":[{"who":"bin","en":"Su! This is my dad. He builds houses!","vi":"Su ơi! Cha mình nè. Cha mình xây nhà đó!","x":18,"y":3,"w":55.5,"tail":"bc"}]},{"bg":"road","s":4.2,"ch":165.0,"chars":[{"who":"cha","age":41.0,"cloth":"shirt","top":"#F4EFE6","dust":0.0,"expr":"onetear","helmet":"#3E5C7A","turn":0.35,"shake":1,"x":200}],"say":[{"who":"cha","en":"…Dusty road.","vi":"…Đường bụi quá.","x":33.0,"y":3,"w":34.0,"tail":"bc"}]}],"lesson":{"t":"Cha có thể chịu nắng cả đời. Chỉ một câu của con là chịu không nổi.","b":"Đứa trẻ nào cũng có lúc mắc cỡ vì cha mẹ mình. Cha hiểu, nên cha lùi ra góc đường chứ không la. Nhưng nếu bạn từng làm vậy, thì lời xin lỗi hay nhất là giới thiệu cha với mọi người, thật to."},"hid":{"say":"“Đói chưa?”","truth":"Cha nghe hết. Tối đó cha giặt chiếc áo trắng duy nhất, ủi thẳng, treo riêng một chỗ để đi đón con."},"todo":"Giới thiệu nghề của cha cho một người bạn, bằng giọng tự hào.","phrases":[{"en":"Who's that man?","vi":"Ông nào vậy?","note":"Hỏi về người ở xa."},{"en":"He works for us.","vi":"Người làm thuê cho nhà mình.","note":"<b>work for<\/b> = làm cho ai."},{"en":"close enough to hear","vi":"đủ gần để nghe","note":"<b>tính từ + enough to<\/b> + động từ."},{"en":"This is my dad.","vi":"Đây là cha mình.","note":"Giới thiệu người dùng <b>This is…<\/b>, không dùng <i>He is<\/i>."}],"vs":[{"vn":"Cha em làm thợ hồ.","bad":"My father is lake worker.","good":"My dad's a bricklayer. / My dad works in construction."}],"culture":["Người Anh, Mỹ gọi lao động tay chân là <b>blue-collar work<\/b> (cổ áo xanh), vì thợ mặc áo xanh cho đỡ lộ vết bẩn. Làm văn phòng là <b>white-collar<\/b>. Nhiều người nói với niềm tự hào: <b>“I come from a blue-collar family.”<\/b>"],"quiz":[{"q":"Giới thiệu mẹ với bạn:","opts":["She is my mom here.","This is my mom.","Here comes mother mine."],"a":1,"why":"<b>This is…<\/b>"},{"q":"“Con đủ lớn để tự đi”:","opts":["I'm enough big go alone.","I'm big enough for go.","I'm big enough to go alone."],"a":2,"why":"<b>big enough to<\/b> + động từ."}]};
+</script>
+<script src="ve.js?v=1"></script>
+<script src="truyen.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 2 · 이슈 있어요? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 2: 이슈 있어요? — Họp đứng buổi sáng. Truyện tranh hội thoại tiếng Hàn công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-02-hop-dung-buoi-sang.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-02-hop-dung-buoi-sang.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-02-hop-dung-buoi-sang.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-02-hop-dung-buoi-sang.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-02-hop-dung-buoi-sang.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-02-hop-dung-buoi-sang.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 2 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="ko">이슈 있어요? <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Họp đứng buổi sáng</div>
+    <p class="lead">Họp đứng mười lăm phút mỗi sáng: hôm qua làm gì, hôm nay làm gì, có vướng gì không. Nguyen chuẩn bị kỹ lắm… kỹ quá mức cần thiết.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật ở công ty. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-01-ngay-dau-di-lam.html" lang="ko">← 오늘 첫 출근이에요!</a><a class="pill" href="bai-03-ba-tieng-va-dau-cham-phay.html" lang="ko">잠깐 시간 되세요? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"bug","name":"Bug","role":"con bug","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"tuan","expr":"talk","pose":"point","item":"mug","s":0.95,"y":380,"x":104},{"who":"linh","expr":"smile","pose":"down","s":0.95,"y":380,"x":200},{"who":"nguyen","expr":"smile","pose":"fold","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"다들 좋은 아침! 짧게 스탠드업 하자. 린 씨부터.","vi":"Chào buổi sáng cả nhà! Họp đứng nhanh nhé. Linh nói trước đi.","rom":"dadeul joeun achim! jjalge seutaendeueop haja. rin ssibuteo.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"linh","en":"어제는 로그인 페이지 테스트했고, 오늘은 회원가입 테스트할 거예요. 이슈 없어요.","vi":"Hôm qua mình test trang đăng nhập. Hôm nay test đăng ký. Không vướng gì.","rom":"eojeneun rogeuin peiji teseuteuhaetgo, oneureun hoewongaip teseuteuhal geoyeyo. isyu eopseoyo.","x":20.4,"y":26.3,"w":59.3,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","fx":["sparkle"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"paper","text":"1/12","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"네! 어제 8시 5분에 노트북을 켰고요. 8시 7분에 README를 읽었고요. 8시 12분에…","vi":"Dạ! Hôm qua, lúc 8 giờ 5, em mở laptop. 8 giờ 7, em đọc README. 8 giờ 12…","say":"네! 어제 여덟 시 오 분에 노트북을 켰고요. 여덟 시 칠 분에 리드미를 읽었고요. 여덟 시 십이 분에…","rom":"ne! eoje 8si 5bune noteubugeul kyeotgoyo. 8si 7bune READMEreul ilgeotgoyo. 8si 12bune…","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"tuan","expr":"sleepy","pose":"down","item":"mug","fx":["zzz"],"s":0.95,"y":380,"x":104},{"who":"linh","expr":"deadpan","pose":"fold","s":0.95,"y":380,"x":250,"flip":true},{"who":"thao","expr":"deadpan","pose":"hold","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"linh","en":"12쪽 중에 1쪽…","vi":"Trang 1 trên 12…","kind":"small","say":"십이 쪽 중에 일 쪽…","rom":"12jjok junge 1jjok…","x":46.9,"y":3,"w":31.2,"tail":"bc"},{"who":"thao","en":"아직도 어제 얘기 중이에요?","vi":"Cậu ấy vẫn đang kể hôm qua à?","kind":"small","rom":"ajikdo eoje yaegi jungieyo?","x":62.7,"y":21.4,"w":35.3,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"tuan","expr":"talk","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"worried","pose":"fold","fx":["sweat"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"응우옌, 짧게 해. 한 일, 할 일, 이슈. 끝.","vi":"Nguyen, nói ngắn thôi em. Đã làm gì, sắp làm gì, có vướng gì không?","rom":"eunguyen, jjalge hae. han il, hal il, isyu. kkeut.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"nguyen","en":"알겠습니다. 죄송합니다!","vi":"Dạ em hiểu rồi. Xin lỗi anh!","rom":"algetseupnida. joesonghapnida!","x":56.5,"y":26.3,"w":38.9,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"proud","pose":"down","s":1.32,"y":440,"x":200}],"say":[{"who":"nguyen","en":"어제: 버그 하나 고침. 오늘: 다른 버그 고침. 이슈: 그 버그.","vi":"Hôm qua: sửa một con bug. Hôm nay: sửa con bug khác. Vướng: chính con bug đó.","rom":"eoje: beogeu hana gochim. oneul: dareun beogeu gochim. isyu: geu beogeu.","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"tuan","expr":"laugh","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":200},{"who":"nguyen","expr":"happy","pose":"fold","s":0.95,"y":380,"x":304,"flip":true},{"who":"bug","expr":"sly","x":360.0,"y":256.0,"s":0.7,"flip":true}],"say":[{"who":"tuan","en":"완벽해. 버그는 따로 얘기하자.","vi":"Hoàn hảo. Chuyện con bug mình bàn riêng sau.","rom":"wanbyeokhae. beogeuneun ttaro yaegihaja.","x":3.1,"y":3,"w":45.7,"tail":"bc"},{"who":"bug","en":"히히!","vi":"Hí hí!","kind":"sfx","x":83.0,"y":54.6,"tail":"none","script":true}]}],"phrases":[{"en":"짧게 스탠드업 하자.","vi":"Họp đứng nhanh nhé.","note":"Dân IT Hàn dùng nguyên từ tiếng Anh: 스탠드업, 데일리.","rom":"jjalge seutaendeueop haja."},{"en":"이슈 없어요.","vi":"Không có vướng mắc gì.","note":"<b>이슈<\/b> (issue) dùng rất nhiều ở công ty Hàn.","rom":"isyu eopseoyo."},{"en":"알겠습니다.","vi":"Tôi hiểu rồi ạ.","note":"Câu nhận lệnh trang trọng, nghe hằng ngày ở công ty Hàn.","rom":"algetseupnida."},{"en":"따로 얘기하자.","vi":"Mình nói riêng sau.","note":"<b>따로<\/b> = riêng.","rom":"ttaro yaegihaja."}],"vs":[],"culture":["Người mới ở công ty Hàn thường trả lời cấp trên bằng <b>-습니다<\/b> (네, 알겠습니다!) để thể hiện sự nghiêm túc. Báo cáo kiểu Hàn ưu tiên <b>kết luận trước<\/b> (두괄식): nói kết quả trước, chi tiết sau."],"quiz":[{"q":"Câu nào có nghĩa “Họp đứng nhanh nhé.”?","opts":["짧게 스탠드업 하자.","알겠습니다.","이슈 없어요."],"a":0,"why":"<b>짧게 스탠드업 하자.<\/b> <i>jjalge seutaendeueop haja.<\/i> = Họp đứng nhanh nhé."},{"q":"Câu nào có nghĩa “Không có vướng mắc gì.”?","opts":["짧게 스탠드업 하자.","따로 얘기하자.","이슈 없어요."],"a":2,"why":"<b>이슈 없어요.<\/b> <i>isyu eopseoyo.<\/i> = Không có vướng mắc gì."},{"q":"Câu nào có nghĩa “Tôi hiểu rồi ạ.”?","opts":["따로 얘기하자.","알겠습니다.","짧게 스탠드업 하자."],"a":1,"why":"<b>알겠습니다.<\/b> <i>algetseupnida.<\/i> = Tôi hiểu rồi ạ."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

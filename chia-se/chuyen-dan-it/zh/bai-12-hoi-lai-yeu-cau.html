@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 12 · 我确认一下 · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 12: 我确认一下 — Hỏi lại cho chắc. Truyện tranh hội thoại tiếng Hoa (phổ thông) công sở về dân IT Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-12-hoi-lai-yeu-cau.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-12-hoi-lai-yeu-cau.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-12-hoi-lai-yeu-cau.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-12-hoi-lai-yeu-cau.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-12-hoi-lai-yeu-cau.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-12-hoi-lai-yeu-cau.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 12 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="zh-CN">我确认一下 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Hỏi lại cho chắc</div>
+    <p class="lead">Khách hàng Mr. Park muốn logo “to hơn nhưng nhỏ hơn”. Nguyen học cách hỏi lại thật khéo để hiểu khách thật sự muốn gì.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật ở công ty. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-11-uoc-luong-bao-lau.html" lang="zh-CN">← 需要多长时间？</a><a class="pill" href="bai-13-xin-them-thoi-gian.html" lang="zh-CN">能延期吗？ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"park","name":"Mr. Park","role":"khách hàng Hàn Quốc","outfit":null},{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"park","expr":"talk","pose":"point","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"hold","item":"notebook","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"park","en":"我想把logo弄大一点。但也要小一点。还要更有冲击力！","vi":"Tôi muốn logo to hơn. Nhưng cũng nhỏ hơn. Và làm nó nổi bật lên!","say":"我想把标志弄大一点。但也要小一点。还要更有冲击力！","rom":"wǒ xiǎng bǎ logo nòng dà yī diǎn. dàn yě yào xiǎo yì diǎn. hái yào gèng yǒu chōng jī lì!","x":2,"y":3,"w":64,"tail":"bc"},{"who":"nguyen","en":"……又大又小？","vi":"…Vừa to vừa nhỏ?","kind":"small","rom":"…… yòu dà yòu xiǎo?","x":70.8,"y":3,"w":26.2,"tail":"bl"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"think","fx":["q"],"s":1.32,"y":440,"x":200}],"say":[{"who":"nguyen","en":"别慌。多问问题。","vi":"Đừng hoảng. Hỏi lại.","kind":"think","rom":"bié huāng. duō wèn wèn tí.","x":30.7,"y":3,"w":38.6,"tail":"bc","script":true}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"fold","s":0.95,"y":380,"x":104},{"who":"park","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"我确认一下，您的意思是电脑上大一点，手机上小一点吗？","vi":"Cho tôi hỏi lại cho rõ, ý anh là to hơn trên máy tính và nhỏ hơn trên điện thoại?","rom":"wǒ què rèn yī xià, nín de yì si shì diàn nǎo shàng dà yī diǎn, shǒu jī shàng xiǎo yì diǎn ma?","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"park","en":"嗯……对！就是这个意思！","vi":"Hmm… đúng! Chính xác!","rom":"ń…… duì! jiù shì zhè ge yì si!","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"park","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"还有“冲击力”，您能说得具体一点吗？颜色更亮？","vi":"Còn “nổi bật”, anh nói cụ thể hơn được không? Màu sáng hơn?","rom":"hái yǒu\"chōng jī lì\", nín néng shuō dé jù tǐ yì diǎn ma? yán sè gèng liàng?","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"park","en":"对，更红。像泡菜一样！","vi":"Đúng, đỏ hơn. Như kim chi!","rom":"duì, gèng hóng. xiàng pào cài yī yàng!","x":63.6,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"smile","pose":"hold","item":"notebook","s":0.95,"y":380,"x":104},{"who":"park","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"我复述一下：电脑上大，手机上小，更红。对吗？","vi":"Để tôi chắc mình hiểu đúng: to hơn trên máy tính, nhỏ hơn trên điện thoại, đỏ hơn. Đúng không ạ?","rom":"wǒ fù shù yī xià: diàn nǎo shàng dà, shǒu jī shàng xiǎo, gèng hóng. duì ma?","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"park","en":"完美！你比我老婆还懂我。","vi":"Tuyệt! Cậu hiểu tôi hơn cả vợ tôi.","rom":"wán měi! nǐ bǐ wǒ lǎo pó hái dǒng wǒ.","x":57.7,"y":26.3,"w":36.6,"tail":"bc"}]},{"bg":"office","chars":[{"who":"thao","expr":"laugh","pose":"hold","item":"tablet","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"proud","pose":"down","fx":["sparkle"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"thao","en":"干得好！我给他发个总结邮件，留个书面记录。","vi":"Giỏi lắm! Chị gửi anh ấy email tóm tắt để có giấy trắng mực đen.","rom":"gàn dé hǎo! wǒ gěi tā fā gè zǒng jié yóu jiàn, liú gè shū miàn jì lù.","x":2,"y":3,"w":57.0,"tail":"bc"}]}],"phrases":[{"en":"我确认一下。","vi":"Tôi xác nhận lại chút.","note":"Câu thần chú khi yêu cầu mơ hồ.","rom":"wǒ què rèn yī xià."},{"en":"您的意思是…吗？","vi":"Ý anh là… phải không?","note":"<b>您<\/b> = ngài, anh (kính trọng).","rom":"nín de yì si shì… ma?"},{"en":"能说得具体一点吗？","vi":"Nói cụ thể hơn được không?","note":"Lịch sự, không làm khách mất mặt.","rom":"néng shuō dé jù tǐ yì diǎn ma?"},{"en":"我复述一下。","vi":"Tôi nhắc lại một chút.","note":"<b>复述<\/b> = thuật lại.","rom":"wǒ fù shù yī xià."},{"en":"留个书面记录","vi":"lưu lại văn bản","note":"Chốt yêu cầu bằng email.","rom":"liú gè shū miàn jì lù"}],"vs":[],"culture":["Với khách hàng hoặc người lớn tuổi, dùng <b>您<\/b> thay vì 你. Gọi sếp/khách là <b>X总<\/b> (朴总 = Giám đốc Park) là cách xưng hô rất phổ biến ở công ty Trung Quốc, dù chức danh thật có khi nhỏ hơn."],"quiz":[{"q":"Câu nào có nghĩa “Tôi xác nhận lại chút.”?","opts":["我复述一下。","我确认一下。","您的意思是…吗？"],"a":1,"why":"<b>我确认一下。<\/b> <i>wǒ què rèn yī xià.<\/i> = Tôi xác nhận lại chút."},{"q":"Câu nào có nghĩa “Ý anh là… phải không?”?","opts":["能说得具体一点吗？","您的意思是…吗？","我复述一下。"],"a":1,"why":"<b>您的意思是…吗？<\/b> <i>nín de yì si shì… ma?<\/i> = Ý anh là… phải không?"},{"q":"Câu nào có nghĩa “Nói cụ thể hơn được không?”?","opts":["能说得具体一点吗？","我复述一下。","留个书面记录"],"a":0,"why":"<b>能说得具体一点吗？<\/b> <i>néng shuō dé jù tǐ yì diǎn ma?<\/i> = Nói cụ thể hơn được không?"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

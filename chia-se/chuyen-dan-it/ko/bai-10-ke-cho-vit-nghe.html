@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 10 · 오리한테 설명해 봐 · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 10: 오리한테 설명해 봐 — Kể cho vịt nghe. Truyện tranh hội thoại tiếng Hàn công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-10-ke-cho-vit-nghe.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-10-ke-cho-vit-nghe.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-10-ke-cho-vit-nghe.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-10-ke-cho-vit-nghe.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-10-ke-cho-vit-nghe.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-10-ke-cho-vit-nghe.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 10 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="ko">오리한테 설명해 봐 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Kể cho vịt nghe</div>
+    <p class="lead">Anh Tuấn tặng Nguyen một con vịt cao su và dặn: kẹt thì giải thích code cho vịt nghe. Nghe vô lý… cho tới khi nó hiệu nghiệm.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật ở công ty. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-09-deploy-chieu-thu-sau.html" lang="ko">← 주말 잘 보내세요!</a><a class="pill" href="bai-11-uoc-luong-bao-lau.html" lang="ko">얼마나 걸려요? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null},{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"desk","chars":[{"who":"tuan","expr":"smile","pose":"give","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"duck","x":240.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"자. 막히면 오리한테 코드를 한 줄씩 설명해 봐.","vi":"Nè. Khi bị kẹt, giải thích code cho con vịt nghe, từng dòng một.","rom":"ja. makhimyeon orihante kodeureul han julssik seolmyeonghae bwa.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"nguyen","en":"오… 오리한테요?","vi":"Cho… con vịt hả anh?","rom":"o… orihanteyo?","x":55.7,"y":26.3,"w":40.6,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"duck","expr":"smile","x":230.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"좋아, 오리야. 차근차근 설명해 줄게. 먼저 이 함수가 사용자를 가져오고…","vi":"Được rồi, Vịt. Để tao giải thích. Đầu tiên, hàm này lấy người dùng…","rom":"joa, oriya. chageunchageun seolmyeonghae julge. meonjeo i hamsuga sayongjareul gajyeoogo…","x":2,"y":3,"w":64,"tail":"bc"},{"who":"duck","en":"꽥.","vi":"Quác.","kind":"sfx","x":61.8,"y":59.0,"tail":"none","script":true}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"shock","pose":"up","fx":["idea"],"s":0.95,"y":380,"x":104},{"who":"duck","expr":"shock","x":270.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"…확인하기 전에 저장하네. 잠깐! 이게 버그야!","vi":"…rồi nó lưu trước khi kiểm tra. Khoan! Bug là chỗ đó!","rom":"…hwaginhagi jeone jeojanghane. jamkkan! ige beogeuya!","x":2,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"love","pose":"hold","s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","s":2.6,"y":250,"x":262,"flip":true}],"say":[{"who":"nguyen","en":"너 천재구나, 오리야!","vi":"Mày là thiên tài, Vịt ơi!","rom":"neo cheonjaeguna, oriya!","x":8.8,"y":3,"w":34.4,"tail":"bc"},{"who":"duck","en":"꽥!","vi":"Quác!","kind":"sfx","x":73.3,"y":33.8,"tail":"none","script":true}]},{"bg":"office","chars":[{"who":"thao","expr":"happy","pose":"hold","item":"envelope","fx":["sparkle"],"s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"shock","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"tuan","expr":"proud","pose":"down","item":"mug","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"thao","en":"응우옌 씨, 좋은 소식이에요! 수습 통과했어요. 축하해요!","vi":"Nguyen, tin vui! Em đã qua thử việc. Chúc mừng em!","rom":"eunguyen ssi, joeun sosigieyo! suseup tonggwahaesseoyo. chukhahaeyo!","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"nguyen","en":"정말요? 감사합니다! 다들 덕분이에요.","vi":"Thật ạ? Em cảm ơn! Không có mọi người, em không làm được.","rom":"jeongmaryo? gamsahapnida! dadeul deokbunieyo.","x":35.1,"y":32.7,"w":54.7,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"happy","pose":"fold","s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","fx":["sparkle"],"x":280.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"…너도, 오리야.","vi":"…và cả mày nữa, Vịt.","kind":"small","rom":"…neodo, oriya.","x":10.4,"y":3,"w":31.2,"tail":"bc"},{"who":"duck","en":"꽥.","vi":"Quác.","kind":"sfx","x":74.2,"y":59.0,"tail":"none","script":true}]}],"phrases":[{"en":"한 줄씩 설명해 봐.","vi":"Giải thích từng dòng xem.","note":"<b>-씩<\/b> = từng (một).","rom":"han julssik seolmyeonghae bwa."},{"en":"차근차근","vi":"từ từ, từng bước","note":"Từ rất dễ thương, dùng khi hướng dẫn.","rom":"chageunchageun"},{"en":"수습 통과했어요.","vi":"Đã qua thử việc.","note":"<b>수습 기간<\/b> = thời gian thử việc.","rom":"suseup tonggwahaesseoyo."},{"en":"축하해요!","vi":"Chúc mừng!","note":"Trang trọng: <b>축하드립니다<\/b>.","rom":"chukhahaeyo!"},{"en":"다들 덕분이에요.","vi":"Nhờ mọi người cả.","note":"Lời cảm ơn khiêm tốn rất kiểu Hàn.","rom":"dadeul deokbunieyo."}],"vs":[],"culture":["Khi được khen, người Hàn thường đáp khiêm tốn: <b>다 덕분이에요<\/b> (nhờ mọi người cả) hay <b>아니에요<\/b> (đâu có). Khi qua thử việc, nhiều nhóm Hàn sẽ đi ăn mừng cùng nhau, gọi là <b>회식<\/b>."],"quiz":[{"q":"Câu nào có nghĩa “Giải thích từng dòng xem.”?","opts":["축하해요!","한 줄씩 설명해 봐.","수습 통과했어요."],"a":1,"why":"<b>한 줄씩 설명해 봐.<\/b> <i>han julssik seolmyeonghae bwa.<\/i> = Giải thích từng dòng xem."},{"q":"Câu nào có nghĩa “từ từ, từng bước”?","opts":["수습 통과했어요.","다들 덕분이에요.","차근차근"],"a":2,"why":"<b>차근차근<\/b> <i>chageunchageun<\/i> = từ từ, từng bước"},{"q":"Câu nào có nghĩa “Đã qua thử việc.”?","opts":["축하해요!","수습 통과했어요.","다들 덕분이에요."],"a":1,"why":"<b>수습 통과했어요.<\/b> <i>suseup tonggwahaesseoyo.<\/i> = Đã qua thử việc."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 17 · I&#x27;d like to take a day off · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 17: I&#x27;d like to take a day off — Xin nghỉ phép. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-17-xin-nghi-phep.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-17-xin-nghi-phep.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-17-xin-nghi-phep.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-17-xin-nghi-phep.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-17-xin-nghi-phep.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-17-xin-nghi-phep.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 17 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="en">I&#x27;d like to take a day off <span class="lvl" lang="vi">B1</span></h1>
+    <div class="vi-title">Xin nghỉ phép</div>
+    <p class="lead">Bà nội mừng thọ tám mươi, Nguyen muốn về quê. Xin nghỉ thì dễ; khó là… nghỉ thật mà không mở máy trả lời tin nhắn.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-16-mua-ngap-duong.html" lang="en">← Sorry, I&#x27;m running late!</a><a class="pill" href="bai-18-hoi-ai.html" lang="en">Are you sure about that? →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"office","chars":[{"who":"nguyen","expr":"talk","pose":"fold","s":0.95,"y":380,"x":104},{"who":"thao","expr":"curious","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Thao, I'd like to take next Friday off. It's my grandma's 80th birthday.","vi":"Chị Thảo, em muốn xin nghỉ thứ Sáu tuần sau. Bà nội em mừng thọ tám mươi.","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"thao","en":"Of course! Family comes first.","vi":"Tất nhiên rồi! Gia đình là trên hết.","x":54.3,"y":32.7,"w":43.4,"tail":"bc"}]},{"bg":"office","chars":[{"who":"thao","expr":"talk","pose":"point","item":"tablet","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"thao","en":"Who will cover for you?","vi":"Ai sẽ làm thay em?","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"nguyen","en":"Linh will. I'll hand over my tasks on Thursday.","vi":"Linh ạ. Thứ Năm em sẽ bàn giao việc.","x":34.2,"y":26.3,"w":63.8,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"talk","pose":"type","s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","text":"OOO","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"Out-of-office message: “I'm out on Friday. For urgent issues, please contact Linh.”","vi":"Tin nhắn vắng mặt: “Tôi nghỉ thứ Sáu. Việc gấp xin liên hệ Linh.”","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"nguyen","expr":"sly","pose":"hold","item":"phone","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"Just one quick look at the team chat…","vi":"Chỉ liếc nhóm chat một chút thôi…","kind":"think","x":24.9,"y":3,"w":50.3,"tail":"bc","script":true}]},{"bg":"countryside","chars":[{"who":"nguyen","expr":"shock","pose":"hold","item":"phone","s":0.95,"y":380,"x":200},{"who":"prop","name":"phone","text":"LINH","x":300.0,"y":252.0,"s":1}],"say":[{"who":"linh","en":"Hey! You're on leave! Log off and enjoy the cake!","vi":"Ê! Bạn đang nghỉ phép mà! Thoát ra đi ăn bánh kem đi!","x":18.0,"y":3,"w":64,"tail":"bc"}]},{"bg":"countryside","chars":[{"who":"nguyen","expr":"happy","pose":"hold","item":"cake","fx":["heart"],"s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"Okay, okay! Phone off. Happy birthday, Grandma!","vi":"Rồi, rồi! Tắt máy. Chúc mừng sinh nhật bà!","x":18.1,"y":3,"w":63.8,"tail":"bc"}]}],"phrases":[{"en":"I'd like to take Friday off.","vi":"Tôi muốn xin nghỉ thứ Sáu.","note":"<b>take + ngày + off<\/b>. Nghỉ cả tuần: <i>take a week off<\/i>."},{"en":"Family comes first.","vi":"Gia đình là trên hết.","note":"Câu sếp tốt hay nói."},{"en":"Who will cover for you?","vi":"Ai làm thay bạn?","note":"<b>cover for sb<\/b> = làm thay ai khi họ vắng."},{"en":"I'll hand over my tasks.","vi":"Tôi sẽ bàn giao công việc.","note":"<b>hand over<\/b> = bàn giao. Danh từ: <b>handover<\/b>."},{"en":"out of office (OOO)","vi":"vắng mặt","note":"Tin nhắn tự động: <i>I'm out of office until Monday.<\/i>"},{"en":"For urgent issues, please contact…","vi":"Việc gấp xin liên hệ…","note":"Câu chuẩn trong tin nhắn vắng mặt."},{"en":"Log off!","vi":"Thoát ra đi!","note":"Nghĩa bóng: thôi làm việc, đi nghỉ đi."}],"vs":[{"vn":"Em xin phép nghỉ một ngày ạ.","bad":"I ask permission to rest one day.","good":"I'd like to take a day off, if that's okay."},{"vn":"Có gì gấp anh chị cứ gọi em.","bad":"Anything urgent you call me.","good":"(Khi nghỉ thì đừng nói vậy!) <i>For anything urgent, please reach out to Linh.<\/i>"}],"culture":["Ở châu Âu và Úc, ngày phép là để <b>nghỉ thật<\/b>; nhắn việc cho người đang nghỉ bị coi là thiếu tôn trọng. Một số nước như Pháp, Úc còn có luật “quyền ngắt kết nối” (<i lang=\"en\">right to disconnect<\/i>) ngoài giờ làm."],"quiz":[{"q":"Xin nghỉ thứ Hai tuần sau:","opts":["I want to rest next Monday.","I'd like to take next Monday off.","I off next Monday."],"a":1,"why":"<b>take … off<\/b>."},{"q":"“Linh will cover for me” nghĩa là:","opts":["Linh che chắn cho tôi","Linh sẽ làm thay tôi","Linh sẽ nghỉ cùng"],"a":1,"why":"<b>cover for<\/b> = làm thay."},{"q":"Câu nào hợp cho tin nhắn vắng mặt?","opts":["I'm not here, bye.","I'm out of office until Monday. For urgent issues, please contact Linh.","Don't send email."],"a":1,"why":"Có thời gian quay lại và người liên hệ."}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 14 · 你静音了！ · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 14: 你静音了！ — Họp online: “Anh ơi, anh đang tắt mic!”. Truyện tranh hội thoại tiếng Hoa (phổ thông) công sở về dân IT Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-14-hop-online-tat-mic.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-14-hop-online-tat-mic.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-14-hop-online-tat-mic.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-14-hop-online-tat-mic.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-14-hop-online-tat-mic.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-14-hop-online-tat-mic.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 14 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="zh-CN">你静音了！ <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Họp online: “Anh ơi, anh đang tắt mic!”</div>
+    <p class="lead">Nguyen làm việc ở nhà. Cuộc họp online có đủ món: nói một mình khi đang tắt mic, mạng chập chờn, và… nhà hàng xóm khoan tường.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật ở công ty. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-13-xin-them-thoi-gian.html" lang="zh-CN">← 能延期吗？</a><a class="pill" href="bai-15-47-binh-luan.html" lang="zh-CN">对事不对人 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"callmute","chars":[{"who":"nguyen","expr":"talk","pose":"point","headset":true,"s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"……所以我们应该用新接口。有问题吗？","vi":"…và đó là lý do mình nên dùng API mới. Có ai hỏi gì không?","rom":"…… suǒ yǐ wǒ men yīng gāi yòng xīn jiē kǒu. yǒu wèn tí ma?","x":26.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"call","chars":[{"who":"thao","expr":"talk","pose":"hold","item":"tablet","s":0.95,"y":380,"x":200}],"say":[{"who":"thao","en":"阿元，你静音了！","vi":"Nguyen ơi, em đang tắt mic!","rom":"ā yuán, nǐ jìng yīn le!","x":29.9,"y":3,"w":40.2,"tail":"bc"}]},{"bg":"call","chars":[{"who":"nguyen","expr":"shock","pose":"panic","headset":true,"fx":["sweat"],"s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"不好意思！现在能听到吗？","vi":"Xin lỗi! Giờ mọi người nghe được chưa?","rom":"bù hǎo yì sī! xiàn zài néng tīng dào ma?","x":31.7,"y":3,"w":36.6,"tail":"bc"},{"who":"thao","en":"能！你说吧。","vi":"Rồi! Em nói đi.","kind":"small","rom":"néng! nǐ shuō ba.","x":71.8,"y":3,"w":26.2,"tail":"bl"}]},{"bg":"call","chars":[{"who":"nguyen","expr":"talk","headset":true,"s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"那个，刚才说到，新接口……","vi":"Vâng, như em đang nói, API mới thì…","rom":"nà ge, gāng cái shuō dào, xīn jiē kǒu……","x":31.7,"y":3,"w":36.6,"tail":"bc"},{"who":"thao","en":"嗡嗡嗡嗡！","vi":"(tiếng khoan tường) Rèèè!","kind":"sfx","x":36.5,"y":19.9,"tail":"none","script":true}]},{"bg":"call","chars":[{"who":"thao","expr":"worried","pose":"hold","item":"tablet","s":0.95,"y":380,"x":200}],"say":[{"who":"thao","en":"不好意思，你声音断断续续的。有人在装修吗？","vi":"Xin lỗi, tiếng em bị ngắt quãng. Có ai đang khoan à?","rom":"bù hǎo yì sī, nǐ shēng yīn duàn duàn xù xù de. yǒu rén zài zhuāng xiū ma?","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"call","chars":[{"who":"nguyen","expr":"talk","headset":true,"fx":["gloom"],"s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"邻居。每天。早九晚五。我共享屏幕吧？","vi":"Hàng xóm em. Ngày nào cũng vậy. 9 giờ tới 5 giờ. Em chia sẻ màn hình được không ạ?","rom":"lín jū. měi tiān. zǎo jiǔ wǎn wǔ. wǒ gòng xiǎng píng mù ba?","x":24.9,"y":3,"w":50.2,"tail":"bc"},{"who":"thao","en":"好。你邻居比我们还拼。","vi":"Được. Hàng xóm em còn làm chăm hơn tụi mình.","kind":"small","rom":"hǎo. nǐ lín jū bǐ wǒ men hái pīn.","x":36.0,"y":26.3,"w":27.9,"tail":"bc"}]}],"phrases":[{"en":"你静音了！","vi":"Bạn đang tắt mic!","note":"<b>静音<\/b> = tắt tiếng.","rom":"nǐ jìng yīn le!"},{"en":"现在能听到吗？","vi":"Giờ nghe được chưa?","note":"Kiểm tra âm thanh.","rom":"xiàn zài néng tīng dào ma?"},{"en":"你说吧。","vi":"Bạn nói đi.","note":"Nhường lời.","rom":"nǐ shuō ba."},{"en":"声音断断续续的","vi":"tiếng bị ngắt quãng","note":"<b>断断续续<\/b> = đứt quãng.","rom":"shēng yīn duàn duàn xù xù de"},{"en":"我共享屏幕吧。","vi":"Để tôi chia sẻ màn hình.","note":"<b>共享屏幕<\/b>.","rom":"wǒ gòng xiǎng píng mù ba."}],"vs":[],"culture":["Ở Trung Quốc, tiếng khoan tường vì <b>装修<\/b> (sửa nhà) là nỗi khổ quen thuộc của người làm việc tại nhà. Từ “<b>拼<\/b>” (liều, cày) dùng để khen người làm việc cực chăm."],"quiz":[{"q":"Câu nào có nghĩa “Bạn đang tắt mic!”?","opts":["你说吧。","你静音了！","我共享屏幕吧。"],"a":1,"why":"<b>你静音了！<\/b> <i>nǐ jìng yīn le!<\/i> = Bạn đang tắt mic!"},{"q":"Câu nào có nghĩa “Giờ nghe được chưa?”?","opts":["你说吧。","我共享屏幕吧。","现在能听到吗？"],"a":2,"why":"<b>现在能听到吗？<\/b> <i>xiàn zài néng tīng dào ma?<\/i> = Giờ nghe được chưa?"},{"q":"Câu nào có nghĩa “Bạn nói đi.”?","opts":["声音断断续续的","你说吧。","我共享屏幕吧。"],"a":1,"why":"<b>你说吧。<\/b> <i>nǐ shuō ba.<\/i> = Bạn nói đi."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 11 · 藤条 · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 11: 藤条 — Cây roi. Truyện tranh hội thoại tiếng Hoa (phổ thông) về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-11-cay-roi.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-11-cay-roi.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-11-cay-roi.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-11-cay-roi.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-11-cay-roi.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-11-cay-roi.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 11 · Nghiêm · Bin 10 tuổi · cha 42 tuổi</span>
+    <h1 lang="zh-CN">藤条 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Cây roi</div>
+    <p class="lead">Con lấy tiền trong túi áo cha. Rồi con nói con không lấy. Cha rút cây roi trên đầu tủ xuống.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-10-nguoi-dan-ong-ngoai-cong.html" lang="zh-CN">← 校门口的男人</a><a class="pill" href="bai-12-con-mot-diem-nua-dau.html" lang="zh-CN">还有一分呢？ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"cha","name":"Cha","role":"tên Nam","age":42.0},{"who":"bin","name":"Bin","role":"con trai","age":10.0}],"panels":[{"bg":"room","s":1.8,"ch":134.67,"chars":[{"who":"cha","age":42.0,"top":"#5A6B78","expr":"hard","turn":0.5,"pose":"hip","x":158},{"who":"bin","age":10.0,"expr":"awk","turn":-0.3,"gx":0.6,"x":288}],"say":[{"who":"cha","en":"是不是你拿的？","vi":"Con lấy phải không?","rom":"shì bú shì nǐ ná de?","x":20.4,"y":3,"w":38.2,"tail":"bc"},{"who":"bin","en":"……不是。","vi":"…Dạ không.","rom":"…… bú shì.","x":62,"y":3,"w":25.7,"tail":"bc"}]},{"bg":"dusk","s":2.5,"ch":152.0,"chars":[{"who":"cha","age":42.0,"top":"#5A6B78","expr":"hard","turn":0.3,"rh":"290:176","fix":1,"x":200},{"who":"prop","name":"cane","x":332.0,"y":134.0,"s":1.0,"rot":-35.0}],"say":[{"who":"cha","en":"看着我。再说一遍。","vi":"Nhìn cha. Nói lại coi.","kind":"shout","rom":"kàn zhe wǒ. zài shuō yī biàn.","x":34.4,"y":3,"w":31.3,"tail":"bc"}]},{"bg":"room","s":1.9,"ch":134.21,"chars":[{"who":"cha","age":42.0,"top":"#5A6B78","expr":"hard","turn":0.5,"pose":"offer","x":158},{"who":"prop","name":"table","x":200.0,"y":290.0},{"who":"prop","name":"cane","x":248.0,"y":262.0,"s":1.0},{"who":"bin","age":10.0,"expr":"shock","turn":-0.5,"x":330}],"say":[{"who":"cha","en":"啪！","vi":"CHÁT!","kind":"sfx","x":48.6,"y":24.4,"tail":"none","script":true},{"who":"ke","en":"藤条落下来了。落在桌子上。","vi":"Cây roi giáng xuống. Xuống mặt bàn.","kind":"note","rom":"téng tiáo là xià lái le. luò zài zhuō zi shàng.","x":3,"y":78.9,"w":40,"tail":"none"}]},{"bg":"room","s":2.1,"ch":134.0,"chars":[{"who":"bin","age":10.0,"expr":"cry","turn":0.4,"up":10.0,"x":158},{"who":"cha","age":42.0,"top":"#5A6B78","expr":"held","turn":-0.5,"x":288}],"say":[{"who":"bin","en":"是我拿的。我错了。","vi":"Con có lấy. Con xin lỗi cha.","rom":"shì wǒ ná de. wǒ cuò le.","x":23.9,"y":3,"w":31.3,"tail":"bc"},{"who":"cha","en":"人可以穷。不可以撒谎。","vi":"Nghèo thì được. Gian dối thì không.","rom":"rén kě yǐ qióng. bù kě yǐ sā huǎng.","x":58,"y":3,"w":36.1,"tail":"bc"}]},{"bg":"night","s":2.2,"ch":64.0,"chars":[{"who":"bin","age":10.0,"expr":"sleep","lie":1,"blanket":"#8FA9C9","x":88.0,"y":236.0},{"who":"cha","age":42.0,"top":"#5A6B78","expr":"gentle","sit":1,"turn":-0.6,"gy":0.8,"cloth":"tank","over":1,"lh":"205:238","x":296.0}],"say":[{"who":"ke","en":"我装睡。他给我盖了三次被子。","vi":"Con giả bộ ngủ. Cha sửa mền cho con ba lần.","kind":"note","rom":"wǒ zhuāng shuì. tā gěi wǒ gài le sān cì bèi zi.","x":3,"y":3,"w":40,"tail":"none"}]},{"bg":"balcony","s":2.4,"ch":147.0,"chars":[{"who":"cha","age":42.0,"top":"#5A6B78","expr":"broken","turn":0.2,"shake":1,"pose":"hold","cloth":"tank","x":200},{"who":"prop","name":"canebroken","x":200.0,"y":262.0,"s":1.3}],"say":[{"who":"ke","en":"屋后传来咔嚓一声。我再也没见过那根藤条。","vi":"Ngoài sau nhà, con nghe cái rắc. Từ đó con không thấy cây roi đó nữa.","kind":"note","rom":"wū hòu chuán lái kā chā yī shēng. wǒ zài yě méi jiàn guò nà gēn téng tiáo.","x":3,"y":3,"w":47.0,"tail":"none"}]}],"lesson":{"t":"Nghiêm khắc là giữ cho con thẳng. Nhưng đòn roi không phải thứ giữ con lại.","b":"Con nhớ câu nói của cha, không nhớ cây roi. Con nhớ nhất là cái mền được kéo lên ba lần. Kỷ luật làm con biết đúng sai, còn cái mền làm con muốn sống cho đúng."},"hid":{"say":"“Nghèo thì được. Gian dối thì không.”","truth":"Cha bẻ cây roi ngay đêm đó, ngoài ban công. Hồi nhỏ cha từng bị đòn, và cha sợ nhất là thấy con nhìn mình y như mình nhìn ông nội."},"todo":"Nếu bạn đang giận con, đợi tối, vô sửa lại cái mền. Sáng mai hãy nói chuyện.","phrases":[{"en":"再说一遍。","vi":"Nói lại coi.","note":"<b>一遍<\/b> = một lượt từ đầu tới cuối.","rom":"zài shuō yī biàn."},{"en":"我错了。","vi":"Con sai rồi.","note":"Nhận lỗi. Nặng hơn <b>对不起<\/b>.","rom":"wǒ cuò le."},{"en":"装睡","vi":"giả bộ ngủ","note":"<b>装<\/b> = giả vờ: <b>装病<\/b> giả bệnh, <b>装傻<\/b> giả ngu.","rom":"zhuāng shuì"}],"vs":[],"culture":["Hai câu cũ <b>棍棒底下出孝子<\/b> (roi vọt tạo con hiếu) và <b>打是亲，骂是爱<\/b> (đánh là thân, mắng là yêu) giờ bị phản đối nhiều. Luật giáo dục gia đình Trung Quốc năm 2022 cấm dùng bạo lực để dạy con."],"quiz":[{"q":"Câu nào có nghĩa “Nói lại coi.”?","opts":["装睡","我错了。","再说一遍。"],"a":2,"why":"<b>再说一遍。<\/b> <i>zài shuō yī biàn.<\/i> = Nói lại coi."},{"q":"Câu nào có nghĩa “Con sai rồi.”?","opts":["装睡","我错了。","再说一遍。"],"a":1,"why":"<b>我错了。<\/b> <i>wǒ cuò le.<\/i> = Con sai rồi."},{"q":"Câu nào có nghĩa “giả bộ ngủ”?","opts":["我错了。","再说一遍。","装睡"],"a":2,"why":"<b>装睡<\/b> <i>zhuāng shuì<\/i> = giả bộ ngủ"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

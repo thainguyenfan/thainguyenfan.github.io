@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 6 · Kayaknya aku bikin kacau · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 6: Kayaknya aku bikin kacau — Lỡ tay đẩy code thẳng lên nhánh chính. Truyện tranh hội thoại tiếng Indonesia công sở về dân IT Việt Nam, có nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#id"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-06-lo-tay-push-len-main.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-06-lo-tay-push-len-main.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-06-lo-tay-push-len-main.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-06-lo-tay-push-len-main.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-06-lo-tay-push-len-main.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-06-lo-tay-push-len-main.html" aria-current="page" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 6 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="id">Kayaknya aku bikin kacau <span class="lvl" lang="vi">Tiếng Indonesia</span></h1>
+    <div class="vi-title">Lỡ tay đẩy code thẳng lên nhánh chính</div>
+    <p class="lead">Một cú bấm nhầm, cả hệ thống thử nghiệm đỏ lòm. Nguyen học cách nhận lỗi cho đàng hoàng, và học luôn rằng ai cũng từng như vậy.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Indonesia nói thật ở kantor. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-05-email-dau-tien.html" lang="id">← Mau tanya sebentar</a><a class="pill" href="bai-07-may-em-chay-binh-thuong.html" lang="id">Di laptopku jalan kok →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"id","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"desk","chars":[{"who":"nguyen","expr":"proud","pose":"type","s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"Selesai! Push…","vi":"Xong! Đẩy code lên…","x":31.9,"y":3,"w":36.3,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"shock","pose":"panic","fx":["sweat"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","text":"FAILED","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"Bentar… itu branch main?!","vi":"Khoan… đó là nhánh chính hả?!","x":30.6,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"office","chars":[{"who":"linh","expr":"shock","pose":"down","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"worried","pose":"fold","fx":["sweat"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"Eh, server tes merah semua!","vi":"Ê, server thử nghiệm đỏ hết rồi!","x":5.4,"y":3,"w":41.2,"tail":"bc"},{"who":"nguyen","en":"Eh… kayaknya aku bikin kacau.","vi":"Ừm… hình như mình làm hỏng rồi.","x":54.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"office","chars":[{"who":"nguyen","expr":"cry","pose":"fold","s":0.95,"y":380,"x":104},{"who":"tuan","expr":"smile","pose":"down","item":"mug","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Mas Tuan, maaf banget. Aku nggak sengaja push ke main. Ini salahku.","vi":"Anh Tuấn, em xin lỗi. Em lỡ đẩy lên nhánh chính. Lỗi của em.","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"tuan","en":"Makasih udah langsung bilang. Tenang, hal kayak gini biasa.","vi":"Cảm ơn em báo liền. Đừng lo, chuyện thường thôi.","x":43.3,"y":32.7,"w":54.7,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"tuan","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","text":"OK","x":205.0,"y":252.0,"s":1}],"say":[{"who":"tuan","en":"Kita perbaiki bareng. Satu revert… dan beres.","vi":"Mình sửa cùng nhau. Một lệnh revert… là xong.","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"nguyen","en":"Fiuh. Lain kali aku lebih hati-hati.","vi":"Phù. Lần sau em sẽ cẩn thận hơn.","x":47.8,"y":26.3,"w":50.2,"tail":"bc"}]},{"bg":"office","chars":[{"who":"tuan","expr":"laugh","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"happy","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"tuan","en":"Jangan sedih. Aku dulu dua kali di minggu pertama.","vi":"Đừng buồn. Tuần đầu anh làm vậy hai lần.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"linh","en":"Tiga kali. Aku saksinya.","vi":"Ba lần. Em có mặt mà.","x":61.4,"y":26.3,"w":36.6,"tail":"bc"}]}],"phrases":[{"en":"Kayaknya aku bikin kacau.","vi":"Hình như tôi làm hỏng rồi.","note":"<b>kayaknya<\/b> = hình như; <b>bikin kacau<\/b> = gây rối."},{"en":"Nggak sengaja","vi":"vô tình, lỡ tay","note":"<i>Aku nggak sengaja hapus file-nya.<\/i>"},{"en":"Ini salahku.","vi":"Là lỗi của tôi.","note":"Nhận trách nhiệm."},{"en":"Tenang, hal kayak gini biasa.","vi":"Bình tĩnh, chuyện này bình thường.","note":"Lời an ủi."},{"en":"Lain kali aku lebih hati-hati.","vi":"Lần sau tôi sẽ cẩn thận hơn.","note":"Kết lời xin lỗi."}],"vs":[],"culture":["Người Indonesia coi trọng việc giữ hoà khí và tránh làm người khác mất mặt (<b>malu<\/b>). Sếp tốt sẽ an ủi riêng thay vì trách trước mọi người. Câu “<b>Santai aja<\/b>” (cứ thư giãn) rất hay được dùng để trấn an."],"quiz":[{"q":"Câu nào có nghĩa “Hình như tôi làm hỏng rồi.”?","opts":["Ini salahku.","Lain kali aku lebih hati-hati.","Kayaknya aku bikin kacau."],"a":2,"why":"<b>Kayaknya aku bikin kacau.<\/b> = Hình như tôi làm hỏng rồi."},{"q":"Câu nào có nghĩa “vô tình, lỡ tay”?","opts":["Nggak sengaja","Tenang, hal kayak gini biasa.","Kayaknya aku bikin kacau."],"a":0,"why":"<b>Nggak sengaja<\/b> = vô tình, lỡ tay"},{"q":"Câu nào có nghĩa “Là lỗi của tôi.”?","opts":["Ini salahku.","Nggak sengaja","Tenang, hal kayak gini biasa."],"a":0,"why":"<b>Ini salahku.<\/b> = Là lỗi của tôi."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

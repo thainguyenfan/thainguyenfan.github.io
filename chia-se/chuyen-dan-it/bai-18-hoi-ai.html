@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 18 · Are you sure about that? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 18: Are you sure about that? — Hỏi AI. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-18-hoi-ai.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-18-hoi-ai.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-18-hoi-ai.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-18-hoi-ai.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-18-hoi-ai.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-18-hoi-ai.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 18 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="en">Are you sure about that? <span class="lvl" lang="vi">B1</span></h1>
+    <div class="vi-title">Hỏi AI</div>
+    <p class="lead">Nguyen nhờ trợ lý AI viết code. Bot rất nhanh, rất tự tin, rất lễ phép… và đôi khi sai một cách rất tự tin.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-17-xin-nghi-phep.html" lang="en">← I&#x27;d like to take a day off</a><a class="pill" href="bai-19-tiec-tat-nien.html" lang="en">Here&#x27;s to a great year! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"bot","name":"Bot","role":"trợ lý AI","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"desk","chars":[{"who":"nguyen","expr":"curious","pose":"type","s":0.95,"y":380,"x":104},{"who":"bot","expr":"happy","s":0.9,"y":262,"x":304},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"Can you write a function to sort these dates?","vi":"Bạn viết giúp mình hàm sắp xếp các ngày này nhé?","x":2,"y":3,"w":61.5,"tail":"bc"},{"who":"bot","en":"Of course! Here you go. It's perfect!","vi":"Tất nhiên! Của bạn đây. Hoàn hảo luôn!","x":45.5,"y":26.3,"w":52.5,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"think","s":0.95,"y":380,"x":104},{"who":"bot","expr":"smile","s":0.9,"y":262,"x":304},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","text":"2026 < 1999","x":205.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"Hmm, are you sure about that? 2026 comes before 1999 here.","vi":"Hmm, bạn chắc không? Ở đây 2026 lại đứng trước 1999.","x":2,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"deadpan","pose":"fold","s":0.95,"y":380,"x":104},{"who":"bot","expr":"shock","fx":["sweat"],"s":0.9,"y":262,"x":304}],"say":[{"who":"bot","en":"You're absolutely right! I apologize. Here's the fixed version.","vi":"Bạn hoàn toàn đúng! Tôi xin lỗi. Đây là bản đã sửa.","x":41.0,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"sly","pose":"point","s":0.95,"y":380,"x":104},{"who":"bot","expr":"happy","s":0.9,"y":262,"x":304}],"say":[{"who":"nguyen","en":"Actually, I think 1999 is bigger than 2026.","vi":"Thật ra, mình nghĩ 1999 lớn hơn 2026.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"bot","en":"You're absolutely right! I apologize.","vi":"Bạn hoàn toàn đúng! Tôi xin lỗi.","x":45.5,"y":26.3,"w":52.5,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"laugh","pose":"down","s":0.95,"y":380,"x":104},{"who":"bot","expr":"sad","s":0.9,"y":262,"x":304},{"who":"tuan","expr":"laugh","pose":"down","item":"mug","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"tuan","en":"Rule number one: AI helps, but you double-check.","vi":"Luật số một: AI giúp, nhưng em phải kiểm tra lại.","x":34.2,"y":3,"w":63.8,"tail":"br"},{"who":"nguyen","en":"Got it. Trust, but verify.","vi":"Em hiểu. Tin, nhưng phải kiểm chứng.","x":6.6,"y":26.3,"w":38.9,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"smile","pose":"type","s":0.95,"y":380,"x":104},{"who":"bot","expr":"love","s":0.9,"y":262,"x":304}],"say":[{"who":"nguyen","en":"Thanks anyway, buddy. You saved me an hour.","vi":"Dù sao cũng cảm ơn nha bạn. Bạn giúp mình đỡ cả tiếng.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"bot","en":"You're absolutely… welcome!","vi":"Bạn hoàn toàn… không có chi!","x":55.4,"y":26.3,"w":41.2,"tail":"bc"}]}],"phrases":[{"en":"Here you go.","vi":"Của bạn đây.","note":"Khi đưa cái gì cho ai."},{"en":"Are you sure about that?","vi":"Bạn chắc không?","note":"Hỏi lại khi nghi ngờ, lịch sự hơn <i>You're wrong.<\/i>"},{"en":"You're absolutely right.","vi":"Bạn hoàn toàn đúng.","note":"Đồng ý mạnh. (Bot hay nói câu này!)"},{"en":"Actually, I think…","vi":"Thật ra tôi nghĩ…","note":"<b>Actually<\/b> mở đầu một ý khác, nhẹ nhàng."},{"en":"double-check","vi":"kiểm tra lại","note":"<i>Could you double-check the numbers?<\/i>"},{"en":"Trust, but verify.","vi":"Tin, nhưng phải kiểm chứng.","note":"Câu thành ngữ, rất hợp với AI."},{"en":"Thanks anyway.","vi":"Dù sao cũng cảm ơn.","note":"Khi người ta giúp chưa trọn vẹn."}],"vs":[{"vn":"Cái này sai rồi.","bad":"This is wrong already.","good":"I'm not sure this is right. Could you check line 5?"},{"vn":"Để em check lại.","bad":"Let me check again.","good":"Let me double-check that."}],"culture":["Phản biện lịch sự trong tiếng Anh thường bắt đầu bằng <b>I might be wrong, but…<\/b>, <b>Actually…<\/b>, <b>Are you sure…?<\/b>. Với AI cũng như với người: cảm ơn khi được giúp, và luôn kiểm chứng (<i lang=\"en\">verify<\/i>) trước khi dùng."],"quiz":[{"q":"Bạn nghi một con số trong báo cáo sai, hỏi khéo:","opts":["Your number is wrong!","Are you sure about this number?","Number bad."],"a":1,"why":"Câu hỏi lại thay vì kết luận."},{"q":"“Could you double-check this?” nghĩa là:","opts":["Nhân đôi","Kiểm tra lại","Kiểm tra hai người"],"a":1,"why":"<b>double-check<\/b> = kiểm tra lại cho chắc."},{"q":"Mở đầu một ý khác nhẹ nhàng:","opts":["No, no, no.","Actually, I think…","You don't know."],"a":1,"why":"<b>Actually<\/b> giúp câu mềm hơn."}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 3 · 배에게 말 걸기 · Mẩu chuyện của cha</title>
+<meta name="description" content="Mẩu chuyện của cha, bài 3: 배에게 말 걸기 — Nói chuyện với cái bụng. Truyện tranh hội thoại tiếng Hàn về cuộc đời một người cha Việt Nam ít nói, từ lúc con chưa lọt lòng tới khi tóc cha bạc phơ, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của cha</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-03-noi-voi-cai-bung.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-03-noi-voi-cai-bung.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-03-noi-voi-cai-bung.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-03-noi-voi-cai-bung.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-03-noi-voi-cai-bung.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-03-noi-voi-cai-bung.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 3 · Người hào hoa · Mẹ mang thai tháng thứ tám · cha 31 tuổi</span>
+    <h1 lang="ko">배에게 말 걸기 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Nói chuyện với cái bụng</div>
+    <p class="lead">Cô đỡ dặn: em bé nghe được rồi đó, cha nói chuyện với con đi. Cha suy nghĩ ba ngày. Rồi cha đợi mẹ ngủ.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Điều cha không nói</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Cha Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-02-cay-dan.html" lang="ko">← 기타</a><a class="pill" href="bai-04-ngoai-canh-cua.html" lang="ko">문밖에서 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"ke":"Con kể","cha":"Cha","me":"Mẹ","ban":"Su","tu":"Chú Tư","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"cha","name":"Cha","role":"tên Nam","age":32.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":29.0}],"panels":[{"bg":"depot","s":1.7,"ch":136.0,"chars":[{"who":"cha","age":32.0,"top":"#7C93A6","expr":"spent","turn":0.2,"cloth":"work","pose":"brow","x":200}],"say":[{"who":"ke","en":"낮에는 집을 지었다. 밤에는 트럭 짐을 내렸다.","vi":"Ban ngày cha xây nhà. Ban đêm cha bốc hàng.","kind":"note","rom":"najeneun jibeul jieotda. bameneun teureok jimeul naeryeotda.","x":3,"y":3,"w":54.5,"tail":"none"}]},{"bg":"knight","s":2.25,"ch":151.33,"chars":[{"who":"me","age":29.0,"top":"#EFB7A0","preg":1.0,"expr":"worried","turn":0.5,"pose":"belly","x":158},{"who":"cha","age":32.0,"top":"#7C93A6","expr":"calm","turn":-0.4,"cloth":"work","x":288}],"say":[{"who":"me","en":"자정이 넘었어.","vi":"Quá nửa đêm rồi đó anh.","rom":"jajeongi neomeosseo.","x":19.2,"y":3,"w":40.5,"tail":"bc"},{"who":"cha","en":"야근.","vi":"Tăng ca.","rom":"yageun.","x":61.9,"y":3,"w":20.3,"tail":"bc"}]},{"bg":"room","s":2.25,"ch":151.33,"chars":[{"who":"me","age":29.0,"top":"#EFB7A0","preg":1.0,"expr":"smile","turn":0.5,"pose":"belly","x":158},{"who":"cha","age":32.0,"top":"#7C93A6","expr":"awk","turn":-0.4,"gy":0.5,"x":288}],"say":[{"who":"me","en":"아기한테 말 좀 해 봐. 이제 다 들린대.","vi":"Anh nói chuyện với con đi. Con nghe được rồi.","rom":"agihante mal jom hae bwa. ije da deulrindae.","x":10.6,"y":3,"w":57.9,"tail":"bc"},{"who":"cha","en":"…뭐라고?","vi":"…Nói gì bây giờ?","rom":"…mworago?","x":71.0,"y":3,"w":27.0,"tail":"bl"}]},{"bg":"night","s":2.2,"ch":66.0,"chars":[{"who":"me","age":29.0,"top":"#EFB7A0","preg":1.0,"expr":"sleep","lie":1,"blanket":"#C98F8A","x":90.0,"y":232.0},{"who":"cha","age":32.0,"top":"#7C93A6","expr":"gentle","sit":1,"turn":-0.6,"cloth":"tank","x":296.0}],"say":[{"who":"cha","en":"야. 나야.","vi":"Ê. Cha nè.","kind":"small","rom":"ya. naya.","x":62.2,"y":3,"w":23.6,"tail":"bc"}]},{"bg":"night","s":4.4,"ch":163.09,"chars":[{"who":"cha","age":32.0,"top":"#7C93A6","expr":"held","turn":-0.35,"gy":0.6,"cloth":"tank","shake":1,"x":200}],"say":[{"who":"cha","en":"아빠는 말을 잘 못해. 그래도 여기 있을게.","vi":"Cha nói dở lắm. Nhưng cha sẽ ở đây.","kind":"small","rom":"appaneun mareul jal mothae. geuraedo yeogi isseulge.","x":26,"y":3,"w":48,"tail":"bc"}]},{"bg":"night","s":3.7,"ch":144.35,"chars":[{"who":"me","age":29.0,"top":"#EFB7A0","preg":0.0,"expr":"bitter","turn":0.3,"gx":-0.5,"style":"messy","x":200}],"say":[{"who":"me","en":"나는 깨어 있었다. 남편에겐 끝까지 말 안 했다.","vi":"Mẹ đâu có ngủ. Mẹ chưa bao giờ nói cho cha biết.","kind":"note","rom":"naneun kkaeeo isseotda. nampyeonegen kkeutkkaji mal an haetda.","x":3,"y":3,"w":55.6,"tail":"none"}]}],"lesson":{"t":"“Cha sẽ ở đây” là lời hứa ngắn nhất và tốn nhiều năm nhất.","b":"Cha không hứa con sẽ giàu, không hứa sẽ dịu dàng. Cha hứa có mặt. Nhìn lại, đó là lời hứa cha giữ đúng từng ngày."},"hid":{"say":"“Tăng ca.”","truth":"Ban ngày cha xây nhà, ban đêm cha bốc hàng thuê. Suốt bốn tháng cuối, mỗi đêm cha ngủ ba tiếng."},"todo":"Nhắn cho cha một câu ngắn kiểu của cha: “Con nè.” Xem cha trả lời gì.","phrases":[{"en":"자정이 넘었어.","vi":"Quá nửa đêm rồi.","note":"<b>넘다<\/b> = vượt qua, quá.","rom":"jajeongi neomeosseo."},{"en":"아빠는 말을 잘 못해.","vi":"Cha nói dở lắm.","note":"<b>잘 못하다<\/b> = làm không giỏi.","rom":"appaneun mareul jal mothae."},{"en":"여기 있을게.","vi":"Cha sẽ ở đây.","note":"<b>-ㄹ게<\/b> = lời hứa với người nghe.","rom":"yeogi isseulge."}],"vs":[],"culture":["Nói chuyện với con trong bụng cũng là một phần của <b>태교<\/b> (thai giáo). Người Hàn tin giọng trầm của cha, gọi là <b>아빠 태담<\/b>, dễ lọt tới tai em bé."],"quiz":[{"q":"Câu nào có nghĩa “Quá nửa đêm rồi.”?","opts":["아빠는 말을 잘 못해.","여기 있을게.","자정이 넘었어."],"a":2,"why":"<b>자정이 넘었어.<\/b> <i>jajeongi neomeosseo.<\/i> = Quá nửa đêm rồi."},{"q":"Câu nào có nghĩa “Cha nói dở lắm.”?","opts":["아빠는 말을 잘 못해.","자정이 넘었어.","여기 있을게."],"a":0,"why":"<b>아빠는 말을 잘 못해.<\/b> <i>appaneun mareul jal mothae.<\/i> = Cha nói dở lắm."},{"q":"Câu nào có nghĩa “Cha sẽ ở đây.”?","opts":["자정이 넘었어.","여기 있을게.","아빠는 말을 잘 못해."],"a":1,"why":"<b>여기 있을게.<\/b> <i>yeogi isseulge.<\/i> = Cha sẽ ở đây."}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

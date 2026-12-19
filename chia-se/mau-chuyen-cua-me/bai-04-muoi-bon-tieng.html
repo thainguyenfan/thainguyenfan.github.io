@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 4 · Fourteen hours · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 4: Fourteen hours — Mười bốn tiếng. Truyện tranh hội thoại tiếng Anh tự nhiên về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-04-muoi-bon-tieng.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-04-muoi-bon-tieng.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-04-muoi-bon-tieng.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-04-muoi-bon-tieng.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-04-muoi-bon-tieng.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-04-muoi-bon-tieng.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 4 · Đẻ đau · Ngày sinh Bin · mẹ 30 tuổi</span>
+    <h1 lang="en">Fourteen hours <span class="lvl" lang="vi">A2</span></h1>
+    <div class="vi-title">Mười bốn tiếng</div>
+    <p class="lead">Ba mươi tuổi, mẹ tưởng mình đã lớn. Tới lúc đau nhất đời, mẹ chỉ kêu đúng một tiếng: “Mẹ ơi!”</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">2 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-03-chin-thang.html" lang="en">← Nine months is a long time</a><a class="pill" href="bai-05-tieng-khoc-dau-tien.html" lang="en">The first cry →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"bo","name":"Bố","role":"tên Nam","age":32.0},{"who":"me","name":"Mẹ","role":"tên Hoa","age":30.0},{"who":"nurse","name":"Cô hộ sinh","role":"","age":34.0},{"who":"ngoai","name":"Bà ngoại","role":"mẹ của mẹ","age":59.0}],"panels":[{"bg":"corridor","s":1.6,"ch":109.25,"chars":[{"who":"bo","age":32.0,"expr":"worried","rh":"188:184.0","over":1,"x":112,"turn":0.42},{"who":"me","age":30.0,"top":"#CFE0E4","cloth":"gown","style":"messy","expr":"pain","pose":"belly","preg":1.0,"lean":4.0,"x":200,"turn":0.18},{"who":"nurse","age":34.0,"expr":"talk","pose":"offer","x":330,"turn":-0.42}],"say":[{"who":"nurse","en":"Breathe. You're doing great.","vi":"Thở đều đi chị. Chị giỏi lắm.","x":54.6,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"hospital","s":3.7,"ch":147.35,"chars":[{"who":"me","age":30.0,"top":"#CFE0E4","cloth":"gown","style":"messy","expr":"pain","turn":-0.3,"tilt":-10.0,"sweat":1.0,"x":200}],"say":[{"who":"me","en":"I can't. I can't do this anymore.","vi":"Không nổi. Em chịu hết nổi rồi.","x":22.4,"y":3,"w":50.6,"tail":"bc"}]},{"bg":"corridor","s":2.25,"ch":135.47,"chars":[{"who":"bo","age":32.0,"expr":"worried","pose":"cover","turn":0.0,"gy":0.4,"x":200}],"say":[{"who":"me","en":"Hour ten. He aged ten years in a plastic chair.","vi":"Tiếng thứ mười. Trên ghế nhựa ngoài kia, bố già đi mười tuổi.","kind":"note","x":3,"y":3,"w":54.0,"tail":"none"}]},{"bg":"hospital","s":3.7,"ch":147.35,"chars":[{"who":"me","age":30.0,"top":"#CFE0E4","cloth":"gown","style":"messy","expr":"wail","turn":0.4,"tilt":-8.0,"sweat":1.0,"x":200}],"say":[{"who":"me","en":"Mom! Mommy!","vi":"Mẹ! Mẹ ơi!","kind":"shout","x":32.1,"y":3,"w":32.0,"tail":"bc"}]},{"bg":"dusk","s":2.25,"ch":114,"chars":[{"who":"art","name":"clasp","x":200.0,"y":165.0,"s":1.15,"a":59.0,"b":30.0}],"say":[{"who":"ngoai","en":"I'm here. Squeeze as hard as you want.","vi":"Mẹ đây. Con cứ bóp mạnh vô.","x":22.2,"y":3,"w":55.5,"tail":"bc"}]},{"bg":"hospital","s":2.25,"ch":133.4,"chars":[{"who":"ngoai","age":59.0,"expr":"tears","turn":0.6,"tilt":8.0,"over":1,"rh":"252:248.7","lh":"225:283.6","x":158},{"who":"me","age":30.0,"top":"#CFE0E4","cloth":"gown","style":"messy","expr":"cry","turn":-0.5,"tilt":-12.0,"x":242}],"say":[{"who":"ngoai","en":"This is how you came to me. Now go get your baby.","vi":"Hồi đó con cũng tới với mẹ như vầy. Giờ con đi đón con của con đi.","x":8.6,"y":3,"w":64,"tail":"bc"}]}],"lesson":{"t":"Lúc đau nhất, người ta gọi mẹ.","b":"Ngày mình ra đời cũng là ngày mẹ đi qua cơn đau lớn nhất đời mẹ. Và ngay lúc sắp thành mẹ, người phụ nữ vẫn cần mẹ của mình. Đến tuổi nào cũng vậy."},"todo":"Sinh nhật mình, hãy gọi cho mẹ trước khi mẹ gọi. Đó cũng là ngày kỷ niệm của mẹ.","phrases":[{"en":"You're doing great.","vi":"Chị giỏi lắm.","note":"Câu cổ vũ khi người ta đang làm việc khó."},{"en":"I can't do this anymore.","vi":"Em chịu hết nổi rồi.","note":"Câu thật lòng, không phải bỏ cuộc."},{"en":"I'm here.","vi":"Mẹ đây.","note":"Hai chữ đủ dùng cho gần như mọi nỗi đau."},{"en":"as hard as you want","vi":"mạnh cỡ nào cũng được","note":"<b>as… as you want<\/b>: bao nhiêu tùy thích."}],"vs":[{"vn":"Chuyển dạ rồi!","bad":"Change stomach already!","good":"I'm in labor! / The baby's coming!"}],"culture":["Lúc sinh nở tiếng Anh gọi là <b>labor<\/b>, cũng là chữ “lao động”. Không có ngày công nào dài hơn."],"quiz":[{"q":"“Cô ấy đang chuyển dạ”:","opts":["She's in work.","She's in labor.","She's in factory."],"a":1,"why":"<b>be in labor<\/b>."},{"q":"An ủi người đang cố gắng:","opts":["You're making big.","You do enough already.","You're doing great."],"a":2,"why":"Dùng thì tiếp diễn vì họ <b>đang<\/b> cố."}]};
+</script>
+<script src="ve.js?v=1"></script>
+<script src="truyen.js?v=1"></script>
+</body>
+</html>

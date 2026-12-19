@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 28 · អ្វីដែលអាចធ្វើឲ្យប្រសើរជាងនេះ? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 28: អ្វីដែលអាចធ្វើឲ្យប្រសើរជាងនេះ? — Họp nhìn lại. Truyện tranh hội thoại tiếng Khmer công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#km"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-28-hop-retro.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-28-hop-retro.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-28-hop-retro.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-28-hop-retro.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-28-hop-retro.html" aria-current="page" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-28-hop-retro.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 28 · Senior · Lên làm anh</span>
+    <h1 lang="km">អ្វីដែលអាចធ្វើឲ្យប្រសើរជាងនេះ? <span class="lvl" lang="vi">Tiếng Khmer</span></h1>
+    <div class="vi-title">Họp nhìn lại</div>
+    <p class="lead">Cuối mỗi đợt làm việc, cả đội ngồi lại: điều gì tốt, điều gì cần cải thiện. Nguyen điều phối buổi họp, và học cách góp ý thẳng mà không làm ai buồn.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Campuchia nói thật ở công ty. Có phiên âm, bấm loa để nghe (nếu máy có giọng Khmer).</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-27-lan-dau-thuyet-trinh.html" lang="km">← ខ្ញុំចែករំលែកអេក្រង់ណា</a><a class="pill" href="bai-29-chia-tay-anh-tuan.html" lang="km">រក្សាទំនាក់ទំនងណា! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"km","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"bao","name":"Bảo","role":"thực tập sinh","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","outfit":"senior","s":0.95,"y":380,"x":200},{"who":"prop","name":"sticky","x":330.0,"y":200.0,"s":1}],"say":[{"who":"nguyen","en":"សូមស្វាគមន៍មក retro។ សំណួរបី៖ អ្វីដែលធ្វើបានល្អ? អ្វីដែលអាចប្រសើរជាងនេះ? លើកក្រោយសាកល្បងអ្វី?","vi":"Chào mừng tới buổi nhìn lại. Ba câu hỏi: Điều gì làm tốt? Điều gì có thể tốt hơn? Lần tới sẽ thử gì?","say":"សូមស្វាគមន៍មក រេត្រូ។ សំណួរបី អ្វីដែលធ្វើបានល្អ? អ្វីដែលអាចប្រសើរជាងនេះ? លើកក្រោយសាកល្បងអ្វី?","x":22.6,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"linh","expr":"happy","pose":"hold","item":"paper","s":0.95,"y":380,"x":104},{"who":"bao","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"ធ្វើបានល្អ៖ តេស្តរបស់បាវចាប់បាន bug បីមុនពេលចេញផ្សាយ។ សរសើរបាវ!","vi":"Điều làm tốt: phần test của Bảo bắt được ba lỗi trước khi phát hành. Khen Bảo một cái!","say":"ធ្វើបានល្អ តេស្តរបស់បាវចាប់បាន បាក បីមុនពេលចេញផ្សាយ។ សរសើរបាវ!","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"bao","en":"អូ៎ អរគុណ!","vi":"Ôi, cảm ơn chị!","x":61.8,"y":3,"w":28.5,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"bao","expr":"worried","pose":"fold","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"smile","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bao","en":"អាចប្រសើរជាងនេះ… អឹម ខ្ញុំមិនចង់ស្តាប់ទៅឈ្លើយទេ…","vi":"Điều có thể tốt hơn… Ừm, em không muốn nghe như bất lịch sự…","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"nguyen","en":"នៅទីនេះ និយាយបានដោយសុវត្ថិភាព។ និយាយមក។","vi":"Ở đây ai cũng được nói. Em cứ nói.","x":45.5,"y":30.3,"w":52.5,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"bao","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bao","en":"ប្រជុំយូរពេក។ ពេលខ្លះខ្ញុំខាតពេលពីរម៉ោងក្នុងមួយថ្ងៃ។","vi":"Họp nhà mình dài quá. Có hôm em mất hai tiếng mỗi ngày.","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"nguyen","en":"សមហេតុផល។ អរគុណដែលនិយាយត្រង់។ ឯងមានសំណើអ្វីទេ?","vi":"Đúng vậy. Cảm ơn em đã thẳng thắn. Em đề xuất gì?","x":34.2,"y":30.3,"w":63.8,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"bao","expr":"happy","pose":"point","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"nguyen","expr":"happy","pose":"fold","outfit":"senior","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"bao","en":"ប្រជុំដប់ប្រាំនាទី។ ឈរ។ គ្មានស្លាយ។","vi":"Họp mười lăm phút. Đứng. Không slide.","x":5.4,"y":3,"w":41.2,"tail":"bc"},{"who":"linh","en":"យល់ស្រប!","vi":"Đồng ý hai tay!","x":50.8,"y":3,"w":23.4,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"laugh","pose":"down","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"thao","expr":"deadpan","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"អូខេ។ សាកល្បង sprint ក្រោយ។ ប្រជុំបញ្ចប់… យើងលើសម៉ោងប្រាំនាទី។","vi":"Tuyệt. Đợt tới thử luôn. Hết họp, mà mình đã lố năm phút rồi.","say":"អូខេ។ សាកល្បង ស្ព្រីន ក្រោយ។ ប្រជុំបញ្ចប់… យើងលើសម៉ោងប្រាំនាទី។","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"thao","en":"ការចំអកត្រូវបានកត់ត្រាហើយ។","vi":"Đã ghi nhận sự trớ trêu.","kind":"small","x":60.2,"y":3,"w":31.6,"tail":"bc"}]}],"phrases":[{"en":"អ្វីដែលធ្វើបានល្អ?","rom":"avey dael thveu ban l’â?","vi":"Điều gì làm tốt?","note":"Câu hỏi đầu của retro."},{"en":"សរសើរ…!","rom":"sarseur…!","vi":"Khen ngợi…!","note":"Khen công khai."},{"en":"មិនចង់ស្តាប់ទៅឈ្លើយ","rom":"min chang sdab tov chhlaey","vi":"Không muốn nghe vô lễ","note":"Rào trước khi góp ý."},{"en":"មានសំណើអ្វីទេ?","rom":"mean samnaeu avey te?","vi":"Có đề xuất gì không?","note":"Biến phàn nàn thành giải pháp."},{"en":"លើសម៉ោង","rom":"leus maong","vi":"quá giờ","note":"<i>ប្រជុំលើសម៉ោង<\/i>."}],"vs":[],"culture":["Người trẻ Campuchia được dạy phải kính trọng người lớn tuổi và cấp trên, nên ít khi phản biện trong họp. Một trưởng nhóm tạo không khí “nói được, an toàn” sẽ nhận được nhiều ý kiến thẳng thắn và hữu ích."],"quiz":[{"q":"Câu nào có nghĩa “Điều gì làm tốt?”?","opts":["លើសម៉ោង","អ្វីដែលធ្វើបានល្អ?","មិនចង់ស្តាប់ទៅឈ្លើយ"],"a":1,"why":"<b>អ្វីដែលធ្វើបានល្អ?<\/b> <i>avey dael thveu ban l’â?<\/i> = Điều gì làm tốt?"},{"q":"Câu nào có nghĩa “Khen ngợi…!”?","opts":["សរសើរ…!","មានសំណើអ្វីទេ?","មិនចង់ស្តាប់ទៅឈ្លើយ"],"a":0,"why":"<b>សរសើរ…!<\/b> <i>sarseur…!<\/i> = Khen ngợi…!"},{"q":"Câu nào có nghĩa “Không muốn nghe vô lễ”?","opts":["មិនចង់ស្តាប់ទៅឈ្លើយ","លើសម៉ោង","អ្វីដែលធ្វើបានល្អ?"],"a":0,"why":"<b>មិនចង់ស្តាប់ទៅឈ្លើយ<\/b> <i>min chang sdab tov chhlaey<\/i> = Không muốn nghe vô lễ"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

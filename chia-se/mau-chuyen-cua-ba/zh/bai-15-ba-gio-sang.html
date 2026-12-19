@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 15 · 凌晨三点，睡不着 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 15: 凌晨三点，睡不着 — Ba giờ sáng mất ngủ. Truyện tranh hội thoại tiếng Hoa (phổ thông) về hai bà và con cháu trong một gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-15-ba-gio-sang.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-15-ba-gio-sang.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-15-ba-gio-sang.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-15-ba-gio-sang.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-15-ba-gio-sang.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-15-ba-gio-sang.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 15 · Tuổi già của bà</span>
+    <h1 lang="zh-CN">凌晨三点，睡不着 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Ba giờ sáng mất ngủ</div>
+    <p class="lead">Già rồi, giấc ngủ cũng bỏ mình mà đi. May là có một người bạn cũng thức.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-14-hop-thuoc-bay-ngan.html" lang="zh-CN">← 比比谁的病多</a><a class="pill" href="bai-16-noi-chuyen-voi-ong.html" lang="zh-CN">跟外公说说话 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"}],"panels":[{"bg":"night","chars":[{"who":"ngoai","expr":"deadpan","pose":"down","s":0.95,"y":336,"x":200}],"say":[{"who":"ngoai","en":"凌晨三点。刚当妈的时候，花钱买一个小时的觉我都愿意。","vi":"Ba giờ sáng. Hồi mới có con, bỏ tiền ra mua một tiếng ngủ tôi cũng mua.","kind":"note","rom":"líng chén sān diǎn. gāng dāng mā de shí hòu, huā qián mǎi yí gè xiǎo shí de jué wǒ dōu yuàn yì.","x":3,"y":3,"w":59.0,"tail":"none"}]},{"bg":"night","chars":[{"who":"ngoai","expr":"think","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"大门锁了没有？斌斌是不是太瘦了？那个演员叫什么来着？","vi":"Khóa cổng chưa ta? Bin có ốm quá không? Ông tài tử đó tên gì ta?","kind":"think","rom":"dà mén suǒ le méi yǒu? bīn bīn shì bú shì tài shòu le? nà ge yǎn yuán jiào shén me lái zhe?","x":4.0,"y":3,"w":62,"tail":"bc","script":true}]},{"bg":"night","chars":[{"who":"ngoai","expr":"smile","pose":"text","s":0.95,"y":336,"x":104}],"say":[{"who":"ngoai","en":"“你睡了吗？”","vi":"“Bà ngủ chưa?”","kind":"small","rom":"\"nǐ shuì le ma?\"","x":12.9,"y":3,"w":26.2,"tail":"bc"}]},{"bg":"moon","chars":[{"who":"ba","expr":"laugh","pose":"call","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"ba","en":"我说睡了，你就不发了吗？","vi":"Tôi nói ngủ rồi thì bà có hết nhắn không?","rom":"wǒ shuō shuì le, nǐ jiù bù fā le ma?","x":57.7,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"moon","chars":[{"who":"ba","expr":"talk","pose":"down","headset":true,"s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"teapot","x":215.0,"y":292.0,"s":1},{"who":"ngoai","expr":"worried","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"ba","en":"这回又担心什么？","vi":"Lần này lo chuyện gì nữa?","rom":"zhè huí yòu dān xīn shén me?","x":55.9,"y":3,"w":40.2,"tail":"bc"},{"who":"ngoai","en":"什么都担心。按拼音排好了。","vi":"Đủ thứ. Xếp theo thứ tự A, B, C.","rom":"shén me dōu dān xīn. àn pīn yīn pái hǎo le.","x":6.6,"y":15,"w":38.9,"tail":"bc"}]},{"bg":"sunset","chars":[{"who":"ngoai","expr":"laugh","pose":"down","s":0.95,"y":336,"x":104},{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"ngoai","en":"我们聊到公鸡都来插嘴。有朋友，夜就短了。","vi":"Hai đứa nói tới khi gà cũng xen vô. Có bạn, đêm ngắn hơn.","kind":"note","rom":"wǒ men liáo dào gōng jī dōu lái chā zuǐ. yǒu péng yǒu, yè jiù duǎn le.","x":3,"y":3,"w":47.0,"tail":"none"}]}],"phrases":[{"en":"睡不着","vi":"ngủ không được","note":"Động từ + <b>不着<\/b> (zháo) = không đạt được.","rom":"shuì bù zháo"},{"en":"叫什么来着？","vi":"Tên gì ta?","note":"<b>来着<\/b> cuối câu: biết mà quên mất.","rom":"jiào shén me lái zhe?"},{"en":"插嘴","vi":"xen vô, chõ miệng","note":"Ở đây là gà trống xen vô câu chuyện.","rom":"chā zuǐ"}],"vs":[],"culture":["Người mê thức khuya là <b>夜猫子<\/b> (cú đêm, nghe như “mèo đêm”). Trằn trọc là <b>翻来覆去<\/b>: lật qua lật lại."],"quiz":[{"q":"Câu nào có nghĩa “ngủ không được”?","opts":["叫什么来着？","睡不着","插嘴"],"a":1,"why":"<b>睡不着<\/b> <i>shuì bù zháo<\/i> = ngủ không được"},{"q":"Câu nào có nghĩa “Tên gì ta?”?","opts":["插嘴","睡不着","叫什么来着？"],"a":2,"why":"<b>叫什么来着？<\/b> <i>jiào shén me lái zhe?<\/i> = Tên gì ta?"},{"q":"Câu nào có nghĩa “xen vô, chõ miệng”?","opts":["叫什么来着？","睡不着","插嘴"],"a":2,"why":"<b>插嘴<\/b> <i>chā zuǐ<\/i> = xen vô, chõ miệng"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

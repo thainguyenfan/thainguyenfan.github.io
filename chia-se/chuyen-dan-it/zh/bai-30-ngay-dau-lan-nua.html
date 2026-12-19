@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 30 · 再一次，欢迎加入 · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 30: 再一次，欢迎加入 — Ngày đầu tiên, lần nữa. Truyện tranh hội thoại tiếng Hoa (phổ thông) công sở về dân IT Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-30-ngay-dau-lan-nua.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-30-ngay-dau-lan-nua.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-30-ngay-dau-lan-nua.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-30-ngay-dau-lan-nua.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-30-ngay-dau-lan-nua.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-30-ngay-dau-lan-nua.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 30 · Senior · Lên làm anh</span>
+    <h1 lang="zh-CN">再一次，欢迎加入 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Ngày đầu tiên, lần nữa</div>
+    <p class="lead">Vy, cô ứng viên năm nào, chính thức đi làm. Giờ Nguyen là trưởng nhóm. Một vòng tròn khép lại, với đúng những câu chào năm xưa.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật ở công ty. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-29-chia-tay-anh-tuan.html" lang="zh-CN">← 保持联系！</a><a class="pill" href="../#zh">Tất cả câu chuyện →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"vy","name":"Vy","role":"lập trình viên mới","outfit":null},{"who":"coba","name":"Cô Ba","role":"cô lao công","outfit":null},{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"bao","name":"Bảo","role":"thực tập sinh","outfit":null},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null}],"panels":[{"bg":"lobby","chars":[{"who":"vy","expr":"worried","pose":"fold","fx":["sweat"],"s":0.95,"y":380,"x":104},{"who":"coba","expr":"talk","pose":"hold","s":0.95,"y":366,"x":304,"flip":true}],"say":[{"who":"vy","en":"你好，我今天第一天上班，请问我该去哪儿？","vi":"Dạ cho con hỏi, hôm nay con bắt đầu đi làm ở đây. Con lên đâu ạ?","rom":"nǐ hǎo, wǒ jīn tiān dì yī tiān shàng bān, qǐng wèn wǒ gāi qù nǎ ér?","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"coba","en":"八楼，孩子。先把脚擦干净！","vi":"Tầng tám nha con. Mà chùi chân cái đã!","rom":"bā lóu, hái zi. xiān bǎ jiǎo cā gān jìng!","x":59.1,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"office","chars":[{"who":"vy","expr":"happy","pose":"down","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"happy","pose":"wave","fx":["sparkle"],"outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"你就是小薇吧！欢迎加入！我是阿元，你的组长。","vi":"Chắc em là Vy! Chào mừng em vào đội! Anh là Nguyen, trưởng nhóm của em.","rom":"nǐ jiù shì xiǎo wēi ba! huān yíng jiā rù! wǒ shì ā yuán, nǐ de zǔ zhǎng.","x":38.7,"y":3,"w":59.3,"tail":"bc"},{"who":"vy","en":"很高兴再见到你！","vi":"Rất vui được gặp lại anh!","rom":"hěn gāo xìng zài jiàn dào nǐ!","x":5.9,"y":26.3,"w":40.2,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"vy","expr":"curious","pose":"down","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"smile","pose":"hold","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"vy","en":"我的电脑什么时候到？","vi":"Khi nào laptop của em tới ạ?","rom":"wǒ de diàn nǎo shén me shí hòu dào?","x":9.9,"y":3,"w":32.1,"tail":"bc"},{"who":"nguyen","en":"在路上了。很快……就到。","vi":"Đang trên đường tới. Sẽ tới… sớm thôi.","rom":"zài lù shàng le. hěn kuài…… jiù dào.","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"vy","expr":"ask","pose":"point","s":0.95,"y":380,"x":104},{"who":"bao","expr":"laugh","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"vy","en":"还有，Wi-Fi密码是多少？","vi":"Còn mật khẩu Wi-Fi là gì ạ?","say":"还有，无线网密码是多少？","rom":"hái yǒu, Wi - Fi mì mǎ shì duō shǎo?","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"bao","en":"写在白板上。但是不管怎样……","vi":"Ghi trên bảng trắng. Nhưng dù có chuyện gì…","rom":"xiě zài bái bǎn shàng. dàn shì bù guǎn zěn yàng……","x":56.5,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"stern","pose":"point","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"bao","expr":"stern","pose":"point","s":0.95,"y":380,"x":250,"flip":true},{"who":"linh","expr":"stern","pose":"point","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"nguyen","en":"千万别改！","vi":"ĐỪNG đổi nó!","kind":"shout","rom":"qiān wàn bié gǎi!","x":11.8,"y":3,"w":28.5,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"happy","pose":"give","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","fx":["sparkle"],"x":205.0,"y":226.0,"s":1.1},{"who":"vy","expr":"love","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"还有一件事。卡住了就讲给小黄鸭听。然后来找我。随时都行。","vi":"Còn một chuyện. Khi bị kẹt, kể cho vịt nghe. Rồi tới hỏi anh. Lúc nào cũng được.","rom":"hái yǒu yī jiàn shì. kǎ zhù le jiù jiǎng gěi xiǎo huáng yā tīng. rán hòu lái zhǎo wǒ. suí shí dōu xíng.","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"vy","en":"谢谢！能来这里我真的很开心。","vi":"Em cảm ơn! Em vui lắm khi được ở đây.","rom":"xiè xiè! néng lái zhè lǐ wǒ zhēn de hěn kāi xīn.","x":56.8,"y":3,"w":41.2,"tail":"bc"},{"who":"duck","en":"嘎！","vi":"Quác!","kind":"sfx","x":60.1,"y":48.8,"tail":"none","script":true}]}],"phrases":[{"en":"你就是…吧！","vi":"Chắc bạn là…!","note":"Chào người mình đang chờ.","rom":"nǐ jiù shì… ba!"},{"en":"很高兴再见到你！","vi":"Rất vui được gặp lại!","note":"<b>再<\/b> = lại lần nữa.","rom":"hěn gāo xìng zài jiàn dào nǐ!"},{"en":"很快就到。","vi":"Sắp tới rồi.","note":"Lời hứa quen thuộc… về laptop.","rom":"hěn kuài jiù dào."},{"en":"还有一件事。","vi":"Còn một chuyện nữa.","note":"Ý cuối quan trọng.","rom":"hái yǒu yī jiàn shì."},{"en":"随时都行。","vi":"Lúc nào cũng được.","note":"Lời mở cửa của trưởng nhóm tốt.","rom":"suí shí dōu xíng."}],"vs":[],"culture":["Ngày đầu đi làm ở Trung Quốc gọi là <b>入职<\/b>, người mới thường nhận “<b>入职大礼包<\/b>” (gói quà nhập môn) gồm áo, cốc, sổ có logo. Ở nhóm của 阿元, quà nhập môn là… một con vịt vàng."],"quiz":[{"q":"Câu nào có nghĩa “Chắc bạn là…!”?","opts":["你就是…吧！","很高兴再见到你！","还有一件事。"],"a":0,"why":"<b>你就是…吧！<\/b> <i>nǐ jiù shì… ba!<\/i> = Chắc bạn là…!"},{"q":"Câu nào có nghĩa “Rất vui được gặp lại!”?","opts":["很快就到。","你就是…吧！","很高兴再见到你！"],"a":2,"why":"<b>很高兴再见到你！<\/b> <i>hěn gāo xìng zài jiàn dào nǐ!<\/i> = Rất vui được gặp lại!"},{"q":"Câu nào có nghĩa “Sắp tới rồi.”?","opts":["你就是…吧！","随时都行。","很快就到。"],"a":2,"why":"<b>很快就到。<\/b> <i>hěn kuài jiù dào.<\/i> = Sắp tới rồi."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

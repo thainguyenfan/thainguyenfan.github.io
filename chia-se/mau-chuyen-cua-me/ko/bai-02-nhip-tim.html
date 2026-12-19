@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 2 · 심장 소리 · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 2: 심장 소리 — Nhịp tim. Truyện tranh hội thoại tiếng Hàn về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#ko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-02-nhip-tim.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-02-nhip-tim.html" aria-current="page" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-02-nhip-tim.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-02-nhip-tim.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-02-nhip-tim.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-02-nhip-tim.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 2 · Mang nặng · Tuần thứ 8 · mẹ 29 tuổi</span>
+    <h1 lang="ko">심장 소리 <span class="lvl" lang="vi">Tiếng Hàn</span></h1>
+    <div class="vi-title">Nhịp tim</div>
+    <p class="lead">Suốt hai tháng mẹ ăn gì cũng ói, ngửi gì cũng sợ. Rồi một buổi sáng, trong phòng siêu âm tối mờ, mẹ nghe thấy một tiếng động.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hàn nói thật trong gia đình. Có phiên âm romaja, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-01-hai-vach.html" lang="ko">← 두 줄</a><a class="pill" href="bai-03-chin-thang.html" lang="ko">아홉 달은 길다 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"ko","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":29.0},{"who":"bo","name":"Bố","role":"tên Nam","age":31.0}],"panels":[{"bg":"bath","s":2.25,"ch":128.47,"chars":[{"who":"me","age":29.0,"top":"#C9B4D9","expr":"tired","pose":"belly","sweat":1.0,"tilt":-6.0,"style":"messy","x":158,"turn":0.42}],"say":[{"who":"me","en":"입덧. 아침에만 하는 줄 알았다. 오후와 밤 얘기는 아무도 안 해 줬다.","vi":"Người ta gọi là ốm buổi sáng. Quên nói còn buổi chiều với buổi tối nữa.","kind":"note","rom":"ipdeot. achimeman haneun jul aratda. ohuwa bam yaegineun amudo an hae jwotda.","x":3,"y":3,"w":78.2,"tail":"none"}]},{"bg":"kitchen","s":2.25,"ch":140.4,"chars":[{"who":"bo","age":31.0,"expr":"worried","pose":"offer","x":112,"turn":0.42},{"who":"prop","name":"bowl","x":190.0,"y":214.0,"s":0.8},{"who":"me","age":29.0,"top":"#C9B4D9","expr":"pain","pose":"cover","turn":-0.3,"x":288}],"say":[{"who":"bo","en":"한 숟갈만? 네가 제일 좋아하는 국이야.","vi":"Một muỗng thôi nha? Canh em thích nhất mà.","rom":"han sutgalman? nega jeil joahaneun gugiya.","x":2,"y":3,"w":57.9,"tail":"bc"}]},{"bg":"dusk","s":2.25,"ch":148.93,"chars":[{"who":"bo","age":31.0,"expr":"worried","rh":"222:260.6","over":1,"x":112,"turn":0.42},{"who":"me","age":29.0,"top":"#C9B4D9","expr":"tired","pose":"heart","turn":-0.2,"x":242}],"say":[{"who":"me","en":"혹시 잘못된 거면 어떡해? 아직 아무 느낌도 없어.","vi":"Lỡ có chuyện gì thì sao anh? Em chưa cảm thấy gì hết.","rom":"hoksi jalmotdoen geomyeon eotteokhae? ajik amu neukkimdo eopseo.","x":33.7,"y":3,"w":53.6,"tail":"bc"}]},{"bg":"hospital","s":2.25,"ch":114,"chars":[{"who":"prop","name":"scan","x":200.0,"y":178.0,"s":2.0}],"say":[{"who":"me","en":"콩닥콩닥","vi":"thình thịch thình thịch","kind":"sfx","x":57.0,"y":21.9,"tail":"none","script":true}]},{"bg":"hospital","s":3.7,"ch":144.35,"chars":[{"who":"me","age":29.0,"top":"#C9B4D9","expr":"joy","turn":0.35,"pose":"hearts","x":200}],"say":[{"who":"me","en":"저게… 우리 아기예요?","vi":"Đó là… con mình đó hả?","rom":"jeoge… uri agiyeyo?","x":31.9,"y":3,"w":36.1,"tail":"bc"}]},{"bg":"hospital","s":2.25,"ch":135.47,"chars":[{"who":"bo","age":31.0,"expr":"proud","over":1,"rh":"255:253.3","x":158,"turn":0.42},{"who":"me","age":29.0,"top":"#C9B4D9","expr":"joy","tilt":-10.0,"pose":"belly","x":242,"turn":-0.42}],"say":[{"who":"me","en":"콩알만 한 아이의 소리가 내 모든 두려움보다 컸다.","vi":"Con nhỏ như hạt đậu, mà tiếng tim át hết mọi nỗi sợ của mẹ.","kind":"note","rom":"kongalman han aiui soriga nae modeun duryeoumboda keotda.","x":3,"y":3,"w":58.8,"tail":"none"}]}],"lesson":{"t":"Có những mệt nhọc chỉ người mẹ biết, nhưng không người mẹ nào nên chịu một mình.","b":"Nghén, lo, sợ mất con: phần lớn diễn ra trong im lặng. Điều mẹ cần lúc đó không phải lời khuyên, mà là một người nắm tay ngồi bên, cùng nghe tiếng tim."},"todo":"Nếu quanh bạn có người đang mang thai, đừng hỏi “em bé sao rồi” trước. Hãy hỏi “chị có mệt không”.","phrases":[{"en":"한 숟갈만?","vi":"Một muỗng thôi nha?","note":"<b>숟갈<\/b> = muỗng, <b>-만<\/b> = chỉ.","rom":"han sutgalman?"},{"en":"잘못된 거면 어떡해?","vi":"Lỡ có chuyện gì thì sao?","note":"<b>어떡해<\/b> = làm sao bây giờ.","rom":"jalmotdoen geomyeon eotteokhae?"},{"en":"콩닥콩닥","vi":"thình thịch","note":"Tiếng tim đập nhanh, nhẹ.","rom":"kongdakkongdak"}],"vs":[],"culture":["Bà bầu Hàn đi tàu điện có ghế hồng riêng và đeo móc khóa ghi <b>“임산부 먼저”<\/b> (ưu tiên thai phụ), nhất là mấy tháng đầu khi bụng chưa lộ."],"quiz":[{"q":"Câu nào có nghĩa “Một muỗng thôi nha?”?","opts":["한 숟갈만?","콩닥콩닥","잘못된 거면 어떡해?"],"a":0,"why":"<b>한 숟갈만?<\/b> <i>han sutgalman?<\/i> = Một muỗng thôi nha?"},{"q":"Câu nào có nghĩa “Lỡ có chuyện gì thì sao?”?","opts":["콩닥콩닥","잘못된 거면 어떡해?","한 숟갈만?"],"a":1,"why":"<b>잘못된 거면 어떡해?<\/b> <i>jalmotdoen geomyeon eotteokhae?<\/i> = Lỡ có chuyện gì thì sao?"},{"q":"Câu nào có nghĩa “thình thịch”?","opts":["콩닥콩닥","잘못된 거면 어떡해?","한 숟갈만?"],"a":0,"why":"<b>콩닥콩닥<\/b> <i>kongdakkongdak<\/i> = thình thịch"}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

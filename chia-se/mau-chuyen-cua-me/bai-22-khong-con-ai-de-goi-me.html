@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 22 · No one left to call Mom · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 22: No one left to call Mom — Không còn ai để gọi “Mẹ ơi”. Truyện tranh hội thoại tiếng Anh tự nhiên về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-22-khong-con-ai-de-goi-me.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-22-khong-con-ai-de-goi-me.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-22-khong-con-ai-de-goi-me.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-22-khong-con-ai-de-goi-me.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-22-khong-con-ai-de-goi-me.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-22-khong-con-ai-de-goi-me.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 22 · Mẹ thành bà · Ba tháng sau ngày bà ngoại mất · mẹ 59 tuổi</span>
+    <h1 lang="en">No one left to call Mom <span class="lvl" lang="vi">B1–B2</span></h1>
+    <div class="vi-title">Không còn ai để gọi “Mẹ ơi”</div>
+    <p class="lead">Mười hai giờ trưa. Ba mươi năm qua, giờ này điện thoại nhà luôn reo. Hôm nay mẹ ngồi đợi một cuộc gọi không tới nữa.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">2 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-21-chiec-cuc-ao.html" lang="en">← The last button</a><a class="pill" href="bai-23-gio-con-hieu-roi.html" lang="en">Now I get it →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":59.0},{"who":"ngoai","name":"Bà ngoại","role":"mẹ của mẹ","age":70.0},{"who":"bin","name":"Bin","role":"con trai","age":29.0}],"panels":[{"bg":"room","s":2.0,"ch":91.37,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"sad","chair":1,"pose":"lap","turn":-0.3,"gx":-0.4,"gy":0.3,"x":200},{"who":"prop","name":"phone","x":300.0,"y":278.0,"s":0.9}],"say":[{"who":"me","en":"Noon. For thirty years, the phone rang at noon.","vi":"Mười hai giờ trưa. Ba mươi năm, trưa nào điện thoại cũng reo.","kind":"note","x":3,"y":3,"w":54.0,"tail":"none"}]},{"bg":"altar","s":2.0,"ch":125.67,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"tears","turn":-0.6,"pose":"hearts","x":318.0}],"say":[{"who":"me","en":"Mom, I've eaten. I just wanted to tell you.","vi":"Mẹ ơi, con ăn rồi. Con chỉ muốn nói mẹ biết vậy thôi.","x":35.3,"y":3,"w":62.7,"tail":"br"}]},{"bg":"old-kitchen","s":2.25,"ch":127.04,"chars":[{"who":"ngoai","age":70.0,"expr":"smile","pose":"phone","turn":0.3,"x":200}],"say":[{"who":"ngoai","en":"Have you eaten yet?","vi":"Con ăn cơm chưa?","x":33.1,"y":3,"w":33.7,"tail":"bc"}]},{"bg":"altar","s":3.7,"ch":141.07,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"cry","turn":-0.4,"tilt":-8.0,"x":285.0}],"say":[{"who":"me","en":"I'm fifty-nine. And today I'm an orphan.","vi":"Mẹ năm mươi chín tuổi. Và hôm nay mẹ thành đứa trẻ mồ côi.","kind":"note","x":3,"y":3,"w":47.0,"tail":"none"}]},{"bg":"dusk","s":2.25,"ch":130.12,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"shock","pose":"phone","turn":0.3,"tear":2.0,"x":200}],"say":[{"who":"me","en":"Riiing!","vi":"Reng reng!","kind":"sfx","x":60.4,"y":23.7,"tail":"none","script":true},{"who":"me","en":"Hello…?","vi":"A lô…?","x":34,"y":3,"w":23.6,"tail":"bc"}]},{"bg":"balcony","s":2.25,"ch":140.4,"chars":[{"who":"bin","age":29.0,"top":"#7C93A8","expr":"soft","pose":"phone","turn":-0.3,"x":200}],"say":[{"who":"bin","en":"Mom? It's noon. Have you eaten yet?","vi":"Mẹ ơi? Mười hai giờ rồi. Mẹ ăn cơm chưa?","x":23.4,"y":3,"w":53.1,"tail":"bc"}]},{"bg":"room","s":3.7,"ch":141.07,"chars":[{"who":"me","age":59.0,"top":"#6E6478","expr":"joy","pose":"phone","turn":0.2,"x":200}],"say":[{"who":"me","en":"The same question. The same hour. She had taught us all.","vi":"Cũng câu đó. Cũng giờ đó. Thì ra bà đã dạy hết cho cả nhà mình.","kind":"note","x":3,"y":3,"w":63.0,"tail":"none"}]}],"lesson":{"t":"Mẹ đi rồi, nhưng cách mẹ thương thì ở lại.","b":"Ai rồi cũng có ngày không còn ai để gọi “Mẹ ơi”. Mẹ của mình cũng từng là con của ai đó, và nỗi nhớ của mẹ cũng cần người hỏi han. Câu hỏi nhỏ mỗi trưa có thể đi qua ba thế hệ."},"todo":"Nếu mẹ còn, gọi ngay bây giờ. Nếu mẹ không còn, hãy hỏi một người lớn tuổi quanh bạn: “Ăn cơm chưa?”","phrases":[{"en":"I just wanted to tell you.","vi":"Con chỉ muốn nói mẹ biết vậy thôi.","note":"Dùng <b>wanted<\/b> cho nhẹ nhàng."},{"en":"For thirty years","vi":"Suốt ba mươi năm","note":"<b>for<\/b> + khoảng thời gian."},{"en":"Have you eaten yet?","vi":"Mẹ ăn cơm chưa?","note":"Bốn chữ, ba thế hệ."},{"en":"The phone rang.","vi":"Điện thoại reo.","note":"<b>ring – rang – rung<\/b>."}],"vs":[{"vn":"Xin chia buồn cùng gia đình.","bad":"Share sad with family.","good":"I'm so sorry for your loss."}],"culture":["Với người đang để tang, đừng nói <i>“At least…”<\/i> (Ít ra thì…). Chỉ cần <b>“I'm so sorry. I'm here.”<\/b>, rồi mang cơm tới."],"quiz":[{"q":"Chia buồn bằng tiếng Anh:","opts":["I'm sad with you lose.","I'm so sorry for your loss.","Sorry, you lost."],"a":1,"why":"<b>loss<\/b> = sự mất mát."},{"q":"“Tôi chờ suốt hai tiếng”:","opts":["I waited since two hours.","I waited in two hours.","I waited for two hours."],"a":2,"why":"<b>for<\/b> + khoảng thời gian."}]};
+</script>
+<script src="ve.js?v=1"></script>
+<script src="truyen.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 29 · ติดต่อกันนะ! · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 29: ติดต่อกันนะ! — Chia tay anh Tuấn. Truyện tranh hội thoại tiếng Thái công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-29-chia-tay-anh-tuan.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-29-chia-tay-anh-tuan.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-29-chia-tay-anh-tuan.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-29-chia-tay-anh-tuan.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-29-chia-tay-anh-tuan.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-29-chia-tay-anh-tuan.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 29 · Senior · Lên làm anh</span>
+    <h1 lang="th">ติดต่อกันนะ! <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Chia tay anh Tuấn</div>
+    <p class="lead">Anh Tuấn nhận việc ở nước ngoài. Ngày cuối cùng, cả đội tiễn anh, và Nguyen nhận lại một món quà rất quen.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật ở công ty. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-28-hop-retro.html" lang="th">← อะไรที่ทำให้ดีขึ้นได้?</a><a class="pill" href="bai-30-ngay-dau-lan-nua.html" lang="th">ยินดีต้อนรับ อีกครั้ง →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"bao","name":"Bảo","role":"thực tập sinh","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null},{"who":"coba","name":"Cô Ba","role":"cô lao công","outfit":null}],"panels":[{"bg":"office","chars":[{"who":"tuan","expr":"sad","pose":"hold","item":"box","s":0.95,"y":380,"x":200}],"say":[{"who":"tuan","en":"ก็… วันนี้เป็นวันสุดท้ายของพี่แล้ว","vi":"Vậy là… hôm nay là ngày cuối của anh.","x":30.6,"y":3,"w":38.9,"tail":"bc"}]},{"bg":"office","chars":[{"who":"linh","expr":"teary","pose":"down","s":0.95,"y":380,"x":104},{"who":"bao","expr":"teary","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"thao","expr":"sad","pose":"hold","item":"cake","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"linh","en":"พวกเราจะคิดถึงพี่มากเลย!","vi":"Tụi em sẽ nhớ anh lắm!","x":8.8,"y":3,"w":34.4,"tail":"bc"},{"who":"thao","en":"ดีใจที่ได้ร่วมงานกันนะ โชคดีที่สิงคโปร์!","vi":"Rất vui đã được làm việc với anh. Chúc anh may mắn ở Singapore!","x":52.3,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"smile","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"teary","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"ขอบคุณสำหรับทุกอย่างครับพี่ตวน พี่สอนผมแก้บั๊ก… และสอนให้เป็นเพื่อนร่วมทีมที่ดี","vi":"Cảm ơn anh vì tất cả, anh Tuấn. Anh dạy em sửa bug… và dạy em làm một đồng đội tốt.","x":41.0,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"pantry","chars":[{"who":"tuan","expr":"happy","pose":"give","s":0.95,"y":380,"x":104},{"who":"duck","expr":"happy","fx":["sparkle"],"x":196.0,"y":214.0,"s":1.2},{"who":"nguyen","expr":"shock","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"นี่ของเรา เป็ดตัวจริง จากพี่เลี้ยงของพี่สมัยก่อน","vi":"Anh muốn em giữ cái này. Con vịt đầu tiên. Con mà người kèm anh đã tặng anh.","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"nguyen","en":"ผมจะดูแลอย่างดีครับ สัญญา","vi":"Em sẽ giữ gìn nó cẩn thận. Em hứa.","x":58.8,"y":3,"w":34.4,"tail":"bc"}]},{"bg":"lobby","chars":[{"who":"tuan","pose":"wave","item":"box","s":0.95,"y":380,"x":104},{"who":"nguyen","pose":"wave","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"coba","expr":"teary","pose":"hold","s":0.95,"y":366,"x":330,"flip":true}],"say":[{"who":"tuan","en":"ติดต่อกันนะ? ทักไลน์มาได้ตลอด","vi":"Giữ liên lạc nha. Nhắn anh lúc nào cũng được.","x":6.6,"y":3,"w":38.9,"tail":"bc"},{"who":"nguyen","en":"แน่นอนครับ อย่าหายไปนะครับพี่!","vi":"Chắc chắn rồi. Đừng biến mất nha anh!","x":56.5,"y":3,"w":38.9,"tail":"bc"},{"who":"coba","en":"ไปสิงคโปร์ก็เช็ดเท้าด้วยนะ!","vi":"Mà qua Singapore nhớ chùi chân nha!","kind":"small","x":67.6,"y":28.7,"w":29.8,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"smile","pose":"fold","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"duck","expr":"smile","x":280.0,"y":252.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"เอาล่ะ เป็ด ตอนนี้เหลือแค่เราสองคนแล้ว","vi":"Vậy đó, Vịt. Giờ chỉ còn tao với mày.","x":2,"y":3,"w":48.0,"tail":"bc"},{"who":"duck","en":"ก๊าบ","vi":"Quác.","kind":"sfx","x":74.2,"y":57.4,"tail":"none","script":true}]}],"phrases":[{"en":"วันสุดท้าย","rom":"wan sùt-tháai","vi":"ngày cuối cùng","note":"<i>วันนี้เป็นวันสุดท้ายของผม<\/i>."},{"en":"จะคิดถึงมาก!","rom":"jà khít-thʉ̌ng mâak!","vi":"Sẽ nhớ lắm!","note":"<b>คิดถึง<\/b> = nhớ."},{"en":"โชคดีนะ!","rom":"chôok dii ná!","vi":"Chúc may mắn nhé!","note":"Lời chúc chia tay phổ biến nhất."},{"en":"ติดต่อกันนะ!","rom":"tìt-tɔ̀ɔ kan ná!","vi":"Giữ liên lạc nhé!","note":"Đáp: <b>แน่นอน!<\/b> (Chắc chắn!)"},{"en":"อย่าหายไปนะ!","rom":"yàa hǎai pai ná!","vi":"Đừng biến mất nhé!","note":"Thân mật, vui vẻ."}],"vs":[],"culture":["Khi có người nghỉ việc, đồng nghiệp Thái thường tổ chức <b>เลี้ยงส่ง<\/b> (tiệc tiễn) và tặng quà kỷ niệm. Người ra đi thì gửi lời “<b>ขอบคุณสำหรับทุกอย่าง<\/b>” vào LINE nhóm, kèm sticker."],"quiz":[{"q":"Câu nào có nghĩa “ngày cuối cùng”?","opts":["ติดต่อกันนะ!","วันสุดท้าย","อย่าหายไปนะ!"],"a":1,"why":"<b>วันสุดท้าย<\/b> <i>wan sùt-tháai<\/i> = ngày cuối cùng"},{"q":"Câu nào có nghĩa “Sẽ nhớ lắm!”?","opts":["จะคิดถึงมาก!","อย่าหายไปนะ!","โชคดีนะ!"],"a":0,"why":"<b>จะคิดถึงมาก!<\/b> <i>jà khít-thʉ̌ng mâak!<\/i> = Sẽ nhớ lắm!"},{"q":"Câu nào có nghĩa “Chúc may mắn nhé!”?","opts":["โชคดีนะ!","อย่าหายไปนะ!","ติดต่อกันนะ!"],"a":0,"why":"<b>โชคดีนะ!<\/b> <i>chôok dii ná!<\/i> = Chúc may mắn nhé!"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

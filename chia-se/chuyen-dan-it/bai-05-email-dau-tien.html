@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 5 · Quick question · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 5: Quick question — Email đầu tiên gửi sếp. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-05-email-dau-tien.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-05-email-dau-tien.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-05-email-dau-tien.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-05-email-dau-tien.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-05-email-dau-tien.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-05-email-dau-tien.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 5 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="en">Quick question <span class="lvl" lang="vi">A2</span></h1>
+    <div class="vi-title">Email đầu tiên gửi sếp</div>
+    <p class="lead">Nguyen soạn email đầu tiên gửi sếp, trang trọng như thư gửi bộ trưởng. Anh Tuấn đọc xong… cười.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-04-trua-nay-an-gi.html" lang="en">← What do you want for lunch?</a><a class="pill" href="bai-06-lo-tay-push-len-main.html" lang="en">I think I messed up →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"desk","chars":[{"who":"nguyen","expr":"think","pose":"type","s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"“Dear Respected Mr. Team Leader Tuan, I am writing this email to kindly inform you that…”","vi":"“Kính gửi Ngài Trưởng Nhóm Tuấn đáng kính, tôi viết email này để trân trọng thông báo rằng…”","say":"Dear Respected Mister Team Leader Tuan, I am writing this email to kindly inform you that...","kind":"think","x":20.6,"y":3,"w":58.9,"tail":"bc","script":true}]},{"bg":"desk","chars":[{"who":"tuan","expr":"laugh","pose":"down","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"worried","pose":"down","fx":["sweat"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"Nguyen, it's just me! You can write “Hi Tuan, quick question.”","vi":"Nguyen, anh mà! Em cứ viết “Hi Tuan, quick question.” là được.","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"nguyen","en":"That's it? Isn't it rude?","vi":"Vậy thôi ạ? Không bất lịch sự sao?","x":56.5,"y":32.7,"w":38.9,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"tuan","expr":"talk","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"Not at all. Keep it short and clear. Say what you need first.","vi":"Không hề. Ngắn và rõ. Cần gì nói trước.","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"nguyen","en":"Okay, let me try again.","vi":"Dạ, để em viết lại.","x":61.4,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"proud","pose":"type","fx":["sparkle"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","text":"SENT","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"“Hi Tuan, quick question: could you review my code today? Please find the file attached. Thanks!” Sent!","vi":"“Chào anh Tuấn, hỏi nhanh: anh review code giúp em hôm nay được không? File em đính kèm. Cảm ơn anh!” Gửi!","say":"Hi Tuan, quick question: could you review my code today? Please find the file attached. Thanks! Sent!","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"tuan","expr":"deadpan","pose":"hold","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"shock","pose":"panic","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"Great email! …But where's the attachment?","vi":"Email hay lắm! …Mà file đính kèm đâu?","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"nguyen","en":"Oh no! I forgot to attach it!","vi":"Thôi xong! Em quên đính kèm!","x":54.3,"y":26.3,"w":43.4,"tail":"bc"}]}],"phrases":[{"en":"Quick question.","vi":"Cho hỏi nhanh.","note":"Mở đầu email/tin nhắn ngắn, rất phổ biến."},{"en":"Keep it short and clear.","vi":"Viết ngắn và rõ.","note":"Nguyên tắc vàng của email công việc."},{"en":"Could you review my code?","vi":"Anh review code giúp em được không?","note":"<b>review<\/b> = xem xét, góp ý."},{"en":"Please find the file attached.","vi":"File đính kèm đây ạ.","note":"Câu chuẩn khi gửi file. Thân hơn: <i>I've attached the file.<\/i>"},{"en":"Thanks in advance!","vi":"Cảm ơn trước nhé!","note":"Kết thư khi nhờ việc."},{"en":"Let me try again.","vi":"Để tôi thử lại.","note":"Dùng cả khi nói lại cho rõ: <i>Let me try that again.<\/i>"},{"en":"I forgot to attach it.","vi":"Tôi quên đính kèm.","note":"Email sửa lỗi: <i>Sorry, forgot the attachment! Here it is.<\/i>"}],"vs":[{"vn":"Dear anh Tuấn,","bad":"Dear brother Tuan,","good":"Hi Tuan,"},{"vn":"Em xin phép được hỏi ạ.","bad":"I ask for permission to ask.","good":"Quick question:"},{"vn":"Em gửi anh file ạ.","bad":"I send you file.","good":"I've attached the file."}],"culture":["Email công việc tiếng Anh ngày nay rất <b>gọn<\/b>: chào (<i lang=\"en\">Hi Tuan,<\/i>), việc cần (một hai câu), cảm ơn (<i lang=\"en\">Thanks, / Best,<\/i>). <i lang=\"en\">Dear…<\/i> và <i lang=\"en\">Yours sincerely<\/i> chỉ dùng cho thư rất trang trọng như gửi đối tác lần đầu.","Quên file đính kèm là lỗi kinh điển tới mức nhiều ứng dụng email tự cảnh báo khi bạn viết chữ <i lang=\"en\">attached<\/i> mà không có file."],"quiz":[{"q":"Mở đầu email cho trưởng nhóm, câu nào tự nhiên?","opts":["Dear brother Tuan,","Hi Tuan,","Respected Tuan,"],"a":1,"why":"Đồng nghiệp với nhau: <b>Hi + tên<\/b>."},{"q":"Khi gửi file, bạn viết:","opts":["I send file to you in attach.","I've attached the file.","File is attaching."],"a":1,"why":"Hoặc <b>Please find the file attached.<\/b>"},{"q":"Kết email nhờ việc:","opts":["Thanks you before!","Thanks in advance!","Thank before!"],"a":1,"why":"<b>Thanks in advance<\/b> = cảm ơn trước."}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

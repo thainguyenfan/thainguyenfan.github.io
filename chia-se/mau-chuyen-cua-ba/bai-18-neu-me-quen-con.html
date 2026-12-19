@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 18 · If I forget you · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 18: If I forget you — Nếu mai mốt mẹ quên con. Truyện tranh hội thoại tiếng Anh tự nhiên về hai bà và con cháu trong một gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-18-neu-me-quen-con.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-18-neu-me-quen-con.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-18-neu-me-quen-con.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-18-neu-me-quen-con.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-18-neu-me-quen-con.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-18-neu-me-quen-con.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 18 · Tuổi già của bà</span>
+    <h1 lang="en">If I forget you <span class="lvl" lang="vi">B1</span></h1>
+    <div class="vi-title">Nếu mai mốt mẹ quên con</div>
+    <p class="lead">Bà nội để chìa khóa trong tủ lạnh. Cả nhà cười. Chỉ có bà là cười không nổi.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-17-cai-ghe-trong.html" lang="en">← The empty chair</a><a class="pill" href="bai-19-co-gai-trong-guong.html" lang="en">The girl in the mirror →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"dad","name":"Bố","role":"con trai bà nội"},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"bobe","name":"Bố hồi nhỏ","role":"con trai bà nội","age":7}],"panels":[{"bg":"kitchen","chars":[{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104},{"who":"dad","expr":"laugh","pose":"hold","s":0.95,"y":406,"x":304,"flip":true}],"say":[{"who":"dad","en":"Mom, why are your keys in the fridge?","vi":"Mẹ ơi, sao chìa khóa của mẹ nằm trong tủ lạnh?","x":45.5,"y":3,"w":52.5,"tail":"bc"},{"who":"ba","en":"So they stay fresh!","vi":"Để cho nó tươi!","x":9.9,"y":15,"w":32.1,"tail":"bc"}]},{"bg":"night","chars":[{"who":"ba","expr":"sad","pose":"down","s":0.95,"y":336,"x":200},{"who":"prop","name":"note","x":260.0,"y":200.0,"s":1},{"who":"prop","name":"note","x":310.0,"y":180.0,"s":1}],"say":[{"who":"ba","en":"I laughed, too. Then I wrote everyone's names on little notes. Just in case.","vi":"Tôi cũng cười. Rồi tôi viết tên từng đứa lên giấy. Phòng khi.","kind":"note","x":3,"y":3,"w":80,"tail":"none"}]},{"bg":"night","chars":[{"who":"dad","expr":"worried","pose":"down","s":0.95,"y":406,"x":104},{"who":"ba","expr":"sad","pose":"down","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"dad","en":"Mom… what's all this?","vi":"Mẹ… mấy cái này là gì vậy?","x":8.8,"y":3,"w":34.4,"tail":"bc"},{"who":"ba","en":"What if one day I forget your name?","vi":"Lỡ mai mốt mẹ quên tên con thì sao?","x":47.8,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"old-street","chars":[{"who":"sen","expr":"smile","pose":"down","hair":"#3B2A26","s":0.95,"y":388,"x":104},{"who":"bobe","expr":"worried","pose":"down","outfit":"school","age":7,"s":0.815,"y":327,"x":300,"flip":true}],"say":[{"who":"bobe","en":"Mommy, what if I forget the way home?","vi":"Mẹ ơi, lỡ con quên đường về nhà thì sao?","x":45.5,"y":6,"w":52.5,"tail":"bc"},{"who":"sen","en":"Then I'll come and find you. Every time.","vi":"Thì mẹ đi kiếm con. Lần nào cũng vậy.","x":2,"y":70,"w":54.7,"tail":"tc"}]},{"bg":"night","chars":[{"who":"dad","expr":"love","pose":"down","s":1.32,"y":440,"x":140}],"say":[{"who":"dad","en":"Then I'll come and find you, Mom. Every time.","vi":"Thì con đi kiếm mẹ. Lần nào cũng vậy.","x":4.2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"dad","expr":"happy","pose":"wave","x":310.0,"y":382.0,"s":0.95,"flip":true},{"who":"ba","expr":"love","pose":"down","fx":["heart"],"x":78.0,"y":348.0,"s":0.95}],"say":[{"who":"ba","en":"The next morning, he knocked on my door.","vi":"Sáng hôm sau, nó gõ cửa phòng tôi.","kind":"note","x":3,"y":3,"w":47.0,"tail":"none"},{"who":"dad","en":"Good morning! I'm Nam, your son. I'm the handsome one.","vi":"Chào buổi sáng! Con là Nam, con trai mẹ. Đứa đẹp trai đó.","x":44.8,"y":65,"w":53.2,"tail":"tc"}]}],"phrases":[{"en":"just in case","vi":"phòng khi, phòng hờ","note":"Đứng cuối câu: <i>Take an umbrella, just in case.<\/i>"},{"en":"What if…?","vi":"Lỡ… thì sao?","note":"Mở đầu mọi nỗi lo."},{"en":"I'll come and find you.","vi":"Mẹ sẽ đi kiếm con.","note":"<b>come and + động từ<\/b>."},{"en":"Every time.","vi":"Lần nào cũng vậy.","note":"Hai chữ, chắc như đinh đóng cột."}],"vs":[{"vn":"Dạo này mẹ hay quên.","bad":"This period I usually forget.","good":"I've been so forgetful lately."},{"vn":"Lỡ quên thì sao?","bad":"Accident forget then how?","good":"What if I forget?"}],"culture":["Hay quên chút xíu là bình thường khi già. Nếu người thân lạc đường quen, quên việc vừa làm nhiều lần, nên đưa đi khám sớm. Tiếng Anh: <b>memory loss<\/b> (mất trí nhớ), <b>dementia<\/b> (sa sút trí tuệ)."],"quiz":[{"q":"“Đem áo mưa phòng hờ”:","opts":["Take a raincoat, for in case it.","Take a raincoat, just in case.","Take a raincoat, just a case."],"a":1,"why":"<b>just in case<\/b>."},{"q":"“Lỡ trời mưa thì sao?”","opts":["What if it rains?","How if rain?","If rain what?"],"a":0,"why":"<b>What if + câu<\/b>."},{"q":"Bố gõ cửa tự giới thiệu để:","opts":["khoe mình đẹp trai","nhắc bà trả chìa khóa","cho bà biết: quên thì con nhắc lại, không sao"],"a":2,"why":"Lời hứa “every time”."}]};
+</script>
+<script src="truyen.js?v=2"></script>
+</body>
+</html>

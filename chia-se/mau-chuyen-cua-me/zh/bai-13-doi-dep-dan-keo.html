@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 13 · 粘好的凉鞋 · Mẩu chuyện của mẹ</title>
+<meta name="description" content="Mẩu chuyện của mẹ, bài 13: 粘好的凉鞋 — Đôi dép dán keo. Truyện tranh hội thoại tiếng Hoa (phổ thông) về cuộc đời một người mẹ Việt Nam, từ lúc mang thai tới khi thành bà, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của mẹ</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-13-doi-dep-dan-keo.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-13-doi-dep-dan-keo.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-13-doi-dep-dan-keo.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-13-doi-dep-dan-keo.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-13-doi-dep-dan-keo.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-13-doi-dep-dan-keo.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 13 · Cơm áo · Bin 9 tuổi · mẹ 39 tuổi</span>
+    <h1 lang="zh-CN">粘好的凉鞋 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Đôi dép dán keo</div>
+    <p class="lead">Lương tháng này đủ mua một đôi giày. Nhà có hai người cần giày.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec lesson">
+    <h2>Bài học từ mẹ</h2>
+    <div id="lesson"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Mẹ Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-12-me-khong-thich-dui-ga.html" lang="zh-CN">← 妈妈不爱吃鸡腿</a><a class="pill" href="bai-14-me-xin-loi-con.html" lang="zh-CN">对不起，我不该吼你 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"me":"Mẹ","bo":"Bố","ngoai":"Bà ngoại","bin":"Bin","na":"Na","vy":"Vy","mit":"Mít","nurse":"Cô hộ sinh","lan":"Cô Lan"},"cast":[{"who":"me","name":"Mẹ","role":"tên Hoa","age":39.0},{"who":"bin","name":"Bin","role":"con trai","age":9.0},{"who":"lan","name":"Cô Lan","role":"hàng xóm","age":54.0}],"panels":[{"bg":"shop","s":1.9,"ch":123.84,"chars":[{"who":"me","age":39.0,"top":"#B99BB8","expr":"think","pose":"cheek","turn":0.5,"gy":-0.2,"x":158},{"who":"bin","age":9.0,"expr":"laugh","pose":"hearts","turn":-0.5,"x":288},{"who":"prop","name":"shoes","x":200.0,"y":286.0,"s":1.1}],"say":[{"who":"bin","en":"正好！穿上跑得更快！","vi":"Vừa y luôn! Mang vô chạy nhanh hơn liền!","rom":"zhèng hǎo! chuān shàng pǎo dé gèng kuài!","x":55.1,"y":3,"w":33.7,"tail":"bc"}]},{"bg":"shop","s":3.7,"ch":142.57,"chars":[{"who":"me","age":39.0,"top":"#B99BB8","expr":"worried","turn":-0.2,"gy":0.6,"x":200}],"say":[{"who":"me","en":"鞋，学费，电费。只能选两样。","vi":"Giày, học phí, tiền điện. Chọn hai thôi.","kind":"think","rom":"xié, xué fèi, diàn fèi. zhǐ néng xuǎn liǎng yàng.","x":29.2,"y":3,"w":41.6,"tail":"bc","script":true}]},{"bg":"shop","s":2.0,"ch":125.95,"chars":[{"who":"me","age":39.0,"top":"#B99BB8","expr":"smile","pose":"offer","turn":0.5,"x":158},{"who":"bin","age":9.0,"expr":"ask","turn":-0.5,"x":288}],"say":[{"who":"bin","en":"那妈妈呢？","vi":"Còn mẹ thì sao?","rom":"nà mā mā ne?","x":57.0,"y":3,"w":29.9,"tail":"bc"},{"who":"me","en":"妈妈的还能走好远呢。","vi":"Dép mẹ còn đi được xa lắm.","rom":"mā mā de hái néng zǒu hǎo yuǎn ne.","x":22.6,"y":51,"w":33.7,"tail":"tc"}]},{"bg":"knight","s":2.25,"ch":125.47,"chars":[{"who":"me","age":39.0,"top":"#B99BB8","expr":"calm","pose":"hold","turn":0.3,"nod":0.5,"x":200},{"who":"prop","name":"table","x":200.0,"y":292.0},{"who":"prop","name":"sandals","x":200.0,"y":268.0,"s":1.1}],"say":[{"who":"me","en":"胶水，夹子，一个晚上。跟新的一样。","vi":"Keo dán, cái kẹp phơi đồ, và một đêm. Y như mới.","kind":"note","rom":"jiāo shuǐ, jiā zi, yí gè wǎn shàng. gēn xīn de yī yàng.","x":3,"y":3,"w":41.0,"tail":"none"}]},{"bg":"market","s":1.8,"ch":121.5,"chars":[{"who":"lan","age":54.0,"expr":"talk","pose":"offer","x":112,"turn":0.42},{"who":"me","age":39.0,"top":"#B99BB8","expr":"smile","pose":"hip","turn":-0.4,"x":288}],"say":[{"who":"lan","en":"阿花，你的鞋在冲我笑呢。","vi":"Hoa ơi, chiếc dép của em há miệng cười với chị kìa.","rom":"ā huā, nǐ de xié zài chōng wǒ xiào ne.","x":8.8,"y":3,"w":38.5,"tail":"bc"}]},{"bg":"road","s":1.5,"ch":104.67,"chars":[{"who":"bin","age":9.0,"expr":"laugh","back":1,"x":242,"turn":-0.42},{"who":"me","age":39.0,"top":"#B99BB8","expr":"proud","turn":0.6,"pose":"wave","x":158}],"say":[{"who":"me","en":"他一路跑回家。我从来没觉得自己这么富有。","vi":"Con chạy một mạch về tới nhà. Chưa bao giờ mẹ thấy mình giàu như vậy.","kind":"note","rom":"tā yī lù pǎo huí jiā. wǒ cóng lái méi jué de zì jǐ zhè me fù yǒu.","x":3,"y":3,"w":47.0,"tail":"none"}]}],"lesson":{"t":"Mẹ tính tiền bằng một phép toán riêng: trừ phần mình trước.","b":"Trẻ con ít khi biết nhà mình thiếu, vì có người đã lặng lẽ thiếu thay. Biết được điều đó không phải để thấy có lỗi, mà để biết ơn, và để đừng phung phí."},"todo":"Nhìn đôi dép mẹ đang mang. Chỉ nhìn thôi cũng đã là một bắt đầu.","phrases":[{"en":"正好！","vi":"Vừa y!","note":"<b>正好<\/b> = vừa khít, vừa đúng lúc.","rom":"zhèng hǎo!"},{"en":"跟新的一样","vi":"y như mới","note":"<b>跟……一样<\/b> = giống như.","rom":"gēn xīn de yī yàng"},{"en":"还能走好远呢。","vi":"Còn đi được xa lắm.","note":"<b>呢<\/b> cuối câu cho mềm.","rom":"hái néng zǒu hǎo yuǎn ne."}],"vs":[],"culture":["Ca dao đời Đường <b>《游子吟》<\/b> của Mạnh Giao mở đầu: <b>“慈母手中线，游子身上衣”<\/b> (sợi chỉ trong tay mẹ hiền, thành áo trên người con đi xa)."],"quiz":[{"q":"Câu nào có nghĩa “Vừa y!”?","opts":["正好！","跟新的一样","还能走好远呢。"],"a":0,"why":"<b>正好！<\/b> <i>zhèng hǎo!<\/i> = Vừa y!"},{"q":"Câu nào có nghĩa “y như mới”?","opts":["跟新的一样","正好！","还能走好远呢。"],"a":0,"why":"<b>跟新的一样<\/b> <i>gēn xīn de yī yàng<\/i> = y như mới"},{"q":"Câu nào có nghĩa “Còn đi được xa lắm.”?","opts":["跟新的一样","还能走好远呢。","正好！"],"a":1,"why":"<b>还能走好远呢。<\/b> <i>hái néng zǒu hǎo yuǎn ne.<\/i> = Còn đi được xa lắm."}]};
+</script>
+<script src="../ve.js?v=1"></script>
+<script src="../truyen.js?v=1"></script>
+</body>
+</html>

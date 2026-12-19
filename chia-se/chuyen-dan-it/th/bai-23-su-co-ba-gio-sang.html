@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 23 · ระบบล่ม! · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 23: ระบบล่ม! — Ba giờ sáng, hệ thống sập. Truyện tranh hội thoại tiếng Thái công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-23-su-co-ba-gio-sang.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-23-su-co-ba-gio-sang.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-23-su-co-ba-gio-sang.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-23-su-co-ba-gio-sang.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-23-su-co-ba-gio-sang.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-23-su-co-ba-gio-sang.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 23 · Senior · Lên làm anh</span>
+    <h1 lang="th">ระบบล่ม! <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Ba giờ sáng, hệ thống sập</div>
+    <p class="lead">Điện thoại reo lúc ba giờ sáng. Trang web của khách sập toàn bộ. Nguyen giờ là người chỉ huy, và lời nói lúc khẩn cấp phải thật ngắn, thật rõ.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật ở công ty. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-22-phong-van-ung-vien.html" lang="th">← เล่าเกี่ยวกับตัวเองหน่อย</a><a class="pill" href="bai-24-noi-khong-voi-khach.html" lang="th">ไอเดียดีนะครับ แต่… →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"bao","name":"Bảo","role":"thực tập sinh","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"homenight","chars":[{"who":"nguyen","expr":"sleepy","pose":"call","fx":["zzz"],"outfit":"senior","s":0.95,"y":380,"x":200},{"who":"prop","name":"clock","text":"3:00","x":340.0,"y":110.0,"s":1}],"say":[{"who":"nguyen","en":"ฮัลโหล…?","vi":"Alô…?","x":38.5,"y":3,"w":23.1,"tail":"bc"},{"who":"linh","en":"เหงียน! ระบบล่ม! ลูกค้าล็อกอินไม่ได้!","vi":"Nguyen! Hệ thống thật sập rồi! Khách không đăng nhập được!","kind":"small","x":31.4,"y":28.7,"w":37.2,"tail":"bc"}]},{"bg":"homenight","chars":[{"who":"nguyen","expr":"shock","pose":"up","fx":["sweat"],"outfit":"senior","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"เดี๋ยวพี่จัดการเอง ทุกคนเข้าคอลเดี๋ยวนี้","vi":"Anh xử lý ngay. Mọi người vào cuộc gọi.","x":27.1,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"call","chars":[{"who":"nguyen","expr":"talk","pose":"point","headset":true,"outfit":"senior","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"โอเคทุกคน ใจเย็น ๆ หลินห์เช็กล็อก เปาเช็กเซิร์ฟเวอร์ พี่จะอัปเดตลูกค้าทุกสามสิบนาที","vi":"Được rồi cả đội. Bình tĩnh. Linh xem log. Bảo kiểm tra máy chủ. Anh sẽ cập nhật cho khách 30 phút một lần.","x":19.2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"server","chars":[{"who":"bao","expr":"shock","pose":"down","s":0.95,"y":380,"x":104},{"who":"prop","name":"server","alert":true,"x":300.0,"y":260.0,"s":1}],"say":[{"who":"bao","en":"เจอแล้วครับ! เมื่อคืนมีคนแก้ค่าโดเมน DNS นี่เอง!","vi":"Tìm ra rồi! Cấu hình tên miền bị đổi tối qua. Là DNS!","say":"เจอแล้วครับ! เมื่อคืนมีคนแก้ค่าโดเมน ดีเอ็นเอส นี่เอง!","x":2,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"call","chars":[{"who":"nguyen","expr":"talk","headset":true,"outfit":"senior","s":0.95,"y":380,"x":200}],"say":[{"who":"nguyen","en":"เยี่ยม โรลแบ็กเลย …อัปเดต: ระบบกลับมาปกติแล้ว!","vi":"Giỏi lắm. Đưa về như cũ. …Cập nhật: hệ thống chạy lại rồi!","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"thao","expr":"smile","pose":"hold","item":"tablet","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"sleepy","pose":"down","outfit":"senior","s":0.95,"y":380,"x":250,"flip":true},{"who":"bao","expr":"sleepy","pose":"down","fx":["zzz"],"s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"thao","en":"เก่งมากทุกคน พรุ่งนี้มาสรุปบทเรียนกัน ไม่หาคนผิด แค่เรียนรู้","vi":"Mọi người làm tốt lắm. Mai mình họp rút kinh nghiệm. Không đổ lỗi, chỉ rút bài học.","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"nguyen","en":"เห็นด้วยครับ บทเรียนแรก: DNS เสมอ","vi":"Nghe hợp lý. Bài học đầu tiên: lúc nào cũng tại DNS.","say":"เห็นด้วยครับ บทเรียนแรก: ดีเอ็นเอส เสมอ","x":39.6,"y":28.7,"w":45.7,"tail":"bc"}]}],"phrases":[{"en":"ระบบล่ม!","rom":"rá-bòp lôm!","vi":"Hệ thống sập!","note":"<b>ล่ม<\/b> = sập, đổ."},{"en":"เดี๋ยวจัดการเอง","rom":"dǐao jàt-kaan eeng","vi":"Để tôi lo","note":"Câu của người dẫn dắt."},{"en":"ใจเย็น ๆ","rom":"jai yen yen","vi":"Bình tĩnh","note":"Nghĩa đen: “lòng mát”."},{"en":"กลับมาปกติแล้ว","rom":"klàp maa pòk-kà-tì lɛ́ɛo","vi":"Đã bình thường lại","note":"Tin vui sau sự cố."},{"en":"ไม่หาคนผิด","rom":"mâi hǎa khon phìt","vi":"Không tìm người có lỗi","note":"Tinh thần “no blame”."}],"vs":[],"culture":["<b>ใจเย็น<\/b> (lòng mát) là đức tính được người Thái quý nhất; ngược lại <b>ใจร้อน<\/b> (nóng lòng) bị xem là thiếu chín chắn. Người dẫn dắt giữ được “lòng mát” lúc sự cố sẽ được cả nhóm nể."],"quiz":[{"q":"Câu nào có nghĩa “Hệ thống sập!”?","opts":["เดี๋ยวจัดการเอง","ไม่หาคนผิด","ระบบล่ม!"],"a":2,"why":"<b>ระบบล่ม!<\/b> <i>rá-bòp lôm!<\/i> = Hệ thống sập!"},{"q":"Câu nào có nghĩa “Để tôi lo”?","opts":["กลับมาปกติแล้ว","ระบบล่ม!","เดี๋ยวจัดการเอง"],"a":2,"why":"<b>เดี๋ยวจัดการเอง<\/b> <i>dǐao jàt-kaan eeng<\/i> = Để tôi lo"},{"q":"Câu nào có nghĩa “Bình tĩnh”?","opts":["ไม่หาคนผิด","ใจเย็น ๆ","เดี๋ยวจัดการเอง"],"a":1,"why":"<b>ใจเย็น ๆ<\/b> <i>jai yen yen<\/i> = Bình tĩnh"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

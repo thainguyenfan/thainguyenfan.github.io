@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 7 · 我电脑上是好的 · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 7: 我电脑上是好的 — Máy em vẫn chạy bình thường mà. Truyện tranh hội thoại tiếng Hoa (phổ thông) công sở về dân IT Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-07-may-em-chay-binh-thuong.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-07-may-em-chay-binh-thuong.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-07-may-em-chay-binh-thuong.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-07-may-em-chay-binh-thuong.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-07-may-em-chay-binh-thuong.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-07-may-em-chay-binh-thuong.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 7 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="zh-CN">我电脑上是好的 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Máy em vẫn chạy bình thường mà</div>
+    <p class="lead">Linh báo lỗi: nút đăng nhập… bỏ chạy. Nguyen thử trên máy mình thì không sao. Câu nói kinh điển nhất của dân lập trình ra đời.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật ở công ty. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-06-lo-tay-push-len-main.html" lang="zh-CN">← 我好像搞砸了</a><a class="pill" href="bai-08-sep-noi-tieng-gi.html" lang="zh-CN">这是什么意思？ →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"bug","name":"Bug","role":"con bug","outfit":null}],"panels":[{"bg":"desk","chars":[{"who":"linh","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"linh","en":"阿元，我发现一个bug。点“登录”，按钮会跑掉。","vi":"Nguyen ơi, mình tìm ra bug. Bấm “Đăng nhập” là cái nút chạy trốn.","say":"阿元，我发现一个问题。点登录，按钮会跑掉。","rom":"ā yuán, wǒ fā xiàn yí gè bug. diǎn\"dēng lù\", àn niǔ huì pǎo diào.","x":2,"y":3,"w":59.3,"tail":"bc"},{"who":"nguyen","en":"跑掉？","vi":"Chạy trốn?","rom":"pǎo diào?","x":65.7,"y":3,"w":20.7,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"think","pose":"type","s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","text":"OK","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"嗯，我复现不了。在我电脑上是好的。","vi":"Hmm, mình không tái hiện được. Trên máy mình chạy bình thường mà.","rom":"ń, wǒ fù xiàn bù liǎo. zài wǒ diàn nǎo shàng shì hǎo de.","x":26.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"linh","expr":"stern","pose":"fold","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"worried","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"linh","en":"那我们把你的电脑寄给每个客户吧。","vi":"Vậy mình gửi máy bạn cho từng khách hàng nhé.","rom":"nà wǒ men bǎ nǐ de diàn nǎo jì gěi měi gè kè hù ba.","x":3.1,"y":3,"w":45.7,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"smile","pose":"down","s":0.95,"y":380,"x":104},{"who":"linh","expr":"talk","pose":"hold","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"有道理。你能一步一步演示给我看吗？","vi":"Cũng đúng. Bạn chỉ mình từng bước được không?","rom":"yǒu dào lǐ. nǐ néng yí bù yí bù yǎn shì gěi wǒ kàn ma?","x":2,"y":3,"w":48.0,"tail":"bc"},{"who":"linh","en":"行。用手机打开，然后点这里……","vi":"Được. Mở trên điện thoại, rồi chạm vào đây…","rom":"xíng. yòng shǒu jī dǎ kāi, rán hòu diǎn zhè lǐ……","x":55.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"blue","chars":[{"who":"bug","expr":"sly","s":1,"y":252,"x":200},{"who":"nguyen","expr":"shock","pose":"panic","s":0.95,"y":380,"x":104},{"who":"linh","expr":"proud","pose":"hip","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bug","en":"有本事来抓我呀！","vi":"Bắt được tui thì bắt!","rom":"yǒu běn shì lái zhuā wǒ ya!","x":29.9,"y":3,"w":40.2,"tail":"bc"},{"who":"linh","en":"看吧？我说什么来着。","vi":"Thấy chưa? Mình nói rồi mà.","rom":"kàn ba? wǒ shuō shén me lái zhe.","x":60.0,"y":26.3,"w":32.1,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"proud","pose":"down","s":0.95,"y":380,"x":104},{"who":"linh","expr":"happy","pose":"wave","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"修好了！你能再测一下吗？","vi":"Sửa rồi! Bạn test lại giúp mình nhé?","rom":"xiū hǎo le! nǐ néng zài cè yī xià ma?","x":7.7,"y":3,"w":36.6,"tail":"bc"},{"who":"linh","en":"马上！干得漂亮。","vi":"Làm liền! Giỏi lắm.","rom":"mǎ shàng! gàn dé piào liàng.","x":55.9,"y":3,"w":40.2,"tail":"bc"}]}],"phrases":[{"en":"我复现不了。","vi":"Tôi không tái hiện được.","note":"<b>复现<\/b> = tái hiện lỗi.","rom":"wǒ fù xiàn bù liǎo."},{"en":"在我电脑上是好的。","vi":"Trên máy tôi vẫn chạy tốt.","note":"Câu “huyền thoại” bản tiếng Hoa.","rom":"zài wǒ diàn nǎo shàng shì hǎo de."},{"en":"有道理。","vi":"Có lý.","note":"Đồng ý với ý người khác.","rom":"yǒu dào lǐ."},{"en":"一步一步","vi":"từng bước một","note":"<i>一步一步来。<\/i> = Từ từ từng bước.","rom":"yí bù yí bù"},{"en":"干得漂亮！","vi":"Làm đẹp lắm!","note":"Lời khen phổ biến.","rom":"gàn dé piào liàng!"}],"vs":[],"culture":["Trong công ty Trung Quốc, kiểm thử viên gọi là <b>测试<\/b> và lập trình viên là <b>开发<\/b>. Quan hệ “相爱相杀” (vừa yêu vừa đánh) giữa 开发 và 测试 là đề tài đùa bất tận trên mạng."],"quiz":[{"q":"Câu nào có nghĩa “Tôi không tái hiện được.”?","opts":["干得漂亮！","一步一步","我复现不了。"],"a":2,"why":"<b>我复现不了。<\/b> <i>wǒ fù xiàn bù liǎo.<\/i> = Tôi không tái hiện được."},{"q":"Câu nào có nghĩa “Trên máy tôi vẫn chạy tốt.”?","opts":["在我电脑上是好的。","有道理。","我复现不了。"],"a":0,"why":"<b>在我电脑上是好的。<\/b> <i>zài wǒ diàn nǎo shàng shì hǎo de.<\/i> = Trên máy tôi vẫn chạy tốt."},{"q":"Câu nào có nghĩa “Có lý.”?","opts":["一步一步","在我电脑上是好的。","有道理。"],"a":2,"why":"<b>有道理。<\/b> <i>yǒu dào lǐ.<\/i> = Có lý."}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

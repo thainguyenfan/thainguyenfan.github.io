@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 8 · Too big for hugs · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 8: Too big for hugs — Cháu lớn rồi, không cho ôm nữa. Truyện tranh hội thoại tiếng Anh tự nhiên về hai bà và con cháu trong một gia đình Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-08-lon-roi-khong-om.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-08-lon-roi-khong-om.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-08-lon-roi-khong-om.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-08-lon-roi-khong-om.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-08-lon-roi-khong-om.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-08-lon-roi-khong-om.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 8 · Cháu của bà</span>
+    <h1 lang="en">Too big for hugs <span class="lvl" lang="vi">A2–B1</span></h1>
+    <div class="vi-title">Cháu lớn rồi, không cho ôm nữa</div>
+    <p class="lead">Bà ngoại tới trường đón Bin, dang tay ra như mọi khi. Bin nhìn bạn bè, rồi lùi lại một bước.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Anh, người Mỹ dùng thật khi nói chuyện với người thân. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-07-luat-cua-ba.html" lang="en">← Grandma&#x27;s rules</a><a class="pill" href="bai-09-vach-tren-cot-nha.html" lang="en">The marks on the post →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"bin","name":"Bin","role":"cháu trai, 11 tuổi","age":11},{"who":"khoa","name":"Khoa","role":"","age":11}],"panels":[{"bg":"school","chars":[{"who":"ngoai","expr":"happy","pose":"up","s":0.95,"y":336,"x":104},{"who":"bin","expr":"shock","pose":"down","outfit":"school","fx":["sweat"],"age":11,"s":0.915,"y":371,"x":300,"flip":true}],"say":[{"who":"ngoai","en":"There's my boy! Come give Grandma a hug!","vi":"Cháu bà đây rồi! Lại ôm bà cái coi!","x":2,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"school","chars":[{"who":"bin","expr":"worried","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":105},{"who":"khoa","expr":"sly","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":300,"flip":true}],"say":[{"who":"bin","en":"Grandma, not here! People are watching.","vi":"Bà ơi, đừng ở đây! Người ta đang nhìn kìa.","x":2,"y":3,"w":54.7,"tail":"bc"}]},{"bg":"school","chars":[{"who":"ngoai","expr":"sad","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"Oh. Of course. Silly me.","vi":"À. Ừ ha. Bà vô ý quá.","x":16.7,"y":3,"w":36.6,"tail":"bc"}]},{"bg":"street","chars":[{"who":"ngoai","expr":"sad","pose":"down","s":0.95,"y":336,"x":104},{"who":"bin","expr":"sad","pose":"down","outfit":"school","age":11,"s":0.915,"y":371,"x":300,"flip":true}],"say":[{"who":"ngoai","en":"He used to hold my whole hand. Then two fingers. Now I hold his backpack.","vi":"Hồi trước nó nắm cả bàn tay tôi. Rồi hai ngón. Giờ tôi nắm cái cặp của nó.","kind":"note","x":3,"y":3,"w":79.9,"tail":"none"}]},{"bg":"moon","chars":[{"who":"ngoai","expr":"curious","pose":"down","s":0.95,"y":362,"x":304,"flip":true},{"who":"bin","expr":"worried","pose":"down","age":11,"s":0.915,"y":371,"x":105}],"say":[{"who":"bin","en":"Grandma? Are you still awake?","vi":"Bà ơi? Bà còn thức không?","x":4.6,"y":3,"w":43.4,"tail":"bc"},{"who":"ngoai","en":"What is it? Are you hungry?","vi":"Gì đó con? Đói bụng hả?","x":55.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"moon","chars":[{"who":"bin","expr":"love","pose":"down","fx":["blush"],"age":11,"s":0.915,"y":371,"x":160},{"who":"ngoai","expr":"teary","pose":"hold","fx":["heart"],"s":0.95,"y":336,"x":250,"flip":true}],"say":[{"who":"bin","en":"No. Nobody's watching now.","vi":"Dạ không. Giờ không có ai nhìn hết.","x":20.6,"y":3,"w":38.9,"tail":"bc"}]}],"phrases":[{"en":"Come give Grandma a hug!","vi":"Lại ôm bà cái coi!","note":"Nói nhanh: <b>come + động từ<\/b>, bỏ <i>and<\/i>."},{"en":"People are watching.","vi":"Người ta đang nhìn kìa.","note":"Câu cửa miệng của tuổi mới lớn."},{"en":"Silly me.","vi":"Tôi ngốc quá, vô ý quá.","note":"Tự trách nhẹ nhàng, có khi để giấu buồn."},{"en":"He used to hold my hand.","vi":"Hồi trước nó hay nắm tay tôi.","note":"<b>used to<\/b>: ngày xưa có, giờ không còn."}],"vs":[{"vn":"Lớn rồi, mắc cỡ.","bad":"Big already, shy.","good":"He's at that age. He gets embarrassed."},{"vn":"Bà ngủ chưa?","bad":"Grandma sleep yet?","good":"Are you still awake?"}],"culture":["Nhiều đứa trẻ khoảng 10 đến 13 tuổi tránh ôm người lớn trước mặt bạn bè. Không phải hết thương. Người Anh/Mỹ nói: <i lang=\"en\">“He's at that age.”<\/i> (nó đang tuổi đó)."],"quiz":[{"q":"“Hồi trước tôi hay đạp xe”:","opts":["I use to bike.","I used to ride a bike.","I am used to bike."],"a":1,"why":"<b>used to + động từ<\/b> = ngày xưa thường."},{"q":"Bà nói “Silly me” để:","opts":["chê Bin ngốc","kể chuyện cười","tự trách mình và giấu nỗi buồn"],"a":2,"why":"<b>Silly me<\/b> là nói chính mình."},{"q":"Câu cuối của Bin nghĩa là:","opts":["Giờ con ôm bà được rồi.","Con sợ ma.","Con muốn ăn khuya."],"a":0,"why":"Không có ai nhìn, nên Bin ôm bà."}]};
+</script>
+<script src="truyen.js?v=2"></script>
+</body>
+</html>

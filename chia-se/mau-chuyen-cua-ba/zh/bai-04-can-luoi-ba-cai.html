@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 4 · 话到嘴边又咽下去 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 4: 话到嘴边又咽下去 — Bà nội cắn lưỡi ba cái. Truyện tranh hội thoại tiếng Hoa (phổ thông) về hai bà và con cháu trong một gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-04-can-luoi-ba-cai.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-04-can-luoi-ba-cai.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-04-can-luoi-ba-cai.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-04-can-luoi-ba-cai.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-04-can-luoi-ba-cai.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-04-can-luoi-ba-cai.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 4 · Con của bà</span>
+    <h1 lang="zh-CN">话到嘴边又咽下去 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Bà nội cắn lưỡi ba cái</div>
+    <p class="lead">Bà nội lên thăm nhà con trai. Con dâu nấu canh chua bỏ… phô mai. Bà có rất nhiều điều muốn nói.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-03-can-phong-de-danh.html" lang="zh-CN">← 你的房间还在</a><a class="pill" href="bai-05-con-re.html" lang="zh-CN">多了一个儿子 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"mom","name":"Mẹ","role":"con gái bà ngoại"},{"who":"ba","name":"Bà nội","role":"tên Sen"},{"who":"sen","name":"Sen (bà nội)","role":"16 tuổi"},{"who":"dad","name":"Bố","role":"con trai bà nội"}],"panels":[{"bg":"table","chars":[{"who":"mom","expr":"happy","pose":"down","s":0.95,"y":380,"x":104},{"who":"ba","expr":"curious","pose":"down","s":0.95,"y":336,"x":304,"flip":true},{"who":"prop","name":"table","x":200.0,"y":300.0,"s":1},{"who":"prop","name":"bowl","x":200.0,"y":250.0,"s":1}],"say":[{"who":"mom","en":"妈，尝尝我做的酸汤！我加了点奶酪。","vi":"Mẹ ăn thử canh chua của con nha! Con có bỏ thêm phô mai.","rom":"mā, cháng cháng wǒ zuò de suān tāng! wǒ jiā le diǎn nǎi lào.","x":2,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"table","chars":[{"who":"ba","expr":"shock","pose":"down","fx":["sweat"],"s":1.32,"y":410,"x":262,"flip":true}],"say":[{"who":"ba","en":"奶酪。放在酸汤里。深呼吸，阿莲。深呼吸。","vi":"Phô mai. Trong canh chua. Hít thở đi Sen. Hít thở.","kind":"think","rom":"nǎi lào. fàng zài suān tāng lǐ. shēn hū xī, ā lián. shēn hū xī.","x":39.3,"y":3,"w":52.4,"tail":"bc","script":true}]},{"bg":"old-kitchen","chars":[{"who":"sen","expr":"teary","pose":"down","s":0.95,"y":388,"x":104},{"who":"prop","name":"pot","x":225.0,"y":200.0,"s":1}],"say":[{"who":"sen","en":"我刚过门的时候，婆婆也嫌我做的汤不好喝。","vi":"Hồi mới về làm dâu, mẹ chồng tôi cũng chê canh tôi nấu.","kind":"note","rom":"wǒ gāng guò mén de shí hòu, pó po yě xián wǒ zuò de tāng bù hǎo hē.","x":3,"y":6,"w":47.0,"tail":"none"},{"who":"sen","en":"我哭得眼泪掉进锅里。汤更咸了。","vi":"Tôi khóc rớt vô nồi canh. Canh càng mặn hơn.","rom":"wǒ kū de yǎn lèi diào jìn guō lǐ. tāng gèng xián le.","x":4.3,"y":26,"w":43.4,"tail":"bc"}]},{"bg":"table","chars":[{"who":"ba","expr":"smile","pose":"down","s":0.95,"y":336,"x":200},{"who":"prop","name":"table","x":200.0,"y":300.0,"s":1},{"who":"prop","name":"bowl","x":200.0,"y":250.0,"s":1}],"say":[{"who":"ba","en":"嗯……很有创意！","vi":"Món này… sáng tạo lắm con!","rom":"ń…… hěn yǒu chuàng yì!","x":31.9,"y":3,"w":36.3,"tail":"bc"}]},{"bg":"kitchen","chars":[{"who":"dad","expr":"sly","pose":"down","s":0.95,"y":406,"x":104},{"who":"ba","expr":"stern","pose":"down","s":0.95,"y":362,"x":304,"flip":true}],"say":[{"who":"dad","en":"妈，您真的喜欢吗？","vi":"Mẹ, mẹ thích thiệt hả?","rom":"mā, nín zhēn de xǐ huān ma?","x":3.9,"y":3,"w":44.1,"tail":"bc"},{"who":"ba","en":"话到嘴边，我咽了三回。吃你的奶酪吧。","vi":"Mẹ cắn lưỡi ba lần rồi đó. Ăn phô mai của con đi.","rom":"huà dào zuǐ biān, wǒ yàn le sān huí. chī nǐ de nǎi lào ba.","x":47.8,"y":65,"w":50.2,"tail":"tc"}]},{"bg":"table","chars":[{"who":"mom","expr":"laugh","pose":"down","s":0.95,"y":406,"x":104},{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"table","x":200.0,"y":300.0,"s":1}],"say":[{"who":"mom","en":"妈，您说实话。您教我做您那种，好不好？","vi":"Mẹ nói thiệt đi. Mẹ dạy con nấu kiểu của mẹ nha?","rom":"mā, nín shuō shí huà. nín jiào wǒ zuò nín nà zhǒng, hǎo bù hǎo?","x":2,"y":3,"w":52.5,"tail":"bc"},{"who":"ba","en":"我就等你这句话呢！","vi":"Mẹ chờ câu này lâu lắm rồi!","rom":"wǒ jiù děng nǐ zhè jù huà ne!","x":53.9,"y":65,"w":44.1,"tail":"tc"}]}],"phrases":[{"en":"话到嘴边又咽下去","vi":"lời tới miệng lại nuốt xuống","note":"<b>咽<\/b> (yàn) = nuốt. Đúng cảnh mẹ chồng ăn canh phô mai.","rom":"huà dào zuǐ biān yòu yàn xià qù"},{"en":"您说实话。","vi":"Mẹ nói thật đi ạ.","note":"<b>实话<\/b> = lời thật.","rom":"nín shuō shí huà."},{"en":"我就等你这句话呢！","vi":"Mẹ chờ câu này lâu rồi!","note":"Nói khi người kia nói đúng ý mình.","rom":"wǒ jiù děng nǐ zhè jù huà ne!"}],"vs":[],"culture":["Mẹ chồng là <b>婆婆<\/b>, con dâu là <b>媳妇 / 儿媳妇<\/b>. Người Hoa có câu <b>“家有一老，如有一宝”<\/b>: nhà có một người già như có một của báu."],"quiz":[{"q":"Câu nào có nghĩa “lời tới miệng lại nuốt xuống”?","opts":["您说实话。","我就等你这句话呢！","话到嘴边又咽下去"],"a":2,"why":"<b>话到嘴边又咽下去<\/b> <i>huà dào zuǐ biān yòu yàn xià qù<\/i> = lời tới miệng lại nuốt xuống"},{"q":"Câu nào có nghĩa “Mẹ nói thật đi ạ.”?","opts":["我就等你这句话呢！","话到嘴边又咽下去","您说实话。"],"a":2,"why":"<b>您说实话。<\/b> <i>nín shuō shí huà.<\/i> = Mẹ nói thật đi ạ."},{"q":"Câu nào có nghĩa “Mẹ chờ câu này lâu rồi!”?","opts":["您说实话。","话到嘴边又咽下去","我就等你这句话呢！"],"a":2,"why":"<b>我就等你这句话呢！<\/b> <i>wǒ jiù děng nǐ zhè jù huà ne!<\/i> = Mẹ chờ câu này lâu rồi!"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

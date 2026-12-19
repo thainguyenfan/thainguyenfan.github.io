@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 9 · Have a great weekend! · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 9: Have a great weekend! — Đưa code lên chiều thứ Sáu. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-09-deploy-chieu-thu-sau.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-09-deploy-chieu-thu-sau.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-09-deploy-chieu-thu-sau.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-09-deploy-chieu-thu-sau.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-09-deploy-chieu-thu-sau.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-09-deploy-chieu-thu-sau.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 9 · Fresher · Những ngày đầu đi làm</span>
+    <h1 lang="en">Have a great weekend! <span class="lvl" lang="vi">A2</span></h1>
+    <div class="vi-title">Đưa code lên chiều thứ Sáu</div>
+    <p class="lead">Năm giờ chiều thứ Sáu, ai cũng chúc nhau cuối tuần vui vẻ. Nguyen bảo “sửa có một dòng thôi”. Câu nói nguy hiểm nhất của nghề.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-08-sep-noi-tieng-gi.html" lang="en">← Let&#x27;s circle back</a><a class="pill" href="bai-10-ke-cho-vit-nghe.html" lang="en">Talk it through →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"nguyen","name":"Nguyen","role":"fresher","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"office","chars":[{"who":"linh","expr":"happy","pose":"wave","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"smile","pose":"down","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"clock","text":"5:00","x":200.0,"y":110.0,"s":1}],"say":[{"who":"linh","en":"Any plans for the weekend?","vi":"Cuối tuần có kế hoạch gì không?","x":6.6,"y":3,"w":38.9,"tail":"bc"},{"who":"nguyen","en":"Not much. Just going to relax. You?","vi":"Không có gì. Chắc nghỉ ngơi thôi. Còn bạn?","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"linh","en":"Beach! Have a great weekend!","vi":"Đi biển! Cuối tuần vui nha!","x":5.4,"y":26.3,"w":41.2,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"sly","pose":"type","s":0.95,"y":380,"x":200},{"who":"prop","name":"desk","s":1,"y":326,"x":200},{"who":"prop","name":"monitor","x":330.0,"y":252.0,"s":1}],"say":[{"who":"nguyen","en":"It's just a one-line change. I'll deploy it now.","vi":"Chỉ sửa có một dòng. Đưa lên luôn.","x":18.1,"y":3,"w":63.8,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"tuan","expr":"shock","pose":"panic","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"smile","pose":"type","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"Wait! Never deploy on a Friday!","vi":"Khoan! Đừng bao giờ đưa code lên vào thứ Sáu!","x":3.1,"y":3,"w":45.7,"tail":"bc"},{"who":"nguyen","en":"Relax, it's tiny. What could go wrong?","vi":"Bình tĩnh anh, nhỏ xíu à. Có gì mà hỏng được?","x":45.5,"y":26.3,"w":52.5,"tail":"bc"}]},{"bg":"homenight","chars":[{"who":"nguyen","expr":"shock","pose":"call","fx":["sweat"],"s":0.95,"y":380,"x":200},{"who":"prop","name":"clock","text":"2:00","x":340.0,"y":110.0,"s":1}],"say":[{"who":"nguyen","en":"Hello? The whole site is down?! On Saturday?!","vi":"Alô? Cả trang web sập?! Thứ Bảy mà?!","x":19.2,"y":3,"w":61.5,"tail":"bc"}]},{"bg":"night","chars":[{"who":"nguyen","expr":"sleepy","pose":"type","fx":["zzz"],"s":0.95,"y":380,"x":104},{"who":"tuan","expr":"sleepy","pose":"type","item":"mug","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"tuan","en":"So… how was your weekend?","vi":"Vậy… cuối tuần của em thế nào?","x":56.5,"y":3,"w":38.9,"tail":"bc"},{"who":"nguyen","en":"Very relaxing. Thanks for asking.","vi":"Thư giãn lắm ạ. Cảm ơn anh đã hỏi.","x":2,"y":26.3,"w":48.0,"tail":"bc"}]}],"phrases":[{"en":"Any plans for the weekend?","vi":"Cuối tuần có kế hoạch gì không?","note":"Câu nói chuyện phiếm số 1 chiều thứ Sáu."},{"en":"Just going to relax.","vi":"Chắc nghỉ ngơi thôi.","note":"Cũng nói: <i>Nothing much, just chilling.<\/i>"},{"en":"Have a great weekend!","vi":"Cuối tuần vui vẻ!","note":"Đáp: <b>You too!<\/b>"},{"en":"It's just a one-line change.","vi":"Chỉ sửa một dòng thôi.","note":"Câu “nổi tiếng” trước mỗi sự cố."},{"en":"What could go wrong?","vi":"Có gì mà hỏng được?","note":"Nói câu này là… sắp có chuyện."},{"en":"How was your weekend?","vi":"Cuối tuần thế nào?","note":"Câu chào thứ Hai. Đáp: <i>Pretty good, thanks! How about you?<\/i>"},{"en":"Thanks for asking.","vi":"Cảm ơn đã hỏi thăm.","note":"Lịch sự, đôi khi… mỉa mai nhẹ như Nguyen."}],"vs":[{"vn":"Cuối tuần đi đâu chơi không?","bad":"Weekend go where play?","good":"Doing anything fun this weekend?"},{"vn":"Em về trước nha.","bad":"I go home before.","good":"I'm heading out. See you Monday!"}],"culture":["“<i lang=\"en\">Don't deploy on Friday<\/i>” là luật bất thành văn: lỡ hỏng thì không ai trực cuối tuần. Ở Mỹ, Úc, đồng nghiệp rất hay hỏi chuyện cuối tuần; đây là <i lang=\"en\">small talk<\/i> thân thiện, không phải tò mò đời tư. Trả lời ngắn và hỏi lại: <i lang=\"en\">You?<\/i>"],"quiz":[{"q":"Chiều thứ Sáu đồng nghiệp chào “Have a great weekend!”. Bạn đáp:","opts":["Same to me!","You too!","Yes, weekend!"],"a":1,"why":"<b>You too!<\/b> là đủ."},{"q":"Bạn rời văn phòng, chào mọi người:","opts":["I go home before.","I'm heading out. See you Monday!","I'm going out the company."],"a":1,"why":"<b>head out<\/b> = rời đi."},{"q":"Sáng thứ Hai, hỏi thăm đồng nghiệp:","opts":["How weekend?","How was your weekend?","Your weekend good is?"],"a":1,"why":"<b>How was your weekend?<\/b>"}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

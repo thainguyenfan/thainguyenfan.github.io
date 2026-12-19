@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 28 · What could we do better? · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 28: What could we do better? — Họp nhìn lại. Truyện tranh hội thoại tiếng Anh công sở về dân IT Việt Nam.">
+<link rel="icon" type="image/x-icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="bai-28-hop-retro.html" aria-current="page" lang="en" title="Tiếng Anh">EN</a><a href="ko/bai-28-hop-retro.html" lang="ko" title="Tiếng Hàn">KO</a><a href="zh/bai-28-hop-retro.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="th/bai-28-hop-retro.html" lang="th" title="Tiếng Thái">TH</a><a href="km/bai-28-hop-retro.html" lang="km" title="Tiếng Khmer">KM</a><a href="id/bai-28-hop-retro.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 28 · Senior · Lên làm anh</span>
+    <h1 lang="en">What could we do better? <span class="lvl" lang="vi">B1–B2</span></h1>
+    <div class="vi-title">Họp nhìn lại</div>
+    <p class="lead">Cuối mỗi đợt làm việc, cả đội ngồi lại: điều gì tốt, điều gì cần cải thiện. Nguyen điều phối buổi họp, và học cách góp ý thẳng mà không làm ai buồn.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu dân văn phòng nói tiếng Anh dùng mỗi ngày. Bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-27-lan-dau-thuyet-trinh.html" lang="en">← Let me share my screen</a><a class="pill" href="bai-29-chia-tay-anh-tuan.html" lang="en">Keep in touch! →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"en","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"bao","name":"Bảo","role":"thực tập sinh","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null}],"panels":[{"bg":"meeting","chars":[{"who":"nguyen","expr":"talk","pose":"point","outfit":"senior","s":0.95,"y":380,"x":200},{"who":"prop","name":"sticky","x":330.0,"y":200.0,"s":1}],"say":[{"who":"nguyen","en":"Welcome to our retro. Three questions: What went well? What could we do better? What will we try next?","vi":"Chào mừng tới buổi nhìn lại. Ba câu hỏi: Điều gì làm tốt? Điều gì có thể tốt hơn? Lần tới sẽ thử gì?","x":21.5,"y":3,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"linh","expr":"happy","pose":"hold","item":"paper","s":0.95,"y":380,"x":104},{"who":"bao","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"What went well: Bao's tests caught three bugs before release. Shout-out to Bao!","vi":"Điều làm tốt: phần test của Bảo bắt được ba lỗi trước khi phát hành. Khen Bảo một cái!","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"bao","en":"Aw, thanks!","vi":"Ôi, cảm ơn chị!","x":60.8,"y":3,"w":30.4,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"bao","expr":"worried","pose":"fold","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"smile","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bao","en":"What could be better… Um, I don't want to sound rude…","vi":"Điều có thể tốt hơn… Ừm, em không muốn nghe như bất lịch sự…","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"nguyen","en":"It's a safe space. Go ahead.","vi":"Ở đây ai cũng được nói. Em cứ nói.","x":55.4,"y":3,"w":41.2,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"bao","expr":"talk","pose":"point","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"bao","en":"Our meetings are too long. Sometimes I lose two hours a day.","vi":"Họp nhà mình dài quá. Có hôm em mất hai tiếng mỗi ngày.","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"nguyen","en":"That's fair. Thanks for being honest. What would you suggest?","vi":"Đúng vậy. Cảm ơn em đã thẳng thắn. Em đề xuất gì?","x":41.0,"y":32.7,"w":57.0,"tail":"bc"}]},{"bg":"meeting","chars":[{"who":"bao","expr":"happy","pose":"point","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":250,"flip":true},{"who":"nguyen","expr":"happy","pose":"fold","outfit":"senior","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"bao","en":"Fifteen-minute meetings. Standing up. No slides.","vi":"Họp mười lăm phút. Đứng. Không slide.","x":2,"y":3,"w":63.8,"tail":"bc"},{"who":"linh","en":"Seconded!","vi":"Đồng ý hai tay!","x":71.4,"y":3,"w":26.6,"tail":"bl"}]},{"bg":"meeting","chars":[{"who":"nguyen","expr":"laugh","pose":"down","outfit":"senior","s":0.95,"y":380,"x":104},{"who":"thao","expr":"deadpan","pose":"hold","item":"tablet","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"Great. Let's try it next sprint. Meeting over, we went five minutes long.","vi":"Tuyệt. Đợt tới thử luôn. Hết họp, mà mình đã lố năm phút rồi.","x":2,"y":3,"w":64,"tail":"bc"},{"who":"thao","en":"Irony noted.","vi":"Đã ghi nhận sự trớ trêu.","kind":"small","x":70.8,"y":3,"w":26.2,"tail":"bl"}]}],"phrases":[{"en":"What went well?","vi":"Điều gì làm tốt?","note":"Câu hỏi đầu tiên của buổi retro."},{"en":"What could we do better?","vi":"Điều gì có thể làm tốt hơn?","note":"Nói “tốt hơn” thay vì “sai ở đâu” cho nhẹ nhàng."},{"en":"Shout-out to…!","vi":"Khen… một cái!","note":"Khen ai đó công khai trước nhóm."},{"en":"I don't want to sound rude, but…","vi":"Tôi không muốn nghe bất lịch sự, nhưng…","note":"Rào trước khi góp ý thẳng."},{"en":"It's a safe space.","vi":"Ở đây ai cũng được nói thoải mái.","note":"Không ai bị phán xét vì ý kiến."},{"en":"Thanks for being honest.","vi":"Cảm ơn đã thẳng thắn.","note":"Ghi nhận góp ý thay vì tự ái."},{"en":"What would you suggest?","vi":"Bạn đề xuất gì?","note":"Biến lời phàn nàn thành giải pháp."},{"en":"Seconded!","vi":"Tôi ủng hộ!","note":"Đồng ý với đề xuất người khác vừa nêu."}],"vs":[{"vn":"Họp gì mà lâu quá trời.","bad":"Meeting what so long.","good":"I feel our meetings could be shorter."},{"vn":"Em thấy cái này không ổn lắm.","bad":"I see this not OK much.","good":"I'm not sure this is working well for us."}],"culture":["<b>Retro<\/b> (retrospective) là buổi nhìn lại sau mỗi “sprint” trong Scrum. Người phương Tây hay dùng “bánh mì kẹp” khi góp ý: khen, góp ý, động viên. Và họ rất hay <b>khen công khai<\/b> (<i lang=\"en\">shout-out<\/i>): lời khen trước nhóm có sức nặng lớn."],"quiz":[{"q":"Muốn khen đồng nghiệp trước cả nhóm:","opts":["Linh is okay.","Shout-out to Linh for the great testing!","Linh, you good."],"a":1,"why":"<b>Shout-out to…<\/b>"},{"q":"Góp ý thẳng mà lịch sự:","opts":["Your idea is bad.","I don't want to sound rude, but I think this could be simpler.","You're wrong again."],"a":1,"why":"Có câu rào + góp ý cụ thể."},{"q":"Đồng nghiệp phàn nàn, bạn hỏi để tìm giải pháp:","opts":["Stop complaining.","What would you suggest?","So what?"],"a":1,"why":"Biến phàn nàn thành đề xuất."}]};
+</script>
+<script src="truyen.js?v=20261219b"></script>
+</body>
+</html>

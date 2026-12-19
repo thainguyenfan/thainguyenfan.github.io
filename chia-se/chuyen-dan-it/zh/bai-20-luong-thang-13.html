@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 20 · 新年快乐！ · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 20: 新年快乐！ — Lương tháng mười ba. Truyện tranh hội thoại tiếng Hoa (phổ thông) công sở về dân IT Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-20-luong-thang-13.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-20-luong-thang-13.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-20-luong-thang-13.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-20-luong-thang-13.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-20-luong-thang-13.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-20-luong-thang-13.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 20 · Developer · Việc chạy, người cũng chạy</span>
+    <h1 lang="zh-CN">新年快乐！ <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Lương tháng mười ba</div>
+    <p class="lead">Gần Tết, cả văn phòng nói chuyện thưởng Tết, mở app ngân hàng liên tục. Rồi “ting ting” vang lên khắp nơi.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật ở công ty. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-19-tiec-tat-nien.html" lang="zh-CN">← 为美好的一年干杯！</a><a class="pill" href="bai-21-co-de-tu.html" lang="zh-CN">有问题随时问我 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"linh","name":"Linh","role":"kiểm thử (QA)","outfit":null},{"who":"nguyen","name":"Nguyen","role":"lập trình viên","outfit":null},{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"coba","name":"Cô Ba","role":"cô lao công","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"tet","chars":[{"who":"linh","expr":"curious","pose":"hold","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"curious","pose":"hold","item":"phone","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"年终奖有消息了吗？","vi":"Có tin gì về thưởng Tết chưa?","rom":"nián zhōng jiǎng yǒu xiāo xī le ma?","x":3.9,"y":3,"w":44.1,"tail":"bc"},{"who":"nguyen","en":"还没。我刷了银行App五十次了。","vi":"Chưa. Mình mở lại app ngân hàng năm mươi lần rồi.","say":"还没。我刷了银行应用五十次了。","rom":"hái méi. wǒ shuā le yín háng App wǔ shí cì le.","x":54.3,"y":3,"w":43.4,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"linh","expr":"shock","pose":"hold","item":"phone","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"shock","pose":"hold","item":"phone","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"叮咚！","vi":"Ting ting!","kind":"sfx","x":39.4,"y":32.6,"tail":"none","script":true},{"who":"nguyen","en":"叮咚！","vi":"Ting ting!","kind":"sfx","x":81.4,"y":32.6,"tail":"none","script":true}]},{"bg":"tet","chars":[{"who":"nguyen","expr":"love","pose":"hold","item":"phone","fx":["sparkle"],"s":0.95,"y":380,"x":104},{"who":"linh","expr":"happy","pose":"up","fx":["sparkle"],"s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"linh","en":"第十三个月工资到账了！","vi":"Lương tháng mười ba về rồi!","rom":"dì shí sān gè yuè gōng zī dào zhàng le!","x":58.8,"y":3,"w":34.4,"tail":"bc"},{"who":"nguyen","en":"世界上最好听的声音！","vi":"Âm thanh hay nhất quả đất!","rom":"shì jiè shàng zuì hǎo tīng de shēng yīn!","x":9.9,"y":26.3,"w":32.1,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"thao","expr":"happy","pose":"give","item":"envelope","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"happy","pose":"down","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"thao","en":"还有，这是我给你的小红包。新年快乐！","vi":"Còn đây là chút lì xì của chị. Chúc mừng năm mới!","rom":"hái yǒu, zhè shì wǒ gěi nǐ de xiǎo hóng bāo. xīn nián kuài lè!","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"nguyen","en":"谢谢陶姐！祝你新的一年身体健康，万事如意！","vi":"Em cảm ơn! Chúc chị năm mới sức khoẻ và hạnh phúc!","rom":"xiè xiè táo jiě! zhù nǐ xīn de yī nián shēn tǐ jiàn kāng, wàn shì rú yì!","x":41.0,"y":26.3,"w":57.0,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"coba","expr":"happy","pose":"hold","s":0.95,"y":366,"x":104},{"who":"nguyen","expr":"happy","pose":"give","item":"envelope","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"nguyen","en":"巴姨，新年快乐！这是给您的。","vi":"Chúc mừng năm mới cô Ba! Con gửi cô.","rom":"bā yí, xīn nián kuài lè! zhè shì gěi nín de.","x":55.4,"y":3,"w":41.2,"tail":"bc"},{"who":"coba","en":"哎呀，真乖！祝你代码跑得顺顺利利！","vi":"Ôi, con ngoan quá! Chúc code của con chạy êm ru!","rom":"āi yā, zhēn guāi! zhù nǐ dài mǎ pǎo dé shùn shùn lì lì!","x":2,"y":26.3,"w":48.0,"tail":"bc"}]},{"bg":"tet","chars":[{"who":"nguyen","expr":"laugh","pose":"down","s":0.95,"y":380,"x":104},{"who":"linh","expr":"laugh","pose":"down","s":0.95,"y":380,"x":200},{"who":"tuan","expr":"happy","pose":"down","item":"mug","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"大家假期愉快！年后见。","vi":"Nghỉ Tết vui nhé mọi người! Hẹn gặp sau Tết.","rom":"dà jiā jià qī yú kuài! nián hòu jiàn.","x":58.8,"y":3,"w":34.4,"tail":"bc"},{"who":"nguyen","en":"你也是！春节快乐！","vi":"Anh cũng vậy! Nghỉ Tết vui vẻ nha!","rom":"nǐ yě shì! chūn jié kuài lè!","x":3.9,"y":26.3,"w":44.1,"tail":"bc"}]}],"phrases":[{"en":"有消息了吗？","vi":"Có tin gì chưa?","note":"Hỏi tin mới.","rom":"yǒu xiāo xī le ma?"},{"en":"到账了！","vi":"Tiền về tài khoản rồi!","note":"Câu vui nhất trong năm.","rom":"dào zhàng le!"},{"en":"红包","vi":"bao lì xì","note":"Tặng lì xì: <b>发红包<\/b>.","rom":"hóng bāo"},{"en":"身体健康，万事如意！","vi":"Sức khoẻ dồi dào, vạn sự như ý!","note":"Lời chúc Tết kinh điển.","rom":"shēn tǐ jiàn kāng, wàn shì rú yì!"},{"en":"年后见。","vi":"Gặp lại sau Tết.","note":"Câu chào trước kỳ nghỉ.","rom":"nián hòu jiàn."}],"vs":[],"culture":["Thưởng Tết ở Trung Quốc gọi là <b>年终奖<\/b> (thưởng cuối năm); nhiều công ty trả “<b>13薪<\/b>” (lương 13). Phong bao lì xì đỏ còn có phiên bản điện tử trên WeChat: cả nhóm chat tranh nhau “<b>抢红包<\/b>” (giật lì xì) mỗi dịp Tết."],"quiz":[{"q":"Câu nào có nghĩa “Có tin gì chưa?”?","opts":["有消息了吗？","到账了！","身体健康，万事如意！"],"a":0,"why":"<b>有消息了吗？<\/b> <i>yǒu xiāo xī le ma?<\/i> = Có tin gì chưa?"},{"q":"Câu nào có nghĩa “Tiền về tài khoản rồi!”?","opts":["身体健康，万事如意！","到账了！","有消息了吗？"],"a":1,"why":"<b>到账了！<\/b> <i>dào zhàng le!<\/i> = Tiền về tài khoản rồi!"},{"q":"Câu nào có nghĩa “bao lì xì”?","opts":["身体健康，万事如意！","红包","年后见。"],"a":1,"why":"<b>红包<\/b> <i>hóng bāo<\/i> = bao lì xì"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

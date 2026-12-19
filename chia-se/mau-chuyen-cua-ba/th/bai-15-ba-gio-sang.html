@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 15 · ตีสามตาสว่าง · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 15: ตีสามตาสว่าง — Ba giờ sáng mất ngủ. Truyện tranh hội thoại tiếng Thái về hai bà và con cháu trong một gia đình Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-15-ba-gio-sang.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-15-ba-gio-sang.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-15-ba-gio-sang.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-15-ba-gio-sang.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-15-ba-gio-sang.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-15-ba-gio-sang.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 15 · Tuổi già của bà</span>
+    <h1 lang="th">ตีสามตาสว่าง <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Ba giờ sáng mất ngủ</div>
+    <p class="lead">Già rồi, giấc ngủ cũng bỏ mình mà đi. May là có một người bạn cũng thức.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật trong gia đình. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-14-hop-thuoc-bay-ngan.html" lang="th">← แข่งกันว่าใครป่วยกว่า</a><a class="pill" href="bai-16-noi-chuyen-voi-ong.html" lang="th">คุยกับตา →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"},{"who":"ba","name":"Bà nội","role":"tên Sen"}],"panels":[{"bg":"night","chars":[{"who":"ngoai","expr":"deadpan","pose":"down","s":0.95,"y":336,"x":200}],"say":[{"who":"ngoai","en":"ตีสาม ตอนเพิ่งมีลูก ถ้าซื้อเวลานอนได้สักชั่วโมง ฉันก็ยอมจ่าย","vi":"Ba giờ sáng. Hồi mới có con, bỏ tiền ra mua một tiếng ngủ tôi cũng mua.","kind":"note","x":3,"y":3,"w":54.1,"tail":"none"}]},{"bg":"night","chars":[{"who":"ngoai","expr":"think","pose":"down","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"ล็อกประตูรั้วหรือยังนะ? บินผอมไปไหม? ดาราคนนั้นชื่ออะไรนะ?","vi":"Khóa cổng chưa ta? Bin có ốm quá không? Ông tài tử đó tên gì ta?","kind":"think","x":4.0,"y":3,"w":62,"tail":"bc","script":true}]},{"bg":"night","chars":[{"who":"ngoai","expr":"smile","pose":"text","s":0.95,"y":336,"x":104}],"say":[{"who":"ngoai","en":"“หลับหรือยัง?”","vi":"“Bà ngủ chưa?”","kind":"small","x":13.4,"y":3,"w":25.2,"tail":"bc"}]},{"bg":"moon","chars":[{"who":"ba","expr":"laugh","pose":"call","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"ba","en":"ถ้าบอกว่าหลับแล้ว จะเลิกส่งข้อความไหม?","vi":"Tôi nói ngủ rồi thì bà có hết nhắn không?","x":50.0,"y":3,"w":48.0,"tail":"bc"}]},{"bg":"moon","chars":[{"who":"ba","expr":"talk","pose":"down","headset":true,"s":0.95,"y":362,"x":304,"flip":true},{"who":"prop","name":"teapot","x":215.0,"y":292.0,"s":1},{"who":"ngoai","expr":"worried","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"ba","en":"คราวนี้กังวลเรื่องอะไรอีก?","vi":"Lần này lo chuyện gì nữa?","x":58.8,"y":3,"w":34.4,"tail":"bc"},{"who":"ngoai","en":"ทุกเรื่อง เรียงตาม ก ไก่ ข ไข่ เลย","vi":"Đủ thứ. Xếp theo thứ tự A, B, C.","say":"ทุกเรื่อง เรียงตาม กอไก่ ขอไข่ เลย","x":4.3,"y":17,"w":43.4,"tail":"bc"}]},{"bg":"sunset","chars":[{"who":"ngoai","expr":"laugh","pose":"down","s":0.95,"y":336,"x":104},{"who":"ba","expr":"laugh","pose":"down","s":0.95,"y":336,"x":304,"flip":true}],"say":[{"who":"ngoai","en":"เราคุยกันจนไก่มาร่วมวงด้วย มีเพื่อน กลางคืนก็สั้นลง","vi":"Hai đứa nói tới khi gà cũng xen vô. Có bạn, đêm ngắn hơn.","kind":"note","x":3,"y":3,"w":47.8,"tail":"none"}]}],"phrases":[{"en":"ตาสว่าง","rom":"taa sà-wàang","vi":"mắt sáng trưng, tỉnh queo","note":"Nghĩa bóng: vỡ lẽ, sáng mắt ra."},{"en":"หลับหรือยัง?","rom":"làp rʉ̌ʉ yang","vi":"Ngủ chưa?","note":"<b>นอน<\/b> là nằm ngủ, <b>หลับ<\/b> là ngủ say rồi."},{"en":"ชื่ออะไรนะ?","rom":"chʉ̂ʉ à-rai ná","vi":"Tên gì ta?","note":"<b>นะ<\/b> ở đây = đang cố nhớ."}],"vs":[],"culture":["<b>ก ไก่ ข ไข่<\/b> (go gà, kho trứng) là cách trẻ Thái học bảng chữ cái, mỗi chữ gắn một hình. Giờ Thái cũng lạ: ba giờ sáng là <b>ตีสาม<\/b>, “gõ ba tiếng”."],"quiz":[{"q":"Câu nào có nghĩa “mắt sáng trưng, tỉnh queo”?","opts":["หลับหรือยัง?","ตาสว่าง","ชื่ออะไรนะ?"],"a":1,"why":"<b>ตาสว่าง<\/b> <i>taa sà-wàang<\/i> = mắt sáng trưng, tỉnh queo"},{"q":"Câu nào có nghĩa “Ngủ chưa?”?","opts":["ชื่ออะไรนะ?","ตาสว่าง","หลับหรือยัง?"],"a":2,"why":"<b>หลับหรือยัง?<\/b> <i>làp rʉ̌ʉ yang<\/i> = Ngủ chưa?"},{"q":"Câu nào có nghĩa “Tên gì ta?”?","opts":["หลับหรือยัง?","ตาสว่าง","ชื่ออะไรนะ?"],"a":2,"why":"<b>ชื่ออะไรนะ?<\/b> <i>chʉ̂ʉ à-rai ná<\/i> = Tên gì ta?"}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>

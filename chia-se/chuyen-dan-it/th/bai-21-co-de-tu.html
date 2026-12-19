@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 21 · ถามได้ทุกเรื่องเลย · Chuyện dân IT</title>
+<meta name="description" content="Chuyện dân IT, bài 21: ถามได้ทุกเรื่องเลย — Nguyen có đệ tử. Truyện tranh hội thoại tiếng Thái công sở về dân IT Việt Nam, có phiên âm và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=20261219b">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Chuyện dân IT</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-21-co-de-tu.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-21-co-de-tu.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-21-co-de-tu.html" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-21-co-de-tu.html" aria-current="page" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-21-co-de-tu.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-21-co-de-tu.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 21 · Senior · Lên làm anh</span>
+    <h1 lang="th">ถามได้ทุกเรื่องเลย <span class="lvl" lang="vi">Tiếng Thái</span></h1>
+    <div class="vi-title">Nguyen có đệ tử</div>
+    <p class="lead">Hai năm sau, Nguyen được giao kèm bạn thực tập Bảo. Nhìn Bảo lóng ngóng, Nguyen thấy y hệt mình ngày đầu.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Thái nói thật ở công ty. Có phiên âm, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Dân IT Việt nói… người bản xứ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu “Vietlish” hay gặp ở công ty Việt. Cột phải mới là câu đồng nghiệp nước ngoài thật sự nói.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-20-luong-thang-13.html" lang="th">← สวัสดีปีใหม่!</a><a class="pill" href="bai-22-phong-van-ung-vien.html" lang="th">เล่าเกี่ยวกับตัวเองหน่อย →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"th","names":{"nguyen":"Nguyen","thao":"Chị Thảo","tuan":"Anh Tuấn","linh":"Linh","bao":"Bảo","vy":"Vy","coba":"Cô Ba","park":"Mr. Park","duck":"Vịt","bot":"Bot","bug":"Bug"},"cast":[{"who":"thao","name":"Chị Thảo","role":"quản lý dự án","outfit":null},{"who":"bao","name":"Bảo","role":"thực tập sinh","outfit":null},{"who":"nguyen","name":"Nguyen","role":"senior, trưởng nhóm","outfit":"senior"},{"who":"duck","name":"Vịt","role":"vịt cao su","outfit":null},{"who":"tuan","name":"Anh Tuấn","role":"trưởng nhóm kỹ thuật","outfit":null}],"panels":[{"bg":"office","chars":[{"who":"thao","expr":"happy","pose":"point","item":"tablet","s":0.95,"y":380,"x":104},{"who":"bao","expr":"worried","pose":"fold","fx":["sweat"],"s":0.95,"y":380,"x":250,"flip":true},{"who":"nguyen","expr":"smile","pose":"down","outfit":"senior","s":0.95,"y":380,"x":330,"flip":true}],"say":[{"who":"thao","en":"เหงียน นี่น้องเปา เด็กฝึกงานคนใหม่ ฝากดูแลด้วยนะ","vi":"Nguyen, đây là Bảo, thực tập sinh mới. Em sẽ kèm bạn ấy nhé.","x":2,"y":3,"w":57.0,"tail":"bc"},{"who":"nguyen","en":"หวัดดีเปา! ยินดีต้อนรับนะ","vi":"Chào Bảo! Chào mừng em vào đội.","x":65.9,"y":3,"w":32.1,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"bao","expr":"worried","pose":"down","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"talk","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"bao","en":"ยินดีที่ได้รู้จักครับพี่ ขอโทษล่วงหน้านะครับ ผมอาจถามคำถามโง่ ๆ เยอะหน่อย","vi":"Rất vui được gặp anh. Xin lỗi trước, em có thể hỏi nhiều câu ngớ ngẩn.","x":2,"y":3,"w":54.7,"tail":"bc"},{"who":"nguyen","en":"ไม่มีคำถามไหนโง่หรอก ถามได้ทุกเรื่องเลย","vi":"Không có câu hỏi nào ngớ ngẩn cả. Cứ thoải mái hỏi anh bất cứ điều gì.","x":50.0,"y":36.3,"w":48.0,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"bao","expr":"ask","pose":"point","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"happy","pose":"down","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"bao","en":"โอเคครับ! รหัสไวไฟคืออะไรครับ?","vi":"Dạ! Mật khẩu Wi-Fi là gì ạ?","x":5.4,"y":3,"w":41.2,"tail":"bc"},{"who":"nguyen","en":"เขียนอยู่บนไวต์บอร์ด แต่ไม่ว่าจะเกิดอะไรขึ้น…","vi":"Ghi trên bảng trắng. Nhưng dù có chuyện gì…","x":47.8,"y":28.7,"w":50.2,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"nguyen","expr":"stern","pose":"point","fx":["anger"],"outfit":"senior","s":1.32,"y":440,"x":200}],"say":[{"who":"nguyen","en":"…ห้ามเปลี่ยนเด็ดขาด","vi":"…ĐỪNG đổi nó.","x":30.2,"y":3,"w":39.6,"tail":"bc"}]},{"bg":"desk","chars":[{"who":"bao","expr":"curious","pose":"down","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"talk","pose":"give","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true},{"who":"duck","x":300.0,"y":220.0,"s":1,"flip":true},{"who":"prop","name":"desk","s":1,"y":326,"x":200}],"say":[{"who":"nguyen","en":"แล้วนี่ของเปา เวลาติด เล่าให้เป็ดฟังก่อน แล้วค่อยมาหาพี่","vi":"Còn đây là quà cho em. Kẹt thì kể cho vịt nghe trước. Rồi tới hỏi anh.","x":36.5,"y":3,"w":61.5,"tail":"bc"},{"who":"bao","en":"เป… เป็ดเหรอครับ?","vi":"Một… con vịt?","x":6.3,"y":28.7,"w":39.4,"tail":"bc"}]},{"bg":"office","chars":[{"who":"tuan","expr":"proud","pose":"hold","item":"mug","s":0.95,"y":380,"x":104},{"who":"nguyen","expr":"happy","pose":"fold","outfit":"senior","s":0.95,"y":380,"x":304,"flip":true}],"say":[{"who":"tuan","en":"ส่งต่อเป็ดแล้วเหรอ! พี่ภูมิใจในตัวเรามากนะ","vi":"Nhìn em kìa, truyền lại con vịt rồi! Anh tự hào về em.","x":2,"y":3,"w":50.2,"tail":"bc"},{"who":"nguyen","en":"ก็ได้ครูดีนี่ครับ","vi":"Em học từ người giỏi nhất mà.","x":61.2,"y":3,"w":29.5,"tail":"bc"}]}],"phrases":[{"en":"ฝากดูแลด้วยนะ","rom":"fàak duu-lɛɛ dûai ná","vi":"Nhờ trông nom giúp nhé","note":"<b>ฝาก<\/b> = gửi gắm."},{"en":"เด็กฝึกงาน","rom":"dèk fʉ̀k-ngaan","vi":"thực tập sinh","note":"Nghĩa đen: “đứa trẻ tập việc”."},{"en":"ไม่มีคำถามไหนโง่","rom":"mâi mii kham-thǎam nǎi ngôo","vi":"Không có câu hỏi nào ngốc","note":"Động viên người mới."},{"en":"ไม่ว่าจะเกิดอะไรขึ้น","rom":"mâi wâa jà kə̀ət à-rai khʉ̂n","vi":"dù có chuyện gì xảy ra","note":"Nhấn mạnh."},{"en":"ภูมิใจในตัวเรา","rom":"phuum-jai nai tua rao","vi":"tự hào về em","note":"Lời khen ấm áp."}],"vs":[],"culture":["Người Thái có câu “<b>ฝากเนื้อฝากตัว<\/b>” (gửi gắm cả thân mình) mà người mới hay nói khi vào làm: xin mọi người chỉ bảo. Người kèm thường được gọi là <b>พี่เลี้ยง<\/b> (anh/chị “nuôi”)."],"quiz":[{"q":"Câu nào có nghĩa “Nhờ trông nom giúp nhé”?","opts":["ไม่ว่าจะเกิดอะไรขึ้น","ภูมิใจในตัวเรา","ฝากดูแลด้วยนะ"],"a":2,"why":"<b>ฝากดูแลด้วยนะ<\/b> <i>fàak duu-lɛɛ dûai ná<\/i> = Nhờ trông nom giúp nhé"},{"q":"Câu nào có nghĩa “thực tập sinh”?","opts":["เด็กฝึกงาน","ไม่ว่าจะเกิดอะไรขึ้น","ไม่มีคำถามไหนโง่"],"a":0,"why":"<b>เด็กฝึกงาน<\/b> <i>dèk fʉ̀k-ngaan<\/i> = thực tập sinh"},{"q":"Câu nào có nghĩa “Không có câu hỏi nào ngốc”?","opts":["ไม่มีคำถามไหนโง่","ภูมิใจในตัวเรา","ไม่ว่าจะเกิดอะไรขึ้น"],"a":0,"why":"<b>ไม่มีคำถามไหนโง่<\/b> <i>mâi mii kham-thǎam nǎi ngôo<\/i> = Không có câu hỏi nào ngốc"}]};
+</script>
+<script src="../truyen.js?v=20261219b"></script>
+</body>
+</html>

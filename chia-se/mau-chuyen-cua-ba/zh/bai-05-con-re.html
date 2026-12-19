@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 5 · 多了一个儿子 · Mẩu chuyện của bà</title>
+<meta name="description" content="Mẩu chuyện của bà, bài 5: 多了一个儿子 — Con rể sửa quạt. Truyện tranh hội thoại tiếng Hoa (phổ thông) về hai bà và con cháu trong một gia đình Việt Nam, có pinyin và nghĩa tiếng Việt.">
+<link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@500;700&family=Noto+Sans+Khmer:wght@500;700&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="../truyen.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="pill" href="../#zh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mẩu chuyện của bà</a>
+    <span class="grow"></span>
+    <span class="langs" role="navigation" aria-label="Ngôn ngữ"><a href="../bai-05-con-re.html" lang="en" title="Tiếng Anh">EN</a><a href="../ko/bai-05-con-re.html" lang="ko" title="Tiếng Hàn">KO</a><a href="../zh/bai-05-con-re.html" aria-current="page" lang="zh-CN" title="Tiếng Hoa">中</a><a href="../th/bai-05-con-re.html" lang="th" title="Tiếng Thái">TH</a><a href="../km/bai-05-con-re.html" lang="km" title="Tiếng Khmer">KM</a><a href="../id/bai-05-con-re.html" lang="id" title="Tiếng Indonesia">ID</a></span>
+    <button class="pill icon-btn" id="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="hero">
+    <span class="kicker">Bài 5 · Con của bà</span>
+    <h1 lang="zh-CN">多了一个儿子 <span class="lvl" lang="vi">Tiếng Hoa</span></h1>
+    <div class="vi-title">Con rể sửa quạt</div>
+    <p class="lead">Ngày đầu tới nhà, anh con rể làm vỡ bình trà quý. Bà ngoại nhớ chuyện đó suốt mười lăm năm.</p>
+    <ul class="cast" id="cast"></ul>
+  </header>
+
+  <div class="bar">
+    <button class="btn primary tts" id="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg><span>Đọc cả truyện</span></button>
+    <button class="btn" id="vi" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 9M13 21l4-10 4 10M14.5 17.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hiện tiếng Việt</button>
+    <label class="tts">Tốc độ <select id="rate"><option value="0.75">Chậm</option><option value="0.9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+    <span class="hint">Bấm vào bóng thoại bất kỳ để nghe câu đó</span>
+  </div>
+
+  <section class="comic" id="comic" aria-label="Truyện tranh"></section>
+
+  <section class="sec">
+    <h2>Câu nói hay <span class="tag">Học thuộc</span></h2>
+    <p class="intro">Những câu người Hoa nói thật trong gia đình. Có pinyin, bấm loa để nghe.</p>
+    <div class="phrases" id="phrases"></div>
+  </section>
+
+  <section class="sec" hidden>
+    <h2>Bà Việt nói… người Anh/Mỹ nói <span class="tag">Đừng dịch từng chữ</span></h2>
+    <p class="intro">Cột giữa là kiểu dịch máy móc hay gặp. Cột phải mới là câu người bản xứ dùng.</p>
+    <div class="vs" id="vs"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Chuyện văn hoá <span class="tag">Có thể bạn chưa biết</span></h2>
+    <div class="culture" id="culture"></div>
+  </section>
+
+  <section class="sec">
+    <h2>Lời thoại đầy đủ</h2>
+    <ol class="script" id="script"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Đố vui <span class="tag">3 câu</span></h2>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <nav class="next"><a class="pill" href="bai-04-can-luoi-ba-cai.html" lang="zh-CN">← 话到嘴边又咽下去</a><a class="pill" href="bai-06-so-lam-phien-con.html" lang="zh-CN">我怕给你添麻烦 →</a></nav>
+</div>
+
+<script>
+window.STORY = {"lang":"zh","age":11,"names":{"ngoai":"Bà ngoại","ba":"Bà nội","mai":"Mai (bà ngoại)","sen":"Sen (bà nội)","long":"Anh Long","mebe":"Mẹ hồi nhỏ","bobe":"Bố hồi nhỏ","bin":"Bin","su":"Su","khoa":"Khoa","na":"Na","mom":"Mẹ","dad":"Bố","ong":"Ông nội","lan":"Cô Lan","teacher":"Cô giáo","nurse":"Cô y tá","muc":"Mực","muop":"Mướp","kitten":"Mèo con","hen":"Gà mái","gecko":"Thạch sùng","mosquito":"Muỗi"},"cast":[{"who":"dad","name":"Bố","role":"con trai bà nội"},{"who":"ngoai","name":"Bà ngoại","role":"tên Mai"}],"panels":[{"bg":"old-living","chars":[{"who":"dad","expr":"worried","pose":"down","fx":["sweat"],"s":0.95,"y":380,"x":304,"flip":true},{"who":"ngoai","expr":"stern","pose":"fold","hair":"#6E6670","s":0.95,"y":336,"x":104},{"who":"prop","name":"teapot","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ngoai","en":"他第一次来我家，就打碎了我最喜欢的茶壶。","vi":"Lần đầu tới nhà, nó làm bể bình trà tôi quý nhất.","kind":"note","rom":"tā dì yī cì lái wǒ jiā, jiù dǎ suì le wǒ zuì xǐ huān de chá hú.","x":3,"y":6,"w":47.0,"tail":"none"}]},{"bg":"old-living","chars":[{"who":"ngoai","expr":"stern","pose":"down","hair":"#6E6670","s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"这小子连茶壶都拿不稳，怎么撑得起一个家？","vi":"Thằng này cầm bình trà còn không xong. Làm sao giữ nổi một gia đình?","kind":"think","rom":"zhè xiǎo zi lián chá hú dōu ná bù wěn, zěn me chēng de qǐ yí gè jiā?","x":8.8,"y":6,"w":52.4,"tail":"bc","script":true}]},{"bg":"porch","chars":[{"who":"dad","expr":"happy","pose":"hold","s":0.95,"y":406,"x":304,"flip":true},{"who":"ngoai","expr":"curious","pose":"down","s":0.95,"y":362,"x":104},{"who":"prop","name":"fanmachine","x":205.0,"y":292.0,"s":1}],"say":[{"who":"ngoai","en":"十五年以后……","vi":"Mười lăm năm sau…","kind":"note","rom":"shí wǔ nián yǐ hòu……","x":3,"y":3,"w":27.6,"tail":"none"},{"who":"dad","en":"妈，您的电风扇修好了。网罩我也洗了。","vi":"Mẹ, con sửa quạt xong rồi. Con rửa luôn cái lưới.","rom":"mā, nín de diàn fēng shàn xiū hǎo le. wǎng zhào wǒ yě xǐ le.","x":47.8,"y":3,"w":50.2,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"dad","expr":"happy","pose":"give","s":0.95,"y":406,"x":304,"flip":true},{"who":"ngoai","expr":"smile","pose":"down","s":0.95,"y":362,"x":104}],"say":[{"who":"dad","en":"您没打给她，打给了我。您说风扇坏了。","vi":"Mẹ gọi cho con, chứ không gọi cho vợ con. Mẹ nói quạt hư.","rom":"nín méi dǎ gěi tā, dǎ gěi le wǒ. nín shuō fēng shàn huài le.","x":47.8,"y":3,"w":50.2,"tail":"bc"},{"who":"ngoai","en":"也没怎么坏。","vi":"Nó cũng đâu hư lắm.","rom":"yě méi zěn me huài.","x":9.8,"y":15,"w":32.4,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"ngoai","expr":"love","pose":"down","fx":["blush"],"s":1.32,"y":410,"x":140}],"say":[{"who":"ngoai","en":"我就想看看你来不来。","vi":"Mẹ muốn coi con có tới không thôi.","rom":"wǒ jiù xiǎng kàn kàn nǐ lái bù lái.","x":18.9,"y":3,"w":32.1,"tail":"bc"}]},{"bg":"porch","chars":[{"who":"dad","expr":"teary","pose":"down","s":0.95,"y":406,"x":304,"flip":true},{"who":"ngoai","expr":"laugh","pose":"down","s":0.95,"y":362,"x":104},{"who":"prop","name":"teapot","x":205.0,"y":292.0,"s":1}],"say":[{"who":"dad","en":"随叫随到，妈。我给您倒茶吧？","vi":"Lúc nào con cũng tới. Con rót trà cho mẹ nha?","rom":"suí jiào suí dào, mā. wǒ gěi nín dào chá ba?","x":55.4,"y":3,"w":41.2,"tail":"bc"},{"who":"ngoai","en":"不行！……我是说，我自己来。","vi":"ĐỪNG! …À, để mẹ rót cho.","rom":"bù xíng!…… wǒ shì shuō, wǒ zì jǐ lái.","x":6.6,"y":15,"w":38.9,"tail":"bc"}]}],"phrases":[{"en":"修好了","vi":"sửa xong rồi","note":"Động từ + <b>好<\/b> = làm xong, đâu vào đó.","rom":"xiū hǎo le"},{"en":"随叫随到","vi":"gọi là tới liền","note":"Thành ngữ bốn chữ dành cho con rể tốt.","rom":"suí jiào suí dào"},{"en":"我自己来。","vi":"Để tôi tự làm.","note":"<b>来<\/b> ở đây thay cho động từ, không phải là “đến”.","rom":"wǒ zì jǐ lái."}],"vs":[],"culture":["Có câu <b>“一个女婿半个儿”<\/b>: một chàng rể bằng nửa con trai. Bà ngoại trong truyện thì tính tròn một đứa."],"quiz":[{"q":"Câu nào có nghĩa “sửa xong rồi”?","opts":["我自己来。","随叫随到","修好了"],"a":2,"why":"<b>修好了<\/b> <i>xiū hǎo le<\/i> = sửa xong rồi"},{"q":"Câu nào có nghĩa “gọi là tới liền”?","opts":["我自己来。","随叫随到","修好了"],"a":1,"why":"<b>随叫随到<\/b> <i>suí jiào suí dào<\/i> = gọi là tới liền"},{"q":"Câu nào có nghĩa “Để tôi tự làm.”?","opts":["随叫随到","修好了","我自己来。"],"a":2,"why":"<b>我自己来。<\/b> <i>wǒ zì jǐ lái.<\/i> = Để tôi tự làm."}]};
+</script>
+<script src="../truyen.js?v=2"></script>
+</body>
+</html>
