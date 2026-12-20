@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>One Billion Young People Risk Hearing Loss From Loud Music · Nghe chép tin tức 86</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: One Billion Young People Risk Hearing Loss From Loud Music. Một tỉ người trẻ có thể mất thính lực vì nhạc quá to.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 86 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">One Billion Young People Risk Hearing Loss From Loud Music</h1>
+    <p class="sub">Một tỉ người trẻ có thể mất thính lực vì nhạc quá to.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Loud music is dangerous because…</li><li>To protect our hearing, we should…</li><li>I usually listen to music when…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-85-researchers-explain-why-its-hard-to-sleep-in-new-place.html">← Bài 85</a><a href="bai-87-cambodian-thai-rice-voted-best-in-the-world.html">Bài 87: <span lang="en">Cambodian, Thai Rice Voted Best in the World</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2743507.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2743507","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/04/9/94/944d9b57-2464-497c-95b5-550f83677a2b_mobile.mp4","gain":1.48,"parts":[[0,9],[10,18]],"gist":[{"q":"Nghe 100 decibel bao lâu là không an toàn?","a":["Tám giờ","Một ngày","15 phút"],"ok":2,"why":"“Unsafe can mean noise levels of 85 decibels for eight hours a day or 100 decibels for just 15 minutes.”","s":11},{"q":"Bác sĩ Chadha khuyên gì khi đi hòa nhạc?","a":["Đeo nút tai","Về sớm","Đứng gần loa"],"ok":0,"why":"“She adds that people can protect themselves from unsafe sound levels by wearing earplugs during concerts.”","s":13},{"q":"Bao nhiêu ca mất thính lực tránh được?","a":["Tất cả","Một nửa","Một phần mười"],"ok":1,"why":"“It notes half of all cases of hearing loss can be avoided.”","s":17}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.59,9.2],[9.67,11.47]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"One ^billion [^teenagers] and ^young ^adults around the ^world [^risk] ^losing their [^hearing]|by [^listening] to ^loud ^music.","t":[[13.11,20.87],[21.42,23.75]],"vi":"Một tỉ thiếu niên và người trẻ trên thế giới có nguy cơ mất thính lực vì nghe nhạc to.","tag":"Cách đọc lạ","why":"<b>billion</b>: đọc “BIL-yən”."},{"x":"This is ^according to the @WHO,|the [^World] [^Health] @Organization.","t":[[25.13,28.1],[28.84,30.9]],"vi":"Đó là theo WHO, Tổ chức Y tế Thế giới.","tag":"Âm yếu","why":"<b>to the</b>: cả cụm không nhấn; <b>to</b> chỉ còn “tə”."},{"x":"The [^damage] ^people are [^doing] cannot be ^reversed,|or ^fixed.","t":[[32.55,36.45],[36.89,37.87]],"vi":"Tổn hại họ tự gây ra không thể đảo ngược hay chữa được.","tag":"Can / cannot","why":"<b>cannot</b> được nhấn rõ; còn <b>can</b> khẳng định chỉ lướt “kən”. Dựa vào độ nhấn để phân biệt."},{"x":"Many ^people [^like] to ^listen to ^loud ^music,|[^especially] ^rock and ^roll.","t":[[39.28,42.05],[42.71,44.68]],"vi":"Nhiều người thích nghe nhạc to, nhất là rock and roll.","tag":"Chữ câm","why":"<b>listen</b>: chữ t câm: “LIS-ən”."},{"x":"But [^really] ^loud [^music] can have a ^serious [^effect] on your ^hearing.","t":[[46.09,51.31]],"vi":"Nhưng nhạc quá to có thể ảnh hưởng nghiêm trọng đến thính giác.","tag":"Can / cannot","why":"<b>can have</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>have</b>."},{"x":"Dr. @Shelley @Chadha|is a [^specialist] on [^hearing] [^damage] for the @WHO.","t":[[52.76,53.93],[54.21,58.32]],"vi":"Bác sĩ Shelley Chadha là chuyên gia về tổn thương thính giác của WHO.","tag":"Nối âm","why":"<b>is a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Dr. @Chadha says|that the ^cells we [^use] to [^hear,]|^called ^sensory [^cells,]|can be ^permanently ^damaged by ^loud [^sounds.]","t":[[59.75,60.96],[61.33,63.48],[64.03,65.85],[66.42,70.12]],"vi":"Bác sĩ Chadha nói các tế bào ta dùng để nghe, gọi là tế bào cảm giác, có thể bị âm thanh lớn làm hỏng vĩnh viễn.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Studies in ^middle-and ^high-income ^countries|[^show] ^nearly 50 [^percent] of ^teenagers and ^young|[^adults] ^aged 12|to 35 [^years]|^listen to ^unsafe ^levels of [^sound.]","t":[[71.4,75.07],[75.51,80.25],[80.69,81.71],[81.97,83.43],[83.99,87.1]],"vi":"Nghiên cứu ở các nước thu nhập trung bình và cao cho thấy gần 50 phần trăm người từ 12 đến 35 tuổi nghe âm thanh ở mức không an toàn.","tag":"Âm cuối","why":"<b>adults</b>: cụm phụ âm cuối -lts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"They are ^listening on their [^personal] [^audio] ^devices|as ^well as at [^concerts,]|[^nightclubs] and other ^entertainment ^places.","t":[[88.68,91.89],[92.46,94.78],[95.29,99.03]],"vi":"Họ nghe bằng thiết bị cá nhân cũng như ở buổi hòa nhạc, hộp đêm và nơi giải trí khác.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"The @WHO says|there are many [^kinds] of ^unsafe ^levels of [^sound,]|[^depending] on how [^loud] the ^sound is and how ^long you [^listen] to it.","t":[[100.58,102.32],[102.72,106.62],[107.37,112.8]],"vi":"WHO nói có nhiều mức âm thanh không an toàn, tùy âm thanh to cỡ nào và nghe bao lâu.","tag":"Âm cuối","why":"<b>kinds</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Unsafe can [^mean] ^noise ^levels of 85 ^decibels|for [^eight] [^hours] a ^day|or ^100 ^decibels for just|15 [^minutes.]","t":[[114.45,118.61],[118.99,120.44],[121.19,123.8],[124.09,125.1]],"vi":"Không an toàn có thể là 85 decibel trong tám giờ mỗi ngày, hoặc 100 decibel chỉ trong 15 phút.","tag":"Chữ câm","why":"<b>eight</b>: gh câm /eɪt/."},{"x":"Dr. @Chadha says when the ^intensity of ^sound [^increases] by [^three] ^decibels,|^safe [^listening] ^time ^goes down by [^half.]","t":[[126.49,132.21],[132.92,136.64]],"vi":"Bác sĩ Chadha nói khi cường độ âm tăng ba decibel, thời gian nghe an toàn giảm một nửa.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"She [^adds] that ^people can ^protect ^themselves from ^unsafe [^sound] ^levels|by ^wearing ^earplugs during [^concerts.]","t":[[138.03,142.89],[143.3,145.97]],"vi":"Bà nói thêm có thể tự bảo vệ bằng cách đeo nút tai khi đi nghe hòa nhạc.","tag":"Can / cannot","why":"<b>can protect</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>protect</b>."},{"x":"Another [^common] ^sense ^suggestion|is to ^turn down the [^volume] on your ^personal ^audio [^devices.]","t":[[147.44,149.67],[150.11,154.65]],"vi":"Một lời khuyên dễ hiểu khác là vặn nhỏ âm lượng trên thiết bị cá nhân.","tag":"Nối âm","why":"<b>suggestion is</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"The @WHO|also ^advises [^young] ^people|to [^limit] [^use] of such ^devices|to less than one ^hour a [^day.]","t":[[156.16,157.4],[157.78,159.65],[160.0,162.31],[162.85,165.17]],"vi":"WHO cũng khuyên người trẻ dùng các thiết bị này dưới một giờ mỗi ngày.","tag":"Âm yếu","why":"<b>use of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"The @U.N. [^agency] ^estimates|^360 ^million ^people|[^suffer] from ^hearing ^loss [^linked] to many ^causes.","t":[[166.54,168.89],[169.21,171.37],[171.74,175.5]],"vi":"Cơ quan Liên Hợp Quốc này ước tính 360 triệu người bị mất thính lực do nhiều nguyên nhân.","tag":"Đuôi -ed","why":"<b>linked</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"It [^notes] ^half of all ^cases of [^hearing] [^loss] can be ^avoided.","t":[[176.98,181.89]],"vi":"Họ lưu ý một nửa số ca mất thính lực có thể tránh được.","tag":"Chữ câm","why":"<b>half</b>: chữ l câm /hæf/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan|@Evans.","t":[[183.63,185.82],[186.41,187.67],[188.05,190.56]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["hearing","/ˈhɪrɪŋ/","thính giác",1],["loud","/laʊd/","to, ồn",1],["damaged","/ˈdæmɪdʒd/","bị hỏng",7],["unsafe","/ʌnˈseɪf/","không an toàn",8],["concerts","/ˈkɑːnsərts/","buổi hòa nhạc",9],["earplugs","/ˈɪrplʌɡz/","nút tai",13],["turn down","/ˌtɜːrn ˈdaʊn/","vặn nhỏ",14],["avoided","/əˈvɔɪdɪd/","tránh được",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

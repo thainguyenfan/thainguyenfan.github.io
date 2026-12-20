@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Motor-Free Device Reduces Stress from Walking · Nghe chép tin tức 15</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Motor-Free Device Reduces Stress from Walking. Khung cổ chân không cần pin giúp đi bộ nhẹ hơn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 15 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Motor-Free Device Reduces Stress from Walking</h1>
+    <p class="sub">Khung cổ chân không cần pin giúp đi bộ nhẹ hơn.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The device connects to… and makes…</li><li>It does not need…, so…</li><li>This invention can help people who…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-14-more-u-s-students-choose-college-in-another-country.html">← Bài 14</a><a href="bai-16-will-robots-run-as-fast-as-cheetahs.html">Bài 16: <span lang="en">Will Robots Run as Fast as Cheetahs?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2760161.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2760161","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/05/4/49/49a61b31-d3ed-4285-b1fc-d4cf8c19bf27_mobile.mp4","gain":1.29,"parts":[[0,10],[11,20]],"gist":[{"q":"Thiết bị này có gì đặc biệt?","a":["Không cần điện","Phải đeo cả hai tay","Rất đắt tiền"],"ok":0,"why":"“Mr. Sawicki says the unpowered device reduces the amount of energy required for walking by as much as seven percent.”","s":15},{"q":"Cổ chân và bắp chân giống gì?","a":["Lò xo nối với bộ ly hợp","Bánh xe","Động cơ điện"],"ok":0,"why":"“They found that our ankles and calves perform motions similar to a spring joined to a clutch.”","s":9},{"q":"Thiết bị chủ yếu dành cho ai?","a":["Người đi làm xa","Người hồi phục sau mổ hoặc đột quỵ","Vận động viên"],"ok":1,"why":"“He says the device is mainly meant for people recovering from an operation or a stroke.”","s":19}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.51,8.97],[9.37,11.29]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Electronic [^devices] that ^help ^people ^walk|were [^once] ^thought to be ^difficult to [^design.]","t":[[12.58,15.91],[16.47,19.51]],"vi":"Thiết bị điện tử giúp người ta đi lại từng được cho là khó thiết kế.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"Until ^recently,|such a [^device] [^required] ^electricity|from an ^external [^power] ^supply.","t":[[20.74,22.0],[22.51,25.42],[25.87,28.38]],"vi":"Cho tới gần đây, thiết bị như vậy vẫn cần điện từ nguồn bên ngoài.","tag":"Đuôi -ed","why":"<b>required</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Now [^scientists] have ^built a ^small,|^wearable [^addition]|to ^normal ^shoes.","t":[[29.74,32.98],[33.24,34.48],[34.97,36.27]],"vi":"Nay các nhà khoa học đã làm ra một bộ phận nhỏ gắn thêm vào giày thường.","tag":"Chữ câm","why":"<b>scientists</b>: chữ c câm: “SAI-ən-tists”."},{"x":"Their [^new] ^invention ^eases the ^load on ^muscles in the [^leg]|and [^makes] ^walking ^easier.","t":[[37.39,41.81],[42.44,44.81]],"vi":"Phát minh mới làm giảm tải cho cơ chân và giúp đi bộ dễ hơn.","tag":"Nuốt âm","why":"<b>and makes</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Steven @Collins and @Greg @Sawicki|are [^biomedical] [^engineers.]","t":[[46.21,48.93],[49.3,51.34]],"vi":"Steven Collins và Greg Sawicki là kỹ sư y sinh.","tag":"Trọng âm","why":"<b>engineers</b>: nhấn âm cuối: en-jə-<b>NEERZ</b>."},{"x":"^Steven @Collins [^works] with @Carnegie @Mellon [^University]|in @Pennsylvania.","t":[[52.33,56.42],[56.83,57.83]],"vi":"Steven Collins làm việc tại Đại học Carnegie Mellon ở Pennsylvania.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"@Greg @Sawicki|is with [^North] @Carolina @State [^University.]","t":[[59.18,60.35],[60.8,64.09]],"vi":"Greg Sawicki làm việc tại Đại học Bang Bắc Carolina.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"They both [^studied] how ^human [^beings] ^walk.","t":[[65.46,68.93]],"vi":"Cả hai nghiên cứu cách con người đi bộ.","tag":"Âm cuối","why":"<b>beings</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"They [^found] that our ^ankles and ^calves|[^perform] ^motions ^similar to a [^spring]|^joined to a [^clutch.]","t":[[70.27,73.79],[74.14,77.59],[77.95,79.4]],"vi":"Họ thấy cổ chân và bắp chân ta chuyển động giống như một lò xo nối với bộ ly hợp.","tag":"Âm yếu","why":"<b>to a</b>: cả cụm không nhấn; <b>to</b> chỉ còn “tə”."},{"x":"In an [^automobile,]|a ^clutch is ^used to [^connect] and ^disconnect a ^driving|or [^driven] [^part] of an ^engine.","t":[[80.71,81.95],[82.48,87.18],[87.45,89.49]],"vi":"Trong ô tô, bộ ly hợp dùng để nối và ngắt bộ phận truyền động của động cơ.","tag":"Âm yếu","why":"<b>part of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"The [^researchers] ^found that those ^human ^body [^parts] are ^able to both [^store]|and ^release ^energy,|just ^like a [^spring.]","t":[[90.99,97.17],[97.61,99.34],[99.99,101.33]],"vi":"Các nhà nghiên cứu thấy những bộ phận cơ thể đó vừa tích trữ vừa giải phóng được năng lượng, hệt như lò xo.","tag":"Nuốt âm","why":"<b>just like</b>: t trong <b>just</b> thường biến mất trước phụ âm."},{"x":"Mr. @Sawicki says|they [^designed] a ^mechanical ^device that [^performs] a [^kind] of ^energy ^’give-and-take’|^outside the [^body.]","t":[[102.86,104.32],[104.8,111.59],[112.28,113.73]],"vi":"Ông Sawicki nói họ thiết kế một thiết bị cơ học thực hiện kiểu “cho và nhận” năng lượng ở bên ngoài cơ thể.","tag":"Đuôi -ed","why":"<b>designed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"Their ^new ^ankle [^exoskeleton] [^device]|is ^made of ^carbon ^fiber and [^metal.]","t":[[115.49,118.77],[119.15,122.47]],"vi":"Khung cổ chân mới của họ làm bằng sợi cacbon và kim loại.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"It ^connects to [^ordinary] ^shoes|and [^takes] over ^part of the ^work of [^walking.]","t":[[123.78,126.37],[126.82,130.4]],"vi":"Nó gắn vào giày thường và gánh bớt một phần công việc khi đi.","tag":"Chữ câm","why":"<b>walking</b>: chữ l câm."},{"x":"Mr. @Sawicki says|the ^unpowered ^device [^reduces] the ^amount of ^energy ^required for [^walking]|by as much as [^seven] ^percent.","t":[[131.74,133.11],[133.55,139.39],[139.98,142.66]],"vi":"Ông Sawicki nói thiết bị không dùng điện này giảm tới bảy phần trăm năng lượng cần để đi bộ.","tag":"Trọng âm","why":"<b>energy</b>: <b>EN</b>-ər-ji."},{"x":"Mr. @Sawicki says|it [^takes] only a few ^minutes for [^someone] to ^get [^used] to the ^ankle|[^exoskeleton.]","t":[[144.18,145.4],[145.83,151.35],[151.66,152.64]],"vi":"Ông Sawicki nói chỉ mất vài phút là quen với khung cổ chân.","tag":"Nối âm","why":"<b>says it</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^unpowered ^ankle ^exoskeleton|can [^help] [^people] ^walk ^farther.","t":[[154.08,156.73],[157.1,159.46]],"vi":"Khung cổ chân không dùng điện có thể giúp người ta đi xa hơn.","tag":"Can / cannot","why":"<b>can help</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>help</b>."},{"x":"It also can [^restore] ^normal [^movement]|for ^individuals who|have ^trouble [^walking.]","t":[[160.75,163.86],[164.15,165.43],[165.76,167.61]],"vi":"Nó cũng giúp người gặp khó khăn khi đi lấy lại cử động bình thường.","tag":"Can / cannot","why":"<b>can restore</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>restore</b>."},{"x":"He says the [^device] is ^mainly [^meant] for ^people [^recovering] from an ^operation or a ^stroke.","t":[[168.95,176.52]],"vi":"Ông nói thiết bị chủ yếu dành cho người đang hồi phục sau phẫu thuật hoặc đột quỵ.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[178.21,180.38],[180.79,182.07]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["design","/dɪˈzaɪn/","thiết kế",1],["required","/rɪˈkwaɪərd/","cần, đòi hỏi",2],["wearable","/ˈwerəbl/","mặc, đeo được",3],["muscles","/ˈmʌslz/","cơ bắp",4],["ankles","/ˈæŋklz/","cổ chân",9],["spring","/sprɪŋ/","lò xo",9],["release","/rɪˈliːs/","giải phóng",11],["reduces","/rɪˈduːsɪz/","làm giảm",15],["get used to","/ˌɡet ˈjuːst tuː/","quen với",16],["stroke","/stroʊk/","đột quỵ",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

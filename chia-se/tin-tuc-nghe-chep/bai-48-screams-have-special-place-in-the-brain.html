@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Screams Have Special Place in the Brain · Nghe chép tin tức 48</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Screams Have Special Place in the Brain. Vì sao tiếng hét làm ta sợ ngay lập tức?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 48 · Khoa học · A2–B1 · 3 phút</p>
+    <h1 lang="en">Screams Have Special Place in the Brain</h1>
+    <p class="sub">Vì sao tiếng hét làm ta sợ ngay lập tức?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>When people hear a scream, they…</li><li>Screams are different from normal speech because…</li><li>A sound that makes me feel afraid is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-47-chess-rules-at-a-school-in-brooklyn.html">← Bài 47</a><a href="bai-49-american-farmers-raise-alpacas-for-fun-and-profit.html">Bài 49: <span lang="en">American Farmers Raise Alpacas for Fun and Profit</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2926513.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 8/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2926513","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/08/a/a9/a967439e-b0c3-459e-b316-50cc62445776_mobile.mp4","gain":1.38,"parts":[[0,10],[11,21]],"gist":[{"q":"Người khắp thế giới nghe thấy gì trong tiếng hét?","a":["Nỗi sợ","Cơn giận","Niềm vui"],"ok":0,"why":"“People of all cultures and languages hear the same thing in a scream: fear.”","s":5},{"q":"Tiếng hét khác lời nói thường ở điểm nào?","a":["Đổi âm lượng rất nhanh","Luôn ngắn hơn","Luôn trầm hơn"],"ok":0,"why":"“Screams, however, change in volume very quickly and very widely -- from 30 Hertz up to 150 Hertz.”","s":15},{"q":"Hạch hạnh nhân phản ứng với gì?","a":["Nỗi sợ","Cơn đói","Ánh sáng"],"ok":0,"why":"“The amygdala is an area deep in the brain that answers to fear.”","s":19}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.58,9.21],[9.68,11.36]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"When ^people [^hear] a ^scream|they ^usually [^respond] ^quickly.","t":[[13.02,15.33],[15.85,18.51]],"vi":"Khi nghe tiếng hét, người ta thường phản ứng nhanh.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"But why are [^screams] so ^useful in ^warning us of [^danger?]","t":[[19.92,25.35]],"vi":"Nhưng vì sao tiếng hét lại hữu ích để cảnh báo nguy hiểm?","tag":"Âm cuối","why":"<b>screams</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^New [^research] ^helps to [^explain] why ^screaming|is ^disturbing...","t":[[26.98,30.99],[31.45,32.62]],"vi":"Nghiên cứu mới giúp giải thích vì sao tiếng hét gây khó chịu…","tag":"Trọng âm","why":"<b>research</b>: có hai cách nhấn: <b>REE</b>-surch hoặc ri-<b>SURCH</b>."},{"x":"and [^useful.]","t":[[33.44,34.44]],"vi":"và hữu ích.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"^People of all [^cultures] and ^languages|[^hear] the same ^thing in a [^scream:] ^fear.","t":[[36.26,39.23],[39.63,43.39]],"vi":"Người thuộc mọi nền văn hóa và ngôn ngữ nghe thấy cùng một điều trong tiếng hét: nỗi sợ.","tag":"Nuốt âm","why":"<b>and languages</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^David @Poeppel is a ^neuroscientist|at [^New] ^York [^University.]","t":[[44.98,47.44],[47.72,49.39]],"vi":"David Poeppel là nhà khoa học thần kinh tại Đại học New York.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"He [^wondered] why ^screams are [^recognized] in the same ^way by ^people|all around the [^world.]","t":[[51.07,56.29],[56.91,58.5]],"vi":"Ông tự hỏi vì sao người khắp thế giới nhận ra tiếng hét theo cùng một cách.","tag":"Nối âm","why":"<b>screams are</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"He and his [^colleagues] ^recorded ^screams from ^movies|and from [^volunteers.]","t":[[60.13,64.24],[64.67,66.53]],"vi":"Ông và đồng nghiệp thu tiếng hét từ phim và từ các tình nguyện viên.","tag":"Âm yếu","why":"<b>and his</b>: cả cụm không nhấn; <b>and</b> chỉ còn “ən”."},{"x":"The [^scientists,] ^however,|did not ^measure the [^screams]|only for [^loudness] or ^sound.","t":[[67.99,69.69],[70.15,72.13],[72.5,75.42]],"vi":"Tuy nhiên, các nhà khoa học không chỉ đo độ to hay âm thanh của tiếng hét.","tag":"Chữ câm","why":"<b>scientists</b>: chữ c câm: “SAI-ən-tists”."},{"x":"^Instead, they [^measured]|how ^quickly the ^sounds in the [^scream]|[^changed] in ^volume.","t":[[76.71,78.72],[79.03,81.82],[82.37,84.03]],"vi":"Thay vào đó, họ đo âm thanh trong tiếng hét đổi âm lượng nhanh đến mức nào.","tag":"Đuôi -ed","why":"<b>changed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The [^researchers] ^found|that [^screams] are ^different|from other ^kinds of ^sounds we [^hear.]","t":[[85.88,87.38],[87.63,89.5],[89.94,92.44]],"vi":"Họ thấy tiếng hét khác với các loại âm thanh khác ta nghe.","tag":"Cách đọc lạ","why":"<b>hear</b>: nghe y hệt <b>here</b>."},{"x":"^Sounds are [^described] in ^terms of their [^frequency.]","t":[[94.33,99.01]],"vi":"Âm thanh được mô tả bằng tần số.","tag":"Âm yếu","why":"<b>of their</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"^Frequency is [^measured] in ^hertz.","t":[[100.59,103.52]],"vi":"Tần số đo bằng héc (Hz).","tag":"Nối âm","why":"<b>measured in</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Normal ^speech [^changes] in ^volume|at a [^low] ^rate|-about 4 to 5 @Hertz or [^cycles] [^per] ^second.","t":[[105.15,107.79],[108.26,109.31],[110.04,114.53]],"vi":"Lời nói bình thường đổi âm lượng chậm, khoảng 4 đến 5 héc, tức số chu kỳ mỗi giây.","tag":"T kiểu Mỹ","why":"<b>at a</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"^Screams, [^however,]|[^change] in ^volume very [^quickly]|and very ^widely|-- from 30 @Hertz up to ^150 @Hertz.","t":[[116.13,117.58],[117.99,120.32],[120.77,122.36],[123.36,127.26]],"vi":"Còn tiếng hét đổi âm lượng rất nhanh và rất rộng, từ 30 đến 150 héc.","tag":"Nối âm","why":"<b>Hertz up</b>: nối phụ âm cuối “z” sang nguyên âm sau, nghe liền như một từ."},{"x":"When the [^volume] of a ^sound ^changes that [^quickly,]|it has a ^quality [^called] ^“roughness.”","t":[[129.02,132.4],[133.37,136.41]],"vi":"Khi âm lượng đổi nhanh như vậy, âm thanh có một đặc tính gọi là “độ gắt”.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The more [^roughness] a [^sound] has,|the more ^worrying it is.","t":[[137.78,140.27],[140.85,142.68]],"vi":"Âm thanh càng gắt thì càng gây lo lắng.","tag":"T kiểu Mỹ","why":"<b>it is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The ^researchers [^found] that the ^greater ^“roughness” of a [^sound,]|the more it [^activates] the ^amygdala.","t":[[144.18,148.67],[149.38,151.89]],"vi":"Họ thấy âm thanh càng “gắt” thì càng kích hoạt hạch hạnh nhân.","tag":"Trọng âm","why":"<b>researchers</b>: thường là <b>REE</b>-sər-chərz hoặc ri-<b>SUR</b>-chərz."},{"x":"The [^amygdala] is an ^area ^deep in the [^brain]|that ^answers to [^fear.]","t":[[153.36,157.07],[157.62,159.52]],"vi":"Hạch hạnh nhân là vùng nằm sâu trong não, phản ứng với nỗi sợ.","tag":"Âm cuối","why":"<b>answers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Screams, it [^turns] out,|are a [^direct] ^link|to the ^part of our [^brain]|that ^tells us if we should be [^afraid,] or not.","t":[[161.08,162.79],[163.38,164.63],[165.09,166.45],[166.85,170.4]],"vi":"Hóa ra, tiếng hét nối thẳng tới phần não cho ta biết có nên sợ hay không.","tag":"Chữ câm","why":"<b>should</b>: chữ l câm /ʃʊd/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[172.09,174.33],[174.89,176.05]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["scream","/skriːm/","tiếng hét",1],["respond","/rɪˈspɑːnd/","phản ứng",1],["danger","/ˈdeɪndʒər/","nguy hiểm",2],["disturbing","/dɪˈstɜːrbɪŋ/","gây khó chịu",3],["fear","/fɪr/","nỗi sợ",5],["loudness","/ˈlaʊdnəs/","độ to",9],["volume","/ˈvɑːljuːm/","âm lượng",10],["link","/lɪŋk/","mối liên kết",20]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Mobile App Preserves African Folktales · Nghe chép tin tức 41</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Mobile App Preserves African Folktales. Ứng dụng kể chuyện cổ tích châu Phi cho trẻ em.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 41 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Mobile App Preserves African Folktales</h1>
+    <p class="sub">Ứng dụng kể chuyện cổ tích châu Phi cho trẻ em.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The app tells… and teaches…</li><li>She wanted to preserve…</li><li>A folk story I remember from my childhood is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-40-students-in-cambodia-want-to-learn-english.html">← Bài 40</a><a href="bai-42-flying-robots-are-coming-to-u-s-universities.html">Bài 42: <span lang="en">Flying Robots Are Coming to U.S. Universities</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2662313.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 3/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2662313","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/02/7/76/76ed02ed-67b3-474e-86b3-3ff8103dcefb_mobile.mp4","gain":1.27,"parts":[[0,10],[11,20]],"gist":[{"q":"Vì sao chị Kperrun làm ứng dụng?","a":["Để dạy toán","Để bán quần áo","Để gìn giữ chuyện dân gian"],"ok":2,"why":"“This has led one Nigerian woman to create a mobile phone application, or app, as a way to preserve African folk stories.”","s":3},{"q":"Ai là giọng kể trong ứng dụng?","a":["Chồng chị","Một diễn viên","“Dì Liz”"],"ok":2,"why":"“The voice of “Aunt Liz” narrates the story, while a full-screen animation, or moving graphic picture, appears.”","s":9},{"q":"Khó khăn lớn nhất là gì?","a":["Ít trẻ em thích","Tiền","Thiếu truyện"],"ok":1,"why":"“Funding for the app has been a major challenge.”","s":16}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Technology] ^Report.","t":[[6.57,11.68]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"For [^hundreds] of ^years, @Africans have ^preserved their ^history|through [^storytelling.]","t":[[12.55,17.87],[18.27,19.54]],"vi":"Hàng trăm năm qua, người châu Phi gìn giữ lịch sử của mình bằng cách kể chuyện.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"But, some @Africans ^worry|that [^oral] ^traditions will be [^lost]|to ^Internet [^connections]|and ^social ^media.","t":[[20.54,23.17],[23.51,26.43],[26.79,28.39],[28.85,30.64]],"vi":"Nhưng một số người lo truyền thống truyền miệng sẽ mất đi vì Internet và mạng xã hội.","tag":"Nuốt âm","why":"<b>and social</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"This has [^led] one @Nigerian ^woman|to ^create a ^mobile [^phone] [^application,] or ^app,|as a ^way to [^preserve] ^African ^folk [^stories.]","t":[[31.76,35.14],[35.56,40.0],[40.41,44.12]],"vi":"Điều này khiến một phụ nữ Nigeria tạo ra ứng dụng di động để gìn giữ chuyện dân gian châu Phi.","tag":"Âm yếu","why":"<b>as a</b>: cả cụm không nhấn; <b>as</b> chỉ còn “əz”."},{"x":"^Elizabeth @Kperrun is a ^businesswoman|and [^fashion] [^designer.]","t":[[45.38,48.38],[48.75,50.45]],"vi":"Elizabeth Kperrun là nữ doanh nhân và nhà thiết kế thời trang.","tag":"Nuốt âm","why":"<b>and fashion</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"She ^calls her [^mobile] ^app|@AfroTalez.","t":[[51.33,53.28],[53.58,54.8]],"vi":"Chị đặt tên ứng dụng là AfroTalez.","tag":"Âm cuối","why":"<b>calls</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The @AfroTalez ^app|^tells ^children’s [^stories] that [^teach] ^moral ^lessons.","t":[[55.99,57.97],[58.46,62.95]],"vi":"Ứng dụng AfroTalez kể chuyện thiếu nhi dạy những bài học đạo đức.","tag":"Âm cuối","why":"<b>tells</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Ms. @Kperrun says she ^wanted to [^create] the [^app]|to ^preserve some of the [^stories] ^told to her when she was a [^child]|in @Nigeria.","t":[[64.07,68.4],[68.84,75.03],[75.43,76.62]],"vi":"Chị Kperrun nói chị muốn làm ứng dụng để giữ lại vài câu chuyện chị được nghe hồi nhỏ ở Nigeria.","tag":"Đuôi -ed","why":"<b>wanted</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"@Afro @Talez is [^designed] for ^children [^ages] ^two to 10.","t":[[77.86,83.29]],"vi":"AfroTalez dành cho trẻ từ hai đến 10 tuổi.","tag":"Chữ câm","why":"<b>designed</b>: chữ g câm: “di-ZAIND”."},{"x":"The [^voice] of @“Aunt @Liz” ^narrates the ^story,|while a ^full-screen [^animation,]|or ^moving [^graphic] ^picture, [^appears.]","t":[[84.3,88.35],[88.91,91.37],[91.72,94.76]],"vi":"Giọng “Dì Liz” kể chuyện trong khi hình hoạt họa hiện ra đầy màn hình.","tag":"Nối âm","why":"<b>voice of</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>of</b>."},{"x":"An [^arrow] ^signals when it is ^time to [^move] on.","t":[[96.15,99.96]],"vi":"Một mũi tên báo khi đến lúc sang trang.","tag":"T kiểu Mỹ","why":"<b>it is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"There are also [^quizzes] on ^object [^recognition] and ^counting ^throughout.","t":[[100.96,106.79]],"vi":"Xuyên suốt còn có câu đố nhận biết đồ vật và tập đếm.","tag":"Nuốt âm","why":"<b>and counting</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"@Kperrun [^writes] and ^reads the ^stories.","t":[[107.89,111.27]],"vi":"Kperrun tự viết và đọc truyện.","tag":"Nối âm","why":"<b>writes and</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Her ^business [^partner] and [^husband] @Idamiebi @Ilamina-Eremie|does the ^animation.","t":[[112.33,117.12],[117.47,119.06]],"vi":"Chồng và cũng là cộng sự của chị, Idamiebi Ilamina-Eremie, làm phần hoạt hình.","tag":"Chữ câm","why":"<b>business</b>: chỉ hai âm tiết: “BIZ-nis”."},{"x":"@AfroTalez is ^available for @Android [^users]|and can be [^downloaded] for [^free]|in the @Google @Play ^store.","t":[[120.21,124.64],[125.11,128.16],[128.56,131.14]],"vi":"AfroTalez có cho Android và tải miễn phí trên Google Play.","tag":"Trọng âm","why":"<b>available</b>: ə-<b>VAY</b>-lə-bəl."},{"x":"So [^far,] @Afro @Talez has more than ^50,000 [^users.]","t":[[132.35,137.68]],"vi":"Đến nay AfroTalez có hơn 50.000 người dùng.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"^Funding for the [^app] has been a ^major [^challenge.]","t":[[138.91,142.81]],"vi":"Tìm tiền cho ứng dụng là một thử thách lớn.","tag":"Âm yếu","why":"<b>has been</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"Ms. @Kperrun ^hopes to [^use] a [^crowdfunding] ^campaign|to ^help [^pay] for the [^next] ^version of @AfroTalez to be|^released in [^February.]","t":[[144.21,148.62],[149.03,152.98],[153.41,155.49]],"vi":"Chị Kperrun hy vọng gây quỹ cộng đồng để làm phiên bản tiếp theo, ra mắt vào tháng 2.","tag":"Đuôi -ed","why":"<b>released</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"Ms. @Kperrun says [^technology]|does not have to [^destroy] or ^replace [^traditions.]","t":[[156.73,159.55],[159.87,164.1]],"vi":"Chị Kperrun nói công nghệ không nhất thiết phá hủy hay thay thế truyền thống.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"She says her ^goal|is to [^combine] both ^new ^technology|and [^old] ^traditions|to ^keep [^African] ^culture [^alive.]","t":[[165.34,166.99],[167.42,170.52],[170.91,172.68],[173.23,175.98]],"vi":"Chị nói mục tiêu là kết hợp công nghệ mới với truyền thống cũ để văn hóa châu Phi sống mãi.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"For @VOA [^Learning] [^English,] I’m @Alex @Villarreal.","t":[[177.04,180.96]],"vi":"Tường thuật cho VOA Learning English, tôi là Alex Villarreal.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["preserved","/prɪˈzɜːrvd/","gìn giữ",1],["oral","/ˈɔːrəl/","truyền miệng",2],["worry","/ˈwɜːri/","lo lắng",2],["moral lessons","/ˌmɔːrəl ˈlesnz/","bài học đạo đức",6],["quizzes","/ˈkwɪzɪz/","câu đố",11],["downloaded","/ˌdaʊnˈloʊdɪd/","được tải xuống",14],["challenge","/ˈtʃælɪndʒ/","thử thách",16],["combine","/kəmˈbaɪn/","kết hợp",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

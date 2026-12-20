@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Oysters Return to New York’s Great South Bay · Nghe chép tin tức 54</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Oysters Return to New York’s Great South Bay. Hàu Blue Point trở lại vịnh sau bão Sandy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 54 · Thiên nhiên · A2–B1 · 3 phút</p>
+    <h1 lang="en">Oysters Return to New York’s Great South Bay</h1>
+    <p class="sub">Hàu Blue Point trở lại vịnh sau bão Sandy.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The oysters almost disappeared because…</li><li>Oysters are good for the water because…</li><li>A seafood I like is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-53-has-a-ninth-planet-been-discovered-in-our-solar-system.html">← Bài 53</a><a href="bai-55-how-fast-can-a-camera-take-pictures.html">Bài 55: <span lang="en">How Fast Can a Camera Take Pictures?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=Y4xjsRATx8A" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/2869440.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 7/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2869440","yt":"Y4xjsRATx8A","audio":"https://voa-video.voanews.eu/pangeavideo/2015/07/7/79/79c51136-5be5-4b30-af48-40a8775b84b8_mobile.mp4","gain":1.27,"parts":[[0,10],[11,21]],"gist":[{"q":"Điều gì phá hủy các bãi hàu?","a":["Cơn bão Sandy","Động đất","Cá mập"],"ok":0,"why":"“When the huge ocean storm called Sandy hit Long Island in 2013 it destroyed the Blue Point oyster beds.”","s":4},{"q":"Hàu cần bao lâu để bán được?","a":["23 tháng","18 tháng","Sáu tuần"],"ok":1,"why":"“In 18 months, these oysters will be ready for market.”","s":14},{"q":"Vì sao hàu tốt cho nước?","a":["Chúng ăn rác","Chúng lọc nước","Chúng làm nước ấm"],"ok":1,"why":"“Each oyster filters more than 150 liters of water a day, removing algae and nitrogen.”","s":20}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Science] ^Report.","t":[[6.46,8.95],[9.19,11.43]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The @Blue @Point [^oyster]|is ^returning to the @Great [^South] @Bay of ^New [^York]|after [^almost] ^disappearing|from the [^world] ^marketplace.","t":[[12.41,13.92],[14.33,17.98],[18.87,20.82],[21.09,22.83]],"vi":"Hàu Blue Point đang trở lại vịnh Great South Bay của New York sau khi gần như biến mất khỏi thị trường thế giới.","tag":"Nuốt âm","why":"<b>world marketplace</b>: d cuối của <b>world</b> rất nhẹ, có khi mất hẳn."},{"x":"^Over-harvesting,|^pollution and @Hurricane @Sandy|had [^severely] [^damaged]|the @Blue @Point ^oyster [^business.]","t":[[24.15,26.32],[26.82,28.53],[28.95,30.85],[31.23,33.42]],"vi":"Khai thác quá mức, ô nhiễm và bão Sandy đã gây hại nặng cho nghề nuôi hàu Blue Point.","tag":"Đuôi -ed","why":"<b>damaged</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Now, the [^population] is ^growing|on the [^coast] of @Long @Island,|about ^100 [^kilometers] from ^New [^York] ^City.","t":[[34.72,37.59],[37.91,39.78],[40.78,44.16]],"vi":"Giờ số hàu đang tăng ở bờ biển Long Island, cách thành phố New York khoảng 100 kilômét.","tag":"T kiểu Mỹ","why":"<b>City</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"When the [^huge] ^ocean [^storm] ^called @Sandy|[^hit] @Long @Island|in ^2013|it ^destroyed the @Blue @Point [^oyster] ^beds.","t":[[45.73,48.78],[49.25,50.23],[50.55,51.97],[52.44,56.09]],"vi":"Khi cơn bão biển khổng lồ Sandy đổ vào Long Island năm 2013, nó phá hủy các bãi hàu Blue Point.","tag":"Cách đọc lạ","why":"<b>ocean</b>: đọc “OH-shən”."},{"x":"^John @Cochrane is a [^councilman] in the @Town of @Islip.","t":[[57.66,61.12]],"vi":"John Cochrane là ủy viên hội đồng thị trấn Islip.","tag":"Nối âm","why":"<b>is a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"He [^helped] ^pass a ^measure|to [^rent] ^1,200 ^hectares|of the @Great [^South] @Bay|to [^shellfish] ^businesses.","t":[[62.39,64.04],[64.32,67.47],[68.07,69.68],[70.13,71.83]],"vi":"Ông giúp thông qua quy định cho doanh nghiệp thủy sản có vỏ thuê 1.200 hecta vịnh Great South Bay.","tag":"Chữ câm","why":"<b>businesses</b>: ba âm tiết: “BIZ-nis-iz”."},{"x":"^Twenty-three [^local] ^fishermen,|^including the @Cochrane [^family,]|have ^signed up so [^far.]","t":[[73.03,75.17],[75.73,77.93],[78.42,79.86]],"vi":"Đến nay 23 ngư dân địa phương đã đăng ký, trong đó có gia đình Cochrane.","tag":"Cách đọc lạ","why":"<b>three</b>: dễ nhầm với <b>tree</b>: đặt lưỡi giữa răng cho âm th."},{"x":"The @Great @Atlantic @Shellfish @Farms [^company]|will be a [^major] [^part]|of ^re-growing the ^oyster [^population]|in the @Great ^South @Bay.","t":[[81.3,84.68],[85.42,87.14],[87.56,90.88],[91.34,93.27]],"vi":"Công ty Great Atlantic Shellfish Farms sẽ giữ vai trò lớn trong việc gây lại đàn hàu ở vịnh.","tag":"Trọng âm","why":"<b>company</b>: <b>KUM</b>-pə-ni."},{"x":"^Marty @Byrnes is an ^aquaculturist with the [^company.]","t":[[95.11,99.06]],"vi":"Marty Byrnes là chuyên viên nuôi thủy sản của công ty.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"He is [^responsible] for ^getting ^adult [^oysters] to ^spawn,|^lay ^eggs and [^produce] ^larvae|that ^turn into [^millions] of ^oysters.","t":[[99.99,104.75],[105.26,107.86],[108.41,111.19]],"vi":"Ông phụ trách cho hàu trưởng thành sinh sản, đẻ trứng và tạo ra ấu trùng rồi lớn thành hàng triệu con hàu.","tag":"Âm yếu","why":"<b>millions of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"He [^puts] them in ^large ^tanks|[^filled] with ^salt ^water.","t":[[112.48,114.28],[114.9,116.06]],"vi":"Ông cho chúng vào những bể lớn đầy nước mặn.","tag":"Âm cuối","why":"<b>tanks</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^larvae] ^absorb their ^food|for about [^two] and a [^half] ^weeks.","t":[[116.86,119.26],[119.73,121.46]],"vi":"Ấu trùng hấp thụ thức ăn trong khoảng hai tuần rưỡi.","tag":"Chữ câm","why":"<b>half</b>: chữ l câm /hæf/."},{"x":"After [^six] ^weeks,|many [^millions]|of these ^little ^oysters are ^taken to [^farms] in the [^bay]|and ^placed in ^wire ^boxes to [^grow.]","t":[[122.78,123.96],[124.42,125.7],[126.24,130.64],[131.44,134.6]],"vi":"Sau sáu tuần, hàng triệu con hàu nhỏ được đưa ra trại trong vịnh và đặt vào lồng lưới để lớn.","tag":"Nuốt âm","why":"<b>and placed</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"In 18 [^months,]|these ^oysters will be ^ready for [^market.]","t":[[135.94,137.21],[137.66,140.18]],"vi":"Trong 18 tháng, số hàu này sẽ sẵn sàng bán ra thị trường.","tag":"Âm yếu","why":"<b>will be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"^Doug @Winter is [^president] of @Great @Atlantic.","t":[[141.85,144.53]],"vi":"Doug Winter là chủ tịch của Great Atlantic.","tag":"Nối âm","why":"<b>president of</b>: nối phụ âm cuối “t” sang nguyên âm sau, nghe liền như một từ."},{"x":"He says the [^business] is much ^better|than the [^bay] ^bottom [^harvesting]|of the ^1800s.","t":[[145.33,148.06],[148.55,150.76],[151.07,152.42]],"vi":"Ông nói cách làm này tốt hơn nhiều so với việc vớt hàu dưới đáy vịnh hồi những năm 1800.","tag":"T kiểu Mỹ","why":"<b>better</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"Mr. @Winter says [^people] can ^produce a [^lot] more ^oysters|in an ^environmentally|^friendly [^way.]","t":[[153.71,158.36],[158.74,160.53],[160.88,162.09]],"vi":"Ông Winter nói người ta có thể nuôi được nhiều hàu hơn hẳn mà vẫn thân thiện môi trường.","tag":"Can / cannot","why":"<b>can produce</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>produce</b>."},{"x":"And, the ^oysters are not just [^good] to [^eat.]","t":[[163.02,165.86]],"vi":"Và hàu không chỉ ngon.","tag":"Âm cuối","why":"<b>oysters</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"They are also [^good] for the [^water.]","t":[[166.61,169.42]],"vi":"Chúng còn tốt cho nước.","tag":"T kiểu Mỹ","why":"<b>water</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"Each ^oyster|[^filters] more than ^150 ^liters of ^water a [^day,]|^removing ^algae and [^nitrogen.]","t":[[170.72,172.81],[173.29,177.01],[177.63,180.27]],"vi":"Mỗi con hàu lọc hơn 150 lít nước một ngày, loại bỏ tảo và nitơ.","tag":"Nuốt âm","why":"<b>and nitrogen</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"For @VOA [^Learning]|[^English,] I’m @Carolyn @Presutti.","t":[[182.01,183.82],[184.34,185.78]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["marketplace","/ˈmɑːrkɪtpleɪs/","thị trường",1],["hurricane","/ˈhɜːrəkeɪn/","bão lớn",2],["coast","/koʊst/","bờ biển",3],["destroyed","/dɪˈstrɔɪd/","phá hủy",4],["rent","/rent/","cho thuê",6],["lay eggs","/ˌleɪ ˈeɡz/","đẻ trứng",10],["tanks","/tæŋks/","bể chứa",11],["filters","/ˈfɪltərz/","lọc",20]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

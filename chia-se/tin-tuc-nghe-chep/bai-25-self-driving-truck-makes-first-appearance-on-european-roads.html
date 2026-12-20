@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Self-Driving Truck Makes First Appearance on European Roads · Nghe chép tin tức 25</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Self-Driving Truck Makes First Appearance on European Roads. Xe tải tự lái đầu tiên lăn bánh trên cao tốc châu Âu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 25 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Self-Driving Truck Makes First Appearance on European Roads</h1>
+    <p class="sub">Xe tải tự lái đầu tiên lăn bánh trên cao tốc châu Âu.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The driver of this truck only needs to…</li><li>If there is a dangerous situation, the truck…</li><li>I would / would not feel safe next to a self-driving truck because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-24-sweet-potatoes-as-medicine.html">← Bài 24</a><a href="bai-26-plankton-more-important-than-scientists-thought.html">Bài 26: <span lang="en">Plankton More Important than Scientists Thought</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/3020463.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 10/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3020463","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/10/d/d0/d0083c61-d805-46b6-bf99-eff0f3cac4b7_mobile.mp4","gain":1.74,"parts":[[0,10],[11,20]],"gist":[{"q":"Tài xế của xe này phải làm gì?","a":["Quan sát chuyển động của xe","Điều khiển từ xa","Ngủ trên đường dài"],"ok":0,"why":"“It may be the first mass-produced truck whose driver will only be required to watch the vehicle’s movements.”","s":3},{"q":"Nếu tài xế không cầm lái khi nguy hiểm thì sao?","a":["Xe tự giảm tốc và dừng","Xe gọi cảnh sát","Xe bấm còi"],"ok":0,"why":"“If the driver does not, the truck will slow to a stop by itself.”","s":17},{"q":"Vì sao có xe cảnh sát đi theo?","a":["Vì xe chạy quá nhanh","Phòng trường hợp khẩn cấp","Để dẹp đường"],"ok":1,"why":"“Also following was a police car, in case of an emergency.”","s":11}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.48,9.12],[9.41,11.45]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Recently, the ^first ^self-driving ^semi-trailer ^truck|[^began] its [^first] ^trip|on a [^major] ^European ^highway.","t":[[13.06,17.77],[18.41,20.39],[20.88,23.31]],"vi":"Gần đây, chiếc xe đầu kéo tự lái đầu tiên bắt đầu chuyến đi đầu tiên trên một cao tốc lớn ở châu Âu.","tag":"Nuốt âm","why":"<b>first self</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"The ^German ^automobile [^company] @Daimler|^made the ^vehicle|[^named] @Actros.","t":[[24.37,27.14],[27.56,28.6],[28.88,30.42]],"vi":"Hãng ô tô Đức Daimler chế tạo chiếc xe tên Actros.","tag":"Đuôi -ed","why":"<b>named</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"It may be the [^first] ^mass-produced ^truck|whose [^driver]|will only be [^required]|to ^watch the ^vehicle’s [^movements.]","t":[[31.5,35.22],[35.86,37.11],[37.39,39.27],[39.7,42.46]],"vi":"Đây có thể là chiếc xe tải sản xuất hàng loạt đầu tiên mà tài xế chỉ cần quan sát chuyển động của xe.","tag":"Cách đọc lạ","why":"<b>vehicle</b>: h thường câm: <b>VEE</b>-ə-kəl."},{"x":"The [^driver] will have ^duties ^similar to those|of an [^airline] ^pilot|while a [^plane] ^flies in [^autopilot] ^mode.","t":[[43.87,47.59],[47.93,49.38],[49.91,53.2]],"vi":"Nhiệm vụ của tài xế sẽ giống phi công hàng không khi máy bay ở chế độ bay tự động.","tag":"Trọng âm","why":"<b>similar</b>: <b>SIM</b>-ə-lər."},{"x":"The [^new] ^430-horsepower ^truck|^began its [^test] ^drive|[^near] the ^German ^city of @Stuttgart.","t":[[54.5,57.18],[57.62,59.68],[60.07,62.45]],"vi":"Chiếc xe tải mới 430 mã lực bắt đầu chạy thử gần thành phố Stuttgart của Đức.","tag":"T kiểu Mỹ","why":"<b>city</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The [^truck] was ^loaded|with 40 ^tons of [^cargo.]","t":[[63.75,65.28],[65.55,68.1]],"vi":"Xe chở 40 tấn hàng.","tag":"Nối âm","why":"<b>tons of</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Wolfgang @Bernhard,|the ^head of @Daimler’s [^trucks] and ^buses ^division,|[^drove] the @Actros.","t":[[69.39,70.63],[71.06,74.77],[75.33,76.92]],"vi":"Wolfgang Bernhard, người đứng đầu mảng xe tải và xe buýt của Daimler, lái chiếc Actros.","tag":"Âm cuối","why":"<b>trucks</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Once on the [^road,]|he ^let the ^truck [^take] [^control] of ^steering,|so that it could [^move] around other ^vehicles.","t":[[78.08,79.48],[80.07,82.89],[83.46,87.03]],"vi":"Khi đã vào đường, ông để xe tự điều khiển tay lái để nó vượt quanh các xe khác.","tag":"Chữ câm","why":"<b>could</b>: chữ l câm /kʊd/."},{"x":"The @Actros [^reached] a ^speed|of 80 ^kilometers an [^hour]|while ^driving down the [^busy] ^road.","t":[[88.44,90.57],[90.88,92.94],[93.44,96.07]],"vi":"Chiếc Actros đạt tốc độ 80 kilômét một giờ trên con đường đông đúc.","tag":"Đuôi -ed","why":"<b>reached</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"The [^vehicle] was ^followed by a ^car [^equipped] with ^cameras.","t":[[97.61,102.87]],"vi":"Theo sau là một chiếc ô tô gắn camera.","tag":"Âm cuối","why":"<b>cameras</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Also [^following] was a ^police [^car,]|in ^case of an ^emergency.","t":[[104.07,106.91],[107.38,109.52]],"vi":"Còn có một xe cảnh sát đi theo, phòng trường hợp khẩn cấp.","tag":"Âm yếu","why":"<b>was a</b>: cả cụm không nhấn; <b>was</b> chỉ còn “wəz”."},{"x":"The ^driver of the @Actros must [^follow] [^strict] ^rules.","t":[[110.93,114.83]],"vi":"Tài xế Actros phải tuân thủ quy định nghiêm ngặt.","tag":"Nuốt âm","why":"<b>must follow</b>: t trong <b>must</b> thường biến mất trước phụ âm."},{"x":"A ^driver is not [^permitted] to ^turn around|or to the [^side.]","t":[[115.89,119.22],[119.66,120.75]],"vi":"Tài xế không được quay người ra sau hay sang bên.","tag":"Âm yếu","why":"<b>to the</b>: cả cụm không nhấn; <b>to</b> chỉ còn “tə”."},{"x":"^Traffic must be ^monitored [^constantly.]","t":[[121.91,125.23]],"vi":"Phải liên tục theo dõi giao thông.","tag":"Nuốt âm","why":"<b>must be</b>: t trong <b>must</b> thường biến mất trước phụ âm."},{"x":"^Radar, a [^number] of ^video ^cameras|and ^sensing ^devices|[^continually] ^watch other [^vehicles]|and ^road ^conditions.","t":[[126.64,129.46],[129.95,131.8],[132.21,134.82],[135.24,137.08]],"vi":"Radar, nhiều camera và thiết bị cảm biến liên tục theo dõi các xe khác và tình trạng đường.","tag":"Cách đọc lạ","why":"<b>vehicles</b>: h thường câm: <b>VEE</b>-ə-kəls."},{"x":"The [^truck] will ^ask the ^driver|to ^take [^control] of the ^vehicle|in [^dangerous] ^situations.","t":[[138.48,140.63],[140.99,142.96],[143.42,145.74]],"vi":"Xe sẽ yêu cầu tài xế cầm lái khi gặp tình huống nguy hiểm.","tag":"Nối âm","why":"<b>control of</b>: nối phụ âm cuối “l” sang nguyên âm sau, nghe liền như một từ."},{"x":"If the [^driver] does not,|the ^truck will [^slow] to a ^stop by [^itself.]","t":[[147.0,148.64],[149.17,152.53]],"vi":"Nếu tài xế không làm, xe sẽ tự giảm tốc rồi dừng hẳn.","tag":"Âm yếu","why":"<b>to a</b>: cả cụm không nhấn; <b>to</b> chỉ còn “tə”."},{"x":"@Daimler says its ^trucks will [^help] ^drivers on ^long [^road] ^trips|and in ^stop-and-go [^traffic] ^conditions.","t":[[154.08,158.95],[159.41,162.37]],"vi":"Daimler nói xe tải của họ sẽ hỗ trợ tài xế trên chặng đường dài và khi kẹt xe nhích từng chút.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"The ^company [^hopes] ^governments will ^pass [^necessary] ^laws|to [^permit] the ^use of its ^self-driving [^trucks]|by ^2020.","t":[[163.7,167.62],[168.09,171.71],[172.28,173.32]],"vi":"Công ty hy vọng các chính phủ sẽ thông qua luật cần thiết để cho phép xe tải tự lái vào năm 2020.","tag":"Trọng âm","why":"<b>company</b>: <b>KUM</b>-pə-ni."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[174.91,177.05],[177.48,178.7]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["highway","/ˈhaɪweɪ/","đường cao tốc",1],["duties","/ˈduːtiz/","nhiệm vụ",4],["loaded with","/ˈloʊdɪd wɪð/","chất đầy",6],["steering","/ˈstɪrɪŋ/","việc lái",8],["emergency","/iˈmɜːrdʒənsi/","trường hợp khẩn cấp",11],["strict","/strɪkt/","nghiêm ngặt",12],["constantly","/ˈkɑːnstəntli/","liên tục",14],["by itself","/baɪ ɪtˈself/","tự nó",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

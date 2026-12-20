@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Students in Cambodia Want to Learn English · Nghe chép tin tức 40</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Students in Cambodia Want to Learn English. Học sinh Campuchia chọn tiếng Anh hay tiếng Trung?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 40 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Students in Cambodia Want to Learn English</h1>
+    <p class="sub">Học sinh Campuchia chọn tiếng Anh hay tiếng Trung?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>More students in Cambodia choose English because…</li><li>People who speak Chinese can…</li><li>In my country, the most popular second language is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-39-new-technology-fights-graffiti-in-australia.html">← Bài 39</a><a href="bai-41-mobile-app-preserves-african-folktales.html">Bài 41: <span lang="en">Mobile App Preserves African Folktales</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2837229.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 7/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2837229","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/06/7/79/795412dd-953b-4384-aa55-baf24b729459_mobile.mp4","gain":1.15,"parts":[[0,10],[11,20]],"gist":[{"q":"Học tiếng Trung có thể làm nghề gì?","a":["Phiên dịch hoặc hướng dẫn viên","Đầu bếp","Phi công"],"ok":0,"why":"“They can work as translators or guides for foreign visitors.”","s":5},{"q":"Phần lớn học sinh trường Zhongchua chọn lớp nào?","a":["Chỉ tiếng Khmer","Khmer - Anh","Khmer - Trung"],"ok":1,"why":"“A staff member told VOA that more than half of the Cambodian children take the Khmer-English classes.”","s":9},{"q":"Văn hóa nào chiếm ưu thế ở Phnom Penh?","a":["Nhật Bản","Phương Tây","Trung Hoa"],"ok":1,"why":"“For now, Western culture still appears dominant on the streets of Phnom Penh.”","s":19}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[6.57,9.02],[9.58,11.65]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^oldest [^Chinese] [^public] ^school in @Cambodia’s [^capital,] @Phnom @Penh,|is The @Tuan @Hoa ^school.","t":[[13.47,19.26],[19.95,21.49]],"vi":"Trường công dạy tiếng Trung lâu đời nhất ở thủ đô Phnom Penh của Campuchia là trường Tuan Hoa.","tag":"T kiểu Mỹ","why":"<b>capital</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"It has a ^Chinese [^temple]|and @Mandarin ^language [^classes.]","t":[[22.99,25.05],[25.58,27.99]],"vi":"Trường có một ngôi đền Trung Hoa và các lớp tiếng Quan Thoại.","tag":"Nuốt âm","why":"<b>and Mandarin</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"But in @Phnom @Penh,|[^Chinese] ^usage|is still [^behind] ^English.","t":[[29.52,30.94],[31.76,33.07],[33.41,35.74]],"vi":"Nhưng ở Phnom Penh, tiếng Trung vẫn ít được dùng hơn tiếng Anh.","tag":"T kiểu Mỹ","why":"<b>But in</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"There are ^good [^reasons] for [^students] to ^learn ^Chinese.","t":[[37.41,41.78]],"vi":"Có nhiều lý do chính đáng để học tiếng Trung.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"They can [^work] as ^translators|or ^guides for [^foreign] ^visitors.","t":[[42.96,45.09],[45.47,47.97]],"vi":"Học sinh có thể làm phiên dịch hoặc hướng dẫn viên cho khách nước ngoài.","tag":"Can / cannot","why":"<b>can work</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>work</b>."},{"x":"They might also ^study in [^China.]","t":[[49.5,52.27]],"vi":"Các em cũng có thể du học Trung Quốc.","tag":"Nối âm","why":"<b>might also</b>: nối phụ âm cuối “t” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Across the [^city]|is the @Zhongchua @International ^school,|a [^private,] @Chinese-run [^school.]","t":[[54.14,55.32],[55.74,58.42],[59.24,61.57]],"vi":"Ở đầu kia thành phố là trường quốc tế Zhongchua, một trường tư do người Hoa điều hành.","tag":"T kiểu Mỹ","why":"<b>city</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Students can [^learn] @Khmer and @Mandarin|or @Khmer and [^English.]","t":[[63.34,66.47],[67.06,69.27]],"vi":"Học sinh có thể học tiếng Khmer và tiếng Quan Thoại, hoặc tiếng Khmer và tiếng Anh.","tag":"Can / cannot","why":"<b>can learn</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>learn</b>."},{"x":"A [^staff] ^member [^told] @VOA|that more than ^half of the @Cambodian [^children]|^take the @Khmer-English [^classes.]","t":[[70.88,73.23],[73.62,76.57],[77.08,79.59]],"vi":"Một nhân viên nói với VOA rằng hơn một nửa trẻ Campuchia chọn lớp Khmer - Anh.","tag":"Chữ câm","why":"<b>half</b>: chữ l câm /hæf/."},{"x":"Many more @Cambodians are ^learning [^English]|as their ^preferred|[^second] ^language.","t":[[81.09,84.19],[84.51,85.74],[86.06,87.17]],"vi":"Ngày càng nhiều người Campuchia chọn tiếng Anh làm ngôn ngữ thứ hai.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"^Hang @Chuon @Naron|is the @Cambodian @Minister of [^Education.]","t":[[88.8,90.11],[90.67,93.59]],"vi":"Hang Chuon Naron là Bộ trưởng Giáo dục Campuchia.","tag":"Nối âm","why":"<b>Naron is</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"He ^admits that [^Chinese] ^instruction|is still ^behind [^English,]|even with ^scholarships to ^universities in ^China|being [^offered] to ^students each [^year.]","t":[[94.96,98.58],[99.0,101.28],[102.07,105.84],[106.16,108.92]],"vi":"Ông thừa nhận việc dạy tiếng Trung vẫn đi sau tiếng Anh, dù mỗi năm đều có học bổng sang đại học Trung Quốc.","tag":"Âm cuối","why":"<b>admits</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"He said, “The [^Chinese] ^students are very ^small in ^number|[^compared] to ^students who|^study [^English.”]","t":[[110.86,115.42],[115.92,117.48],[117.91,119.08]],"vi":"Ông nói: “Số học sinh học tiếng Trung rất ít so với số học tiếng Anh.”","tag":"Cách đọc lạ","why":"<b>said</b>: đọc /sed/, e ngắn."},{"x":"Mr. @Hang said, as ^China’s [^economy] ^grows|so will its [^influence.]","t":[[120.78,124.47],[125.13,127.13]],"vi":"Ông Hang nói khi kinh tế Trung Quốc lớn lên, ảnh hưởng của họ cũng vậy.","tag":"Trọng âm","why":"<b>economy</b>: i-<b>KON</b>-ə-mi."},{"x":"[^Chinese] ^investment in @Cambodia|has ^risen [^steadily.]","t":[[129.09,131.62],[132.12,133.71]],"vi":"Đầu tư của Trung Quốc vào Campuchia tăng đều.","tag":"Nối âm","why":"<b>investment in</b>: nối phụ âm cuối “t” sang nguyên âm sau, nghe liền như một từ."},{"x":"[^China] will ^provide ^$140 [^million] in ^aid to @Cambodia|in ^2015.","t":[[135.35,140.4],[140.97,142.19]],"vi":"Trung Quốc sẽ viện trợ 140 triệu đô la cho Campuchia trong năm 2015.","tag":"Cách đọc lạ","why":"<b>million</b>: đọc “MIL-yən”."},{"x":"^Chinese ^tourists|are the [^second] ^largest ^group of ^foreign [^visitors.]","t":[[144.01,145.31],[145.58,149.14]],"vi":"Du khách Trung Quốc là nhóm khách nước ngoài đông thứ hai.","tag":"Âm yếu","why":"<b>group of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"But these ^growing ^economic and [^political] ^ties between [^China]|and @Cambodia|do not ^necessarily ^lead to [^stronger]|^cultural ^ties.","t":[[150.5,155.39],[155.89,156.97],[157.74,160.78],[161.16,162.27]],"vi":"Nhưng quan hệ kinh tế và chính trị ngày càng lớn không nhất thiết dẫn đến gắn kết văn hóa mạnh hơn.","tag":"Nuốt âm","why":"<b>and political</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"For [^now,] ^Western ^culture|still [^appears] ^dominant|on the [^streets] of @Phnom @Penh.","t":[[164.01,166.27],[166.6,168.22],[168.66,170.78]],"vi":"Hiện tại, văn hóa phương Tây vẫn có vẻ chiếm ưu thế trên đường phố Phnom Penh.","tag":"Âm cuối","why":"<b>appears</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"For @VOA [^Learning] [^English]|I’m @Jonathan @Evans.","t":[[172.71,174.82],[175.35,176.58]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["temple","/ˈtempl/","đền, chùa",2],["translators","/trænsˈleɪtərz/","người phiên dịch",5],["private","/ˈpraɪvət/","tư nhân",7],["preferred","/prɪˈfɜːrd/","được ưa thích hơn",10],["scholarships","/ˈskɑːlərʃɪps/","học bổng",12],["influence","/ˈɪnfluəns/","ảnh hưởng",14],["steadily","/ˈstedəli/","đều đặn",15],["ties","/taɪz/","mối quan hệ",18]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

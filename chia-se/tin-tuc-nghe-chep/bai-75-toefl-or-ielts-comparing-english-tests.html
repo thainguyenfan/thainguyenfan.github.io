@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>TOEFL or IELTS? Comparing English Tests · Nghe chép tin tức 75</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: TOEFL or IELTS? Comparing English Tests. TOEFL hay IELTS: khác nhau ở đâu?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 75 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">TOEFL or IELTS? Comparing English Tests</h1>
+    <p class="sub">TOEFL hay IELTS: khác nhau ở đâu?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The TOEFL tests…, and the IELTS has…</li><li>Students should choose a test by…</li><li>The most difficult part of an English test for me is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-74-futuristic-transportation-system-moves-closer-to-reality.html">← Bài 74</a><a href="bai-76-european-space-agency-moving-forward-with-moon-village.html">Bài 76: <span lang="en">European Space Agency Moving Forward With ‘Moon Village&#x27;</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2904490.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 8/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2904490","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/08/b/bf/bf5824ed-33bc-42a6-9b9a-5ac8eadb2f95_mobile.mp4","gain":1.66,"parts":[[0,9],[10,18]],"gist":[{"q":"Phần nào giống nhau ở hai dạng IELTS?","a":["Nghe và Nói","Không phần nào","Đọc và Viết"],"ok":0,"why":"“The Listening and Speaking parts are the same for both forms.”","s":13},{"q":"Bài TOEFL nào không dùng để vào đại học?","a":["TOEFL IBT","TOEFL ITP","Cả hai"],"ok":1,"why":"“Another TOEFL is the paper-based TOEFL, or TOEFL ITP, but it is not accepted for entrance to universities.”","s":10},{"q":"IELTS Tổng quát lấy tài liệu từ đâu?","a":["Giáo trình đại học","Sách báo, tạp chí đời thường","Phim ảnh"],"ok":1,"why":"“The General IELTS uses topics and material from everyday books, newspapers and magazines.”","s":16}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[6.46,9.23],[9.53,12.23]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^International ^students and [^workers]|must ^take a ^standardized [^test] of ^English|to ^move into ^higher [^levels] of ^education|and ^employment.","t":[[13.52,16.3],[16.84,20.81],[21.34,24.29],[24.78,26.19]],"vi":"Sinh viên và người lao động quốc tế phải thi tiếng Anh chuẩn hóa để lên bậc học và việc làm cao hơn.","tag":"Nuốt âm","why":"<b>and workers</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"There are ^two [^popular] ^tests|that ^universities|or ^employers ^usually [^use.]","t":[[27.15,29.49],[30.13,31.31],[31.74,34.54]],"vi":"Có hai bài thi phổ biến mà đại học hoặc nhà tuyển dụng thường dùng.","tag":"Trọng âm","why":"<b>popular</b>: <b>POP</b>-yə-lər."},{"x":"They are the @Test of [^English] as a @Foreign @Language @(TOEFL),|and the @International [^English] @Language @Testing|@System @(IELTS).","t":[[35.75,41.35],[42.28,46.15],[46.52,47.99]],"vi":"Đó là TOEFL và IELTS.","tag":"Âm yếu","why":"<b>are the</b>: cả cụm không nhấn; <b>are</b> chỉ còn “ər”."},{"x":"^Usually, a [^student] ^applying to a [^school]|^learns which ^test the [^program] ^requires.","t":[[49.65,53.13],[53.58,57.28]],"vi":"Thường thì sinh viên nộp đơn vào trường sẽ tìm hiểu chương trình yêu cầu bài thi nào.","tag":"Âm cuối","why":"<b>learns</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^However, some [^programs] or ^universities|will ^accept [^scores]|from any of the ^international [^tests] of ^English.","t":[[58.04,61.76],[62.12,63.86],[64.23,68.01]],"vi":"Tuy nhiên, một số chương trình hoặc đại học nhận điểm của bất kỳ bài thi quốc tế nào.","tag":"Trọng âm","why":"<b>international</b>: in-tər-<b>NASH</b>-ə-nəl."},{"x":"Then, a [^student] may ^choose|which ^test to [^take.]","t":[[68.88,71.39],[71.85,73.35]],"vi":"Khi đó sinh viên có thể chọn bài thi.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"The @TOEFL [^tests]|^English ^used in the [^classroom]|and there are ^several ^versions of the [^test.]","t":[[74.93,76.19],[76.52,79.24],[79.97,83.06]],"vi":"TOEFL kiểm tra tiếng Anh dùng trong lớp học và có nhiều phiên bản.","tag":"Chữ câm","why":"<b>several</b>: thường rút còn “SEV-rəl”."},{"x":"^Students [^take] the [^Internet] @Based @TOEFL,|or @TOEFL @IBT,|on a [^computer.]","t":[[84.38,87.65],[88.08,91.61],[92.03,92.99]],"vi":"Sinh viên thi TOEFL qua Internet, hay TOEFL IBT, trên máy tính.","tag":"T kiểu Mỹ","why":"<b>computer</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"Many @U.S. ^universities|[^require]|the @TOEFL @IBT|for ^international ^student [^admissions.]","t":[[94.33,96.81],[97.27,98.22],[98.52,100.63],[101.22,103.9]],"vi":"Nhiều đại học Mỹ yêu cầu TOEFL IBT khi tuyển sinh viên quốc tế.","tag":"Âm cuối","why":"<b>universities</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Another @TOEFL is the ^paper-based @TOEFL,|or @TOEFL @ITP,|but it is not [^accepted] for [^entrance] to [^universities.]","t":[[105.54,109.43],[109.84,112.91],[113.77,118.09]],"vi":"Một loại khác là TOEFL trên giấy, hay TOEFL ITP, nhưng không được chấp nhận để vào đại học.","tag":"T kiểu Mỹ","why":"<b>but it</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"There are also|[^two] [^new] @TOEFL ^tests|for [^young] ^people between the [^ages] of 8 and 15.","t":[[119.74,120.9],[121.58,123.45],[124.2,128.46]],"vi":"Cũng có hai bài TOEFL mới cho trẻ từ 8 đến 15 tuổi.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"The @IELTS has [^two] ^forms.","t":[[130.07,132.19]],"vi":"IELTS có hai dạng.","tag":"Âm cuối","why":"<b>IELTS</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The @Listening and @Speaking [^parts]|are the same for both [^forms.]","t":[[132.82,134.97],[135.48,137.25]],"vi":"Phần Nghe và Nói giống nhau ở cả hai dạng.","tag":"Nuốt âm","why":"<b>and Speaking</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"In the @Reading and @Writing ^sections, [^however,]|there are [^two] ^different [^tests.]","t":[[138.63,141.7],[142.22,144.6]],"vi":"Nhưng phần Đọc và Viết thì có hai bài khác nhau.","tag":"Chữ câm","why":"<b>different</b>: thường rút còn hai âm tiết: “DIF-rənt”."},{"x":"The @Academic @IELTS|^uses ^topics and [^materials] ^covered|in ^undergraduate,|^graduate, or ^professional [^programs.]","t":[[146.1,148.16],[148.86,152.13],[152.46,153.57],[154.3,157.43]],"vi":"IELTS Học thuật dùng chủ đề và tài liệu của chương trình đại học, cao học hoặc chuyên ngành.","tag":"Đuôi -ed","why":"<b>covered</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The @General @IELTS|^uses ^topics and [^material]|from ^everyday ^books,|^newspapers and [^magazines.]","t":[[158.95,160.41],[160.84,162.93],[163.43,165.16],[165.59,167.96]],"vi":"IELTS Tổng quát dùng chủ đề và tài liệu từ sách báo, tạp chí đời thường.","tag":"Nối âm","why":"<b>topics and</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Join us ^next [^week]|for more ^information about these [^two] ^tests.","t":[[169.84,170.94],[171.47,174.38]],"vi":"Hãy đón xem tuần sau để biết thêm về hai bài thi này.","tag":"Cách đọc lạ","why":"<b>week</b>: nghe y hệt <b>weak</b>."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[176.34,178.64],[179.16,180.66]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["employers","/ɪmˈplɔɪərz/","nhà tuyển dụng",2],["applying","/əˈplaɪɪŋ/","nộp đơn",4],["accept","/əkˈsept/","chấp nhận",5],["versions","/ˈvɜːrʒnz/","phiên bản",7],["admissions","/ədˈmɪʃnz/","tuyển sinh",9],["forms","/fɔːrmz/","dạng",12],["topics","/ˈtɑːpɪks/","chủ đề",15],["magazines","/ˈmæɡəziːnz/","tạp chí",16]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

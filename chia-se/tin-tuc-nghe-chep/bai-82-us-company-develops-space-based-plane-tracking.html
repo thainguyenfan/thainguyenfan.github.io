@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>US Company Develops Space-Based Plane Tracking · Nghe chép tin tức 82</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: US Company Develops Space-Based Plane Tracking. Vệ tinh theo dõi để không máy bay nào còn “mất tích”.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 82 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">US Company Develops Space-Based Plane Tracking</h1>
+    <p class="sub">Vệ tinh theo dõi để không máy bay nào còn “mất tích”.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Today, radar on the ground cannot…</li><li>The new satellites will…</li><li>The longest flight I have taken was…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-81-the-pomegranate-a-healthy-food-for-the-last-5-000-years.html">← Bài 81</a><a href="bai-83-solar-powered-library-helps-students-in-rural-areas.html">Bài 83: <span lang="en">Solar-Powered Library Helps Students in Rural Areas</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2935187.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 8/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2935187","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/08/8/85/85627719-936b-4da0-8cf2-12d63c352c9d_mobile.mp4","gain":1.27,"parts":[[0,10],[11,20]],"gist":[{"q":"Radar mặt đất không theo dõi được bao nhiêu chuyến bay?","a":["Một nửa","Khoảng 7 phần trăm","Khoảng 70 phần trăm"],"ok":2,"why":"“Experts say ground-based radar is unable to track about 70% of aircraft flights.”","s":1},{"q":"Vệ tinh mới cập nhật bao lâu một lần?","a":["Vài giây","Vài giờ","Mỗi ngày"],"ok":0,"why":"“The new satellites will be able to receive an airplane’s location signal every few seconds.”","s":9},{"q":"Hành khách được lợi gì?","a":["Ghế rộng hơn","Vé miễn phí","Nhiều chuyến bay thẳng hơn"],"ok":2,"why":"“Passengers will see more flights and more direct flights to locations around the world.”","s":18}],"s":[{"x":"From @VOA [^Learning] ^English, this|is the [^Technology] ^Report.","t":[[6.43,9.61],[9.96,11.98]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Experts say ^ground-based ^radar|is [^unable] to [^track]|about ^70% of ^aircraft [^flights.]","t":[[13.16,16.16],[16.42,18.17],[18.53,21.85]],"vi":"Chuyên gia nói radar mặt đất không theo dõi được khoảng 70 phần trăm chuyến bay.","tag":"Âm cuối","why":"<b>Experts</b>: cụm phụ âm cuối -rts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"But that has been [^true] since the ^1940s.","t":[[22.79,26.11]],"vi":"Nhưng điều đó đã như vậy từ thập niên 1940.","tag":"Âm yếu","why":"<b>has been</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"This is one [^reason] the @Malaysia @Airways @Flight|^370 [^plane]|has not been [^found.]","t":[[27.26,30.74],[31.16,32.63],[32.99,34.65]],"vi":"Đây là một lý do chuyến bay 370 của Malaysia Airways chưa được tìm thấy.","tag":"Âm cuối","why":"<b>Airways</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Now, there are ^plans to [^deploy] [^aircraft] ^tracking ^satellites into ^space|so that no [^plane] will [^ever] be ^“lost” ^again.","t":[[35.55,41.93],[42.57,46.01]],"vi":"Giờ có kế hoạch đưa vệ tinh theo dõi máy bay lên không gian để không máy bay nào “mất tích” nữa.","tag":"Nối âm","why":"<b>satellites into</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Iridium, a [^satellite] ^communications ^company,|^plans to have 66 [^new] [^satellites]|^orbiting the ^planet.","t":[[47.23,50.45],[51.06,54.21],[54.6,56.09]],"vi":"Iridium, công ty thông tin vệ tinh, dự định có 66 vệ tinh mới bay quanh hành tinh.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"They [^call] the ^system of [^satellites]|the @NEXT ^constellation.","t":[[57.07,59.35],[59.77,61.86]],"vi":"Họ gọi hệ thống vệ tinh này là chòm sao NEXT.","tag":"Nuốt âm","why":"<b>NEXT constellation</b>: t trong <b>NEXT</b> thường biến mất trước phụ âm."},{"x":"A ^constellation|is a [^group] of [^stars] or ^satellites.","t":[[63.12,64.32],[64.66,67.46]],"vi":"Chòm sao là một nhóm ngôi sao hoặc vệ tinh.","tag":"Âm yếu","why":"<b>group of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"@Iridium will [^begin] the [^project] in ^December.","t":[[68.53,72.03]],"vi":"Iridium sẽ bắt đầu dự án vào tháng 12.","tag":"Trọng âm","why":"<b>project</b>: <b>PROJ</b>-ekt."},{"x":"The ^new [^satellites]|will be [^able] to ^receive|an ^airplane’s ^location ^signal|every few [^seconds.]","t":[[73.24,74.92],[75.23,76.9],[77.2,79.75],[80.23,82.41]],"vi":"Các vệ tinh mới nhận được tín hiệu vị trí máy bay vài giây một lần.","tag":"Chữ câm","why":"<b>every</b>: chỉ hai âm tiết: “EV-ri”."},{"x":"^Don @Thoma is the @CEO of the [^aircraft] ^tracking [^company] @Aireon.","t":[[83.88,89.67]],"vi":"Don Thoma là giám đốc điều hành công ty theo dõi máy bay Aireon.","tag":"Trọng âm","why":"<b>company</b>: <b>KUM</b>-pə-ni."},{"x":"He says @MH370|[^showed] the ^limits|of the [^current] ^tracking ^system.","t":[[90.86,93.36],[93.7,94.96],[95.35,97.6]],"vi":"Ông nói MH370 cho thấy giới hạn của hệ thống theo dõi hiện nay.","tag":"Đuôi -ed","why":"<b>showed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The ^new ^satellites’ [^receivers] will [^update]|every few ^seconds.","t":[[98.94,102.28],[102.77,104.09]],"vi":"Bộ thu của vệ tinh mới sẽ cập nhật vài giây một lần.","tag":"Nối âm","why":"<b>update every</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>every</b>."},{"x":"They will ^get [^information] from ^equipment|in the [^pilot] ^area|of the [^aircraft.]","t":[[105.15,108.16],[108.54,110.34],[110.77,111.79]],"vi":"Chúng lấy thông tin từ thiết bị trong buồng lái.","tag":"Cách đọc lạ","why":"<b>area</b>: ba âm tiết: “AIR-i-ə”."},{"x":"@Iridium and @Aireon|will ^check the [^satellites]|from a ^control [^center] in @Virginia.","t":[[112.9,114.82],[115.18,116.57],[117.1,119.65]],"vi":"Iridium và Aireon sẽ kiểm tra vệ tinh từ trung tâm điều khiển ở Virginia.","tag":"Âm yếu","why":"<b>from a</b>: cả cụm không nhấn; <b>from</b> chỉ còn “frəm”."},{"x":"^Aircraft ^safety [^rules] ^require [^large] ^distances|between|[^planes] since they cannot ^currently be ^tracked|over ^entire [^oceans.]","t":[[121.3,124.9],[125.3,126.26],[126.83,129.54],[129.95,132.15]],"vi":"Quy định an toàn buộc máy bay phải cách nhau rất xa vì hiện không thể theo dõi chúng trên toàn đại dương.","tag":"Can / cannot","why":"<b>cannot</b> được nhấn rõ; còn <b>can</b> khẳng định chỉ lướt “kən”. Dựa vào độ nhấn để phân biệt."},{"x":"But [^once] the @Iridium @NEXT ^satellites are [^setup]|in 3 ^years,|[^planes] will be ^able to [^fly]|^closer to each other.","t":[[133.5,137.27],[137.65,138.77],[139.6,141.59],[142.03,143.85]],"vi":"Nhưng khi vệ tinh Iridium NEXT hoạt động sau ba năm nữa, máy bay có thể bay gần nhau hơn.","tag":"Nuốt âm","why":"<b>NEXT satellites</b>: t trong <b>NEXT</b> thường biến mất trước phụ âm."},{"x":"^Airlines will then be ^able to [^save] ^money on [^fuel.]","t":[[145.11,150.25]],"vi":"Khi đó hãng bay tiết kiệm được tiền nhiên liệu.","tag":"Âm cuối","why":"<b>Airlines</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Passengers will ^see more [^flights]|and more [^direct] ^flights|to [^locations] around the ^world.","t":[[151.28,154.24],[154.78,156.76],[157.22,159.72]],"vi":"Hành khách sẽ có nhiều chuyến bay hơn và nhiều chuyến thẳng hơn đến khắp nơi.","tag":"Nuốt âm","why":"<b>and more</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The ^company is also [^building]|an ^emergency [^operations] ^center|10 [^kilometers] ^north|of @Shannon @Airport in @Ireland.","t":[[161.26,163.18],[163.5,166.05],[166.61,168.42],[168.97,171.8]],"vi":"Công ty cũng đang xây trung tâm ứng phó khẩn cấp cách sân bay Shannon ở Ireland 10 kilômét về phía bắc.","tag":"Chữ câm","why":"<b>building</b>: chữ u câm: “BIL-ding”."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[173.71,175.82],[176.32,177.74]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["flights","/flaɪts/","chuyến bay",1],["lost","/lɔːst/","mất tích",4],["satellites","/ˈsætəlaɪts/","vệ tinh",4],["signal","/ˈsɪɡnəl/","tín hiệu",9],["current","/ˈkɜːrənt/","hiện tại",11],["distances","/ˈdɪstənsɪz/","khoảng cách",15],["fuel","/ˈfjuːəl/","nhiên liệu",17],["direct","/dəˈrekt/","thẳng, trực tiếp",18]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Will Robots Run as Fast as Cheetahs? · Nghe chép tin tức 16</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Will Robots Run as Fast as Cheetahs?. Robot bốn chân chạy như báo, chỉ bằng pin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 16 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Will Robots Run as Fast as Cheetahs?</h1>
+    <p class="sub">Robot bốn chân chạy như báo, chỉ bằng pin.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The robot can…, and it runs on…</li><li>Other robots are heavy because…</li><li>I would use a robot like this to…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-15-motor-free-device-reduces-stress-from-walking.html">← Bài 15</a><a href="bai-17-solar-powered-plane-to-fly-around-the-world.html">Bài 17: <span lang="en">Solar Powered Plane to Fly Around the World</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2622143.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 2/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2622143","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/01/9/9c/9c40c22a-1b36-4c41-94a7-deb3f2df8fe1_mobile.mp4","gain":1.8,"parts":[[0,10],[11,20]],"gist":[{"q":"Robot mới của MIT chạy bằng gì?","a":["Dây điện nối tường","Xăng","Pin"],"ok":2,"why":"“But engineers at MIT have designed a cheetah-like robot that is light enough to run on batteries.”","s":12},{"q":"Robot nặng bao nhiêu?","a":["70 kilôgam","30 kilôgam","700 kilôgam"],"ok":1,"why":"“The robot weighs just 30 kilograms.”","s":13},{"q":"Vấn đề còn lại là gì?","a":["Chạy quá ồn","Không nhảy được","Chân đôi khi bị gãy"],"ok":2,"why":"“One problem researchers have is that the robot’s limbs must support a great amount of force, and sometimes they break.”","s":19}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.69,9.16],[9.61,11.47]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Scientists have been ^experimenting with ^four-legged [^robots] for [^years.]","t":[[13.05,19.0]],"vi":"Các nhà khoa học đã thử nghiệm robot bốn chân nhiều năm nay.","tag":"Âm yếu","why":"<b>have been</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"They [^want] the ^ability to ^use [^robots] ^like ^animals|to [^carry] ^heavy ^loads|over ^difficult ^areas of [^land.]","t":[[20.23,24.3],[24.74,26.49],[26.95,29.45]],"vi":"Họ muốn dùng robot như động vật để chở đồ nặng qua địa hình khó đi.","tag":"T kiểu Mỹ","why":"<b>ability</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"But ^providing [^enough]|^power for those [^kinds] of ^robots|has been a [^problem.]","t":[[30.57,32.16],[32.45,35.33],[35.78,36.78]],"vi":"Nhưng cung cấp đủ năng lượng cho loại robot đó vẫn là vấn đề.","tag":"Cách đọc lạ","why":"<b>enough</b>: gh đọc là f: “i-NUF”."},{"x":"^Now, that has [^changed.]","t":[[38.03,40.1]],"vi":"Giờ điều đó đã thay đổi.","tag":"Đuôi -ed","why":"<b>changed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Engineers at the @Massachusetts @Institute of [^Technology,]|or @MIT,|have ^designed a [^running] [^robot]|that ^operates on [^batteries.]","t":[[41.25,45.3],[45.85,47.2],[47.85,50.09],[50.64,52.88]],"vi":"Các kỹ sư ở Viện Công nghệ Massachusetts (MIT) đã thiết kế một robot chạy được bằng pin.","tag":"Chữ câm","why":"<b>designed</b>: chữ g câm: “di-ZAIND”."},{"x":"^Scientists say their [^robots]|will ^soon be ^able to [^run] ^like [^cheetahs,]|the ^fastest ^land ^animals on [^Earth.]","t":[[54.1,56.73],[57.05,60.43],[61.11,64.34]],"vi":"Các nhà khoa học nói robot của họ sẽ sớm chạy được như báo săn, loài thú chạy nhanh nhất trên cạn.","tag":"Trọng âm","why":"<b>animals</b>: <b>AN</b>-ə-məls."},{"x":"One ^difficulty in [^designing] these ^types of [^robots]|^continues to be ^providing ^power to [^operate] them.","t":[[66.13,70.47],[70.94,75.01]],"vi":"Một khó khăn khi thiết kế loại robot này vẫn là cấp năng lượng cho chúng hoạt động.","tag":"Âm cuối","why":"<b>types</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"These [^complex] ^machines|are still [^relatively] ^heavy.","t":[[76.35,78.27],[78.62,80.58]],"vi":"Những cỗ máy phức tạp này vẫn khá nặng.","tag":"Cách đọc lạ","why":"<b>machines</b>: ch đọc là “sh”: mə-<b>SHEENS</b>."},{"x":"And their [^motors] ^require a ^lot of [^energy] to ^run.","t":[[81.73,86.48]],"vi":"Và động cơ của chúng cần rất nhiều năng lượng để chạy.","tag":"T kiểu Mỹ","why":"<b>lot of</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The most ^powerful of these [^machines] must be ^connected|to an [^external] [^power] ^source.","t":[[87.99,91.82],[92.26,94.74]],"vi":"Cỗ máy mạnh nhất phải nối với nguồn điện bên ngoài.","tag":"Nuốt âm","why":"<b>most powerful</b>: t trong <b>most</b> thường biến mất trước phụ âm."},{"x":"^Others [^run] on ^gasoline ^placed|in a [^container] on the ^machine [^itself.]","t":[[96.0,98.84],[99.21,101.79]],"vi":"Số khác chạy bằng xăng đặt trong bình ngay trên máy.","tag":"Đuôi -ed","why":"<b>placed</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"But ^engineers at @MIT|have [^designed] a ^cheetah-like [^robot]|that is ^light ^enough to [^run] on [^batteries.]","t":[[103.31,105.48],[105.91,108.46],[109.07,112.29]],"vi":"Nhưng kỹ sư MIT đã thiết kế một robot giống báo, đủ nhẹ để chạy bằng pin.","tag":"Chữ câm","why":"<b>light</b>: chữ gh câm."},{"x":"The [^robot] ^weighs just 30 ^kilograms.","t":[[113.54,117.12]],"vi":"Robot chỉ nặng 30 kilôgam.","tag":"Âm cuối","why":"<b>weighs</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Sangbae @Kim is the [^director]|of the @MIT|@Biomimetics @Robotic @Lab.","t":[[118.65,120.97],[121.29,122.41],[122.78,124.98]],"vi":"Sangbae Kim là giám đốc Phòng thí nghiệm Robot Phỏng sinh học của MIT.","tag":"Nối âm","why":"<b>Kim is</b>: nối phụ âm cuối “m” sang nguyên âm sau, nghe liền như một từ."},{"x":"He says the ^robot [^needs] only about ^700 ^watts of [^power] to ^operate.","t":[[126.36,132.98]],"vi":"Ông nói robot chỉ cần khoảng 700 oát để hoạt động.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"Mr. @Kim says it can ^jump,|[^run] and ^sprint|because of the [^special] ^motor ^technology they [^developed.]","t":[[134.55,136.59],[137.45,139.04],[139.63,143.35]],"vi":"Ông Kim nói nó có thể nhảy, chạy và nước rút nhờ công nghệ động cơ đặc biệt họ phát triển.","tag":"Can / cannot","why":"<b>can jump</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>jump</b>."},{"x":"The ^robot’s [^limbs]|and other ^parts were [^made] in a ^three ^dimensional,|or ^3-D [^printer.]","t":[[144.85,146.22],[146.65,150.66],[151.09,152.92]],"vi":"Chân và các bộ phận khác của robot được làm bằng máy in ba chiều.","tag":"Nối âm","why":"<b>limbs and</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"A ^strong, ^light-weight [^plastic] ^material [^called] @Kevlar|is ^used to ^make the ^robot ^parts [^stronger.]","t":[[154.25,158.63],[159.08,162.59]],"vi":"Một loại nhựa nhẹ và bền tên là Kevlar được dùng để làm các bộ phận chắc hơn.","tag":"Trọng âm","why":"<b>material</b>: mə-<b>TEER</b>-i-əl."},{"x":"One ^problem ^researchers have|is that the ^robot’s [^limbs] must ^support a ^great [^amount] of ^force,|and ^sometimes they [^break.]","t":[[164.12,166.2],[166.73,172.46],[173.28,175.47]],"vi":"Một vấn đề là chân robot phải chịu lực rất lớn, và đôi khi bị gãy.","tag":"Nuốt âm","why":"<b>must support</b>: t trong <b>must</b> thường biến mất trước phụ âm."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[177.04,179.14],[179.62,180.8]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["experimenting","/ɪkˈsperɪmentɪŋ/","thử nghiệm",1],["loads","/loʊdz/","vật nặng phải chở",2],["operates","/ˈɑːpəreɪts/","hoạt động",5],["relatively","/ˈrelətɪvli/","tương đối",8],["external","/ɪkˈstɜːrnl/","bên ngoài",10],["weighs","/weɪz/","cân nặng",13],["sprint","/sprɪnt/","chạy nước rút",16],["limbs","/lɪmz/","chân tay",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

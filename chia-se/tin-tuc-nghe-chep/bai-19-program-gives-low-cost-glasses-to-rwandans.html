@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Program Gives Low-Cost Glasses to Rwandans · Nghe chép tin tức 19</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Program Gives Low-Cost Glasses to Rwandans. Kính tự chỉnh độ giá 1,5 đô la cho người dân Rwanda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 19 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">Program Gives Low-Cost Glasses to Rwandans</h1>
+    <p class="sub">Kính tự chỉnh độ giá 1,5 đô la cho người dân Rwanda.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>In Rwanda, it is hard to get glasses because…</li><li>The new glasses can…</li><li>Good eyesight is important for students because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-18-mucus-is-your-friend-against-illnesses.html">← Bài 18</a><a href="bai-20-amazon-river-hides-life-filled-reef.html">Bài 20: <span lang="en">Amazon River Hides Life-Filled Reef</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=21k8mMdyNjI" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/2688495.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 3/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2688495","yt":"21k8mMdyNjI","audio":"https://voa-video.voanews.eu/pangeavideo/2015/03/2/23/235a3df7-44d4-49b4-a09a-d2c2bcc9cdb7_mobile.mp4","gain":1.78,"parts":[[0,10],[11,20]],"gist":[{"q":"Rwanda có bao nhiêu bác sĩ nhãn khoa?","a":["140","1.400","14"],"ok":2,"why":"“Rwanda has only 14 ophthalmologists to serve the country’s 11 million people.”","s":5},{"q":"Kính mới đặc biệt ở chỗ nào?","a":["Không bao giờ vỡ","Người đeo tự chỉnh được","Miễn phí hoàn toàn"],"ok":1,"why":"“It will soon start testing new eyeglasses that wearers can adjust, or change, to improve their eyesight.”","s":8},{"q":"1,50 đô la bằng bao nhiêu ngày lương ở đó?","a":["Ba ngày","Một tuần","Một ngày"],"ok":0,"why":"“But that amount is still about three days’ wages in their country.”","s":18}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Health] ^Report.","t":[[6.78,11.47]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Most [^people] in ^developed ^countries|have no ^problems ^getting [^prescription] ^eyeglasses.","t":[[12.39,15.04],[15.44,19.47]],"vi":"Phần lớn người ở các nước phát triển mua kính theo đơn không khó khăn gì.","tag":"Nuốt âm","why":"<b>Most people</b>: t trong <b>Most</b> thường biến mất trước phụ âm."},{"x":"They go to an ^ophthalmologist|-- a [^trained] [^specialist]|who ^treats [^problems] and ^diseases|of the [^eye.]","t":[[20.53,23.71],[24.41,25.85],[26.51,29.47],[29.9,30.96]],"vi":"Họ đến gặp bác sĩ nhãn khoa, chuyên gia được đào tạo để chữa các vấn đề và bệnh về mắt.","tag":"Trọng âm","why":"<b>diseases</b>: di-<b>ZEEZ</b>-iz."},{"x":"They may [^receive] a ^prescription,|which ^gives the ^patient ^permission|to [^buy] and ^use [^eyeglasses.]","t":[[31.98,34.6],[35.28,37.77],[38.12,40.75]],"vi":"Họ có thể nhận đơn kính, cho phép bệnh nhân mua và dùng kính.","tag":"Âm cuối","why":"<b>gives</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"But in ^poor [^countries] ^like|@Rwanda, it may ^take a [^lot] more ^time,|^effort and [^money.]","t":[[42.08,45.49],[45.96,48.93],[49.37,50.95]],"vi":"Nhưng ở nước nghèo như Rwanda, việc này tốn nhiều thời gian, công sức và tiền hơn nhiều.","tag":"T kiểu Mỹ","why":"<b>But in</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"@Rwanda has only 14|^ophthalmologists|to [^serve] the ^country’s 11 [^million] [^people.]","t":[[51.99,54.02],[54.34,55.83],[56.39,60.0]],"vi":"Rwanda chỉ có 14 bác sĩ nhãn khoa phục vụ 11 triệu dân.","tag":"Cách đọc lạ","why":"<b>country</b>: ou đọc như u trong “cut”: “KUN-tri”."},{"x":"But [^now,] a @British-based ^group|is ^helping up to 1 [^million] @Rwandans|with [^poor] ^eyesight.","t":[[61.0,63.56],[63.96,67.55],[67.94,69.34]],"vi":"Nhưng giờ một nhóm có trụ sở ở Anh đang giúp tới một triệu người Rwanda có thị lực kém.","tag":"Cách đọc lạ","why":"<b>million</b>: đọc “MIL-yən”."},{"x":"The [^group] is [^called]|@Vision for a @Nation.","t":[[70.37,72.04],[72.4,74.65]],"vi":"Nhóm tên là Vision for a Nation.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"It will [^soon]|^start ^testing [^new] ^eyeglasses|that ^wearers can [^adjust,]|or ^change, to [^improve] their ^eyesight.","t":[[75.63,76.64],[76.94,79.47],[79.9,82.01],[82.59,85.79]],"vi":"Họ sắp thử nghiệm loại kính mới mà người đeo tự điều chỉnh được để nhìn rõ hơn.","tag":"Can / cannot","why":"<b>can adjust</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>adjust</b>."},{"x":"^James @Chen|[^set] up @Vision for a @Nation.","t":[[86.99,88.16],[88.45,91.12]],"vi":"James Chen lập ra Vision for a Nation.","tag":"Âm yếu","why":"<b>for a</b>: cả cụm không nhấn; <b>for</b> chỉ còn “fər”."},{"x":"He says @Rwanda is one [^nation]|where there is a [^great] ^need for the [^glasses,]|[^especially] among ^schoolchildren.","t":[[92.24,95.4],[95.83,99.65],[100.3,103.26]],"vi":"Ông nói Rwanda là nước rất cần kính, nhất là cho học sinh.","tag":"Trọng âm","why":"<b>especially</b>: i-<b>SPESH</b>-ə-li."},{"x":"Most of the @Rwandans|[^need] ^simple ^reading [^glasses.]","t":[[104.41,106.31],[106.73,109.28]],"vi":"Phần lớn người Rwanda cần kính đọc sách đơn giản.","tag":"Âm yếu","why":"<b>Most of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"They also might be ^able to [^use]|[^adjustable] ^glasses.","t":[[110.41,113.52],[113.9,115.43]],"vi":"Họ cũng có thể dùng kính điều chỉnh được.","tag":"Âm cuối","why":"<b>glasses</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^James @Chen is the [^founder]|of the [^eyewear] ^manufacturer @Adlens.","t":[[116.66,119.44],[119.77,123.58]],"vi":"James Chen là người sáng lập hãng kính Adlens.","tag":"Nối âm","why":"<b>Chen is</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"The [^company] ^produces|^two ^kinds of ^special|[^adjustable] ^glasses.","t":[[124.68,126.36],[126.7,127.99],[128.28,130.68]],"vi":"Công ty sản xuất hai loại kính điều chỉnh đặc biệt.","tag":"Cách đọc lạ","why":"<b>special</b>: đọc “SPE-shəl”."},{"x":"Mr. @Chen says they are ^easy to [^use]|and have a [^wide] ^range of ^magnifications,|which ^makes [^something] [^look] ^bigger.","t":[[131.83,135.26],[135.83,139.27],[139.86,142.49]],"vi":"Ông Chen nói kính dễ dùng và có nhiều độ phóng đại, tức làm vật trông to hơn.","tag":"Nối âm","why":"<b>use and</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>and</b>."},{"x":"He says his ^company|has [^two] ^kinds of [^technologies]|for [^adjustable] ^glasses.","t":[[143.51,145.28],[145.64,148.39],[148.87,150.52]],"vi":"Ông nói công ty có hai loại công nghệ cho kính điều chỉnh.","tag":"Trọng âm","why":"<b>company</b>: <b>KUM</b>-pə-ni."},{"x":"^Thanks to the [^World] @Bank,|@Rwandans will [^pay] only about ^$1.50 for these [^glasses.]","t":[[151.85,153.37],[153.8,159.09]],"vi":"Nhờ Ngân hàng Thế giới, người Rwanda chỉ trả khoảng 1,50 đô la cho cặp kính này.","tag":"Nuốt âm","why":"<b>World Bank</b>: d cuối của <b>World</b> rất nhẹ, có khi mất hẳn."},{"x":"But that [^amount]|is still about ^three [^days’] ^wages in their [^country.]","t":[[160.19,161.48],[161.76,166.38]],"vi":"Nhưng số tiền đó vẫn bằng khoảng ba ngày lương ở nước họ.","tag":"Âm cuối","why":"<b>wages</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"@Vision for a @Nation might also [^provide] a ^similar [^service] in other [^countries.]","t":[[167.53,173.67]],"vi":"Vision for a Nation cũng có thể cung cấp dịch vụ tương tự ở nước khác.","tag":"Cách đọc lạ","why":"<b>countries</b>: ou đọc như u trong “cut”: “KUN-tris”."},{"x":"For @VOA [^Learning] [^English,] I’m @Alex @Villarreal.","t":[[174.83,178.52]],"vi":"Tường thuật cho VOA Learning English, tôi là Alex Villarreal.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["prescription","/prɪˈskrɪpʃn/","đơn thuốc, đơn kính",1],["permission","/pərˈmɪʃn/","sự cho phép",3],["effort","/ˈefərt/","công sức",4],["eyesight","/ˈaɪsaɪt/","thị lực",6],["adjust","/əˈdʒʌst/","điều chỉnh",8],["founder","/ˈfaʊndər/","người sáng lập",13],["wages","/ˈweɪdʒɪz/","tiền lương",18],["provide","/prəˈvaɪd/","cung cấp",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

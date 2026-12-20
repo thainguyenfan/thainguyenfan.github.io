@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Kid Pan Alley Helps Children Write Songs · Nghe chép tin tức 96</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Kid Pan Alley Helps Children Write Songs. Nhạc sĩ giúp trẻ em nghèo viết bài hát của chính mình.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 96 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Kid Pan Alley Helps Children Write Songs</h1>
+    <p class="sub">Nhạc sĩ giúp trẻ em nghèo viết bài hát của chính mình.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Kid Pan Alley helps children to…</li><li>Some children at the school have difficult lives because…</li><li>A song that is important to me is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-95-aquaponics-brings-together-farming-and-fishing.html">← Bài 95</a><a href="bai-97-new-genetic-research-may-make-tastier-tomatoes.html">Bài 97: <span lang="en">New Genetic Research May Make Tastier Tomatoes</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/1747643.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 9/2013). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-1747643","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2013/09/9/92/927db786-6af1-4bbe-82b3-8087b29ff063_mobile.mp4","gain":1.51,"parts":[[0,11],[12,22]],"gist":[{"q":"Kid Pan Alley làm gì?","a":["Xây trường","Giúp học sinh viết bài hát","Tặng sách giáo khoa"],"ok":1,"why":"“Kid Pan Alley is a nonprofit organization that holds songwriting workshops for students across the United States.”","s":1},{"q":"Đến nay có bao nhiêu bài hát?","a":["95","Hơn 2.200","35.000"],"ok":1,"why":"“Since then he has worked with more than 35,000 students and produced more than 2,200 songs.”","s":5},{"q":"Điều gì xảy ra vào tháng 4?","a":["Một vụ nổ súng trước trường","Trường đóng cửa","Trường bị cháy"],"ok":0,"why":"“A shooting took place in April directly in front of the school.”","s":17}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[7.31,10.33],[10.59,12.8]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Kid @Pan @Alley is a ^nonprofit [^organization]|that ^holds ^songwriting [^workshops]|for ^students ^across|the ^United [^States.]","t":[[13.96,18.02],[18.46,21.08],[21.48,22.97],[23.29,24.39]],"vi":"Kid Pan Alley là tổ chức phi lợi nhuận mở lớp viết bài hát cho học sinh khắp nước Mỹ.","tag":"Đuôi -ed","why":"<b>United</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"The ^organization [^recently] [^visited] a [^school] in the @Anacostia ^area of @Washington.","t":[[25.51,32.66]],"vi":"Tổ chức vừa đến thăm một trường ở khu Anacostia, Washington.","tag":"Cách đọc lạ","why":"<b>area</b>: ba âm tiết: “AIR-i-ə”."},{"x":"The [^children] ^presented a ^concert|with the ^help of [^songwriter] and ^recording [^artist]|@Paul @Reisler.","t":[[33.39,36.34],[36.94,41.28],[41.59,42.91]],"vi":"Các em trình diễn một buổi hòa nhạc cùng nhạc sĩ kiêm ca sĩ thu âm Paul Reisler.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"He [^established] @Kid @Pan @Alley in ^1999.","t":[[44.38,48.84]],"vi":"Ông lập ra Kid Pan Alley năm 1999.","tag":"Đuôi -ed","why":"<b>established</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"Since then he has [^worked] with more than|^35,000 ^students|and [^produced] more than ^2,200 ^songs.","t":[[49.83,52.43],[52.87,54.85],[55.73,59.87]],"vi":"Từ đó ông làm việc với hơn 35.000 học sinh và cho ra hơn 2.200 bài hát.","tag":"Nuốt âm","why":"<b>and produced</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"He says the ^power of [^music]|can [^teach] ^children ^skills|they might not ^learn in [^school.]","t":[[61.1,63.6],[63.98,65.88],[66.22,68.85]],"vi":"Ông nói sức mạnh âm nhạc dạy trẻ những kỹ năng có thể trường không dạy.","tag":"Can / cannot","why":"<b>can teach</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>teach</b>."},{"x":"He [^believes] the ^American ^educational [^system]|is ^focused too much on [^standardized] ^tests|^designed to [^measure] ^knowledge.","t":[[69.99,73.27],[73.65,78.14],[78.72,81.37]],"vi":"Ông tin hệ thống giáo dục Mỹ quá chú trọng các bài thi chuẩn hóa để đo kiến thức.","tag":"Chữ câm","why":"<b>designed</b>: chữ g câm: “di-ZAIND”."},{"x":"But @Paul @Reisler says|we [^now] ^live in a ^creative [^economy.]","t":[[82.65,84.28],[84.7,87.81]],"vi":"Nhưng Paul Reisler nói giờ ta sống trong nền kinh tế sáng tạo.","tag":"Trọng âm","why":"<b>economy</b>: i-<b>KON</b>-ə-mi."},{"x":"He says his [^group]|is ^trying to [^inspire] [^children] to be ^creative.","t":[[89.12,90.45],[90.85,95.01]],"vi":"Ông nói nhóm đang cố truyền cảm hứng sáng tạo cho trẻ.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"At @Orr @Elementary ^School in @Anacostia,|95 [^percent] of ^students [^come] from [^poor] ^families.","t":[[96.58,99.97],[100.34,104.99]],"vi":"Ở trường tiểu học Orr tại Anacostia, 95 phần trăm học sinh là con nhà nghèo.","tag":"Âm yếu","why":"<b>percent of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"^Marlon @Ray is the ^school’s [^dean] of [^students.]","t":[[106.12,109.66]],"vi":"Marlon Ray là trưởng ban quản lý học sinh của trường.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"He says some of the ^children have [^difficult] [^lives.]","t":[[110.61,114.72]],"vi":"Thầy nói một số em có cuộc sống khó khăn.","tag":"Trọng âm","why":"<b>difficult</b>: <b>DIF</b>-i-kəlt."},{"x":"But, he says, these [^kids] still ^want to ^strive for [^greatness.]","t":[[115.83,120.79]],"vi":"Nhưng thầy nói các em vẫn muốn vươn tới điều lớn lao.","tag":"Nuốt âm","why":"<b>want to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"^Jhonna @Turner is [^director] of ^programs at the [^school.]","t":[[121.91,125.87]],"vi":"Jhonna Turner là giám đốc chương trình của trường.","tag":"Nối âm","why":"<b>programs at</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"She says the ^fourth- and ^fifth-grade [^students]|are ^often ^focused on more than [^school.]","t":[[126.85,130.57],[130.97,134.37]],"vi":"Cô nói học sinh lớp bốn, lớp năm thường phải lo nhiều chuyện hơn chuyện học.","tag":"Chữ câm","why":"<b>often</b>: chữ t thường câm: “OF-ən”."},{"x":"Some have to [^help] their ^families,|or [^live] in ^homeless ^shelters.","t":[[135.61,137.68],[138.45,140.38]],"vi":"Một số em phải giúp gia đình hoặc sống ở nhà tạm cho người vô gia cư.","tag":"Nuốt âm","why":"<b>have to</b>: thường nghe như “HAF-tə”."},{"x":"A [^shooting] ^took ^place in ^April|[^directly] in ^front of the ^school.","t":[[141.3,143.76],[144.13,146.66]],"vi":"Vào tháng 4, một vụ nổ súng xảy ra ngay trước trường.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"No one was [^injured,]|but the ^incident ^affected the [^whole] ^community.","t":[[147.95,149.45],[149.96,153.9]],"vi":"Không ai bị thương, nhưng vụ việc ảnh hưởng đến cả cộng đồng.","tag":"T kiểu Mỹ","why":"<b>community</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Students are [^often] ^influenced by what [^happens] around them.","t":[[155.28,159.64]],"vi":"Học sinh thường bị ảnh hưởng bởi những gì xảy ra quanh mình.","tag":"Âm cuối","why":"<b>happens</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Still,|@Orr @Elementary [^School] has a ^positive,|[^hopeful] ^atmosphere.","t":[[160.8,161.83],[162.13,165.19],[165.66,167.15]],"vi":"Dù vậy, trường Orr vẫn có không khí tích cực, đầy hy vọng.","tag":"Nối âm","why":"<b>has a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Marlon @Ray says the ^workshop and [^concert] [^made] ^possible by @Kid @Pan @Alley|[^created] [^good] ^memories|that will [^last]|for ^years.","t":[[168.34,175.23],[175.74,177.61],[178.14,179.13],[179.69,180.74]],"vi":"Marlon Ray nói lớp học và buổi diễn nhờ Kid Pan Alley tạo ra kỷ niệm đẹp còn mãi nhiều năm.","tag":"Đuôi -ed","why":"<b>created</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Laurel @Bowman.","t":[[181.7,185.0],[185.57,189.13]],"vi":"Tường thuật cho VOA Learning English, tôi là Laurel Bowman.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["workshops","/ˈwɜːrkʃɑːps/","lớp thực hành",1],["established","/ɪˈstæblɪʃt/","thành lập",4],["creative","/kriˈeɪtɪv/","sáng tạo",8],["inspire","/ɪnˈspaɪər/","truyền cảm hứng",9],["poor","/pʊr/","nghèo",10],["in front of","/ɪn ˈfrʌnt əv/","phía trước",17],["atmosphere","/ˈætməsfɪr/","bầu không khí",20],["memories","/ˈmeməriz/","kỷ niệm",21]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

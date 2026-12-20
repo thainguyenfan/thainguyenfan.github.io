@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>One School, Five Languages · Nghe chép tin tức 33</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: One School, Five Languages. Trường học New York dạy bằng hai ngôn ngữ, nên hay không?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 33 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">One School, Five Languages</h1>
+    <p class="sub">Trường học New York dạy bằng hai ngôn ngữ, nên hay không?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>In dual-language programs, students…</li><li>Some groups oppose them because…</li><li>I think knowing two languages…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-32-study-finds-fewer-tigers-than-once-thought.html">← Bài 32</a><a href="bai-34-can-light-pollution-harm-your-health.html">Bài 34: <span lang="en">Can Light Pollution Harm Your Health?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=NQJArCmb09c" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3115820.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 12/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3115820","yt":"NQJArCmb09c","audio":"https://voa-video.voanews.eu/pangeavideo/2015/12/1/1a/1a68093b-dc30-405a-8542-df9f0036e966_mobile.mp4","gain":1.4,"parts":[[0,11],[12,22]],"gist":[{"q":"Bà Baez ủng hộ song ngữ vì sao?","a":["Để tiết kiệm tiền","Việc làm tương lai cần nhiều ngôn ngữ","Vì phụ huynh yêu cầu"],"ok":1,"why":"“She says the jobs of the future will require the knowledge of more than one language.”","s":10},{"q":"Nhóm U.S. English muốn gì?","a":["Tiếng Anh là ngôn ngữ chính thức","Cấm nói tiếng mẹ đẻ ở nhà","Mở thêm lớp tiếng Trung"],"ok":0,"why":"“The group, U.S. English wants to make English the official language of the United States.”","s":15},{"q":"Bao nhiêu trẻ không có tiếng Anh là tiếng mẹ đẻ?","a":["Hơn một triệu","Khoảng 176","Khoảng 160.000"],"ok":2,"why":"“English is not the first language of about 160,000 children in the city.”","s":3}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Education] ^Report.","t":[[6.42,11.52]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"You can ^hear more than ^176 [^languages]|^spoken among ^children|in the [^New] ^York ^City|^public [^schools.]","t":[[12.9,17.32],[17.82,19.37],[19.78,21.12],[21.45,22.48]],"vi":"Bạn có thể nghe hơn 176 ngôn ngữ trong các trường công ở thành phố New York.","tag":"Can / cannot","why":"<b>can hear</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>hear</b>."},{"x":"The ^system [^supports] more than one [^million] ^students.","t":[[23.78,27.28]],"vi":"Hệ thống này có hơn một triệu học sinh.","tag":"Cách đọc lạ","why":"<b>million</b>: đọc “MIL-yən”."},{"x":"[^English] is not the ^first [^language]|of about ^160,000 ^children in the [^city.]","t":[[27.97,30.48],[30.86,34.83]],"vi":"Tiếng Anh không phải tiếng mẹ đẻ của khoảng 160.000 trẻ trong thành phố.","tag":"Nuốt âm","why":"<b>first language</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"This is [^partly] why ^New ^York’s @Department of ^Education|[^provides] ^dual-language ^programs.","t":[[36.17,40.38],[40.91,43.91]],"vi":"Đó một phần là lý do Sở Giáo dục New York có chương trình song ngữ.","tag":"Âm cuối","why":"<b>provides</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Students are [^taught] in ^two ^languages,|[^English] and another one,|[^like] ^Russian or ^Chinese.","t":[[45.4,48.15],[48.67,50.67],[51.41,53.5]],"vi":"Học sinh được dạy bằng hai thứ tiếng, tiếng Anh và một tiếng khác như tiếng Nga hay tiếng Trung.","tag":"Chữ câm","why":"<b>taught</b>: gh câm /tɔːt/."},{"x":"^Math, ^social ^studies,|[^science] and all other [^regular] ^courses|are [^taught] in both ^languages.","t":[[54.79,56.68],[57.22,60.66],[61.14,63.54]],"vi":"Toán, xã hội, khoa học và mọi môn chính khác đều dạy bằng cả hai thứ tiếng.","tag":"Chữ câm","why":"<b>science</b>: chữ c câm: “SAI-əns”."},{"x":"And the [^students] ^learn about the [^cultures] ^connected|to the ^non-English [^languages.]","t":[[65.1,68.95],[69.31,71.76]],"vi":"Và học sinh tìm hiểu văn hóa gắn với ngôn ngữ kia.","tag":"Đuôi -ed","why":"<b>connected</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"^Milady @Baez is @Deputy @Chancellor|of [^English] @Language @Learners|and @Student @Support.","t":[[73.29,76.34],[76.8,79.44],[80.02,81.68]],"vi":"Milady Baez là phó giám đốc sở, phụ trách người học tiếng Anh và hỗ trợ học sinh.","tag":"Nuốt âm","why":"<b>and Student</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"She says these ^dual-language [^programs]|will ^help [^children] [^succeed] in the ^future.","t":[[83.41,87.28],[87.87,90.9]],"vi":"Bà nói các chương trình song ngữ này sẽ giúp trẻ thành công trong tương lai.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"She says the ^jobs of the [^future]|will ^require the ^knowledge|of more than one [^language.]","t":[[92.1,94.59],[95.1,97.33],[97.77,100.31]],"vi":"Bà nói việc làm tương lai sẽ đòi hỏi biết hơn một ngôn ngữ.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"And [^knowing] more than one [^language]|will ^open [^doors] for them, she says.","t":[[101.89,104.02],[104.57,107.38]],"vi":"Và biết hơn một ngôn ngữ sẽ mở ra nhiều cánh cửa cho các em, bà nói.","tag":"Âm cuối","why":"<b>doors</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Dual-language [^programs] are ^popular.","t":[[108.79,111.6]],"vi":"Chương trình song ngữ rất được ưa chuộng.","tag":"Trọng âm","why":"<b>popular</b>: <b>POP</b>-yə-lər."},{"x":"But some [^groups]|in the ^United [^States] ^oppose them.","t":[[112.67,113.68],[114.02,116.45]],"vi":"Nhưng một số nhóm ở Mỹ phản đối.","tag":"Đuôi -ed","why":"<b>United</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"They say|the ^English [^language] should ^come [^first.]","t":[[117.79,118.83],[119.24,122.73]],"vi":"Họ nói tiếng Anh phải được đặt lên hàng đầu.","tag":"Chữ câm","why":"<b>should</b>: chữ l câm /ʃʊd/."},{"x":"The ^group, @U.S. [^English]|^wants to [^make] ^English the ^official ^language|of the ^United [^States.]","t":[[124.05,126.02],[126.61,130.13],[130.49,131.99]],"vi":"Nhóm U.S. English muốn tiếng Anh thành ngôn ngữ chính thức của Mỹ.","tag":"Nối âm","why":"<b>language of</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>of</b>."},{"x":"^Right [^now,] the @U.S. does not have an ^official [^language.]","t":[[133.09,137.36]],"vi":"Hiện tại, Mỹ không có ngôn ngữ chính thức.","tag":"Nối âm","why":"<b>have an</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>an</b>."},{"x":"^Todd @DuBois|is with @U.S. [^English.]","t":[[139.02,140.18],[140.54,142.55]],"vi":"Todd DuBois là người của nhóm U.S. English.","tag":"Âm cuối","why":"<b>DuBois</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"He says he has no ^problem|with [^students] [^speaking] their ^native [^language] at ^home.","t":[[143.51,145.87],[146.27,150.24]],"vi":"Ông nói không có vấn đề gì nếu học sinh nói tiếng mẹ đẻ ở nhà.","tag":"T kiểu Mỹ","why":"<b>native</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"But, he says, ^schools|should [^put] [^English] ^first.","t":[[151.4,153.21],[153.51,155.8]],"vi":"Nhưng, ông nói, trường học nên đặt tiếng Anh lên trước.","tag":"Âm cuối","why":"<b>schools</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"He says ^studies [^show]|that ^children who ^learn [^English] ^early|will be more ^successful [^later.]","t":[[157.16,158.89],[159.29,162.32],[162.89,165.47]],"vi":"Ông nói nghiên cứu cho thấy trẻ học tiếng Anh sớm sẽ thành công hơn về sau.","tag":"T kiểu Mỹ","why":"<b>later</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"And, he says, [^focusing] on ^English|in the [^classroom]|will ^help the ^students|[^learn] the [^language] ^faster.","t":[[166.46,169.27],[169.62,170.77],[171.54,172.82],[173.28,175.76]],"vi":"Và, ông nói, tập trung vào tiếng Anh trong lớp sẽ giúp học sinh học tiếng nhanh hơn.","tag":"Nối âm","why":"<b>focusing on</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[177.69,180.48],[181.25,182.81]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["partly","/ˈpɑːrtli/","một phần",4],["dual-language","/ˌduːəl ˈlæŋɡwɪdʒ/","song ngữ",4],["cultures","/ˈkʌltʃərz/","văn hóa",7],["succeed","/səkˈsiːd/","thành công",9],["require","/rɪˈkwaɪər/","đòi hỏi",10],["oppose","/əˈpoʊz/","phản đối",13],["official","/əˈfɪʃl/","chính thức",15],["native language","/ˌneɪtɪv ˈlæŋɡwɪdʒ/","tiếng mẹ đẻ",18]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

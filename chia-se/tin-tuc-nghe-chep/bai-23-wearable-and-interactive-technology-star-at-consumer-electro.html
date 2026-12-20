@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Wearable and Interactive Technology Star at Consumer Electronics Show · Nghe chép tin tức 23</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Wearable and Interactive Technology Star at Consumer Electronics Show. Đồng hồ thông minh, màn hình cong, xe tự lái tại triển lãm Las Vegas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 23 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Wearable and Interactive Technology Star at Consumer Electronics Show</h1>
+    <p class="sub">Đồng hồ thông minh, màn hình cong, xe tự lái tại triển lãm Las Vegas.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>At the show, people could see…</li><li>A smart watch can show…</li><li>The piece of technology I use most is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-22-new-drones-could-improve-weather-predictions.html">← Bài 22</a><a href="bai-24-sweet-potatoes-as-medicine.html">Bài 24: <span lang="en">Sweet Potatoes as Medicine?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/1842021.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 2/2014). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-1842021","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2014/01/b/b1/b19707a0-62c3-4d70-bc95-5f1ff9ad2b0f_mobile.mp4","gain":1.91,"parts":[[0,11],[12,23]],"gist":[{"q":"Đồng hồ của Samsung làm được gì ngoài xem giờ?","a":["Chụp ảnh 3D","Hiện tin nhắn và cuộc gọi nhỡ","Sạc bằng nắng"],"ok":1,"why":"“This watch not only tells time, but can show text messages, missed calls and even results of sporting events.”","s":10},{"q":"Máy tính của xe A7 năm nay to cỡ nào?","a":["Cả phần đuôi xe","Cỡ cái tủ lạnh","Cỡ chiếc iPad"],"ok":2,"why":"“This year, the computer is about the size of an Apple iPad.”","s":15},{"q":"Giá máy in 3D thế nào?","a":["Không đổi","Đang giảm","Đang tăng"],"ok":1,"why":"“And the price of 3D printers is falling.”","s":21}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Technology] ^Report.","t":[[6.89,11.59]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"You could [^find] all the [^latest] [^technology] [^products]|at the @International @Consumer @Electronics @Show|in @Las @Vegas, @Nevada.","t":[[12.23,16.12],[16.67,21.12],[21.52,23.72]],"vi":"Bạn có thể thấy mọi sản phẩm công nghệ mới nhất tại Triển lãm Điện tử Tiêu dùng Quốc tế ở Las Vegas, Nevada.","tag":"Cách đọc lạ","why":"<b>find</b>: i đọc “ai”, và d cuối rất nhẹ."},{"x":"The [^show] ^took ^place in ^early [^January.]","t":[[24.59,28.41]],"vi":"Triển lãm diễn ra vào đầu tháng 1.","tag":"Nối âm","why":"<b>place in</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>in</b>."},{"x":"It was a [^major] ^event for ^product ^manufacturers|and [^technology] ^lovers.","t":[[29.13,33.37],[33.79,36.23]],"vi":"Đó là sự kiện lớn với nhà sản xuất và người yêu công nghệ.","tag":"Trọng âm","why":"<b>product</b>: <b>PROD</b>-əkt."},{"x":"Many [^businesses] were ^showing ^products|with ^curved [^displays.]","t":[[37.06,39.92],[40.49,42.39]],"vi":"Nhiều doanh nghiệp trưng bày sản phẩm có màn hình cong.","tag":"Chữ câm","why":"<b>businesses</b>: ba âm tiết: “BIZ-nis-iz”."},{"x":"The ^rounded ^edges were on [^everything]|from ^televisions to [^mobile] ^phones.","t":[[43.47,46.78],[47.21,50.31]],"vi":"Cạnh bo tròn có trên mọi thứ, từ tivi đến điện thoại di động.","tag":"Âm cuối","why":"<b>edges</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Manufacturers ^like @Sony, @Samsung,|and @LG|[^displayed] ^curved ^ultra-high ^definition [^televisions.]","t":[[51.47,54.88],[55.24,56.49],[56.95,61.22]],"vi":"Các hãng như Sony, Samsung và LG trưng bày tivi cong siêu nét.","tag":"Nuốt âm","why":"<b>and LG</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"Another [^hot] ^idea|was ^wearable ^technology.","t":[[62.36,63.91],[64.3,66.54]],"vi":"Một ý tưởng nóng khác là công nghệ đeo trên người.","tag":"Cách đọc lạ","why":"<b>idea</b>: nhấn âm cuối: ai-<b>DEE</b>-ə."},{"x":"@Sony,|@Intel and other ^companies ^demonstrated [^smart] [^watches]|that ^interact [^wirelessly]|with your ^telephone.","t":[[67.42,68.72],[69.05,73.27],[73.7,75.79],[76.15,77.47]],"vi":"Sony, Intel và các công ty khác trình diễn đồng hồ thông minh kết nối không dây với điện thoại.","tag":"Đuôi -ed","why":"<b>demonstrated</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"@Samsung’s @Galaxy @Gear ^watch|can [^connect] with an ^automobile --|the @BMW i3 ^electric [^car.]","t":[[78.63,81.4],[81.89,84.37],[85.0,88.32]],"vi":"Đồng hồ Galaxy Gear của Samsung có thể kết nối với ô tô, chiếc xe điện BMW i3.","tag":"Can / cannot","why":"<b>can connect</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>connect</b>."},{"x":"This [^watch] not only ^tells ^time,|but can ^show [^text] ^messages,|^missed ^calls and even [^results] of ^sporting ^events.","t":[[89.2,91.92],[92.3,94.44],[94.85,98.73]],"vi":"Đồng hồ này không chỉ xem giờ mà còn hiện tin nhắn, cuộc gọi nhỡ và cả kết quả thể thao.","tag":"T kiểu Mỹ","why":"<b>not only</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"^Self-driving [^shuttles] and [^solar] ^cars|were also on [^display]|at the @Consumer @Electronics @Show.","t":[[99.98,103.26],[103.71,105.89],[106.28,109.12]],"vi":"Xe đưa đón tự lái và xe năng lượng mặt trời cũng có mặt tại triển lãm.","tag":"Âm yếu","why":"<b>at the</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"^Carmaker @Renault|[^demonstrated] an ^electric ^racecar.","t":[[110.01,111.26],[111.63,114.73]],"vi":"Hãng xe Renault trình diễn một chiếc xe đua điện.","tag":"Nối âm","why":"<b>demonstrated an</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Audi was [^showing] a ^self-driving ^vehicle|[^called] an @A7.","t":[[115.78,119.0],[119.35,121.15]],"vi":"Audi trưng bày một chiếc xe tự lái tên A7.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Last ^year, the [^technology] ^needed for the ^driver-less @A7|[^took] up the ^whole [^rear] [^end] of the ^car.","t":[[122.2,127.11],[127.54,131.09]],"vi":"Năm ngoái, công nghệ cần cho chiếc A7 không người lái chiếm trọn phần đuôi xe.","tag":"Chữ câm","why":"<b>whole</b>: chữ w câm, đọc y hệt “hole”."},{"x":"This [^year,] the [^computer]|is about the ^size of an @Apple [^iPad.]","t":[[131.97,133.88],[134.31,137.67]],"vi":"Năm nay, máy tính chỉ cỡ một chiếc iPad của Apple.","tag":"T kiểu Mỹ","why":"<b>computer</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Ford @Motors [^made] [^news] with its ^solar-powered [^vehicle,]|the @C-MAX @Solar @Energi.","t":[[138.89,143.28],[143.64,146.15]],"vi":"Ford gây chú ý với chiếc xe năng lượng mặt trời C-MAX Solar Energi.","tag":"Âm cuối","why":"<b>Motors</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Ford says the ^trick|is the ^car’s [^solar] ^canopy.","t":[[147.03,148.72],[149.04,151.4]],"vi":"Ford nói bí quyết nằm ở mái vòm thu nắng của xe.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"It ^lets the ^driver [^easily] ^recharge the [^power] ^supply.","t":[[152.18,156.45]],"vi":"Nó giúp người lái dễ dàng sạc lại nguồn điện.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"The [^show] also had a ^number|of ^three-dimensional|[^printers] on ^display.","t":[[157.59,160.01],[160.37,161.78],[162.07,163.92]],"vi":"Triển lãm còn có nhiều máy in ba chiều.","tag":"Âm yếu","why":"<b>number of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"They ^produced more [^complex,]|^higher-quality ^designs|than other 3D [^printers] on the ^market.","t":[[165.0,166.9],[167.49,169.06],[169.48,173.12]],"vi":"Chúng tạo ra các thiết kế phức tạp và chất lượng cao hơn các máy in 3D khác trên thị trường.","tag":"T kiểu Mỹ","why":"<b>quality</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"And the [^price] of 3D ^printers is [^falling.]","t":[[173.97,178.04]],"vi":"Và giá máy in 3D đang giảm.","tag":"Âm yếu","why":"<b>And the</b>: cả cụm không nhấn; <b>and</b> chỉ còn “ən”."},{"x":"Some [^cost] less than ^$500.","t":[[178.9,182.59]],"vi":"Một số có giá dưới 500 đô la.","tag":"Nuốt âm","why":"<b>cost less</b>: t trong <b>cost</b> thường biến mất trước phụ âm."},{"x":"For @VOA [^Learning] [^English,]|I’m @Alex @Villarreal.","t":[[183.48,185.52],[185.91,190.34]],"vi":"Tường thuật cho VOA Learning English, tôi là Alex Villarreal.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["latest","/ˈleɪtɪst/","mới nhất",1],["took place","/ˌtʊk ˈpleɪs/","diễn ra",2],["curved","/kɜːrvd/","cong",4],["wearable","/ˈwerəbl/","đeo được",7],["wirelessly","/ˈwaɪərləsli/","không dây",8],["self-driving","/ˌself ˈdraɪvɪŋ/","tự lái",11],["trick","/trɪk/","bí quyết, mẹo",17],["recharge","/ˌriːˈtʃɑːrdʒ/","sạc lại",18]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

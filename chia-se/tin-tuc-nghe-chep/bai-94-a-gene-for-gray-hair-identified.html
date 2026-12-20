@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>A Gene for Gray Hair Identified · Nghe chép tin tức 94</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: A Gene for Gray Hair Identified. Tìm ra gen quyết định tóc bạc sớm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 94 · Khoa học · A2–B1 · 3 phút</p>
+    <h1 lang="en">A Gene for Gray Hair Identified</h1>
+    <p class="sub">Tìm ra gen quyết định tóc bạc sớm.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>People may have gray hair early because…</li><li>This study could help…</li><li>I think gray hair is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-93-new-technology-aims-to-put-audiences-inside-the-movie.html">← Bài 93</a><a href="bai-95-aquaponics-brings-together-farming-and-fishing.html">Bài 95: <span lang="en">Aquaponics Brings Together Farming and Fishing</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=o8nnrrLpuIc" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3242301.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 3/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3242301","yt":"o8nnrrLpuIc","audio":"https://voa-video.voanews.eu/pangeavideo/2016/03/a/a8/a8bac286-b608-4bfa-923d-e24371c1e19b_mobile.mp4","gain":1.3,"parts":[[0,9],[10,19]],"gist":[{"q":"Ngoài gen, điều gì cũng góp phần làm bạc tóc?","a":["Căng thẳng","Gội đầu nhiều","Nắng"],"ok":0,"why":"“Stress or a terrible event can also contribute to a gray head of hair.”","s":11},{"q":"Nhóm nào không mang gen này?","a":["Thổ dân châu Mỹ","Cả hai","Người châu Âu"],"ok":0,"why":"“The researchers found that Native Americans do not carry this gene.”","s":9},{"q":"Nghiên cứu có thể giúp ích cho việc gì nữa?","a":["Dự báo thời tiết","Điều tra vụ án","Nấu ăn"],"ok":1,"why":"“He says it could lead to better analysis of genetic information collected at crime scenes.”","s":17}],"s":[{"x":"From @VOA [^Learning] ^English, this|is the [^Health] ^Report.","t":[[6.54,9.5],[9.77,11.07]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Researchers say they have ^identified a [^gene]|that can ^predict if you will have|[^gray] [^hair.]","t":[[12.13,15.41],[15.76,17.67],[18.21,19.3]],"vi":"Các nhà nghiên cứu nói họ đã xác định một gen có thể dự đoán bạn có bị bạc tóc không.","tag":"Can / cannot","why":"<b>can predict</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>predict</b>."},{"x":"The ^gene @IRF4 was [^found] and ^studied|from the ^genetic [^codes]|of more than ^6,300 ^people|from [^Brazil,] @Colombia, @Chile,|[^Mexico] and @Peru.","t":[[20.05,25.09],[25.43,26.76],[27.08,30.3],[30.82,33.24],[33.59,35.27]],"vi":"Gen IRF4 được tìm thấy và nghiên cứu từ mã gen của hơn 6.300 người Brazil, Colombia, Chile, Mexico và Peru.","tag":"Nuốt âm","why":"<b>and studied</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The ^group [^included] ^people of ^mixed [^European,]|@Native ^American|and ^African [^ancestries.]","t":[[36.29,40.25],[40.72,42.29],[42.8,45.16]],"vi":"Nhóm này gồm người có tổ tiên pha trộn châu Âu, thổ dân châu Mỹ và châu Phi.","tag":"T kiểu Mỹ","why":"<b>Native</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The @IRF4 [^gene]|^controls ^melanin [^production,]|which is [^responsible] for the ^color of ^hair,|[^skin] and ^eyes.","t":[[46.53,49.09],[49.48,51.82],[52.37,56.07],[56.73,58.22]],"vi":"Gen IRF4 điều khiển việc tạo melanin, chất quyết định màu tóc, da và mắt.","tag":"Âm yếu","why":"<b>for the</b>: cả cụm không nhấn; <b>for</b> chỉ còn “fər”."},{"x":"^Andres @Ruiz-Linares|is a [^professor] of ^human [^genetics]|at ^University [^College] @London.","t":[[59.53,61.37],[62.1,64.46],[65.06,67.58]],"vi":"Andres Ruiz-Linares là giáo sư di truyền học người tại University College London.","tag":"Trọng âm","why":"<b>professor</b>: prə-<b>FES</b>-ər."},{"x":"He is the ^paper’s ^lead [^author.]","t":[[68.68,71.46]],"vi":"Ông là tác giả chính của bài báo.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"He and his [^team] ^identified|a [^special] ^gene|[^found] in about ^15% of ^people|with [^European] ^ancestry.","t":[[72.62,75.63],[75.99,77.49],[78.22,81.73],[82.1,84.28]],"vi":"Ông và nhóm xác định một gen đặc biệt có ở khoảng 15 phần trăm người gốc châu Âu.","tag":"Cách đọc lạ","why":"<b>special</b>: đọc “SPE-shəl”."},{"x":"The ^people who ^carry this [^gene]|are more [^likely] to have ^early [^gray] ^hair.","t":[[85.79,88.19],[88.53,92.31]],"vi":"Người mang gen này dễ bạc tóc sớm hơn.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"The ^researchers ^found that @Native [^Americans]|do not [^carry] this ^gene.","t":[[93.72,97.31],[97.71,100.03]],"vi":"Họ thấy thổ dân châu Mỹ không mang gen này.","tag":"Âm cuối","why":"<b>researchers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^researchers] say that ^gray [^hair]|is not ^influenced|just by [^genetics.]","t":[[101.32,104.77],[105.04,106.74],[107.28,108.64]],"vi":"Các nhà nghiên cứu nói tóc bạc không chỉ do di truyền.","tag":"Nuốt âm","why":"<b>just by</b>: t trong <b>just</b> thường biến mất trước phụ âm."},{"x":"^Stress or a [^terrible] ^event|can also [^contribute]|to a ^gray ^head of [^hair.]","t":[[109.52,112.5],[113.06,115.09],[115.54,117.88]],"vi":"Căng thẳng hoặc một biến cố khủng khiếp cũng có thể góp phần làm bạc đầu.","tag":"Can / cannot","why":"<b>can also</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>also</b>."},{"x":"The [^researchers] say this ^study|could be ^helpful|to ^developers of [^hair] [^care] ^products.","t":[[119.52,121.59],[122.15,123.18],[123.66,126.96]],"vi":"Họ nói nghiên cứu có thể hữu ích cho nhà sản xuất sản phẩm chăm sóc tóc.","tag":"Chữ câm","why":"<b>could</b>: chữ l câm /kʊd/."},{"x":"It could [^lead] to ^treatments|that may ^prevent|or ^reverse the [^process]|that ^turns ^hair [^gray.]","t":[[128.65,130.51],[130.93,132.41],[132.96,135.63],[136.01,137.83]],"vi":"Nó có thể dẫn tới cách ngăn hoặc đảo ngược quá trình làm bạc tóc.","tag":"Âm cuối","why":"<b>treatments</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"The [^study] also ^identified ^genes|for other [^hair] ^qualities.","t":[[139.51,142.67],[143.08,144.94]],"vi":"Nghiên cứu cũng xác định các gen cho đặc điểm khác của tóc.","tag":"Âm cuối","why":"<b>genes</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"These [^included] ^curly ^hair,|^beard and ^eyebrow [^thickness.]","t":[[146.2,148.36],[148.91,151.48]],"vi":"Trong đó có tóc xoăn, độ dày của râu và lông mày.","tag":"Đuôi -ed","why":"<b>included</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"@Ruiz-Linares|says [^linking] ^genes|to ^hair [^qualities] is ^important.","t":[[153.03,154.07],[154.56,156.31],[156.68,159.44]],"vi":"Ruiz-Linares nói gắn gen với đặc điểm tóc là quan trọng.","tag":"Trọng âm","why":"<b>important</b>: im-<b>POR</b>-tənt."},{"x":"He says it could ^lead to [^better] ^analysis|of [^genetic] ^information|^collected at ^crime [^scenes.]","t":[[160.68,164.14],[164.78,166.66],[167.23,169.36]],"vi":"Ông nói nó có thể giúp phân tích tốt hơn thông tin di truyền thu ở hiện trường vụ án.","tag":"T kiểu Mỹ","why":"<b>better</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The [^journal] @Nature @Communications|^published the [^study.]","t":[[171.19,174.07],[174.42,175.56]],"vi":"Tạp chí Nature Communications đã đăng nghiên cứu.","tag":"Đuôi -ed","why":"<b>published</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[177.29,179.65],[180.12,181.5]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["predict","/prɪˈdɪkt/","dự đoán",1],["gray hair","/ˌɡreɪ ˈher/","tóc bạc",1],["skin","/skɪn/","da",4],["author","/ˈɔːθər/","tác giả",6],["stress","/stres/","căng thẳng",11],["terrible","/ˈterəbl/","khủng khiếp",11],["curly","/ˈkɜːrli/","xoăn",15],["eyebrow","/ˈaɪbraʊ/","lông mày",15]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

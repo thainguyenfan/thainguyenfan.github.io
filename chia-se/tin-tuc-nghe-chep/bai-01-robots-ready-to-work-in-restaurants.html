@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Robots Ready to Work in Restaurants · Nghe chép tin tức 01</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Robots Ready to Work in Restaurants. Robot biết nấu ăn, nướng bánh, làm cả sushi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 01 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Robots Ready to Work in Restaurants</h1>
+    <p class="sub">Robot biết nấu ăn, nướng bánh, làm cả sushi.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Robots may soon take jobs in…</li><li>They are able to work without…, but they cannot…</li><li>I would / would not eat food made by a robot because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-02-when-it-comes-to-drinking-water-are-cats-and-dogs-different.html">Bài 02: <span lang="en">When it Comes to Drinking Water, Are Cats and Dogs Different?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=wow16z-rBCg" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/2856844.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 7/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>/* BÀI 01 · Robots Ready to Work in Restaurants (VOA Learning English, phạm vi công cộng)
+   Cú pháp câu:  |  ngắt cụm     ^từ  nhấn giọng     [từ]  chỗ trống ở mức A2     @từ  tên riêng (cho sẵn, không chấm)
+   t: [bắt đầu, kết thúc] tính bằng giây của từng cụm, đo từ khoảng lặng trong file tiếng. */
+window.BAI = {
+  id: 'tin-01',
+  yt: 'wow16z-rBCg',
+  audio: 'https://voa-video.voanews.eu/pangeavideo/2015/07/0/05/05d57b1e-c66c-4b90-83e6-617bc8d23320_mobile.mp4',
+  parts: [[0, 10], [11, 21]],
+  gist: [
+    { q: 'Bản tin chủ yếu nói về điều gì?', a: ['Robot thắng một cuộc thi thể thao', 'Robot bắt đầu làm việc trong ngành nhà hàng', 'Một nhà hàng ở Mỹ bị đóng cửa'], ok: 1, why: 'Câu chốt: “Now they may soon take jobs … in the restaurant industry.”', s: 2 },
+    { q: 'Theo ông Suzuki, robot có lợi thế gì?', a: ['Nếm thức ăn rất giỏi', 'Rẻ hơn con người', 'Làm việc mà không thấy mệt'], ok: 2, why: '“… they are able to work without becoming tired.”', s: 12 },
+    { q: 'Vì sao cần robot làm sushi?', a: ['Thiếu thợ lành nghề', 'Sushi không còn được ưa chuộng', 'Khách thích xem robot'], ok: 0, why: '“… there are not enough skilled workers to prepare it.”', s: 18 }
+  ],
+  s: [
+    { x: 'From @VOA Learning ^English,|[this] is the ^Technology [^Report].', t: [[6.68, 9.16], [9.60, 11.51]], vi: 'Từ VOA Learning English, đây là Bản tin Công nghệ.', tag: 'Nối âm', why: '<b>this is</b> nối thành “thi-siz”. <b>Technology</b> nhấn âm thứ hai: tech-<b>NOL</b>-o-gy.' },
+    { x: 'For ^many [^years], ^machines have been [^doing] ^work that people ^once did,|including some [^difficult] ^jobs.', t: [[13.03, 18.15], [18.75, 21.40]], vi: 'Nhiều năm nay, máy móc đã làm những việc trước đây do con người làm, kể cả một số việc khó.', tag: 'Âm yếu', why: '<b>have been</b> chỉ để làm nền nên đọc nhẹ, rất dễ bỏ sót. <b>once</b> đọc /wʌns/, có âm “w” dù không viết. Nhớ đuôi -s của <b>years, machines, jobs</b>.' },
+    { x: 'Now they may ^soon [^take] ^jobs ^traditionally [^held] by people|in the [^restaurant] ^industry.', t: [[22.57, 27.37], [27.92, 29.36]], vi: 'Giờ đây chúng có thể sớm đảm nhận những việc vốn do con người làm trong ngành nhà hàng.', tag: 'Âm cuối', why: '<b>held by</b>: âm d cuối gần như bị nuốt trước b. <b>industry</b> nhấn âm đầu: <b>IN</b>-dus-try.' },
+    { x: '[^Teams] from around the ^world|[^competed] in early ^June|at the @DARPA Robotic ^Challenge [^Finals] in ^California.', t: [[30.80, 33.19], [33.47, 35.36], [35.81, 40.28]], vi: 'Các đội từ khắp thế giới đã tranh tài hồi đầu tháng 6 tại vòng chung kết Thử thách Robot DARPA ở California.', tag: 'Đuôi -ed', why: '<b>competed</b>: động từ kết thúc bằng t nên -ed thành một âm tiết riêng /ɪd/: com-<b>PE</b>-ted. <b>from around</b> nối liền: “fro-ma-round”.' },
+    { x: 'A [^team] from South ^Korea|and its ^robot, called @DRC-Hubo,|^won [^first] [^place] in the ^competition.', t: [[41.45, 43.38], [43.83, 47.85], [48.34, 50.84]], vi: 'Một đội đến từ Hàn Quốc cùng robot tên DRC-Hubo đã giành giải nhất cuộc thi.', tag: 'Dễ nhầm', why: '<b>won</b> đọc y hệt <b>one</b> /wʌn/. <b>first place</b>: t của first thường mất trước p.' },
+    { x: 'The [^second] and [^third] place ^finishers|were from the United [^States].', t: [[52.14, 54.62], [55.00, 56.97]], vi: 'Các đội về nhì và về ba đến từ Hoa Kỳ.', tag: 'Âm yếu', why: '<b>and</b> thường chỉ còn “ən”; <b>were from the</b> là ba từ yếu đi liền nhau, đọc lướt. Trọng tâm rơi vào <b>second, third, States</b>.' },
+    { x: 'The ^robots were required to [^drive] a ^vehicle,|[^climb] up ^steps|and do ^mechanical [^work].', t: [[58.25, 61.59], [62.17, 63.38], [63.91, 65.62]], vi: 'Các robot phải lái xe, leo bậc thang và làm những công việc cơ khí.', tag: 'Chữ câm', why: '<b>climb</b>: chữ b câm, nên <b>climb up</b> nối thành “clai-mup”. <b>vehicle</b> phần lớn người Mỹ đọc h câm: <b>VEE</b>-uh-kul.' },
+    { x: 'Such ^activities are [^easy] for humans to ^perform,|but more [^difficult] for [^machines].', t: [[67.20, 71.21], [71.72, 74.35]], vi: 'Những hoạt động đó dễ với con người, nhưng khó hơn với máy móc.', tag: 'Đối lập', why: 'Hai vế đối nhau: <b>easy … humans</b> và <b>difficult … machines</b>. Phát thanh viên nhấn đúng bốn từ này, nghe được chúng là hiểu câu.' },
+    { x: '^Recently,|^crowds [^gathered] for the food ^machinery and ^technology [^show]|in ^Tokyo, [^Japan].', t: [[75.76, 76.48], [77.02, 81.32], [81.80, 83.21]], vi: 'Gần đây, đông đảo người đã tụ họp tại triển lãm máy móc và công nghệ thực phẩm ở Tokyo, Nhật Bản.', tag: 'Dễ nhầm', why: '<b>crowds</b> (đám đông) dễ nghe thành <b>clouds</b> (mây): chú ý r và l. <b>Japan</b> nhấn âm sau: ja-<b>PAN</b>.' },
+    { x: 'They [^saw] a ^robotic [^chef]|^preparing [^food].', t: [[84.75, 86.65], [87.18, 88.36]], vi: 'Họ thấy một đầu bếp robot đang nấu ăn.', tag: 'Gốc Pháp', why: '<b>chef</b> đọc /ʃef/ với âm “sh”, không phải “ch” như chief. Mẫu câu: <b>see somebody doing something</b>.' },
+    { x: 'Other [^machines] ^cooked,|[^baked] ^pastries|and ^even [^made] ^sushi.', t: [[89.76, 91.17], [92.08, 93.27], [93.68, 95.97]], vi: 'Các máy khác thì nấu, nướng bánh ngọt và còn làm cả sushi.', tag: 'Đuôi -ed', why: '<b>cooked</b> /kʊkt/ và <b>baked</b> /beɪkt/: -ed chỉ là âm t, không thành âm tiết riêng. Đừng đọc “cook-kịt”.' },
+    { x: '@Akihiro @Suzuki [^works] at @Yaskawa @Electric,|a [^company] that ^develops [^robots].', t: [[97.41, 101.11], [101.86, 104.23]], vi: 'Akihiro Suzuki làm việc tại Yaskawa Electric, một công ty phát triển robot.', tag: 'Âm cuối', why: '<b>works at</b> nối: “work-sat”. <b>develops</b> nhấn giữa: de-<b>VEL</b>-ops, và có đuôi -s vì chủ ngữ là a company.' },
+    { x: 'He says robots ^cannot do [^everything] a human ^can,|but they are ^able to [^work] without becoming [^tired].', t: [[105.71, 109.74], [110.35, 114.06]], vi: 'Ông nói robot không thể làm mọi thứ như con người, nhưng chúng làm việc được mà không thấy mệt.', tag: 'Can / cannot', why: '<b>says</b> đọc /sez/, không phải “xây”. <b>can</b> ở cuối vế được đọc rõ /kæn/; bình thường giữa câu nó chỉ là “kən”.' },
+    { x: 'He says robots ^cannot [^taste] food,|change [^heating] ^levels|or ^seasonings to get the [^best] ^flavor.', t: [[115.59, 118.34], [118.81, 120.02], [120.39, 122.63]], vi: 'Ông nói robot không thể nếm thức ăn, chỉnh mức nhiệt hay gia vị để có hương vị ngon nhất.', tag: 'Liệt kê', why: 'Một chữ <b>cannot</b> dùng chung cho cả <b>taste</b> và <b>change</b>. <b>best flavor</b>: t trong best gần như biến mất trước f.' },
+    { x: 'But he says if a [^food] can be ^easily ^prepared,|a ^robot can [^repeat] the same ^movement|to make the [^same] ^meal.', t: [[124.02, 127.59], [128.21, 131.16], [131.78, 133.31]], vi: 'Nhưng ông cho biết nếu món nào dễ làm, robot có thể lặp lại cùng một động tác để nấu ra đúng món đó.', tag: 'Nối âm', why: '<b>if a</b> nối thành “i-fuh”. <b>can be, can repeat</b>: can không nhấn, chỉ còn “kən”. <b>same movement, same meal</b>: hai âm m gặp nhau thì giữ một m dài.' },
+    { x: '@Suzumo @Machinery|^demonstrated its sushi [^making] ^robot|at the [^event].', t: [[135.03, 136.28], [136.83, 139.58], [140.02, 140.72]], vi: 'Công ty Suzumo Machinery đã trình diễn robot làm sushi của mình tại sự kiện.', tag: 'Đuôi -ed', why: '<b>demonstrated</b>: gốc kết thúc bằng t nên -ed đọc /ɪd/; nhấn âm đầu: <b>DEM</b>-on-stra-ted. <b>event</b> nhấn âm sau: e-<b>VENT</b>.' },
+    { x: 'It ^performs the [^work] of ^wrapping|the [^popular] ^Japanese [^food].', t: [[142.28, 144.83], [145.08, 147.14]], vi: 'Nó làm công đoạn cuốn món ăn Nhật được ưa chuộng này.', tag: 'Chữ câm', why: '<b>wrapping</b>: chữ w câm, đọc như “rapping”. <b>work of</b> nối thành “wor-kuv”.' },
+    { x: '@Hiroshi @Monden|is an [^official] with the [^company].', t: [[148.58, 149.57], [149.85, 151.86]], vi: 'Hiroshi Monden là một đại diện của công ty.', tag: 'Nối âm', why: '<b>is an official</b> nối một mạch: “i-zə-nə-<b>FI</b>-shəl”. Đây là chỗ người học hay nghe sót từ <b>an</b>.' },
+    { x: 'He says people ^all over the [^world] now eat ^sushi,|but there are ^not [^enough] ^skilled [^workers] to prepare it.', t: [[153.36, 157.53], [158.35, 162.49]], vi: 'Ông nói giờ đây người khắp thế giới đều ăn sushi, nhưng không có đủ thợ lành nghề để làm.', tag: 'Nối âm', why: '<b>all over</b> nối: “aw-lo-ver”. <b>not enough</b>: t thường thành âm d lướt, “nah-duh-nuff”. <b>prepare it</b> nối “pre-pair-rit”.' },
+    { x: 'He says his ^machine can [^help] ^anyone [^make] ^sushi.', t: [[164.14, 168.03]], vi: 'Ông nói máy của ông có thể giúp bất cứ ai làm được sushi.', tag: 'Ngữ pháp', why: '<b>help + người + động từ nguyên mẫu</b>: help anyone <b>make</b>, không có to. <b>help anyone</b> nối: “hel-pen-ny-one”.' },
+    { x: '^Decorating [^cakes] and ^cutting and ^peeling [^apples]|are among the ^other ^tasks|robots can ^now [^do].', t: [[169.51, 173.31], [173.80, 175.48], [175.94, 177.60]], vi: 'Trang trí bánh, cắt và gọt táo cũng là những việc robot giờ làm được.', tag: 'Câu dài', why: 'Chủ ngữ dài tới tận <b>apples</b>, động từ chính là <b>are</b>. Hai chữ <b>and</b> đều đọc rất nhẹ. Cứ nghe theo cụm, đừng cố nhớ từng từ.' },
+    { x: 'For @VOA Learning ^English,|[I’m] @Jonathan @Evans.', t: [[179.21, 181.40], [181.90, 184.40]], vi: 'Tường thuật cho VOA Learning English, tôi là Jonathan Evans.', tag: 'Câu kết', why: 'Câu chào kết quen thuộc của bản tin. Thử thay tên bạn vào khi shadowing!' }
+  ],
+  vocab: [
+    ['industry', '/ˈɪndəstri/', 'ngành (công nghiệp, dịch vụ)', 2], ['compete', '/kəmˈpiːt/', 'thi đấu, cạnh tranh', 3],
+    ['require', '/rɪˈkwaɪər/', 'yêu cầu, đòi hỏi', 6], ['perform', '/pərˈfɔːrm/', 'thực hiện', 7],
+    ['gather', '/ˈɡæðər/', 'tụ họp', 8], ['pastry', '/ˈpeɪstri/', 'bánh ngọt nướng', 10],
+    ['develop', '/dɪˈveləp/', 'phát triển', 11], ['seasoning', '/ˈsiːzənɪŋ/', 'gia vị', 13],
+    ['demonstrate', '/ˈdemənstreɪt/', 'trình diễn, chứng minh', 15], ['wrap', '/ræp/', 'cuốn, gói', 16],
+    ['skilled', '/skɪld/', 'lành nghề', 18], ['peel', '/piːl/', 'gọt, bóc vỏ', 20]
+  ]
+};
+</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Dying of a Happy Heart · Nghe chép tin tức 03</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Dying of a Happy Heart. Vui quá cũng có thể hại tim: hội chứng “trái tim hạnh phúc”.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 03 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">Dying of a Happy Heart</h1>
+    <p class="sub">Vui quá cũng có thể hại tim: hội chứng “trái tim hạnh phúc”.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>“Broken heart syndrome” affects people who…</li><li>Happy events such as… can also…</li><li>The happiest surprise in my life was…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-02-when-it-comes-to-drinking-water-are-cats-and-dogs-different.html">← Bài 02</a><a href="bai-04-too-much-gaming-can-be-a-pain-in-the-neck.html">Bài 04: <span lang="en">Too Much Gaming Can Be a Pain in the Neck</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=v96MnEqh5kc" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3252888.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 3/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3252888","yt":"v96MnEqh5kc","audio":"https://voa-video.voanews.eu/pangeavideo/2016/03/d/dc/dc7c675b-7306-41f2-aec1-082238e018cf_mobile.mp4","gain":1.58,"parts":[[0,10],[11,20]],"gist":[{"q":"Hội chứng TTS là gì?","a":["Cơ tim đột ngột yếu đi","Tim đập quá nhanh khi chạy","Một bệnh tim do di truyền"],"ok":0,"why":"“It involves the sudden weakening of heart muscles.”","s":5},{"q":"Điều gì có thể gây “hội chứng trái tim hạnh phúc”?","a":["Ăn quá nhiều đồ ngọt","Tập thể dục quá sức","Một bữa tiệc sinh nhật"],"ok":2,"why":"“The events that caused “happy heart syndrome” include a birthday party, a surprise celebration and the birth of a grandchild.”","s":13},{"q":"Phần lớn bệnh nhân là ai?","a":["Trẻ em","Nam giới lớn tuổi","Phụ nữ"],"ok":2,"why":"“About 95 percent of the patients in both the “broken heart” and “happy heart” groups are women.”","s":17}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.61,8.84],[9.27,11.17]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Dying of a [^broken] ^heart|^sounds ^like the [^ending] of a ^sad ^love [^story.]","t":[[12.84,14.99],[15.41,19.08]],"vi":"Chết vì trái tim tan vỡ nghe như cái kết của một chuyện tình buồn.","tag":"Âm yếu","why":"<b>of a</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"But, it [^actually] ^happens.","t":[[19.86,22.39]],"vi":"Nhưng chuyện đó có thật.","tag":"Âm cuối","why":"<b>happens</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The ^“broken ^heart [^syndrome,”]|^usually ^affects [^people]|who have ^received very ^bad [^news.]","t":[[23.6,25.46],[25.85,27.58],[28.06,31.45]],"vi":"“Hội chứng trái tim tan vỡ” thường xảy ra với người vừa nhận tin rất xấu.","tag":"Đuôi -ed","why":"<b>received</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^“Broken ^heart [^syndrome”]|is ^officially [^called] @Takotsubo|^syndrome, or @TTS.","t":[[32.94,34.43],[34.73,37.88],[38.4,40.27]],"vi":"Tên chính thức của “hội chứng trái tim tan vỡ” là hội chứng Takotsubo, viết tắt TTS.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"It [^involves] the ^sudden ^weakening of ^heart [^muscles.]","t":[[41.71,45.63]],"vi":"Đó là tình trạng cơ tim đột ngột yếu đi.","tag":"Chữ câm","why":"<b>muscles</b>: chữ c câm: “MUH-səls”."},{"x":"The ^signs of @TTS are [^chest] ^pain|and ^shortness of [^breath.]","t":[[47.04,50.48],[50.99,52.63]],"vi":"Dấu hiệu của TTS là đau ngực và khó thở.","tag":"Nuốt âm","why":"<b>and shortness</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"Although [^rare,]|it can ^lead to ^heart ^attacks and [^death.]","t":[[54.07,55.13],[55.53,58.82]],"vi":"Tuy hiếm, nó có thể dẫn đến đau tim và tử vong.","tag":"Can / cannot","why":"<b>can lead</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>lead</b>."},{"x":"^Recently, [^researchers] ^discovered that|even ^happy [^events]|can ^cause @TTS.","t":[[60.87,63.9],[64.25,65.91],[66.33,68.36]],"vi":"Gần đây, các nhà nghiên cứu phát hiện cả chuyện vui cũng có thể gây TTS.","tag":"Trọng âm","why":"<b>researchers</b>: thường là <b>REE</b>-sər-chərz hoặc ri-<b>SUR</b>-chərz."},{"x":"^Christian @Templin and @Jelena @Ghadri|are with [^University] @Hospital @Zurich.","t":[[69.92,72.74],[73.18,75.84]],"vi":"Christian Templin và Jelena Ghadri làm việc tại Bệnh viện Đại học Zurich.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"For [^five] ^years,|they and a [^team] of ^researchers|^tracked ^1,750 ^cases|of @TTS [^across] [^nine] ^countries.","t":[[77.24,78.6],[78.87,81.58],[82.09,85.63],[85.92,89.78]],"vi":"Trong năm năm, họ cùng một nhóm nghiên cứu theo dõi 1.750 ca TTS ở chín quốc gia.","tag":"Cách đọc lạ","why":"<b>countries</b>: ou đọc như u trong “cut”: “KUN-tris”."},{"x":"The [^team] ^found that [^emotional] ^shocks ^caused @TTS in ^485|of those ^1,750 [^cases.]","t":[[91.03,97.27],[97.63,101.01]],"vi":"Nhóm thấy rằng 485 trong số 1.750 ca đó là do cú sốc tinh thần.","tag":"Nối âm","why":"<b>TTS in</b>: nối phụ âm cuối “S” sang nguyên âm sau, nghe liền như một từ."},{"x":"And within that ^group of ^485,|a [^total] of 20 ^people could be said|to have [^suffered] from ^“happy [^heart] [^syndrome.”]","t":[[101.84,104.34],[105.0,107.39],[107.75,110.74]],"vi":"Và trong 485 ca ấy, có tổng cộng 20 người có thể xem là mắc “hội chứng trái tim hạnh phúc”.","tag":"Nuốt âm","why":"<b>And within</b>: d cuối của <b>And</b> rất nhẹ, có khi mất hẳn."},{"x":"The ^events that ^caused ^“happy [^heart] [^syndrome”]|^include a ^birthday ^party,|a ^surprise [^celebration]|and the [^birth] of a ^grandchild.","t":[[112.42,115.7],[116.19,118.08],[118.68,120.57],[121.14,123.81]],"vi":"Các sự kiện gây ra “hội chứng trái tim hạnh phúc” gồm tiệc sinh nhật, buổi mừng bất ngờ và sự ra đời của một đứa cháu.","tag":"Âm yếu","why":"<b>and the</b>: cả cụm không nhấn; <b>and</b> chỉ còn “ən”."},{"x":"^However, [^none] of these ^cases of ^“happy ^heart ^syndrome” [^caused] ^death.","t":[[125.29,131.68]],"vi":"Tuy vậy, không ca “trái tim hạnh phúc” nào gây tử vong.","tag":"Âm cuối","why":"<b>cases</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"@Ghadri and her [^team]|[^published] their ^findings|in the [^European] @Heart @Journal.","t":[[133.31,134.77],[135.11,136.78],[137.25,139.16]],"vi":"Ghadri và nhóm của cô đã công bố kết quả trên Tạp chí Tim mạch châu Âu.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"They ^found that|@TTS [^affects] [^mostly] ^women.","t":[[140.71,141.87],[142.17,145.32]],"vi":"Họ thấy TTS chủ yếu ảnh hưởng đến phụ nữ.","tag":"Cách đọc lạ","why":"<b>women</b>: đọc “WIM-in” /ˈwɪmɪn/, khác hẳn <b>woman</b> /ˈwʊmən/."},{"x":"About 95 [^percent] of the ^patients|in both the ^“broken [^heart”]|and ^“happy [^heart”] ^groups are [^women.]","t":[[146.76,149.76],[150.11,151.52],[151.82,154.57]],"vi":"Khoảng 95 phần trăm bệnh nhân ở cả hai nhóm “tan vỡ” và “hạnh phúc” là phụ nữ.","tag":"Âm th","why":"<b>both the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"^Happy and ^sad [^life] ^events are, of [^course,] very ^different.","t":[[156.27,161.75]],"vi":"Chuyện vui và chuyện buồn trong đời dĩ nhiên rất khác nhau.","tag":"Chữ câm","why":"<b>different</b>: thường rút còn hai âm tiết: “DIF-rənt”."},{"x":"^Further ^studies are [^needed] to ^figure out if both [^kinds] of @TTS ^events|[^share] the same ^pathway|in the [^central] ^nervous [^system.]","t":[[163.17,169.28],[169.95,171.73],[172.21,174.0]],"vi":"Cần nghiên cứu thêm để biết liệu hai loại sự kiện này có đi theo cùng một đường dẫn trong hệ thần kinh trung ương hay không.","tag":"T kiểu Mỹ","why":"<b>out if</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[175.72,177.76],[178.24,182.15]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["broken heart","/ˌbroʊkən ˈhɑːrt/","trái tim tan vỡ",1],["syndrome","/ˈsɪndroʊm/","hội chứng",3],["sudden","/ˈsʌdn/","đột ngột",5],["weakening","/ˈwiːkənɪŋ/","sự yếu đi",5],["chest pain","/ˈtʃest peɪn/","đau ngực",6],["rare","/rer/","hiếm",7],["tracked","/trækt/","theo dõi",10],["suffered","/ˈsʌfərd/","chịu đựng, mắc phải",12],["published","/ˈpʌblɪʃt/","công bố",15],["nervous system","/ˈnɜːrvəs ˌsɪstəm/","hệ thần kinh",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

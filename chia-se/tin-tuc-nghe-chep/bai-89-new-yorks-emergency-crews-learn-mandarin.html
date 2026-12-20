@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>New York&#x27;s Emergency Crews Learn Mandarin · Nghe chép tin tức 89</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: New York&#x27;s Emergency Crews Learn Mandarin. Lính cứu hỏa New York học tiếng Quan Thoại để cứu người.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 89 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">New York&#x27;s Emergency Crews Learn Mandarin</h1>
+    <p class="sub">Lính cứu hỏa New York học tiếng Quan Thoại để cứu người.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>First responders learn Mandarin because…</li><li>In an emergency, you should ask…</li><li>Learning a language helped me when…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-88-eat-nuts-to-stay-healthy.html">← Bài 88</a><a href="bai-90-teen-ceo-says-everyone-should-code.html">Bài 90: <span lang="en">Teen CEO Says Everyone Should Code</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=zNuj4PNRKAk" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3295564.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 4/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3295564","yt":"zNuj4PNRKAk","audio":"https://voa-video.voanews.eu/pangeavideo/2016/04/0/08/08aac05f-75fc-4a86-bbfe-fa813cd7df03_mobile.mp4","gain":1.35,"parts":[[0,11],[12,23]],"gist":[{"q":"Họ học tiếng Quan Thoại bao lâu mỗi tuần?","a":["20 giờ","Hai ngày","Khoảng hai giờ"],"ok":2,"why":"“In Brooklyn, New York, more than 20 first-responders are studying Mandarin Chinese for about two hours a week.”","s":3},{"q":"Vì sao họ cần học?","a":["Một số người Hoa không nói tiếng Anh","Để đi du lịch","Để được tăng lương"],"ok":0,"why":"“Some Chinese in New York do not speak English.”","s":6},{"q":"Anh Dutton đã dùng tiếng Quan Thoại để làm gì?","a":["Đỡ đẻ","Dập một đám cháy","Tìm chỗ rò rỉ khí ga"],"ok":2,"why":"“Dutton says he was able to speak enough of the language to find the leak and explain to them how to fix it.”","s":22}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.59,9.02],[9.39,11.21]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^First [^responders] are ^workers ^sent to ^fires,|[^accidents] and other ^emergencies.","t":[[12.86,17.01],[17.47,20.53]],"vi":"Người ứng cứu đầu tiên là nhân viên được cử đến đám cháy, tai nạn và các trường hợp khẩn cấp khác.","tag":"Nuốt âm","why":"<b>First responders</b>: t trong <b>First</b> thường biến mất trước phụ âm."},{"x":"^First-responders are [^usually] ^firefighters|and ^medical [^technicians.]","t":[[21.93,25.77],[26.15,28.09]],"vi":"Họ thường là lính cứu hỏa và kỹ thuật viên y tế.","tag":"Âm cuối","why":"<b>responders</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"In @Brooklyn, [^New] ^York,|more than 20 ^first-responders|are [^studying] @Mandarin [^Chinese]|for about ^two [^hours] a ^week.","t":[[29.32,30.83],[31.37,33.88],[34.32,36.84],[37.38,39.95]],"vi":"Ở Brooklyn, New York, hơn 20 người ứng cứu học tiếng Quan Thoại khoảng hai giờ mỗi tuần.","tag":"Cách đọc lạ","why":"<b>week</b>: nghe y hệt <b>weak</b>."},{"x":"The [^Chinese] ^community|is ^predicted to [^become] ^New ^York’s [^largest] ^immigrant ^group|in the [^next] few ^years.","t":[[41.51,43.02],[43.46,47.91],[48.51,50.33]],"vi":"Cộng đồng người Hoa được dự đoán sẽ thành nhóm nhập cư lớn nhất New York trong vài năm tới.","tag":"T kiểu Mỹ","why":"<b>community</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The ^city is [^already] ^home|to the [^largest] ^Chinese ^community|^outside of [^Asia.]","t":[[51.88,54.22],[54.68,57.22],[57.73,59.38]],"vi":"Thành phố vốn đã là nơi có cộng đồng người Hoa lớn nhất ngoài châu Á.","tag":"Âm yếu","why":"<b>to the</b>: cả cụm không nhấn; <b>to</b> chỉ còn “tə”."},{"x":"Some [^Chinese] in ^New ^York|do not [^speak] ^English.","t":[[61.19,63.23],[63.8,65.77]],"vi":"Một số người Hoa ở New York không nói tiếng Anh.","tag":"Nối âm","why":"<b>Chinese in</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>in</b>."},{"x":"This can be a [^problem]|in an [^emergency.]","t":[[66.77,68.51],[68.91,70.03]],"vi":"Điều này có thể thành vấn đề khi khẩn cấp.","tag":"Âm yếu","why":"<b>can be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"^Steve @Lee is [^president]|of the @Fire @Department’s @Phoenix @Society.","t":[[71.73,73.66],[73.9,76.66]],"vi":"Steve Lee là chủ tịch Hội Phoenix của Sở Cứu hỏa.","tag":"Nối âm","why":"<b>president of</b>: nối phụ âm cuối “t” sang nguyên âm sau, nghe liền như một từ."},{"x":"He says that|^first-responders must be ^able to [^communicate] ^quickly|and ^effectively|during a [^response.]","t":[[78.07,79.21],[79.58,84.13],[84.46,85.76],[86.28,87.76]],"vi":"Ông nói người ứng cứu phải giao tiếp được nhanh và hiệu quả khi làm nhiệm vụ.","tag":"Nuốt âm","why":"<b>must be</b>: t trong <b>must</b> thường biến mất trước phụ âm."},{"x":"They ^need to [^ask] [^questions] such as|“Where is the ^problem?”","t":[[89.62,92.81],[93.37,94.48]],"vi":"Họ cần hỏi những câu như “Vấn đề ở đâu?”","tag":"Nuốt âm","why":"<b>need to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"and “Is ^anyone [^hurt?”]","t":[[95.0,97.17]],"vi":"và “Có ai bị thương không?”","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"^Now they are [^learning] to do so in @Mandarin,|^China’s most [^common] [^language.]","t":[[98.82,102.6],[103.38,106.09]],"vi":"Giờ họ đang học hỏi những câu đó bằng tiếng Quan Thoại, ngôn ngữ phổ biến nhất Trung Quốc.","tag":"Nuốt âm","why":"<b>most common</b>: t trong <b>most</b> thường biến mất trước phụ âm."},{"x":"^Lily @Cheung is [^teaching] @Mandarin|to the ^first [^responders.]","t":[[107.88,110.4],[110.73,112.29]],"vi":"Lily Cheung dạy tiếng Quan Thoại cho họ.","tag":"Nối âm","why":"<b>Cheung is</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."},{"x":"She says they have ^made [^good] [^progress.]","t":[[113.62,116.88]],"vi":"Cô nói họ tiến bộ tốt.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"^Doraun @Ellis is among the [^students.]","t":[[118.45,121.61]],"vi":"Doraun Ellis là một trong các học viên.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"He has been a [^medical] ^technician|for 14 [^years.]","t":[[123.11,125.42],[125.84,127.59]],"vi":"Anh làm kỹ thuật viên y tế đã 14 năm.","tag":"Âm yếu","why":"<b>has been</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"@Ellis says that @Cheung [^goes] over each ^lesson|with every [^student]|until the [^whole] ^class [^understands] it.","t":[[129.11,132.72],[133.07,134.3],[134.77,137.91]],"vi":"Ellis nói cô Cheung ôn từng bài với từng học viên đến khi cả lớp hiểu.","tag":"Chữ câm","why":"<b>every</b>: chỉ hai âm tiết: “EV-ri”."},{"x":"The ^students [^already] have [^used] their ^language ^training.","t":[[139.69,143.81]],"vi":"Các học viên đã dùng đến những gì mình học.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"^Jacob @Dutton has been a [^firefighter]|for 10 [^years.]","t":[[145.6,148.21],[148.62,149.87]],"vi":"Jacob Dutton làm lính cứu hỏa 10 năm.","tag":"Âm cuối","why":"<b>years</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Recently, he was ^called to ^investigate a [^possible] ^gas [^leak.]","t":[[151.51,156.78]],"vi":"Gần đây, anh được gọi đi kiểm tra một chỗ nghi rò rỉ khí ga.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"He said the [^people] there [^spoke]|only @Mandarin.","t":[[158.25,160.47],[160.79,162.12]],"vi":"Anh nói người ở đó chỉ nói tiếng Quan Thoại.","tag":"Cách đọc lạ","why":"<b>said</b>: đọc /sed/, e ngắn."},{"x":"@Dutton says he was ^able to [^speak] [^enough] of the ^language|to [^find] the [^leak]|and ^explain to them how to [^fix] it.","t":[[163.85,167.86],[168.37,169.82],[170.47,173.1]],"vi":"Dutton nói anh nói đủ để tìm ra chỗ rò và giải thích cho họ cách sửa.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"For @VOA [^Learning] ^English.","t":[[174.85,177.32]],"vi":"Tường thuật cho VOA Learning English.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."}],"vocab":[["accidents","/ˈæksɪdənts/","tai nạn",1],["firefighters","/ˈfaɪərfaɪtərz/","lính cứu hỏa",2],["community","/kəˈmjuːnəti/","cộng đồng",4],["immigrant","/ˈɪmɪɡrənt/","người nhập cư",4],["communicate","/kəˈmjuːnɪkeɪt/","giao tiếp",9],["progress","/ˈprɑːɡres/","sự tiến bộ",14],["goes over","/ˌɡoʊz ˈoʊvər/","ôn lại, xem lại",17],["gas leak","/ˈɡæs liːk/","rò rỉ khí ga",20]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

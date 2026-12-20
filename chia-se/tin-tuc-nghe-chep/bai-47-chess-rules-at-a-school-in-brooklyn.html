@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Chess Rules at a School in Brooklyn · Nghe chép tin tức 47</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Chess Rules at a School in Brooklyn. Ngôi trường nghèo sinh ra nhiều nhà vô địch cờ vua.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 47 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Chess Rules at a School in Brooklyn</h1>
+    <p class="sub">Ngôi trường nghèo sinh ra nhiều nhà vô địch cờ vua.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Many students at this school…</li><li>Chess helps students because…</li><li>A game I like is… because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-46-ingredient-in-chocolate-may-aid-memory-and-heart.html">← Bài 46</a><a href="bai-48-screams-have-special-place-in-the-brain.html">Bài 48: <span lang="en">Screams Have Special Place in the Brain</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2429775.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 8/2014). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2429775","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2014/08/4/49/49f12fff-555f-49e0-b228-c823aa907202_mobile.mp4","gain":1.53,"parts":[[0,11],[12,22]],"gist":[{"q":"Khó khăn lớn của nhiều học sinh là gì?","a":["Thiếu giáo viên","Nhà quá xa","Nghèo khó"],"ok":2,"why":"“Poverty is a major difficulty many students face.”","s":6},{"q":"Học sinh nói cờ vua cần điều gì?","a":["Sức khỏe","Trí tưởng tượng","May mắn"],"ok":1,"why":"“Student Samantha Dong says the game calls for imagination.”","s":11},{"q":"Ai đã đến thăm trường năm 2012?","a":["Tổng thống","Một ngôi sao điện ảnh","Magnus Carlsen"],"ok":2,"why":"“In 2012, Norwegian chess grandmaster Magnus Carlsen visited the school to congratulate the national champions.”","s":15}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[6.88,9.55],[10.21,12.59]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"A [^neighborhood] ^school in ^New ^York ^City|[^produces] ^champions|at the [^game] of ^chess.","t":[[13.95,16.64],[17.23,18.41],[18.78,20.03]],"vi":"Một trường học khu phố ở New York đào tạo ra nhiều nhà vô địch cờ vua.","tag":"T kiểu Mỹ","why":"<b>City</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Students at @Brooklyn’s @Intermediate [^School] ^318|have ^won 32 [^titles,] or ^championships,|in ^competitive [^play] of the [^ancient] ^game.","t":[[21.53,26.18],[26.83,30.14],[30.76,33.91]],"vi":"Học sinh trường trung học cơ sở 318 ở Brooklyn đã giành 32 danh hiệu vô địch ở môn cờ cổ xưa này.","tag":"Cách đọc lạ","why":"<b>won</b>: nghe y hệt <b>one</b>."},{"x":"The ^pre-teens and [^young] ^teens|have even [^defeated] ^older ^students.","t":[[35.57,37.88],[38.46,40.75]],"vi":"Các em mới ở tuổi thiếu niên mà còn đánh bại cả học sinh lớn hơn.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"^John @Galvin is an ^assistant [^leader]|and the [^chess] ^program [^chief]|at the ^school.","t":[[42.33,45.15],[45.71,47.5],[47.88,48.83]],"vi":"John Galvin là phó hiệu trưởng và phụ trách chương trình cờ vua của trường.","tag":"Âm yếu","why":"<b>and the</b>: cả cụm không nhấn; <b>and</b> chỉ còn “ən”."},{"x":"He says most of the ^young [^people]|[^come] from ^homes|where ^conditions [^make] it [^hard] to ^succeed.","t":[[50.39,53.37],[53.68,54.69],[55.27,58.61]],"vi":"Ông nói phần lớn các em đến từ gia đình có hoàn cảnh khó thành công.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"^Poverty is a [^major] ^difficulty|many [^students] ^face.","t":[[60.14,62.83],[63.17,64.61]],"vi":"Nghèo khó là trở ngại lớn của nhiều học sinh.","tag":"Nối âm","why":"<b>is a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Mr. @Galvin says|the [^program] ^teaches the [^children]|that they can be ^great at [^something.]","t":[[66.16,67.51],[68.16,70.35],[70.84,73.11]],"vi":"Ông Galvin nói chương trình dạy các em rằng mình có thể xuất sắc ở một điều gì đó.","tag":"Âm yếu","why":"<b>can be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"^Eighty ^students are [^members] of the ^chess [^team]|during the ^school [^year.]","t":[[74.38,77.77],[78.45,80.05]],"vi":"Tám mươi học sinh là thành viên đội cờ vua trong năm học.","tag":"Âm cuối","why":"<b>members</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Chess [^summer] ^school|is ^open to 40 [^young] ^people.","t":[[81.55,83.05],[83.63,86.21]],"vi":"Trường hè cờ vua nhận 40 em.","tag":"Cách đọc lạ","why":"<b>young</b>: ou đọc như u trong “cut”: /jʌŋ/."},{"x":"They ^learn ^skills [^like] [^planning]|and ^decision ^making.","t":[[87.82,90.38],[90.9,92.46]],"vi":"Các em học những kỹ năng như lập kế hoạch và ra quyết định.","tag":"Nối âm","why":"<b>planning and</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Student @Samantha @Dong says|the ^game [^calls] for ^imagination.","t":[[94.15,96.09],[96.97,99.98]],"vi":"Học sinh Samantha Dong nói môn cờ cần trí tưởng tượng.","tag":"Âm cuối","why":"<b>calls</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Another ^student says|[^chess] [^helps] with all ^kinds of ^schoolwork.","t":[[101.28,102.66],[103.45,106.59]],"vi":"Một học sinh khác nói cờ vua giúp ích cho mọi loại bài vở.","tag":"Nối âm","why":"<b>kinds of</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"And, the [^students] say,|^chess is [^fun.]","t":[[107.89,109.77],[110.54,112.0]],"vi":"Và, các em nói, cờ vua rất vui.","tag":"Nối âm","why":"<b>chess is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^school ^program has [^gained] [^worldwide] ^fame.","t":[[113.28,116.87]],"vi":"Chương trình của trường đã nổi tiếng khắp thế giới.","tag":"Đuôi -ed","why":"<b>gained</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"In ^2012,|@Norwegian ^chess|[^grandmaster] @Magnus @Carlsen|[^visited] the ^school to ^congratulate the ^national [^champions.]","t":[[117.92,119.18],[119.79,122.18],[122.66,124.07],[124.58,128.74]],"vi":"Năm 2012, đại kiện tướng Na Uy Magnus Carlsen đến thăm trường để chúc mừng các nhà vô địch quốc gia.","tag":"Đuôi -ed","why":"<b>visited</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"A ^film ^released at that [^time]|[^tells] the ^story of ^five ^team [^members.]","t":[[130.34,132.67],[133.29,136.13]],"vi":"Một bộ phim ra mắt khi đó kể chuyện năm thành viên của đội.","tag":"Đuôi -ed","why":"<b>released</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The [^movie] @“Brooklyn @Castle”|also ^shows the [^difficulties] they ^face|in their ^personal [^lives.]","t":[[137.44,139.85],[140.6,143.66],[144.0,145.34]],"vi":"Phim “Brooklyn Castle” cũng cho thấy khó khăn trong đời riêng của các em.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"But the ^school’s ^leader,|@Eric @Windley,|says the [^value] of [^chess]|is that it ^gives every [^student] a ^chance.","t":[[146.87,148.41],[148.87,149.83],[150.69,152.32],[153.01,155.94]],"vi":"Nhưng hiệu trưởng Eric Windley nói giá trị của cờ vua là cho mọi học sinh một cơ hội.","tag":"Chữ câm","why":"<b>every</b>: chỉ hai âm tiết: “EV-ri”."},{"x":"^Anyone can [^play] the [^game,] he says.","t":[[157.34,159.73]],"vi":"Ai cũng chơi được, ông nói.","tag":"Can / cannot","why":"<b>can play</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>play</b>."},{"x":"^Ninety-eight ^percent|of @Intermediate ^School ^318 [^students]|^graduate from ^high [^school.]","t":[[160.91,162.27],[162.68,166.05],[166.6,168.38]],"vi":"Chín mươi tám phần trăm học sinh trường 318 tốt nghiệp trung học phổ thông.","tag":"Chữ câm","why":"<b>eight</b>: gh câm /eɪt/."},{"x":"Most go on to [^attend] a ^college or [^university.]","t":[[169.71,173.74]],"vi":"Phần lớn học tiếp cao đẳng hoặc đại học.","tag":"Nuốt âm","why":"<b>Most go</b>: t trong <b>Most</b> thường biến mất trước phụ âm."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carla @Babb.","t":[[175.2,177.17],[178.14,179.64]],"vi":"Tường thuật cho VOA Learning English, tôi là Carla Babb.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["champions","/ˈtʃæmpiənz/","nhà vô địch",1],["ancient","/ˈeɪnʃənt/","cổ xưa",2],["defeated","/dɪˈfiːtɪd/","đánh bại",3],["poverty","/ˈpɑːvərti/","sự nghèo khó",6],["skills","/skɪlz/","kỹ năng",10],["imagination","/ɪˌmædʒɪˈneɪʃn/","trí tưởng tượng",11],["congratulate","/kənˈɡrætʃəleɪt/","chúc mừng",15],["graduate","/ˈɡrædʒueɪt/","tốt nghiệp",20]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

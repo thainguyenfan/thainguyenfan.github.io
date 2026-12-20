@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Mobile Phone App Can ‘Feel’ Earthquakes · Nghe chép tin tức 29</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Mobile Phone App Can ‘Feel’ Earthquakes. Ứng dụng điện thoại “cảm nhận” được động đất.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 29 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Mobile Phone App Can ‘Feel’ Earthquakes</h1>
+    <p class="sub">Ứng dụng điện thoại “cảm nhận” được động đất.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The app uses… to feel earthquakes.</li><li>If many phones in one area send information, it means…</li><li>During an earthquake, people should…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-28-worms-can-teach-us-a-lot-about-space-travel.html">← Bài 28</a><a href="bai-30-some-like-it-hot-growing-chili-peppers.html">Bài 30: <span lang="en">Some Like It Hot: Growing Chili Peppers</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=d6YIEYUEk0M" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3229215.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 3/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3229215","yt":"d6YIEYUEk0M","audio":"https://voa-video.voanews.eu/pangeavideo/2016/03/1/18/188a2a9b-fb69-4ef1-aacf-29fb96c54272_mobile.mp4","gain":0.95,"parts":[[0,11],[12,22]],"gist":[{"q":"MyShake dùng gì để nhận ra động đất?","a":["Cảm biến trong điện thoại","Máy ảnh","Tin nhắn của người dùng"],"ok":0,"why":"“The phone app recognizes sudden shaking of the earth’s surface through sensors in smartphones.”","s":2},{"q":"Ứng dụng đúng bao nhiêu phần trăm?","a":["93","39","73"],"ok":0,"why":"“The software developers say their app is correct 93 percent of the time.”","s":18},{"q":"Điều gì giúp ứng dụng tốt hơn?","a":["Mạng nhanh hơn","Điện thoại đắt hơn","Nhiều người dùng hơn"],"ok":2,"why":"“The developers say the app will improve as more people use it.”","s":21}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.67,8.97],[9.38,11.7]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"A [^new] ^phone ^app ^senses ^vibrations and ^alerts [^people] to ^earthquakes.","t":[[12.67,18.69]],"vi":"Một ứng dụng điện thoại mới cảm nhận rung động và báo cho mọi người về động đất.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"The [^phone] ^app ^recognizes|[^sudden] ^shaking of the ^earth’s ^surface through [^sensors]|in ^smartphones.","t":[[19.51,21.39],[21.81,26.2],[26.62,27.82]],"vi":"Ứng dụng nhận ra mặt đất rung đột ngột nhờ cảm biến trong điện thoại thông minh.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"The ^new [^app] is ^called @MyShake.","t":[[28.7,31.43]],"vi":"Ứng dụng mới tên là MyShake.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"It is the [^work] of ^four [^researchers]|at the [^University] of ^California, @Berkeley.","t":[[32.47,35.65],[36.22,39.64]],"vi":"Đây là thành quả của bốn nhà nghiên cứu ở Đại học California, Berkeley.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"They said they [^created] a ^worldwide ^warning ^system|that would [^inform] [^people]|and ^give them ^time|to ^prepare for [^earthquakes.]","t":[[40.94,45.71],[46.2,48.18],[48.74,50.27],[50.51,52.75]],"vi":"Họ nói đã tạo ra hệ thống cảnh báo toàn cầu, báo tin và cho mọi người thời gian chuẩn bị khi có động đất.","tag":"Nuốt âm","why":"<b>and give</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"Other [^earthquake] [^apps] ^include @QuakeFeed,|@Quakes and @Earthquake.","t":[[53.93,57.36],[57.9,59.79]],"vi":"Các ứng dụng động đất khác gồm QuakeFeed, Quakes và Earthquake.","tag":"Âm cuối","why":"<b>Quakes</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"They [^show] where ^earthquakes|have ^happened, their [^strength,]|and any ^aftershocks.","t":[[60.9,62.71],[63.02,65.19],[66.07,67.88]],"vi":"Chúng cho biết động đất xảy ra ở đâu, mạnh cỡ nào và các dư chấn.","tag":"Đuôi -ed","why":"<b>happened</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The [^apps] [^use] ^information from the @U.S.|@Geological @Survey.","t":[[68.78,72.79],[73.07,75.08]],"vi":"Các ứng dụng này dùng thông tin từ Cục Khảo sát Địa chất Mỹ.","tag":"Trọng âm","why":"<b>information</b>: in-fər-<b>MAY</b>-shən."},{"x":"The @MyShake [^app]|is ^available only for @Android [^phones.]","t":[[76.75,78.47],[78.93,82.53]],"vi":"MyShake chỉ có trên điện thoại Android.","tag":"Trọng âm","why":"<b>available</b>: ə-<b>VAY</b>-lə-bəl."},{"x":"^Smart [^phones] are ^equipped|with ^accelerometers.","t":[[83.75,85.71],[86.06,88.06]],"vi":"Điện thoại thông minh có sẵn gia tốc kế.","tag":"Nối âm","why":"<b>phones are</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"These ^instruments [^measure] ^movement.","t":[[88.73,91.45]],"vi":"Đây là dụng cụ đo chuyển động.","tag":"Âm cuối","why":"<b>instruments</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"They also can [^measure] the ^shaking|of a ^machine,|[^building] or other ^structure.","t":[[92.26,95.09],[95.63,96.62],[97.68,100.95]],"vi":"Chúng cũng đo được độ rung của máy móc, tòa nhà hay công trình khác.","tag":"Can / cannot","why":"<b>can measure</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>measure</b>."},{"x":"^Activity ^trackers and ^apps|that [^count] [^steps] or ^exercise ^activities|[^use] ^accelerometers.","t":[[102.2,104.82],[105.26,109.61],[110.0,112.14]],"vi":"Thiết bị theo dõi vận động và ứng dụng đếm bước chân dùng gia tốc kế.","tag":"T kiểu Mỹ","why":"<b>Activity</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Global [^positioning] ^system,|also ^called @GPS,|^apps also [^use] them.","t":[[112.98,115.13],[115.81,117.85],[118.45,120.6]],"vi":"Các ứng dụng hệ thống định vị toàn cầu, hay GPS, cũng dùng chúng.","tag":"Nối âm","why":"<b>apps also</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"@MyShake [^uses]|^phone ^accelerometers to ^measure ^seismic [^activity.]","t":[[122.11,123.47],[123.77,128.24]],"vi":"MyShake dùng gia tốc kế của điện thoại để đo hoạt động địa chấn.","tag":"Âm cuối","why":"<b>accelerometers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"It has been ^programmed to [^know] the ^difference between|[^normal] ^activity|and [^earthquake] ^movements.","t":[[128.99,132.61],[133.03,134.36],[135.02,137.5]],"vi":"Nó được lập trình để phân biệt hoạt động bình thường với rung động do động đất.","tag":"Chữ câm","why":"<b>know</b>: chữ k câm."},{"x":"The ^smartphone then [^sends] ^seismic ^information|to the ^app [^developers.]","t":[[138.47,143.09],[143.67,145.35]],"vi":"Sau đó điện thoại gửi thông tin địa chấn cho nhóm phát triển ứng dụng.","tag":"Âm yếu","why":"<b>to the</b>: cả cụm không nhấn; <b>to</b> chỉ còn “tə”."},{"x":"The [^software] ^developers say their ^app is [^correct]|93 ^percent of the [^time.]","t":[[146.74,151.02],[151.78,154.6]],"vi":"Nhóm phát triển nói ứng dụng đúng 93 phần trăm số lần.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"^Several ^notifications from one ^area|could [^mean] that an [^earthquake]|may be ^taking [^place]|or will ^take ^place [^soon.]","t":[[155.77,159.03],[159.59,161.37],[161.72,163.41],[163.95,166.65]],"vi":"Nhiều thông báo từ cùng một khu vực có thể nghĩa là động đất đang hoặc sắp xảy ra.","tag":"Chữ câm","why":"<b>could</b>: chữ l câm /kʊd/."},{"x":"The ^app also ^shows [^ways] to ^stay ^safer|during an [^earthquake.]","t":[[167.77,171.46],[171.95,172.93]],"vi":"Ứng dụng còn chỉ cách giữ an toàn hơn khi có động đất.","tag":"Nối âm","why":"<b>app also</b>: nối phụ âm cuối “p” sang nguyên âm sau, nghe liền như một từ."},{"x":"The [^developers] say the ^app will [^improve] as more [^people] ^use it.","t":[[174.01,179.85]],"vi":"Nhóm phát triển nói ứng dụng sẽ tốt lên khi có nhiều người dùng hơn.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"For @VOA [^Learning] [^English,]|I’m @Anne @Ball.","t":[[181.2,183.44],[183.95,185.27]],"vi":"Tường thuật cho VOA Learning English, tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["vibrations","/vaɪˈbreɪʃnz/","rung động",1],["earthquakes","/ˈɜːrθkweɪks/","động đất",1],["warning","/ˈwɔːrnɪŋ/","cảnh báo",5],["aftershocks","/ˈæftərʃɑːks/","dư chấn",7],["available","/əˈveɪləbl/","có sẵn",9],["measure","/ˈmeʒər/","đo",11],["steps","/steps/","bước chân",13],["notifications","/ˌnoʊtɪfɪˈkeɪʃnz/","thông báo",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

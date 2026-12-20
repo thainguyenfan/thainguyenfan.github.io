@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Can Batteries Last Forever? · Nghe chép tin tức 50</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Can Batteries Last Forever?. Sợi nano bọc nhựa: pin có thể dùng mãi mãi?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 50 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Can Batteries Last Forever?</h1>
+    <p class="sub">Sợi nano bọc nhựa: pin có thể dùng mãi mãi?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Phone batteries get weaker because…</li><li>The scientist covered the nanowires with…</li><li>The battery in my phone…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-49-american-farmers-raise-alpacas-for-fun-and-profit.html">← Bài 49</a><a href="bai-51-californias-sequoias-hurt-by-drought.html">Bài 51: <span lang="en">California’s Sequoias Hurt by Drought</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=ojJXzZkW6kA" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3338898.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3338898","yt":"ojJXzZkW6kA","audio":"https://voa-video.voanews.eu/pangeavideo/2016/05/3/3e/3e9a2600-4895-49c9-8c5a-8e6e6b89c782_mobile.mp4","gain":1.5,"parts":[[0,11],[12,22]],"gist":[{"q":"Vì sao dây nano dễ đứt?","a":["Chúng cực kỳ mảnh","Chúng bị nóng","Chúng quá dài"],"ok":0,"why":"“As a result, nanowires break easily.”","s":9},{"q":"Lớp bọc làm bằng gì?","a":["Một loại nhựa cứng và trong","Vàng","Cao su"],"ok":0,"why":"“They found success with PMMA, a hard, clear plastic material.”","s":13},{"q":"Dây được bọc chịu được bao nhiêu lần sạc?","a":["200.000","2.000","28"],"ok":0,"why":"“The PMMA covered wires showed no evidence of damage after 200,000 cycles.”","s":15}],"s":[{"x":"From @VOA [^Learning] ^English, this|is the [^Technology] ^Report.","t":[[6.59,9.92],[10.2,12.11]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Mya @Le @Thai is a [^scientist] at the [^University] of [^California,] @Irvine.","t":[[13.06,19.1]],"vi":"Mya Le Thai là nhà khoa học tại Đại học California, Irvine.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"She ^recently [^discovered] a [^process]|that could ^result in ^batteries [^lasting] ^forever.","t":[[20.05,22.76],[23.12,26.96]],"vi":"Gần đây cô khám phá một quy trình có thể tạo ra pin dùng mãi mãi.","tag":"Đuôi -ed","why":"<b>discovered</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"@Thai ^spoke with @VOA [^Learning] [^English]|about her ^discovery.","t":[[27.96,31.36],[31.66,33.35]],"vi":"Thai đã nói chuyện với VOA Learning English về phát hiện của mình.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"She said she was not [^happy]|with the ^lithium-ion [^batteries] in her ^wireless [^devices.]","t":[[34.49,36.58],[36.94,40.85]],"vi":"Cô nói cô không hài lòng với pin lithium-ion trong các thiết bị không dây của mình.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"She said that, over [^time,]|they ^lose their [^ability] to ^fully [^charge.]","t":[[41.94,44.24],[44.53,48.35]],"vi":"Cô nói dần dần pin mất khả năng sạc đầy.","tag":"Cách đọc lạ","why":"<b>said</b>: đọc /sed/, e ngắn."},{"x":"She said this is because the [^batteries] ^use|[^nanowires.]","t":[[49.48,53.87],[54.19,55.53]],"vi":"Cô nói đó là vì pin dùng dây nano.","tag":"Âm cuối","why":"<b>batteries</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^small] ^wires|are ^extremely ^thin.","t":[[56.58,57.96],[58.33,60.22]],"vi":"Những sợi dây nhỏ này cực kỳ mảnh.","tag":"Nối âm","why":"<b>wires are</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"A ^human [^hair]|is a [^thousand] ^times ^thicker|than a [^nanowire,] for ^example.","t":[[61.15,62.28],[62.78,65.02],[65.43,67.68]],"vi":"Chẳng hạn, một sợi tóc dày gấp một nghìn lần dây nano.","tag":"Âm cuối","why":"<b>times</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"As a ^result, ^nanowires [^break] ^easily.","t":[[68.89,72.61]],"vi":"Vì vậy dây nano dễ đứt.","tag":"Âm yếu","why":"<b>As a</b>: cả cụm không nhấn; <b>as</b> chỉ còn “əz”."},{"x":"But, they are also ^effective|[^carriers] of ^electricity.","t":[[73.45,76.17],[76.45,78.97]],"vi":"Nhưng chúng cũng dẫn điện rất tốt.","tag":"Trọng âm","why":"<b>electricity</b>: i-lek-<b>TRIS</b>-ə-ti."},{"x":"@Thai had a [^theory:]|^nanowires|might [^last] ^longer if ^covered.","t":[[80.36,82.06],[82.83,83.98],[84.31,87.28]],"vi":"Thai có một giả thuyết: dây nano có thể bền hơn nếu được bọc lại.","tag":"Nuốt âm","why":"<b>last longer</b>: t trong <b>last</b> thường biến mất trước phụ âm."},{"x":"She and her [^team] at @Irvine|[^experimented] with many ^coverings.","t":[[88.54,90.5],[90.83,93.75]],"vi":"Cô và nhóm ở Irvine thử nhiều lớp bọc.","tag":"Âm yếu","why":"<b>and her</b>: cả cụm không nhấn; <b>and</b> chỉ còn “ən”."},{"x":"They ^found [^success]|with @PMMA,|a ^hard, [^clear] ^plastic ^material.","t":[[94.83,96.03],[96.33,98.99],[99.54,102.7]],"vi":"Họ thành công với PMMA, một loại nhựa cứng và trong.","tag":"Trọng âm","why":"<b>success</b>: sək-<b>SES</b>."},{"x":"The ^nanowires [^covered] with @PMMA|^cycled through [^charges]|28 ^times more|than ^uncovered [^nanowires.]","t":[[103.85,107.99],[108.58,110.29],[110.72,112.96],[113.29,115.92]],"vi":"Dây nano bọc PMMA sạc xả được nhiều gấp 28 lần dây không bọc.","tag":"Đuôi -ed","why":"<b>covered</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The @PMMA [^covered] ^wires|[^showed] no ^evidence of [^damage]|after ^200,000 ^cycles.","t":[[117.16,120.44],[120.91,123.33],[123.77,127.19]],"vi":"Dây bọc PMMA không có dấu hiệu hư hỏng sau 200.000 lần sạc.","tag":"Đuôi -ed","why":"<b>showed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The [^results] ^suggest that ^batteries with [^covered] ^nanowires|might ^last ^forever.","t":[[128.76,133.52],[134.04,135.6]],"vi":"Kết quả cho thấy pin có dây nano được bọc có thể dùng mãi mãi.","tag":"Nuốt âm","why":"<b>last forever</b>: t trong <b>last</b> thường biến mất trước phụ âm."},{"x":"For @VOA ^Learning [^English,]|this is the ^last [^Technology] ^Report for ^Learning [^English] TV.","t":[[137.67,139.86],[140.34,145.35]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ cuối cùng của Learning English TV.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"But, we are not [^going] ^away.","t":[[145.99,148.4]],"vi":"Nhưng chúng tôi không đi đâu cả.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"We will [^continue] to ^bring you ^videos|to [^help] you ^learn|^American [^English.]","t":[[149.02,151.86],[152.31,153.51],[153.8,155.71]],"vi":"Chúng tôi sẽ tiếp tục mang đến các video giúp bạn học tiếng Anh Mỹ.","tag":"Âm cuối","why":"<b>videos</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Go to @LearningEnglish.voanews.com|to ^find [^new] ^materials|and to ^look for ^past|[^Learning] ^English TV ^reports.","t":[[157.11,163.08],[163.77,165.4],[166.14,167.96],[168.3,170.51]],"vi":"Hãy vào LearningEnglish.voanews.com để tìm tài liệu mới và xem lại các bản tin cũ của Learning English TV.","tag":"Cách đọc lạ","why":"<b>find</b>: i đọc “ai”, và d cuối rất nhẹ."},{"x":"[I’m] @Carolyn @Presutti.","t":[[172.43,173.84]],"vi":"Tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."},{"x":"^Thank you for [^watching] and ^learning|with @VOA [^Learning] ^English.","t":[[174.64,177.86],[178.56,180.6]],"vi":"Cảm ơn bạn đã xem và học cùng VOA Learning English.","tag":"Nuốt âm","why":"<b>and learning</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."}],"vocab":[["lasting","/ˈlæstɪŋ/","kéo dài, dùng được lâu",2],["forever","/fərˈevər/","mãi mãi",2],["charge","/tʃɑːrdʒ/","sạc",5],["wires","/ˈwaɪərz/","dây",7],["thin","/θɪn/","mảnh, mỏng",7],["theory","/ˈθɪri/","giả thuyết",11],["experimented","/ɪkˈsperɪmentɪd/","thử nghiệm",12],["evidence","/ˈevɪdəns/","bằng chứng",15]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

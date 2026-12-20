@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Spanish ‘Smart’ City Project Saves Time, Money · Nghe chép tin tức 65</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Spanish ‘Smart’ City Project Saves Time, Money. Thành phố thông minh Santander: 20.000 cảm biến khắp nơi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 65 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Spanish ‘Smart’ City Project Saves Time, Money</h1>
+    <p class="sub">Thành phố thông minh Santander: 20.000 cảm biến khắp nơi.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>In a smart city, sensors can…</li><li>The bus stop signs show…</li><li>My city would be better if…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-64-smart-bandages-could-heal-wounds-better.html">← Bài 64</a><a href="bai-66-farmers-raise-vegetables-in-a-combination-of-fresh-sea-water.html">Bài 66: <span lang="en">Farmers Raise Vegetables in a Combination of Fresh, Sea Water</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=Mt_dUvUFjS4" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3295566.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 4/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3295566","yt":"Mt_dUvUFjS4","audio":"https://voa-video.voanews.eu/pangeavideo/2016/04/3/33/331829a3-4fcf-4a68-8294-55152c01ce51_mobile.mp4","gain":1.32,"parts":[[0,11],[12,22]],"gist":[{"q":"Khi nào rác được thu gom?","a":["Mỗi tuần một lần","Khi thùng đầy","Mỗi sáng"],"ok":1,"why":"“Trash is collected only when the containers are full.”","s":12},{"q":"Điều gì khó trong dự án?","a":["Mua cảm biến","Tìm chỗ lắp","Dạy mọi người dân dùng công nghệ"],"ok":2,"why":"“It is difficult to let all citizens know about the technology, and teach them how to use it.”","s":20},{"q":"Người phụ nữ làm ứng dụng gì?","a":["Bán đồ trẻ em","Gọi xe buýt","Chỉ đường dễ đẩy xe em bé"],"ok":2,"why":"“For example, the university helped a woman create an app that shows the easiest path for walking with a baby stroller.”","s":17}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.56,8.96],[9.24,11.2]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Santander is a ^port [^city]|on the ^northern [^coast] of ^Spain|on the @Atlantic @Ocean.","t":[[12.46,14.78],[15.1,17.23],[17.67,18.96]],"vi":"Santander là thành phố cảng ở bờ biển phía bắc Tây Ban Nha, bên Đại Tây Dương.","tag":"T kiểu Mỹ","why":"<b>city</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"It is also the [^home] of a [^project,]|^started ^seven [^years] ^ago|by the [^University] of @Cantabria.","t":[[20.26,22.77],[23.23,25.25],[25.77,28.19]],"vi":"Đây cũng là nơi có một dự án do Đại học Cantabria bắt đầu bảy năm trước.","tag":"Đuôi -ed","why":"<b>started</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"The ^project is to [^bring] [^smart] ^technology|to @Santander.","t":[[29.3,32.97],[33.49,34.54]],"vi":"Dự án nhằm đưa công nghệ thông minh đến Santander.","tag":"Cách đọc lạ","why":"<b>technology</b>: ch đọc là k, nhấn âm hai: tek-<b>NOL</b>-ə-ji."},{"x":"A ^city is [^called] ^“smart”|when it ^uses [^technology]|to ^make [^life] ^better for its ^citizens and [^visitors.]","t":[[35.57,38.25],[38.71,40.69],[41.19,46.31]],"vi":"Một thành phố được gọi là “thông minh” khi dùng công nghệ để cuộc sống người dân và du khách tốt hơn.","tag":"Âm yếu","why":"<b>for its</b>: cả cụm không nhấn; <b>for</b> chỉ còn “fər”."},{"x":"@Santander [^uses] ^20,000 ^sensors,|or [^technology] that ^measures [^motion]|and other ^things.","t":[[47.54,51.39],[51.88,55.02],[55.51,56.96]],"vi":"Santander dùng 20.000 cảm biến, công nghệ đo chuyển động và những thứ khác.","tag":"Âm cuối","why":"<b>sensors</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The ^sensors are ^put on [^buildings,]|^street ^posts,|^buses and [^underground.]","t":[[58.22,60.76],[61.25,62.27],[62.82,65.39]],"vi":"Cảm biến được đặt trên tòa nhà, cột đèn, xe buýt và dưới lòng đất.","tag":"Chữ câm","why":"<b>buildings</b>: chữ u câm: “BIL-dings”."},{"x":"They can ^point [^drivers] to the ^nearest [^parking] ^space.","t":[[66.76,70.96]],"vi":"Chúng có thể chỉ cho tài xế chỗ đậu xe gần nhất.","tag":"Can / cannot","why":"<b>can point</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>point</b>."},{"x":"As one [^car] ^drives ^away,|a ^sensor says that a [^parking] [^space] is ^now ^free.","t":[[72.05,74.51],[75.25,79.86]],"vi":"Khi một xe rời đi, cảm biến báo rằng chỗ đó đã trống.","tag":"T kiểu Mỹ","why":"<b>that a</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The [^sensor] ^sends a ^message to ^street [^signs]|and ^satellites.","t":[[81.42,85.27],[85.6,87.01]],"vi":"Cảm biến gửi tin tới biển báo đường phố và vệ tinh.","tag":"Nuốt âm","why":"<b>and satellites</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Using a [^smartphone] ^app,|^drivers can [^find] ^empty ^parking [^spaces] more ^easily.","t":[[88.42,90.3],[91.06,95.98]],"vi":"Dùng ứng dụng điện thoại, tài xế dễ tìm chỗ đậu trống hơn.","tag":"Can / cannot","why":"<b>can find</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>find</b>."},{"x":"^Sensors also [^help] in other ^ways.","t":[[97.62,100.82]],"vi":"Cảm biến còn giúp ích theo cách khác.","tag":"Nối âm","why":"<b>Sensors also</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Trash is ^collected only when the [^containers] are [^full.]","t":[[102.02,106.42]],"vi":"Rác chỉ được thu gom khi thùng đầy.","tag":"Đuôi -ed","why":"<b>collected</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"^Signs at ^bus ^stops [^show] [^exactly]|when the ^next ^bus will [^arrive.]","t":[[107.9,111.75],[112.06,114.52]],"vi":"Bảng ở trạm xe buýt báo chính xác khi nào xe tiếp theo tới.","tag":"Nuốt âm","why":"<b>next bus</b>: t trong <b>next</b> thường biến mất trước phụ âm."},{"x":"^Public [^grass] is ^watered only when ^soil [^gets] ^dry.","t":[[116.02,120.73]],"vi":"Cỏ công cộng chỉ được tưới khi đất khô.","tag":"Nối âm","why":"<b>grass is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Luis @Muñoz is a [^researcher]|at the [^University] of @Cantabria.","t":[[122.29,124.62],[124.94,127.1]],"vi":"Luis Muñoz là nhà nghiên cứu tại Đại học Cantabria.","tag":"Âm yếu","why":"<b>at the</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"He ^meets with ^local [^citizens] to ^talk about ^making their ^city even [^smarter.]","t":[[128.1,134.15]],"vi":"Ông gặp người dân địa phương để bàn cách làm thành phố thông minh hơn nữa.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"For ^example, the [^university] [^helped] a ^woman ^create an [^app]|that ^shows the ^easiest [^path] for [^walking]|with a ^baby ^stroller.","t":[[135.66,140.66],[141.13,144.7],[145.2,146.78]],"vi":"Chẳng hạn, trường đã giúp một phụ nữ tạo ứng dụng chỉ đường dễ đi nhất khi đẩy xe em bé.","tag":"Chữ câm","why":"<b>walking</b>: chữ l câm."},{"x":"Another ^app ^shows the [^amount] of ^home [^water] ^usage.","t":[[148.47,152.73]],"vi":"Một ứng dụng khác cho biết lượng nước dùng trong nhà.","tag":"Âm cuối","why":"<b>shows</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"It is not all [^easy.]","t":[[153.61,156.0]],"vi":"Không phải mọi thứ đều dễ.","tag":"T kiểu Mỹ","why":"<b>It is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"It is ^difficult to [^let] all ^citizens [^know] about the ^technology,|and [^teach] them how to ^use it.","t":[[157.23,161.95],[162.5,165.01]],"vi":"Rất khó để cho mọi người dân biết về công nghệ này và dạy họ cách dùng.","tag":"Trọng âm","why":"<b>difficult</b>: <b>DIF</b>-i-kəlt."},{"x":"The @Santander [^project] is ^getting the ^attention of ^large ^cities|[^looking] for ^smart [^ways]|to [^fix] ^city ^problems.","t":[[166.55,171.65],[172.14,173.93],[174.34,176.47]],"vi":"Dự án Santander đang được các thành phố lớn chú ý vì họ tìm cách thông minh để giải quyết vấn đề đô thị.","tag":"Trọng âm","why":"<b>project</b>: <b>PROJ</b>-ekt."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[177.9,179.98],[180.36,181.63]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["port","/pɔːrt/","cảng",1],["citizens","/ˈsɪtɪznz/","người dân",4],["nearest","/ˈnɪrɪst/","gần nhất",7],["parking space","/ˈpɑːrkɪŋ speɪs/","chỗ đậu xe",7],["empty","/ˈempti/","trống",10],["trash","/træʃ/","rác",12],["exactly","/ɪɡˈzæktli/","chính xác",13],["path","/pæθ/","lối đi",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

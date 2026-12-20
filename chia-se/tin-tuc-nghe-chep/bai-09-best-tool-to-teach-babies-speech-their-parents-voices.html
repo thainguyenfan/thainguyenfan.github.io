@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Best Tool to Teach Babies Speech? Their Parents&#x27; Voices · Nghe chép tin tức 09</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Best Tool to Teach Babies Speech? Their Parents&#x27; Voices. Đồ chơi điện tử không dạy bé nói bằng giọng của cha mẹ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 09 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Best Tool to Teach Babies Speech? Their Parents&#x27; Voices</h1>
+    <p class="sub">Đồ chơi điện tử không dạy bé nói bằng giọng của cha mẹ.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Parents talk less when their babies…</li><li>With traditional toys and books, parents…</li><li>When I was a child, my favorite toy was…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-08-new-paint-resists-oil-and-water.html">← Bài 08</a><a href="bai-10-farmed-christmas-trees-aid-the-environment.html">Bài 10: <span lang="en">Farmed Christmas Trees Aid the Environment</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=fh1fdRorX90" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3157898.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 1/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3157898","yt":"fh1fdRorX90","audio":"https://voa-video.voanews.eu/pangeavideo/2016/01/d/d4/d4da32bd-a227-4fbd-b94c-0bc392833136_mobile.mp4","gain":1.35,"parts":[[0,9],[10,19]],"gist":[{"q":"Cha mẹ làm gì khi con chơi đồ chơi điện tử?","a":["Nói nhiều hơn","Hát theo đồ chơi","Nói ít hơn"],"ok":2,"why":"“What they found is that parents talked less with their babies when the babies played with electronic toys.”","s":8},{"q":"Trẻ phát triển ngôn ngữ nhanh nhờ điều gì?","a":["Đồ chơi đắt tiền","Xem phim hoạt hình","Những gì nghe từ cha mẹ"],"ok":2,"why":"“She says research shows that the speed by which children develop language often depends on what they hear from their parents.”","s":11},{"q":"Sosa khuyên gì về đồ chơi điện tử?","a":["Đừng xem đó là việc học","Chỉ cho chơi buổi tối","Vứt hết đi"],"ok":0,"why":"“But, Sosa says, parents should not count such play as a learning experience.”","s":18}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Education] ^Report.","t":[[6.7,11.33]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"A [^new] ^study says ^electronic ^toys|are not ^helping [^babies] ^learn.","t":[[12.54,16.16],[16.65,19.21]],"vi":"Một nghiên cứu mới nói đồ chơi điện tử không giúp trẻ học.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"The ^study’s [^author] is [^Professor] @Anna @Sosa.","t":[[20.28,23.94]],"vi":"Tác giả nghiên cứu là giáo sư Anna Sosa.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"She [^leads] the @Child @Speech|and @Language @Lab|at [^Northern] @Arizona [^University.]","t":[[24.77,27.13],[27.39,28.85],[29.44,32.29]],"vi":"Cô đứng đầu Phòng thí nghiệm Ngôn ngữ và Lời nói Trẻ em tại Đại học Bắc Arizona.","tag":"Nuốt âm","why":"<b>and Language</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"She says even if [^companies] say their ^toys are [^educational,]|they are not [^teaching] ^babies.","t":[[33.29,39.13],[39.74,42.55]],"vi":"Cô nói dù các công ty bảo đồ chơi của họ có tính giáo dục, chúng không dạy được trẻ.","tag":"Trọng âm","why":"<b>companies</b>: <b>KUM</b>-pə-nis."},{"x":"@Anna @Sosa and her ^fellow [^researchers]|^studied ^babies|who were from 10|to 16 [^months] of [^age.]","t":[[43.65,46.49],[46.97,48.47],[49.01,51.08],[51.53,54.27]],"vi":"Anna Sosa và đồng nghiệp nghiên cứu các bé từ 10 đến 16 tháng tuổi.","tag":"Đuôi -ed","why":"<b>studied</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The ^scientists ^listened to [^audio] ^recordings|of ^parents|[^playing] with their ^babies.","t":[[55.38,59.48],[59.91,60.9],[61.26,63.01]],"vi":"Các nhà khoa học nghe bản ghi âm cha mẹ chơi với con.","tag":"Âm th","why":"<b>with their</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"The ^children ^used [^electronic] ^toys,|[^traditional] ^toys and ^books.","t":[[64.3,67.38],[68.05,70.94]],"vi":"Bọn trẻ dùng đồ chơi điện tử, đồ chơi truyền thống và sách.","tag":"Âm cuối","why":"<b>books</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"What they ^found is that [^parents]|^talked less with their [^babies]|when the [^babies] ^played with [^electronic] ^toys.","t":[[72.2,74.99],[75.45,78.19],[78.68,82.62]],"vi":"Họ thấy rằng cha mẹ ít nói chuyện với con hơn khi bé chơi đồ chơi điện tử.","tag":"Đuôi -ed","why":"<b>played</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"@Sosa says|that the ^parents also [^responded] less,|and ^used [^fewer] ^words|when their [^babies] ^used [^electronic] ^toys.","t":[[83.82,84.9],[85.33,88.84],[89.54,91.84],[92.2,95.79]],"vi":"Sosa nói cha mẹ cũng ít đáp lại hơn và dùng ít từ hơn khi con chơi đồ chơi điện tử.","tag":"Âm yếu","why":"<b>that the</b>: cả cụm không nhấn; <b>that</b> chỉ còn “thət”."},{"x":"Why is this [^important?]","t":[[96.95,98.7]],"vi":"Vì sao điều này quan trọng?","tag":"Trọng âm","why":"<b>important</b>: im-<b>POR</b>-tənt."},{"x":"She says [^research] ^shows that the ^speed|by which [^children] [^develop] ^language|[^often] ^depends on what they [^hear]|from their ^parents.","t":[[99.81,103.99],[104.57,107.76],[108.69,113.06],[113.92,115.2]],"vi":"Cô nói nghiên cứu cho thấy trẻ phát triển ngôn ngữ nhanh hay chậm thường tùy vào những gì chúng nghe từ cha mẹ.","tag":"Chữ câm","why":"<b>often</b>: chữ t thường câm: “OF-ən”."},{"x":"When the [^infants] ^played with ^electronic ^toys,|[^parents] said [^little] to their ^children.","t":[[116.57,120.1],[120.77,123.99]],"vi":"Khi trẻ chơi đồ chơi điện tử, cha mẹ nói rất ít với con.","tag":"T kiểu Mỹ","why":"<b>little</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"@Sosa says ^parents ^talked|a [^lot] more|when their [^babies] ^played with ^traditional [^toys.]","t":[[125.25,127.68],[128.07,129.38],[129.73,133.27]],"vi":"Sosa nói cha mẹ nói nhiều hơn hẳn khi con chơi đồ chơi truyền thống.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"The [^parents] would ^describe the [^toys,] ^name them,|and ^tell about their [^colors]|and ^shapes,|as their [^children] ^played.","t":[[134.57,139.33],[140.28,142.8],[143.49,144.48],[145.24,147.16]],"vi":"Cha mẹ mô tả đồ chơi, gọi tên, kể về màu sắc và hình dạng của chúng khi con chơi.","tag":"Nuốt âm","why":"<b>and shapes</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Parents even ^gave more [^information]|to their [^babies]|as they ^looked at ^pictures in [^books.]","t":[[148.92,152.53],[153.02,154.2],[154.77,158.14]],"vi":"Cha mẹ còn cho con nhiều thông tin hơn khi cùng xem tranh trong sách.","tag":"Nối âm","why":"<b>Parents even</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Sosa is not ^telling [^parents] to ^throw out [^electronic] ^toys.","t":[[159.54,165.48]],"vi":"Sosa không bảo cha mẹ vứt bỏ đồ chơi điện tử.","tag":"Âm cuối","why":"<b>parents</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"She ^believes these [^electronic] ^toys can [^provide]|^enjoyment for the ^babies.","t":[[166.45,170.72],[171.22,173.38]],"vi":"Cô tin những đồ chơi này có thể đem lại niềm vui cho bé.","tag":"Can / cannot","why":"<b>can provide</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>provide</b>."},{"x":"But, @Sosa says,|[^parents] should not ^count|such [^play]|as a ^learning [^experience.]","t":[[174.53,176.28],[176.99,179.12],[179.44,180.55],[181.25,184.1]],"vi":"Nhưng, Sosa nói, cha mẹ không nên xem việc chơi đó là trải nghiệm học tập.","tag":"Chữ câm","why":"<b>should</b>: chữ l câm /ʃʊd/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Anne @Ball.","t":[[185.24,187.95],[188.65,189.9]],"vi":"Tường thuật cho VOA Learning English, tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["electronic","/ɪˌlekˈtrɑːnɪk/","điện tử",1],["author","/ˈɔːθər/","tác giả",2],["educational","/ˌedʒuˈkeɪʃənl/","có tính giáo dục",4],["recordings","/rɪˈkɔːrdɪŋz/","bản ghi âm",6],["traditional","/trəˈdɪʃənl/","truyền thống",7],["responded","/rɪˈspɑːndɪd/","đáp lại",9],["depends on","/dɪˈpendz ɑːn/","tùy thuộc vào",11],["infants","/ˈɪnfənts/","trẻ sơ sinh, trẻ nhỏ",12],["describe","/dɪˈskraɪb/","mô tả",14],["throw out","/ˌθroʊ ˈaʊt/","vứt bỏ",16]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

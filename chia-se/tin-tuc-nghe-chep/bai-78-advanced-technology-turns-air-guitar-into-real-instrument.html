@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Advanced Technology Turns &#x27;Air Guitar&#x27; Into Real Instrument · Nghe chép tin tức 78</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Advanced Technology Turns &#x27;Air Guitar&#x27; Into Real Instrument. Đàn guitar tưởng tượng giờ phát ra nhạc thật.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 78 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Advanced Technology Turns &#x27;Air Guitar&#x27; Into Real Instrument</h1>
+    <p class="sub">Đàn guitar tưởng tượng giờ phát ra nhạc thật.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Playing a real guitar is difficult because…</li><li>With the new instrument, you press…</li><li>An instrument I would like to learn is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-77-hippos-the-life-force-of-african-rivers.html">← Bài 77</a><a href="bai-79-honeybees-are-in-trouble-around-the-world.html">Bài 79: <span lang="en">Honeybees Are in Trouble Around the World</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=RVbkloTy5qo" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3137360.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 1/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3137360","yt":"RVbkloTy5qo","audio":"https://voa-video.voanews.eu/pangeavideo/2016/01/e/e8/e890a429-b8b9-47d1-984f-8e1afac532cd_mobile.mp4","gain":1.36,"parts":[[0,11],[12,23]],"gist":[{"q":"Người chơi chọn hợp âm bằng cách nào?","a":["Dậm chân","Hát","Bấm nút trên miếng nhỏ"],"ok":2,"why":"“By pressing the buttons on the small pad, the player chooses chords.”","s":14},{"q":"Người mới cần bao lâu để chơi được nhạc đơn giản?","a":["Vài năm","Tám tháng","Vài phút"],"ok":2,"why":"“He says that with just a few minutes of practice, someone who has never played a guitar can play simple music.”","s":19},{"q":"Có mấy loại đàn để chọn?","a":["Tám","Ba","Một"],"ok":1,"why":"“Players can choose from three types of instruments: electric, acoustic or bass guitar.”","s":20}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.5,8.58],[9.01,11.23]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Learning to ^play the [^guitar] [^requires] a ^lot of ^practice,|[^hard] ^work and, in the ^beginning,|[^hands] that ^hurt.","t":[[12.24,16.82],[17.32,20.09],[20.56,22.05]],"vi":"Học đàn guitar cần luyện nhiều, chăm chỉ và lúc đầu, hai bàn tay đau.","tag":"T kiểu Mỹ","why":"<b>lot of</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"^Playing the ^air [^guitar] is a [^lot] ^easier.","t":[[23.23,26.1]],"vi":"Chơi guitar tưởng tượng thì dễ hơn nhiều.","tag":"Nối âm","why":"<b>is a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Without ^holding a [^real] ^guitar,|you [^copy] a ^musician’s ^hand|and ^arm [^motions.]","t":[[26.99,29.28],[29.73,32.18],[32.76,34.23]],"vi":"Không cầm đàn thật, bạn bắt chước động tác tay của nhạc công.","tag":"Âm cuối","why":"<b>motions</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"But that does not [^produce] any [^sound.]","t":[[35.11,37.63]],"vi":"Nhưng cách đó không tạo ra âm thanh.","tag":"Trọng âm","why":"<b>produce</b>: động từ nhấn âm sau: prə-<b>DUS</b>."},{"x":"^Now, [^researchers] from @Goldsmiths,|^University of @London|and the ^University of @Sussex|have ^built a [^digital] ^instrument|^using ^motion [^technology.]","t":[[38.55,41.5],[42.1,43.54],[44.14,46.21],[46.76,49.61],[50.47,53.01]],"vi":"Giờ các nhà nghiên cứu ở Goldsmiths, Đại học London và Đại học Sussex đã làm ra nhạc cụ số dùng công nghệ chuyển động.","tag":"Cách đọc lạ","why":"<b>technology</b>: ch đọc là k, nhấn âm hai: tek-<b>NOL</b>-ə-ji."},{"x":"It [^turns] ^air ^guitar [^motions] into ^music.","t":[[54.71,58.61]],"vi":"Nó biến động tác guitar tưởng tượng thành nhạc.","tag":"Âm cuối","why":"<b>turns</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"[^Suran] @Goonatilake is ^co-founder of @Kurv @Music.","t":[[60.01,64.72]],"vi":"Suran Goonatilake là đồng sáng lập Kurv Music.","tag":"Nối âm","why":"<b>Goonatilake is</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>is</b>."},{"x":"They ^developed the ^digital ^air [^guitar.]","t":[[65.83,68.52]],"vi":"Họ phát triển cây đàn guitar số không khí này.","tag":"Đuôi -ed","why":"<b>developed</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"He says they [^started] by ^mixing ^different ^motion [^devices,]|[^like] ^gyroscopes and ^magnetometers.","t":[[69.7,74.32],[74.87,78.58]],"vi":"Ông nói ban đầu họ trộn nhiều thiết bị chuyển động như con quay hồi chuyển và từ kế.","tag":"Nuốt âm","why":"<b>and magnetometers</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"They ^combined that|with a [^mobile] ^phone.","t":[[79.83,81.07],[81.7,83.07]],"vi":"Họ kết hợp chúng với điện thoại di động.","tag":"Đuôi -ed","why":"<b>combined</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The ^mobile [^phone] has the ^power|to ^play [^music]|^combinations|as a [^person] ^motions them.","t":[[84.74,87.49],[87.96,89.07],[89.62,90.87],[91.67,93.99]],"vi":"Điện thoại có thể phát các tổ hợp nhạc khi người chơi ra động tác.","tag":"Âm yếu","why":"<b>as a</b>: cả cụm không nhấn; <b>as</b> chỉ còn “əz”."},{"x":"This is how it [^works:]|A ^small ^pad with [^eight] [^buttons]|^fits in the ^palm of one [^hand.]","t":[[95.42,96.96],[97.6,100.94],[101.53,104.14]],"vi":"Nó hoạt động thế này: một miếng nhỏ có tám nút nằm gọn trong lòng một bàn tay.","tag":"Chữ câm","why":"<b>eight</b>: gh câm /eɪt/."},{"x":"In the other ^hand|is a [^large] [^electronic] ^guitar ^pick.","t":[[105.48,106.65],[107.06,110.13]],"vi":"Tay kia cầm một phím gảy điện tử lớn.","tag":"Nối âm","why":"<b>hand is</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"By ^pressing the ^buttons on the [^small]|[^pad,] the ^player ^chooses [^chords.]","t":[[111.32,114.41],[115.21,117.41]],"vi":"Người chơi bấm nút trên miếng nhỏ để chọn hợp âm.","tag":"Âm cuối","why":"<b>chords</b>: cụm phụ âm cuối -rds, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"These ^chords are [^united]|with the ^sound of the ^pick|in the other [^hand.]","t":[[118.6,120.64],[121.13,123.08],[123.66,124.74]],"vi":"Hợp âm được kết hợp với tiếng gảy của tay kia.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"The ^sound of the [^pick] is ^sensitive|to the [^energy]|of the [^arm] ^motion.","t":[[126.19,129.13],[129.74,130.84],[131.38,133.11]],"vi":"Tiếng gảy thay đổi theo lực của cánh tay.","tag":"Trọng âm","why":"<b>energy</b>: <b>EN</b>-ər-ji."},{"x":"The [^guitar] ^connects to a [^speaker]|through a ^smartphone|or a ^tablet [^using] @Bluetooth.","t":[[134.35,137.18],[137.89,139.38],[139.87,142.61]],"vi":"Đàn nối với loa qua điện thoại hoặc máy tính bảng bằng Bluetooth.","tag":"Cách đọc lạ","why":"<b>through</b>: th phải đặt lưỡi giữa răng: /θruː/; dễ nhầm với <b>true</b>."},{"x":"[^Jack] @Fuller is with @Kurv @Music.","t":[[143.87,146.17]],"vi":"Jack Fuller làm việc ở Kurv Music.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"He says that with just a few [^minutes] of ^practice,|^someone who has [^never] [^played] a ^guitar|can [^play] [^simple] ^music.","t":[[146.97,151.28],[151.91,155.13],[155.74,157.88]],"vi":"Anh nói chỉ cần vài phút luyện tập, người chưa từng chơi guitar cũng chơi được nhạc đơn giản.","tag":"Can / cannot","why":"<b>can play</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>play</b>."},{"x":"^Players can ^choose from ^three [^types] of ^instruments:|^electric, ^acoustic|or [^bass] ^guitar.","t":[[159.48,163.4],[164.52,166.46],[167.07,168.3]],"vi":"Người chơi chọn một trong ba loại: guitar điện, guitar thùng hoặc guitar bass.","tag":"Can / cannot","why":"<b>can choose</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>choose</b>."},{"x":"Its ^inventors are [^now] ^raising ^funds|for ^mass [^production.]","t":[[169.37,172.06],[172.57,173.94]],"vi":"Nhóm phát minh đang gọi vốn để sản xuất hàng loạt.","tag":"Âm cuối","why":"<b>inventors</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"That is [^planned] to ^begin in [^March]|^2016.","t":[[174.72,177.58],[178.03,179.23]],"vi":"Việc đó dự kiến bắt đầu tháng 3 năm 2016.","tag":"T kiểu Mỹ","why":"<b>That is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"For @VOA [^Learning] [^English,]|I’m @Anne|@Ball.","t":[[180.05,182.18],[182.74,183.97],[184.36,186.83]],"vi":"Tường thuật cho VOA Learning English, tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["practice","/ˈpræktɪs/","luyện tập",1],["hurt","/hɜːrt/","đau",1],["motions","/ˈmoʊʃnz/","động tác",3],["digital","/ˈdɪdʒɪtl/","kỹ thuật số",5],["instrument","/ˈɪnstrəmənt/","nhạc cụ",5],["buttons","/ˈbʌtnz/","nút bấm",12],["pressing","/ˈpresɪŋ/","bấm, ấn",14],["speaker","/ˈspiːkər/","loa",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

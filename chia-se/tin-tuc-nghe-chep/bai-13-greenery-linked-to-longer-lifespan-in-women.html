@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Greenery Linked to Longer Lifespan in Women · Nghe chép tin tức 13</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Greenery Linked to Longer Lifespan in Women. Sống gần cây xanh giúp phụ nữ sống lâu hơn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 13 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">Greenery Linked to Longer Lifespan in Women</h1>
+    <p class="sub">Sống gần cây xanh giúp phụ nữ sống lâu hơn.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Women who live near trees and plants…</li><li>People in greener areas usually…</li><li>In my neighborhood, there are…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-12-roman-toilets-offered-no-clear-health-benefits.html">← Bài 12</a><a href="bai-14-more-u-s-students-choose-college-in-another-country.html">Bài 14: <span lang="en">More U.S. Students Choose College in Another Country</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=UAe9Bwl38Yc" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3338891.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3338891","yt":"UAe9Bwl38Yc","audio":"https://voa-video.voanews.eu/pangeavideo/2016/05/3/39/39b2235f-798b-4f74-b21e-79d5ce309059_mobile.mp4","gain":1.2,"parts":[[0,8],[9,17]],"gist":[{"q":"Phụ nữ sống gần nhiều cây có tỉ lệ tử vong thấp hơn bao nhiêu?","a":["12 phần trăm","20 phần trăm","40 phần trăm"],"ok":0,"why":"“They found in that eight-year period, the women who lived among a lot of greenery had a 12 percent lower death rate than the other women.”","s":10},{"q":"Vì sao cây xanh có thể giúp sống lâu?","a":["Vận động nhiều, ít hít khí ô nhiễm","Ngủ nhiều hơn","Ăn nhiều rau hơn"],"ok":0,"why":"“Researchers said women in greener areas spent more time with others, exercised more and were exposed to less air pollution.”","s":11},{"q":"Nghiên cứu Sức khỏe Y tá bắt đầu khi nào?","a":["Năm 2008","40 năm trước","8 năm trước"],"ok":1,"why":"“He and his team looked at information from one of the largest and oldest investigations of women’s health: the Nurse’s Health Study, which began 40 years ago.”","s":6}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.5,8.87],[9.5,11.45]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Living among ^trees,|[^flowers] and other ^plants|can [^fill] your ^life with [^beauty.]","t":[[12.53,14.01],[14.57,16.43],[16.82,18.91]],"vi":"Sống giữa cây cối, hoa lá có thể làm đời bạn ngập tràn vẻ đẹp.","tag":"Can / cannot","why":"<b>can fill</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>fill</b>."},{"x":"And if you are a [^woman,]|it might also ^help you [^live] [^longer.]","t":[[19.8,21.2],[21.87,25.12]],"vi":"Và nếu bạn là phụ nữ, điều đó còn có thể giúp bạn sống lâu hơn.","tag":"Âm yếu","why":"<b>are a</b>: cả cụm không nhấn; <b>are</b> chỉ còn “ər”."},{"x":"^Researchers [^found] that ^women who ^live in [^homes]|^surrounded by [^plants]|have ^lower ^death [^rates]|than ^women who [^live] in ^areas|with less ^greenery.","t":[[25.88,29.62],[30.16,31.2],[31.91,33.6],[33.97,36.63],[37.12,39.03]],"vi":"Các nhà nghiên cứu thấy phụ nữ sống trong nhà có cây xanh bao quanh có tỉ lệ tử vong thấp hơn phụ nữ sống ở nơi ít cây.","tag":"Cách đọc lạ","why":"<b>women</b>: đọc “WIM-in” /ˈwɪmɪn/, khác hẳn <b>woman</b> /ˈwʊmən/."},{"x":"The @Harvard ^University’s|^School of @Public [^Health]|[^reported] the ^finding.","t":[[40.17,41.97],[42.42,44.18],[44.77,46.46]],"vi":"Trường Y tế Công cộng thuộc Đại học Harvard đã công bố phát hiện này.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Peter @James is an ^expert there on [^epidemiology,]|or [^disease] ^spread.","t":[[47.7,52.38],[53.18,55.24]],"vi":"Peter James là chuyên gia dịch tễ học, tức sự lây lan bệnh tật, tại đó.","tag":"Trọng âm","why":"<b>expert</b>: <b>EK</b>-spurt."},{"x":"He and his ^team [^looked] at [^information]|from one of the ^largest|and [^oldest] ^investigations of ^women’s ^health:|the @Nurse’s ^Health @Study,|which [^began] 40 [^years] ^ago.","t":[[56.39,59.9],[60.41,62.34],[62.76,66.79],[67.84,69.89],[70.61,73.17]],"vi":"Ông và nhóm xem thông tin từ một trong những cuộc khảo sát lớn và lâu đời nhất về sức khỏe phụ nữ: Nghiên cứu Sức khỏe Y tá, bắt đầu cách đây 40 năm.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"It [^now] has ^information|on ^nearly|^200,000 [^women.]","t":[[74.29,76.24],[76.73,77.91],[78.19,79.95]],"vi":"Đến nay nó có thông tin của gần 200.000 phụ nữ.","tag":"Trọng âm","why":"<b>information</b>: in-fər-<b>MAY</b>-shən."},{"x":"For the [^new] ^study,|the @Harvard [^team] [^looked] at ^death [^rate] ^records|of more than ^100,000 ^women|between the [^years] ^2000|and ^2008.","t":[[81.3,82.73],[83.3,87.0],[87.56,90.66],[91.17,93.26],[93.84,94.96]],"vi":"Trong nghiên cứu mới, nhóm Harvard xem hồ sơ tử vong của hơn 100.000 phụ nữ từ năm 2000 đến 2008.","tag":"Đuôi -ed","why":"<b>looked</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"Then they [^compared] the ^women who [^lived] among the most [^vegetation] and ^plants|to those who ^lived among the least [^green] ^space.","t":[[96.22,102.12],[103.05,106.72]],"vi":"Rồi họ so sánh phụ nữ sống ở nơi nhiều cây cối nhất với người sống ở nơi ít cây xanh nhất.","tag":"Nuốt âm","why":"<b>most vegetation</b>: t trong <b>most</b> thường biến mất trước phụ âm."},{"x":"They [^found] in that ^eight-year ^period,|the ^women who ^lived|among a [^lot] of [^greenery]|had a 12 ^percent [^lower] ^death ^rate|than the other [^women.]","t":[[108.29,110.98],[111.82,113.33],[113.68,115.86],[116.68,120.24],[120.92,123.05]],"vi":"Họ thấy trong tám năm đó, phụ nữ sống giữa nhiều cây xanh có tỉ lệ tử vong thấp hơn 12 phần trăm so với nhóm kia.","tag":"Chữ câm","why":"<b>eight</b>: gh câm /eɪt/."},{"x":"^Researchers said [^women] in ^greener ^areas|^spent more [^time] with [^others,]|^exercised more|and were ^exposed to less ^air [^pollution.]","t":[[124.53,128.84],[129.53,131.26],[132.32,133.66],[134.25,137.62]],"vi":"Các nhà nghiên cứu nói phụ nữ ở khu nhiều cây dành nhiều thời gian bên người khác hơn, vận động nhiều hơn và ít tiếp xúc với không khí ô nhiễm.","tag":"Âm cuối","why":"<b>Researchers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"For @VOA [^Learning] ^English,|this is the ^last ^Health [^Report]|from [^Learning] ^English TV.","t":[[138.96,141.46],[142.23,144.96],[145.49,147.22]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe cuối cùng của Learning English TV.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"But, we are not [^going] ^away.","t":[[148.29,150.81]],"vi":"Nhưng chúng tôi không đi đâu cả.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"We will ^continue to [^bring] you [^videos]|to ^help you ^learn ^American [^English.]","t":[[151.67,154.56],[155.14,157.63]],"vi":"Chúng tôi sẽ tiếp tục mang đến các video giúp bạn học tiếng Anh Mỹ.","tag":"Âm cuối","why":"<b>videos</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Go to @LearningEnglish.voanews.com|to [^find] ^new ^materials|and to ^look for [^past] ^Learning [^English]|TV ^reports.","t":[[158.83,164.86],[165.43,166.98],[167.65,170.48],[170.9,171.92]],"vi":"Hãy vào LearningEnglish.voanews.com để tìm tài liệu mới và xem lại các bản tin cũ của Learning English TV.","tag":"Nuốt âm","why":"<b>find new</b>: d cuối của <b>find</b> rất nhẹ, có khi mất hẳn."},{"x":"[I’m] @Carla @Babb.","t":[[173.26,174.61]],"vi":"Tôi là Carla Babb.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."},{"x":"^Thank you for ^watching and [^learning]|with @VOA ^Learning [^English.]","t":[[175.56,177.96],[178.53,180.95]],"vi":"Cảm ơn bạn đã xem và học cùng VOA Learning English.","tag":"Nối âm","why":"<b>watching and</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."}],"vocab":[["surrounded by","/səˈraʊndɪd baɪ/","được bao quanh bởi",3],["death rates","/ˈdeθ reɪts/","tỉ lệ tử vong",3],["greenery","/ˈɡriːnəri/","cây xanh",3],["spread","/spred/","sự lây lan",5],["investigations","/ɪnˌvestɪˈɡeɪʃnz/","cuộc điều tra, nghiên cứu",6],["nearly","/ˈnɪrli/","gần như",7],["records","/ˈrekərdz/","hồ sơ",8],["period","/ˈpɪriəd/","giai đoạn",10],["exposed to","/ɪkˈspoʊzd tuː/","tiếp xúc với",11],["materials","/məˈtɪriəlz/","tài liệu",15]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

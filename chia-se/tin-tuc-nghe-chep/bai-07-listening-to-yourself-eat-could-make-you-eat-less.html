@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Listening to Yourself Eat Could Make You Eat Less · Nghe chép tin tức 07</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Listening to Yourself Eat Could Make You Eat Less. Nghe tiếng mình nhai có thể giúp bạn ăn ít lại.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 07 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">Listening to Yourself Eat Could Make You Eat Less</h1>
+    <p class="sub">Nghe tiếng mình nhai có thể giúp bạn ăn ít lại.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>People who listened to loud noise…</li><li>When we watch TV and eat, we cannot…</li><li>Tonight, I will try to eat without…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-06-monkeys-raft-to-panama.html">← Bài 06</a><a href="bai-08-new-paint-resists-oil-and-water.html">Bài 08: <span lang="en">New Paint Resists Oil and Water</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/3262924.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 4/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3262924","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2016/03/b/b5/b58c270c-9bbb-4644-bdc2-58df3c91ae26_mobile.mp4","gain":1.32,"parts":[[0,9],[10,18]],"gist":[{"q":"Giác quan nào được gọi là “bị lãng quên” khi ăn?","a":["Vị giác","Khứu giác","Thính giác"],"ok":2,"why":"“Hearing is often called “the forgotten food sense,” says Ryan Elder.”","s":7},{"q":"Ai ăn nhiều hơn trong thí nghiệm?","a":["Người không đeo tai nghe","Người nghe tiếng ồn lớn","Người nghe tiếng ồn nhỏ"],"ok":1,"why":"“The study found that subjects who listened to the higher noise level ate more food than those listening to the lower noise level.”","s":12},{"q":"Vì sao vừa ăn vừa xem TV dễ ăn nhiều?","a":["Vì ăn nhanh hơn","Vì quảng cáo đồ ăn","Vì không nghe thấy tiếng mình ăn"],"ok":2,"why":"“Elder says that when hiding the sounds of your food, like when you watch TV or listen to loud music, it takes away the sense of hearing the food in your mouth.”","s":13}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Health] ^Report.","t":[[6.52,11.12]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"It is [^sometimes] said that ^humans [^eat] with all of their [^senses.]","t":[[12.63,17.92]],"vi":"Người ta đôi khi nói con người ăn bằng tất cả các giác quan.","tag":"T kiểu Mỹ","why":"<b>It is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"We [^see] ^food before us, then our [^senses] of ^smell,|[^touch] and ^taste|^help us [^enjoy] it.","t":[[18.86,23.55],[24.07,25.75],[26.25,27.56]],"vi":"Ta thấy món ăn trước mặt, rồi khứu giác, xúc giác và vị giác giúp ta thưởng thức nó.","tag":"Cách đọc lạ","why":"<b>see</b>: nghe y hệt <b>sea</b>."},{"x":"But can our [^sense] of ^hearing [^affect] how we ^eat?","t":[[28.42,32.06]],"vi":"Nhưng thính giác có ảnh hưởng đến cách ta ăn không?","tag":"Can / cannot","why":"<b>can our</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>our</b>."},{"x":"A [^new] [^report] says that it can.","t":[[33.02,35.37]],"vi":"Một báo cáo mới nói là có.","tag":"T kiểu Mỹ","why":"<b>that it</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"That [^comes] from [^researchers] at @Brigham @Young and @Colorado @State @Universities|in the ^United [^States.]","t":[[36.88,42.7],[43.18,44.68]],"vi":"Báo cáo đến từ các nhà nghiên cứu ở Đại học Brigham Young và Đại học Bang Colorado tại Mỹ.","tag":"Nuốt âm","why":"<b>and Colorado</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"They ^found that [^hearing] is an [^important] ^sense|in the ^eating [^experience.]","t":[[46.45,50.26],[50.91,53.0]],"vi":"Họ thấy thính giác là một giác quan quan trọng trong trải nghiệm ăn uống.","tag":"Trọng âm","why":"<b>important</b>: im-<b>POR</b>-tənt."},{"x":"^Hearing is [^often] ^called|“the ^forgotten [^food] ^sense,”|says @Ryan @Elder.","t":[[55.26,57.49],[57.94,60.21],[61.1,62.58]],"vi":"Thính giác thường được gọi là “giác quan ẩm thực bị lãng quên”, theo Ryan Elder.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"@Elder is an [^assistant] ^professor of [^marketing]|at @Brigham @Young ^University’s|@Marriott ^School of @Management.","t":[[64.06,67.54],[67.94,70.44],[70.81,73.38]],"vi":"Elder là trợ lý giáo sư ngành tiếp thị tại Trường Quản trị Marriott, Đại học Brigham Young.","tag":"Trọng âm","why":"<b>professor</b>: prə-<b>FES</b>-ər."},{"x":"For the [^study,] the ^researchers ^wanted to [^test] [^whether] the ^sounds of ^eating|had any [^effect] on how much a [^person] ^ate.","t":[[75.41,82.13],[82.47,86.48]],"vi":"Trong nghiên cứu này, họ muốn kiểm tra xem âm thanh khi ăn có ảnh hưởng đến lượng ăn của một người không.","tag":"Âm yếu","why":"<b>For the</b>: cả cụm không nhấn; <b>for</b> chỉ còn “fər”."},{"x":"During the [^experiments,] the ^subjects ^wore ^headphones|and [^listened] to ^noise at ^either a [^high]|or a ^low ^level.","t":[[88.63,93.15],[93.85,97.5],[98.16,100.3]],"vi":"Trong các thí nghiệm, người tham gia đeo tai nghe và nghe tiếng ồn ở mức cao hoặc thấp.","tag":"Chữ câm","why":"<b>high</b>: chữ gh câm."},{"x":"Then ^researchers [^gave] them a [^solid] ^snack to ^eat.","t":[[102.12,106.69]],"vi":"Sau đó họ được cho một món ăn vặt khô.","tag":"Âm cuối","why":"<b>researchers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^study] ^found that ^subjects who ^listened to the [^higher] ^noise ^level|[^ate] more ^food|than those [^listening] to the ^lower [^noise] ^level.","t":[[108.09,114.91],[115.39,116.96],[117.54,121.25]],"vi":"Nghiên cứu cho thấy người nghe tiếng ồn lớn ăn nhiều hơn người nghe tiếng ồn nhỏ.","tag":"Chữ câm","why":"<b>listening</b>: chữ t câm: “LIS-ning”."},{"x":"@Elder says that when [^hiding] the ^sounds of your ^food,|[^like] when you ^watch TV or ^listen to [^loud] ^music,|it [^takes] ^away the ^sense of ^hearing the ^food in your [^mouth.]","t":[[123.27,127.57],[128.16,132.67],[133.49,137.91]],"vi":"Elder nói khi ta át đi âm thanh của món ăn, như lúc xem TV hay nghe nhạc lớn, ta mất cảm giác nghe thấy thức ăn trong miệng.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"And this may [^cause] you to [^eat] more|than you [^normally] would.","t":[[139.62,142.57],[142.89,144.69]],"vi":"Và điều này có thể khiến bạn ăn nhiều hơn bình thường.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"The ^researchers say that|[^hearing] the ^noises of your [^food] as you [^eat]|could ^help you to be more [^mindful]|of the ^eating [^experience.]","t":[[147.38,149.28],[149.82,153.86],[154.55,157.33],[157.82,159.66]],"vi":"Các nhà nghiên cứu nói nghe tiếng thức ăn khi ăn có thể giúp bạn chú tâm hơn vào bữa ăn.","tag":"Nối âm","why":"<b>noises of</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"This may [^help] you [^enjoy] it more.","t":[[161.74,164.52]],"vi":"Nhờ đó bạn có thể thưởng thức nó hơn.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"The [^researchers] ^reported their [^findings] in the @Food|@Quality and @Preference ^journal.","t":[[165.93,170.31],[170.59,172.88]],"vi":"Kết quả được đăng trên tạp chí Food Quality and Preference.","tag":"Nuốt âm","why":"<b>and Preference</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"For @VOA ^Learning [^English.]","t":[[174.51,177.14]],"vi":"Tường thuật cho VOA Learning English.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."}],"vocab":[["senses","/ˈsensɪz/","giác quan",1],["affect","/əˈfekt/","ảnh hưởng",3],["experience","/ɪkˈspɪriəns/","trải nghiệm",6],["forgotten","/fərˈɡɑːtn/","bị lãng quên",7],["marketing","/ˈmɑːrkɪtɪŋ/","tiếp thị",8],["headphones","/ˈhedfoʊnz/","tai nghe",10],["solid","/ˈsɑːlɪd/","rắn, đặc",11],["noise level","/ˈnɔɪz ˌlevl/","mức tiếng ồn",12],["normally","/ˈnɔːrməli/","bình thường",14],["mindful","/ˈmaɪndfl/","chú tâm",15]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

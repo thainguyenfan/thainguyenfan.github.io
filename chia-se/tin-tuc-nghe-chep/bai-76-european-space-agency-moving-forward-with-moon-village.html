@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>European Space Agency Moving Forward With ‘Moon Village&#x27; · Nghe chép tin tức 76</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: European Space Agency Moving Forward With ‘Moon Village&#x27;. Châu Âu muốn dựng “ngôi làng trên Mặt Trăng”.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 76 · Khoa học · A2–B1 · 3 phút</p>
+    <h1 lang="en">European Space Agency Moving Forward With ‘Moon Village&#x27;</h1>
+    <p class="sub">Châu Âu muốn dựng “ngôi làng trên Mặt Trăng”.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The European Space Agency wants to…</li><li>People could use the moon village for…</li><li>I would / would not like to live on the moon because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-75-toefl-or-ielts-comparing-english-tests.html">← Bài 75</a><a href="bai-77-hippos-the-life-force-of-african-rivers.html">Bài 77: <span lang="en">Hippos: The Life Force of African Rivers</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=IY_yOq0tTT4" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3327327.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3327327","yt":"IY_yOq0tTT4","audio":"https://voa-video.voanews.eu/pangeavideo/2016/05/8/84/84ef6558-7817-4c2e-b5c9-c0bc0ba830aa_mobile.mp4","gain":1.17,"parts":[[0,8],[9,17]],"gist":[{"q":"Làng mặt trăng là bước thử cho điều gì?","a":["Chuyến bay quanh mặt trời","Một trạm vũ trụ mới","Chuyến đi sao Hỏa"],"ok":2,"why":"“He says building a permanent base on the moon is a test for a visit to Mars.”","s":7},{"q":"Căn cứ sẽ xây bằng gì?","a":["Thép từ Trái Đất","Nhựa tái chế","Khoáng chất trên mặt trăng"],"ok":2,"why":"“Worner says the moon’s own minerals and other resources would be used to build and support the base.”","s":14},{"q":"Người cuối cùng đi trên mặt trăng vào năm nào?","a":["1972","1969","2030"],"ok":0,"why":"“Apollo 17 commander Gene Cernan became the last man to walk on the moon on December 14, 1972.”","s":16}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Science] ^Report.","t":[[6.45,9.31],[9.7,11.88]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^European @Space @Agency or @ESA|has [^plans] to ^build a [^permanent] ^base|on the [^moon.]","t":[[12.71,17.18],[17.7,20.54],[20.88,22.28]],"vi":"Cơ quan Vũ trụ châu Âu, ESA, có kế hoạch xây căn cứ lâu dài trên mặt trăng.","tag":"Chữ câm","why":"<b>build</b>: chữ u câm: “bild”."},{"x":"The @Space @Station|^already [^permanently] [^orbits] the ^earth.","t":[[23.06,24.2],[24.54,27.62]],"vi":"Trạm Vũ trụ vốn đã thường trực bay quanh Trái Đất.","tag":"Âm cuối","why":"<b>orbits</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The @ESA says it would [^like]|a ^permanent [^moon] [^village]|to be in ^working [^order]|in 20 ^years.","t":[[28.53,31.36],[31.77,34.06],[34.44,35.95],[36.31,37.71]],"vi":"ESA nói họ muốn ngôi làng mặt trăng lâu dài hoạt động được trong 20 năm nữa.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"^Johann @Worner is the [^director] [^general]|of the @ESA.","t":[[38.66,41.8],[42.05,43.69]],"vi":"Johann Worner là tổng giám đốc ESA.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"He says the ^name ^“moon [^village”] was ^chosen|to [^help] the [^public]|^understand the ^purpose|of the [^project.]","t":[[44.68,48.69],[49.08,50.36],[50.74,52.43],[52.89,54.03]],"vi":"Ông nói tên “làng mặt trăng” được chọn để công chúng hiểu mục đích của dự án.","tag":"Trọng âm","why":"<b>project</b>: <b>PROJ</b>-ekt."},{"x":"The ^official says the [^village] will ^bring [^together] ^people|with a ^mix of ^skills and [^knowledge.]","t":[[55.13,60.03],[60.48,64.17]],"vi":"Ông nói ngôi làng sẽ tập hợp những người có kỹ năng và kiến thức khác nhau.","tag":"Nuốt âm","why":"<b>and knowledge</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"He says [^building] a ^permanent [^base] on the [^moon]|is a ^test for a ^visit to [^Mars.]","t":[[65.4,69.66],[70.13,73.58]],"vi":"Ông nói xây căn cứ trên mặt trăng là bước thử cho chuyến đi sao Hỏa.","tag":"Chữ câm","why":"<b>building</b>: chữ u câm: “BIL-ding”."},{"x":"The [^American] ^space ^agency, @NASA,|is ^working to [^send] ^humans to ^Mars|in the [^late] ^2030s.","t":[[74.87,77.43],[78.15,81.2],[81.46,83.64]],"vi":"Cơ quan vũ trụ Mỹ NASA đang nỗ lực đưa người lên sao Hỏa vào cuối thập niên 2030.","tag":"Nối âm","why":"<b>Mars in</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Countries with [^existing]|or ^developing ^space ^programs|are [^expected] to ^take [^part]|in the ^moon ^village.","t":[[85.41,87.24],[87.6,90.49],[91.09,92.5],[92.8,95.15]],"vi":"Các nước đã có hoặc đang phát triển chương trình vũ trụ được mong đợi sẽ tham gia.","tag":"Đuôi -ed","why":"<b>expected</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"This would [^include] the ^United ^States,|^Russia, [^China]|and ^India.","t":[[95.97,98.37],[99.16,100.91],[101.41,102.58]],"vi":"Trong đó có Mỹ, Nga, Trung Quốc và Ấn Độ.","tag":"Đuôi -ed","why":"<b>United</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"@Worner says the [^village] would be ^used|for ^scientific|[^experiments,] ^mining and even|[^holiday] ^travel.","t":[[103.67,107.13],[107.42,109.98],[111.22,113.46],[113.83,115.38]],"vi":"Worner nói ngôi làng sẽ dùng cho thí nghiệm khoa học, khai mỏ và cả du lịch.","tag":"Âm yếu","why":"<b>would be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"The @ESA|says a ^lot could be [^learned]|from ^areas on the [^moon]|that have not yet been [^explored.]","t":[[116.72,117.78],[118.14,120.45],[120.86,122.53],[122.91,125.86]],"vi":"ESA nói có thể học được nhiều từ những vùng chưa được khám phá trên mặt trăng.","tag":"Cách đọc lạ","why":"<b>areas</b>: ba âm tiết: “AIR-i-əz”."},{"x":"And, the ^moon|^holds [^information] about the [^environment] where ^life|in our ^solar ^system [^began]|4 [^billion] ^years ^ago.","t":[[126.95,128.52],[128.94,133.6],[133.89,136.6],[137.11,139.29]],"vi":"Và mặt trăng giữ thông tin về môi trường nơi sự sống trong hệ mặt trời bắt đầu 4 tỉ năm trước.","tag":"Trọng âm","why":"<b>information</b>: in-fər-<b>MAY</b>-shən."},{"x":"@Worner says the ^moon’s own ^minerals|and other [^resources]|would be [^used] to ^build|and [^support] the ^base.","t":[[140.9,144.32],[144.72,146.53],[147.06,148.47],[148.92,150.9]],"vi":"Worner nói khoáng chất và tài nguyên của chính mặt trăng sẽ dùng để xây và duy trì căn cứ.","tag":"Nuốt âm","why":"<b>and support</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"It has been more than 50 ^years|since [^humans] ^visited|^Earth’s only ^natural [^satellite.]","t":[[152.48,154.96],[155.42,157.3],[157.59,160.47]],"vi":"Đã hơn 50 năm kể từ khi con người đặt chân lên vệ tinh tự nhiên duy nhất của Trái Đất.","tag":"Âm cuối","why":"<b>years</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Apollo 17 [^commander] @Gene @Cernan|^became the [^last] ^man to [^walk] on the ^moon|on [^December] 14,|^1972.","t":[[161.28,164.3],[164.9,168.78],[169.38,171.35],[172.13,173.91]],"vi":"Chỉ huy tàu Apollo 17 Gene Cernan là người cuối cùng đi trên mặt trăng, ngày 14 tháng 12 năm 1972.","tag":"Nuốt âm","why":"<b>last man</b>: t trong <b>last</b> thường biến mất trước phụ âm."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn|@Presutti.","t":[[175.78,178.33],[178.87,180.27],[181.03,183.37]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["permanent","/ˈpɜːrmənənt/","lâu dài",1],["base","/beɪs/","căn cứ",1],["purpose","/ˈpɜːrpəs/","mục đích",5],["knowledge","/ˈnɑːlɪdʒ/","kiến thức",6],["take part in","/ˌteɪk ˈpɑːrt ɪn/","tham gia",9],["mining","/ˈmaɪnɪŋ/","khai mỏ",11],["explored","/ɪkˈsplɔːrd/","được khám phá",12],["resources","/ˈriːsɔːrsɪz/","tài nguyên",14]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Fit Kids Have Better Test Scores · Nghe chép tin tức 27</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Fit Kids Have Better Test Scores. Trẻ vận động nhiều học giỏi hơn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 27 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Fit Kids Have Better Test Scores</h1>
+    <p class="sub">Trẻ vận động nhiều học giỏi hơn.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Active children learn faster because…</li><li>Children should exercise before…</li><li>When I exercise, I feel…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-26-plankton-more-important-than-scientists-thought.html">← Bài 26</a><a href="bai-28-worms-can-teach-us-a-lot-about-space-travel.html">Bài 28: <span lang="en">Worms Can Teach Us a Lot About Space Travel</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2487676.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 10/2014). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2487676","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2014/10/a/ae/ae365887-ae34-4471-8fd1-1617dd8d10c3_mobile.mp4","gain":1.33,"parts":[[0,11],[12,23]],"gist":[{"q":"Trẻ năng động khác gì ở trường?","a":["Ít bạn hơn","Hay mệt trong lớp","Học và nghĩ nhanh hơn"],"ok":2,"why":"“He says active children learn and think faster and are more likely to reach their school goals than children who are not physically active.”","s":18},{"q":"Khi nào nên vận động để học tốt nhất?","a":["Trước hoặc trong giờ học","Chỉ cuối tuần","Sau bữa tối"],"ok":0,"why":"“He also says children learn best if physical activity is included before or during class.”","s":22},{"q":"Tiểu đường type 2 liên quan tới gì?","a":["Ăn uống kém và ít vận động","Thời tiết lạnh","Thiếu ngủ"],"ok":0,"why":"“This kind of diabetes is directly related to poor diet and lack of physical activity.”","s":12}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.63,9.09],[9.43,11.28]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"[^Overweight.]","t":[[12.58,13.42]],"vi":"Thừa cân.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"[^Out-of-shape.]","t":[[14.09,14.74]],"vi":"Kém thể lực.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"[^Fat.]","t":[[15.68,16.05]],"vi":"Mập.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"^Whatever you [^want] to ^call it, many [^studies]|^show that ^children around the [^world]|are [^becoming] less ^active|and less [^physically] ^fit.","t":[[17.05,20.14],[20.64,23.38],[23.95,25.89],[26.37,28.48]],"vi":"Gọi thế nào cũng được, nhiều nghiên cứu cho thấy trẻ em khắp thế giới ngày càng ít vận động và kém thể lực.","tag":"Nuốt âm","why":"<b>want to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"The ^result is an [^increase] in [^obesity,]|the ^condition of being ^severely [^overweight.]","t":[[29.76,33.41],[33.98,37.4]],"vi":"Kết quả là béo phì, tình trạng thừa cân nghiêm trọng, gia tăng.","tag":"Trọng âm","why":"<b>increase</b>: danh từ nhấn <b>IN</b>-crease, động từ nhấn in-<b>CREASE</b>."},{"x":"^Obesity also can [^result] in ^diabetes|and other [^diseases.]","t":[[38.66,41.64],[42.2,43.47]],"vi":"Béo phì còn có thể dẫn đến tiểu đường và các bệnh khác.","tag":"Can / cannot","why":"<b>can result</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>result</b>."},{"x":"^Now, [^experts] are ^investigating|if ^fitness ^levels|[^affect] more than ^physical [^health.]","t":[[44.83,47.5],[48.02,49.57],[49.99,53.0]],"vi":"Giờ các chuyên gia đang tìm hiểu xem thể lực có ảnh hưởng đến nhiều thứ hơn là sức khỏe thể chất không.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"Could it also [^affect] the ^test [^scores] of ^students?","t":[[54.25,58.31]],"vi":"Liệu nó có ảnh hưởng đến điểm thi của học sinh?","tag":"T kiểu Mỹ","why":"<b>it also</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"A [^study] from the @U.S. @Centers for @Disease @Control and @Prevention|^shows that most|[^American] [^children]|are ^physically [^unfit.]","t":[[59.62,64.37],[65.08,66.33],[66.64,67.94],[68.45,70.72]],"vi":"Một nghiên cứu của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Mỹ cho thấy phần lớn trẻ em Mỹ kém thể lực.","tag":"Âm cuối","why":"<b>Centers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"But, [^children] in other ^countries|also [^face] this ^problem.","t":[[71.88,73.9],[74.27,76.03]],"vi":"Nhưng trẻ em ở nước khác cũng gặp vấn đề này.","tag":"Cách đọc lạ","why":"<b>countries</b>: ou đọc như u trong “cut”: “KUN-tris”."},{"x":"^Health [^officials] ^across the [^world]|are ^concerned about [^rising] ^rates of ^obesity and [^type] 2 ^diabetes|in ^children as ^young as|[^eight.]","t":[[77.36,79.79],[80.17,86.78],[87.32,88.93],[89.27,90.34]],"vi":"Giới chức y tế khắp thế giới lo ngại về tỉ lệ béo phì và tiểu đường type 2 tăng ở trẻ mới tám tuổi.","tag":"Chữ câm","why":"<b>eight</b>: gh câm /eɪt/."},{"x":"This ^kind of [^diabetes]|is ^directly [^related] to ^poor ^diet|and [^lack] of ^physical ^activity.","t":[[91.55,93.04],[93.39,96.12],[96.52,98.82]],"vi":"Loại tiểu đường này liên quan trực tiếp đến ăn uống kém và thiếu vận động.","tag":"Nuốt âm","why":"<b>and lack</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"A @U.S. @Institute of @Medicine ^study|[^shows] that ^physical ^activity [^helps] ^students|with their ^studies.","t":[[100.06,102.64],[103.24,106.43],[107.03,108.09]],"vi":"Một nghiên cứu của Viện Y học Mỹ cho thấy vận động giúp học sinh học tập.","tag":"Âm th","why":"<b>with their</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"^Harold @Kohl ^led the [^study.]","t":[[109.25,111.45]],"vi":"Harold Kohl đứng đầu nghiên cứu.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"He is a ^professor of [^epidemiology]|at the [^University] of @Texas.","t":[[112.14,114.96],[115.43,117.41]],"vi":"Ông là giáo sư dịch tễ học tại Đại học Texas.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"He ^researches how [^diseases] [^spread]|among ^populations.","t":[[118.65,121.6],[122.13,123.47]],"vi":"Ông nghiên cứu cách bệnh tật lây lan trong dân cư.","tag":"Trọng âm","why":"<b>diseases</b>: di-<b>ZEEZ</b>-iz."},{"x":"Mr. @Kohl says there is ^growing [^evidence]|that [^instances]|of ^physical ^activity|^help ^children’s [^brains.]","t":[[125.0,127.97],[128.56,129.67],[130.14,131.87],[132.3,134.15]],"vi":"Ông Kohl nói ngày càng có nhiều bằng chứng rằng những lần vận động giúp ích cho não trẻ.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"He says ^active [^children] ^learn and ^think [^faster]|and are more [^likely]|to ^reach their [^school] ^goals|than ^children who are not [^physically] ^active.","t":[[135.35,140.24],[140.77,142.1],[142.48,144.36],[144.94,147.9]],"vi":"Ông nói trẻ năng động học và nghĩ nhanh hơn, và dễ đạt mục tiêu ở trường hơn trẻ ít vận động.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"^Charles @Hillman is a [^health] ^professor|at the [^University] of @Illinois.","t":[[149.28,151.76],[152.08,154.08]],"vi":"Charles Hillman là giáo sư y tế tại Đại học Illinois.","tag":"Nối âm","why":"<b>Hillman is</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"He [^led] a ^study on ^physical [^activity] and ^learning.","t":[[155.09,158.83]],"vi":"Ông đứng đầu một nghiên cứu về vận động và học tập.","tag":"Nuốt âm","why":"<b>and learning</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"He said the [^study]|^showed that ^kids who had ^physical ^activity|[^often] ^improved in ^school.","t":[[159.91,161.36],[161.82,165.36],[165.96,168.3]],"vi":"Ông nói nghiên cứu cho thấy trẻ có vận động thường tiến bộ ở trường.","tag":"Đuôi -ed","why":"<b>showed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"He also says [^children] ^learn ^best|if [^physical] ^activity is [^included] before|or during ^class.","t":[[169.46,171.85],[172.48,175.93],[176.54,178.01]],"vi":"Ông cũng nói trẻ học tốt nhất nếu được vận động trước hoặc trong giờ học.","tag":"Đuôi -ed","why":"<b>included</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[179.73,181.63],[182.11,183.42]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["overweight","/ˌoʊvərˈweɪt/","thừa cân",1],["fit","/fɪt/","khỏe, có thể lực tốt",4],["obesity","/oʊˈbiːsəti/","béo phì",5],["investigating","/ɪnˈvestɪɡeɪtɪŋ/","tìm hiểu, điều tra",7],["test scores","/ˈtest skɔːrz/","điểm thi",8],["concerned","/kənˈsɜːrnd/","lo ngại",11],["lack of","/ˈlæk əv/","sự thiếu",12],["goals","/ɡoʊlz/","mục tiêu",18]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

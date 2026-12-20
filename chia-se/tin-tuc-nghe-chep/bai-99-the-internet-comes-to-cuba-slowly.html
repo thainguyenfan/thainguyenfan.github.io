@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>The Internet Comes to Cuba, Slowly · Nghe chép tin tức 99</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: The Internet Comes to Cuba, Slowly. Ra công viên mua mật khẩu để lên mạng ở Cuba.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 99 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">The Internet Comes to Cuba, Slowly</h1>
+    <p class="sub">Ra công viên mua mật khẩu để lên mạng ở Cuba.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>To use the Internet in Cuba, people…</li><li>It is too expensive for many Cubans because…</li><li>I use the Internet every day to…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-98-fish-use-whole-bodies-when-they-eat.html">← Bài 98</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=sktqoJb23Lc" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3210181.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 2/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3210181","yt":"sktqoJb23Lc","audio":"https://voa-video.voanews.eu/pangeavideo/2016/02/1/1b/1b2b4657-98f3-4edb-ae7a-4b0201b49beb_mobile.mp4","gain":1.51,"parts":[[0,10],[11,20]],"gist":[{"q":"Muốn dùng Internet, trước tiên phải làm gì?","a":["Đăng ký ở bưu điện","Mua mật khẩu","Mua máy tính"],"ok":1,"why":"“To use the Internet, they first must buy a password.”","s":5},{"q":"Người ta vào mạng ở đâu?","a":["Trường học","Ở nhà","Công viên hoặc khách sạn"],"ok":2,"why":"“Users then go to a public park or a hotel with an Internet connection.”","s":9},{"q":"Vì sao giá đó là đắt?","a":["Vì phải trả cả năm","Vì mạng rất chậm","Nhiều người chỉ kiếm 30 đô la một tháng"],"ok":2,"why":"“That is too costly for many Cubans, who earn about $30 a month.”","s":19}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Technology] ^Report.","t":[[6.47,11.33]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"In @Cuba, the [^Internet]|and other ^forms of [^modern] ^communication|are not ^easily [^available.]","t":[[12.39,14.41],[14.68,17.75],[18.26,20.25]],"vi":"Ở Cuba, Internet và các hình thức liên lạc hiện đại khác không dễ có.","tag":"Trọng âm","why":"<b>available</b>: ə-<b>VAY</b>-lə-bəl."},{"x":"Most ^people have [^smartphones,]|but they are ^limited|to [^making] and ^receiving [^calls.]","t":[[20.98,23.3],[23.87,24.94],[25.42,28.22]],"vi":"Phần lớn mọi người có điện thoại thông minh, nhưng chỉ gọi và nhận cuộc gọi.","tag":"Nuốt âm","why":"<b>Most people</b>: t trong <b>Most</b> thường biến mất trước phụ âm."},{"x":"It is ^difficult to [^connect] to ^social [^media,]|^send ^emails and [^text.]","t":[[29.36,33.21],[33.62,36.17]],"vi":"Rất khó vào mạng xã hội, gửi email và nhắn tin.","tag":"T kiểu Mỹ","why":"<b>It is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"Most @Cubans do not have an [^Internet] ^connection|in their [^homes.]","t":[[37.29,40.75],[41.0,42.04]],"vi":"Phần lớn người Cuba không có Internet ở nhà.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"To [^use] the ^Internet,|they ^first must [^buy] a ^password.","t":[[43.04,44.48],[44.89,48.07]],"vi":"Để dùng Internet, trước tiên họ phải mua mật khẩu.","tag":"Nuốt âm","why":"<b>first must</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"^Businesses [^sell] them|on ^little [^pieces] of ^paper.","t":[[49.32,50.81],[51.1,53.42]],"vi":"Các cửa hàng bán mật khẩu trên mẩu giấy nhỏ.","tag":"Âm cuối","why":"<b>Businesses</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Each [^password]|^costs about 2 and a [^half]|@Cuban @Convertible @Pesos.","t":[[54.35,55.4],[55.87,58.26],[58.79,61.42]],"vi":"Mỗi mật khẩu giá khoảng hai rưỡi peso chuyển đổi Cuba.","tag":"Chữ câm","why":"<b>half</b>: chữ l câm /hæf/."},{"x":"That is [^equal] to about ^$2.50.","t":[[62.68,66.17]],"vi":"Tương đương khoảng 2,50 đô la.","tag":"T kiểu Mỹ","why":"<b>That is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"^Users then go to a ^public [^park]|or a [^hotel]|with an [^Internet] ^connection.","t":[[67.46,69.98],[70.55,71.69],[72.03,73.7]],"vi":"Sau đó người dùng ra công viên hoặc khách sạn có Internet.","tag":"Âm yếu","why":"<b>to a</b>: cả cụm không nhấn; <b>to</b> chỉ còn “tə”."},{"x":"In a ^park about 15 [^minutes] from ^downtown @Havana,|[^hundreds] of @Cubans ^come|at all [^times] of the ^day and [^night]|to ^use the [^Internet.]","t":[[75.42,79.1],[79.76,81.77],[82.2,85.22],[85.62,87.3]],"vi":"Ở một công viên cách trung tâm Havana khoảng 15 phút, hàng trăm người Cuba đến dùng Internet cả ngày lẫn đêm.","tag":"Chữ câm","why":"<b>night</b>: chữ gh câm."},{"x":"^Recently, about 50 [^people] were there,|each ^holding a ^phone,|[^talking] with [^friends] and [^family]|or ^catching up on ^social [^networks.]","t":[[88.64,91.93],[92.41,94.34],[95.09,97.53],[98.15,100.86]],"vi":"Mới đây có khoảng 50 người ở đó, ai cũng cầm điện thoại, nói chuyện với bạn bè, gia đình hoặc xem mạng xã hội.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"@Suki @John was [^born] in [^New] ^York.","t":[[102.26,104.87]],"vi":"Suki John sinh ra ở New York.","tag":"Nối âm","why":"<b>born in</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"He is a [^dance] ^teacher|and has been [^coming] to @Cuba to ^work|for many [^years.]","t":[[105.48,107.07],[107.69,110.27],[110.79,112.02]],"vi":"Đó là một giáo viên dạy múa, đến Cuba làm việc đã nhiều năm.","tag":"Âm yếu","why":"<b>has been</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"He ^goes to the [^park]|to ^connect to the [^Internet]|and says it is [^now] more ^available.","t":[[113.36,114.58],[115.16,117.05],[117.54,120.69]],"vi":"Suki ra công viên để vào Internet và nói giờ mạng dễ có hơn.","tag":"Nuốt âm","why":"<b>and says</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"@John says [^using] the [^Internet] was not ^possible|when he was in @Cuba|a [^year] and [^half] ^ago.","t":[[122.09,126.05],[126.56,128.19],[128.72,130.31]],"vi":"John nói một năm rưỡi trước, khi ở Cuba, không thể dùng Internet.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"^Things have [^improved]|because ^American [^President]|@Barack @Obama|and @Cuban ^President @Raul @Castro|are [^talking,] @John says.","t":[[132.04,133.67],[134.13,136.54],[136.98,138.12],[138.68,142.41],[142.84,145.05]],"vi":"John nói tình hình khá hơn vì Tổng thống Mỹ Barack Obama và Chủ tịch Cuba Raul Castro đang đối thoại.","tag":"Đuôi -ed","why":"<b>improved</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"Having the [^Internet] in ^parks|has [^let] @Cubans ^learn|what is [^happening]|in the ^rest of the [^world,] he says.","t":[[146.55,149.05],[149.69,151.71],[152.03,153.06],[153.45,156.03]],"vi":"John nói có Internet ở công viên giúp người Cuba biết chuyện gì đang xảy ra trên thế giới.","tag":"Âm cuối","why":"<b>parks</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"It [^costs] about $3 an ^hour|to [^connect] to the ^internet.","t":[[157.79,160.22],[160.62,162.39]],"vi":"Vào Internet tốn khoảng 3 đô la một giờ.","tag":"Chữ câm","why":"<b>hour</b>: chữ h câm, nghe như “our”."},{"x":"That is too [^costly]|for many @Cubans,|who [^earn] about ^$30 a [^month.]","t":[[163.3,164.87],[165.38,166.49],[167.02,169.73]],"vi":"Giá đó quá đắt với nhiều người Cuba, vốn kiếm khoảng 30 đô la một tháng.","tag":"Nối âm","why":"<b>earn about</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn|@Presutti.","t":[[171.76,173.68],[174.17,175.56],[175.85,178.35]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["communication","/kəˌmjuːnɪˈkeɪʃn/","liên lạc",1],["receiving","/rɪˈsiːvɪŋ/","nhận",2],["connect to","/kəˈnekt tuː/","kết nối với",3],["password","/ˈpæswɜːrd/","mật khẩu",5],["equal to","/ˈiːkwəl tuː/","bằng với",8],["downtown","/ˌdaʊnˈtaʊn/","trung tâm thành phố",10],["catching up on","/ˌkætʃɪŋ ˈʌp ɑːn/","cập nhật",11],["costly","/ˈkɔːstli/","đắt đỏ",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

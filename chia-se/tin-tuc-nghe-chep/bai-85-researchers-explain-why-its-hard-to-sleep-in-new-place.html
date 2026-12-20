@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Researchers Explain Why It’s Hard to Sleep in New Place · Nghe chép tin tức 85</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Researchers Explain Why It’s Hard to Sleep in New Place. Vì sao đêm đầu ở chỗ lạ luôn khó ngủ?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 85 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">Researchers Explain Why It’s Hard to Sleep in New Place</h1>
+    <p class="sub">Vì sao đêm đầu ở chỗ lạ luôn khó ngủ?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>People sleep badly in a new place because…</li><li>During the first night, the left half of the brain…</li><li>To sleep well in a hotel, I…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-84-will-we-taste-smell-and-touch-with-smartphones.html">← Bài 84</a><a href="bai-86-one-billion-young-people-risk-hearing-loss-from-loud-music.html">Bài 86: <span lang="en">One Billion Young People Risk Hearing Loss From Loud Music</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=anEfuCyASFY" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3327323.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3327323","yt":"anEfuCyASFY","audio":"https://voa-video.voanews.eu/pangeavideo/2016/05/7/7c/7cc872ab-1b9f-4c79-875e-c35271ed3c09_mobile.mp4","gain":1.16,"parts":[[0,10],[11,20]],"gist":[{"q":"Vì sao khó ngủ ở chỗ lạ?","a":["Nửa bộ não canh chừng nguy hiểm","Phòng quá sáng","Giường quá cứng"],"ok":0,"why":"“The researchers say the brain is watching for possible danger in a place that is not well known.”","s":5},{"q":"Nửa nào của não làm việc nhiều hơn?","a":["Nửa trái","Nửa phải","Cả hai như nhau"],"ok":0,"why":"“They found that only during the first night, the left half of the brain was working more than the right half of the brain.”","s":10},{"q":"Hai đêm thử nghiệm cách nhau bao lâu?","a":["Một đêm","Một tuần","Một tháng"],"ok":1,"why":"“The two nights were separated by a week.”","s":9}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.5,9.4],[9.77,11.73]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Have you ^ever had [^trouble] ^sleeping in a ^new [^place?]","t":[[12.98,16.45]],"vi":"Bạn có bao giờ khó ngủ ở chỗ lạ không?","tag":"Cách đọc lạ","why":"<b>trouble</b>: ou đọc như u trong “cut”: “TRUB-əl”."},{"x":"^Lots of [^people] do.","t":[[17.26,18.48]],"vi":"Rất nhiều người bị vậy.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"^Now, [^researchers]|from @Brown ^University in @Rhode @Island|[^think] they ^know the [^reason.]","t":[[19.14,20.94],[21.24,24.2],[24.72,26.53]],"vi":"Giờ các nhà nghiên cứu ở Đại học Brown, Rhode Island nghĩ họ đã biết lý do.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"They [^found] that ^one-half of the ^brain|[^remains] more ^awake|when [^people] ^sleep|in a [^new] ^place.","t":[[27.65,31.27],[31.58,33.27],[33.83,34.8],[35.34,36.69]],"vi":"Họ thấy một nửa bộ não tỉnh táo hơn khi người ta ngủ ở chỗ mới.","tag":"Chữ câm","why":"<b>half</b>: chữ l câm /hæf/."},{"x":"The ^researchers say the [^brain] is ^watching|for [^possible] [^danger] in a ^place|that is not ^well [^known.]","t":[[38.31,41.6],[41.99,44.91],[45.4,46.87]],"vi":"Họ nói não canh chừng nguy hiểm ở nơi chưa quen thuộc.","tag":"Trọng âm","why":"<b>researchers</b>: thường là <b>REE</b>-sər-chərz hoặc ri-<b>SUR</b>-chərz."},{"x":"^Volunteers [^told] ^researchers|they have a ^hard ^time [^sleeping]|on the ^first [^night]|^away from their ^home.","t":[[48.2,50.66],[51.05,54.36],[54.82,56.42],[56.86,58.79]],"vi":"Các tình nguyện viên kể họ khó ngủ trong đêm đầu tiên xa nhà.","tag":"Nuốt âm","why":"<b>first night</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"It is ^called,|^“first-night [^effect.”]","t":[[60.46,62.39],[62.66,64.14]],"vi":"Nó được gọi là “hiệu ứng đêm đầu tiên”.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The [^researchers] ^measured ^brain ^waves|for 35 [^participants]|^sleeping in a [^laboratory]|for ^two ^nights.","t":[[65.4,68.35],[68.73,70.94],[71.57,73.38],[73.81,75.42]],"vi":"Nhóm nghiên cứu đo sóng não của 35 người ngủ trong phòng thí nghiệm hai đêm.","tag":"Âm cuối","why":"<b>participants</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"The [^two] ^nights were ^separated by a [^week.]","t":[[76.42,79.96]],"vi":"Hai đêm cách nhau một tuần.","tag":"Âm cuối","why":"<b>nights</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"They ^found that|only during the [^first] [^night,]|the ^left [^half] of the ^brain|was [^working] more than the ^right [^half] of the ^brain.","t":[[81.33,82.48],[83.08,85.34],[85.9,87.83],[88.33,93.0]],"vi":"Họ thấy chỉ trong đêm đầu, nửa não trái làm việc nhiều hơn nửa não phải.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"This was during the [^first]|^deep-sleep [^period,]|the ^researchers say.","t":[[94.38,96.95],[97.42,98.76],[99.58,100.77]],"vi":"Các nhà nghiên cứu nói điều này xảy ra trong giai đoạn ngủ sâu đầu tiên.","tag":"Nuốt âm","why":"<b>first deep</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"The [^brain] ^behavior|is not ^exclusive to [^humans.]","t":[[102.46,104.04],[104.57,107.18]],"vi":"Hành vi này của não không chỉ có ở người.","tag":"Âm cuối","why":"<b>humans</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Ocean ^mammals|and even some [^birds]|can have [^similar] ^difficulties with [^sleeping.]","t":[[108.36,109.81],[110.35,112.7],[113.21,116.71]],"vi":"Thú biển và cả một số loài chim cũng có thể khó ngủ như vậy.","tag":"Can / cannot","why":"<b>can have</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>have</b>."},{"x":"^Yuka @Sasaki,|one of the ^report’s [^authors]|says a ^lot of [^questions] ^remain [^unanswered.]","t":[[118.58,120.04],[120.69,122.91],[123.62,128.01]],"vi":"Yuka Sasaki, một tác giả báo cáo, nói còn nhiều câu hỏi chưa có lời đáp.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"^Researchers did not [^measure] ^brain [^waves]|all ^night ^long.","t":[[129.25,132.76],[133.14,134.42]],"vi":"Nhóm không đo sóng não suốt cả đêm.","tag":"Chữ câm","why":"<b>night</b>: chữ gh câm."},{"x":"So, they don’t [^know] if the ^left ^half|^stays [^alert] without ^rest|[^throughout] the ^night.","t":[[135.44,138.65],[139.31,142.06],[142.7,144.26]],"vi":"Vì vậy họ không biết nửa trái có tỉnh táo không nghỉ suốt đêm không.","tag":"Dạng rút gọn","why":"<b>don’t</b>: âm t cuối gần như biến mất. Nghe thấy “-nt” nhẹ là câu phủ định, nghĩa đảo ngược hẳn."},{"x":"They also do not [^know] why|the ^alert ^half of the [^brain,]|at least during the ^first ^period of [^deep] ^sleep,|is ^always on the ^left [^side.]","t":[[145.46,148.56],[148.89,151.19],[151.79,155.19],[155.68,159.11]],"vi":"Họ cũng không biết vì sao nửa não tỉnh táo luôn là bên trái, ít nhất trong giai đoạn ngủ sâu đầu tiên.","tag":"Nối âm","why":"<b>half of</b>: nối phụ âm cuối “f” sang nguyên âm sau, nghe liền như một từ."},{"x":"Some ^people may be [^happy] to ^know|their [^brains] are ^looking for [^danger] as they ^sleep.","t":[[161.06,163.49],[163.83,167.68]],"vi":"Một số người có thể vui khi biết não canh nguy hiểm lúc mình ngủ.","tag":"Âm yếu","why":"<b>may be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"But that ^extra [^brain] ^work|may ^prevent a [^healthy] ^night’s ^rest.","t":[[169.01,171.88],[172.57,175.54]],"vi":"Nhưng việc làm thêm đó của não có thể cản trở giấc ngủ ngon.","tag":"Nối âm","why":"<b>prevent a</b>: nối phụ âm cuối “t” sang nguyên âm sau, nghe liền như một từ."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[177.19,179.76],[180.19,181.64]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["remains","/rɪˈmeɪnz/","vẫn còn",4],["possible","/ˈpɑːsəbl/","có thể xảy ra",5],["away from","/əˈweɪ frəm/","xa khỏi",6],["separated","/ˈsepəreɪtɪd/","cách nhau",9],["deep sleep","/ˌdiːp ˈsliːp/","giấc ngủ sâu",17],["similar","/ˈsɪmələr/","tương tự",13],["alert","/əˈlɜːrt/","tỉnh táo, cảnh giác",16],["prevent","/prɪˈvent/","ngăn cản",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

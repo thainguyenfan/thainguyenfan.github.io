@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Too Much Gaming Can Be a Pain in the Neck · Nghe chép tin tức 04</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Too Much Gaming Can Be a Pain in the Neck. Trẻ em đau cổ, đau lưng vì chơi game trên máy tính bảng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 04 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">Too Much Gaming Can Be a Pain in the Neck</h1>
+    <p class="sub">Trẻ em đau cổ, đau lưng vì chơi game trên máy tính bảng.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The boy has pain in his… because…</li><li>To prevent pain, we should…</li><li>I use my phone about … hours a day, and…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-03-dying-of-a-happy-heart.html">← Bài 03</a><a href="bai-05-book-pages-could-provide-safe-drinking-water-for-millions.html">Bài 05: <span lang="en">Book Pages Could Provide Safe Drinking Water for Millions</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=nw3J5-OQz4I" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/2706111.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 4/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2706111","yt":"nw3J5-OQz4I","audio":"https://voa-video.voanews.eu/pangeavideo/2015/04/6/60/60e1db3c-03a6-4eaa-8edb-623f0c047c98_mobile.mp4","gain":1.8,"parts":[[0,10],[11,20]],"gist":[{"q":"Theo bác sĩ, nguyên nhân gây đau là gì?","a":["Máy quá nặng","Tư thế xấu khi chơi","Màn hình quá sáng"],"ok":1,"why":"“Dr. Vanjara says the pain is from poor posture, or body position, while playing video games on their smart phones and gadgets.”","s":6},{"q":"Cách chữa đau tốt nhất là gì?","a":["Tập giãn cơ hằng ngày","Nằm nghỉ cả tuần","Uống thuốc giảm đau"],"ok":0,"why":"“Dr. Vanjara says the best treatment for the pain is daily stretching exercises.”","s":10},{"q":"Nên cầm thiết bị thế nào?","a":["Đặt trên đùi","Ở trước mặt","Giơ cao quá đầu"],"ok":1,"why":"“She tells a patient to hold the gadget in front of the face.”","s":13}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.7,9.06],[9.5,11.12]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Ten-year ^old @Owaish @Batliwala,|from @Mumbai, [^India,]|^admits he [^spends] ^three to ^four [^hours] each [^day]|^playing ^games on his [^tablet] ^computer.","t":[[12.69,15.25],[15.72,17.27],[17.81,22.88],[23.51,26.69]],"vi":"Cậu bé mười tuổi Owaish Batliwala ở Mumbai, Ấn Độ thừa nhận mỗi ngày em chơi game trên máy tính bảng ba đến bốn tiếng.","tag":"T kiểu Mỹ","why":"<b>computer</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"His [^mother] @Mehzabin says ^playing ^video [^games] for ^hours|has [^caused] ^pain in his ^neck,|^hand, and [^back.]","t":[[28.24,32.87],[33.37,35.8],[36.85,38.49]],"vi":"Mẹ em, chị Mehzabin, nói chơi game hàng giờ đã làm em đau cổ, tay và lưng.","tag":"Nuốt âm","why":"<b>and back</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Sadia @Vanjara is a ^physical [^therapist.]","t":[[40.31,43.45]],"vi":"Sadia Vanjara là chuyên gia vật lý trị liệu.","tag":"Nối âm","why":"<b>is a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"She ^treats ^peoples’ [^painful] ^injuries.","t":[[44.72,47.74]],"vi":"Cô điều trị các chấn thương gây đau.","tag":"Âm cuối","why":"<b>treats</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"She says the [^number] of ^young ^children with ^continuing [^pain] in their ^necks,|^arms and ^shoulders|is on the [^rise.]","t":[[49.14,54.58],[55.11,57.22],[57.83,59.03]],"vi":"Cô nói số trẻ nhỏ bị đau kéo dài ở cổ, cánh tay và vai đang tăng.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"Dr. @Vanjara says the ^pain is from [^poor] ^posture,|or [^body] ^position,|while [^playing] ^video ^games|on their [^smart] ^phones and ^gadgets.","t":[[60.67,64.62],[65.17,66.59],[67.21,69.01],[69.31,72.15]],"vi":"Bác sĩ Vanjara nói cơn đau là do tư thế xấu khi chơi game trên điện thoại và các thiết bị.","tag":"Nuốt âm","why":"<b>and gadgets</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"This is a [^problem]|in many ^parts of the [^world.]","t":[[73.63,74.98],[75.22,77.2]],"vi":"Đây là vấn đề ở nhiều nơi trên thế giới.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"But there are more [^smartphone] ^users in ^India|than ^anywhere [^else] in the ^world,|^except [^China.]","t":[[78.43,82.09],[82.55,85.02],[85.49,86.8]],"vi":"Nhưng Ấn Độ có nhiều người dùng điện thoại thông minh hơn bất cứ nơi nào trên thế giới, trừ Trung Quốc.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"One [^company] ^estimates|that the ^number of [^smartphone] [^users] in ^India|will ^increase|from ^140 [^million] [^today]|to ^651 ^million by ^2020.","t":[[88.64,90.47],[90.91,94.55],[95.31,96.43],[96.88,99.46],[100.19,103.85]],"vi":"Một công ty ước tính số người dùng điện thoại thông minh ở Ấn Độ sẽ tăng từ 140 triệu hiện nay lên 651 triệu vào năm 2020.","tag":"Trọng âm","why":"<b>company</b>: <b>KUM</b>-pə-ni."},{"x":"Dr. @Vanjara says the [^best] ^treatment for the ^pain|is [^daily] [^stretching] ^exercises.","t":[[105.65,109.29],[109.76,112.47]],"vi":"Bác sĩ Vanjara nói cách chữa đau tốt nhất là tập giãn cơ hằng ngày.","tag":"Âm cuối","why":"<b>exercises</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Correct ^posture|can also [^help] ^prevent [^pain.]","t":[[113.83,114.92],[115.37,117.6]],"vi":"Tư thế đúng cũng giúp ngừa đau.","tag":"Can / cannot","why":"<b>can also</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>also</b>."},{"x":"Dr. @Vanjara ^teaches [^children]|how to [^hold] their ^gadgets ^correctly.","t":[[119.22,121.37],[121.71,124.72]],"vi":"Bác sĩ Vanjara dạy trẻ cách cầm thiết bị cho đúng.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"She ^tells a [^patient] to ^hold the [^gadget]|in ^front of the [^face.]","t":[[126.32,128.68],[129.08,130.61]],"vi":"Cô bảo một bệnh nhân giữ thiết bị ở trước mặt.","tag":"Nối âm","why":"<b>tells a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"She says that [^bending] the ^head down to ^look at the [^device,]|[^hurts] the ^neck and ^creates an [^unhealthy] ^bend to the [^back.]","t":[[132.12,136.29],[136.9,141.94]],"vi":"Cô nói cúi đầu xuống nhìn thiết bị làm đau cổ và khiến lưng cong không tốt.","tag":"Nuốt âm","why":"<b>and creates</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Sadia @Vanjara|[^predicts] we will also ^see ^psychological|and ^emotional [^problems] ^resulting|from [^overuse] of ^gadgets.","t":[[143.85,145.58],[146.07,148.65],[149.15,152.04],[152.42,154.74]],"vi":"Sadia Vanjara dự đoán chúng ta sẽ còn thấy các vấn đề tâm lý và cảm xúc do lạm dụng thiết bị.","tag":"Cách đọc lạ","why":"<b>see</b>: nghe y hệt <b>sea</b>."},{"x":"^Experts ^advise ^taking [^breaks] from [^using] a ^computer|or other [^device] ^often.","t":[[156.65,160.58],[161.13,163.13]],"vi":"Các chuyên gia khuyên nên thường xuyên nghỉ giữa chừng khi dùng máy tính hay thiết bị khác.","tag":"Chữ câm","why":"<b>often</b>: chữ t thường câm: “OF-ən”."},{"x":"[^Stand] up.","t":[[164.4,164.93]],"vi":"Hãy đứng lên.","tag":"Nối âm","why":"<b>Stand up</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Stretch your [^legs,] ^back,|[^shoulders] and ^arms.","t":[[165.92,167.79],[168.41,170.18]],"vi":"Duỗi chân, lưng, vai và tay.","tag":"Âm cuối","why":"<b>shoulders</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"And when your [^work] is done,|^unplug and [^exercise.]","t":[[171.04,172.67],[173.57,175.85]],"vi":"Và khi xong việc, hãy tắt máy rồi tập thể dục.","tag":"Nuốt âm","why":"<b>And when</b>: d cuối của <b>And</b> rất nhẹ, có khi mất hẳn."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[177.3,179.21],[179.64,180.75]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["admits","/ədˈmɪts/","thừa nhận",1],["physical therapist","/ˌfɪzɪkl ˈθerəpɪst/","chuyên gia vật lý trị liệu",3],["injuries","/ˈɪndʒəriz/","chấn thương",4],["posture","/ˈpɑːstʃər/","tư thế",6],["gadgets","/ˈɡædʒɪts/","thiết bị nhỏ, đồ công nghệ",6],["stretching","/ˈstretʃɪŋ/","giãn cơ",10],["prevent","/prɪˈvent/","ngăn ngừa",11],["device","/dɪˈvaɪs/","thiết bị",14],["overuse","/ˌoʊvərˈjuːs/","việc dùng quá mức",15],["unplug","/ˌʌnˈplʌɡ/","rút điện, ngắt kết nối",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

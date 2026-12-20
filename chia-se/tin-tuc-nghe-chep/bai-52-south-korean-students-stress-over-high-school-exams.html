@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>South Korean Students Stress Over High School Exams · Nghe chép tin tức 52</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: South Korean Students Stress Over High School Exams. Kỳ thi đại học quyết định cả đời học sinh Hàn Quốc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 52 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">South Korean Students Stress Over High School Exams</h1>
+    <p class="sub">Kỳ thi đại học quyết định cả đời học sinh Hàn Quốc.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>This exam is important because…</li><li>Some people do not like the test because…</li><li>When I was a student, exams…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-51-californias-sequoias-hurt-by-drought.html">← Bài 51</a><a href="bai-53-has-a-ninth-planet-been-discovered-in-our-solar-system.html">Bài 53: <span lang="en">Has a Ninth Planet Been Discovered in Our Solar System?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2557401.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 12/2014). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2557401","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2014/12/8/80/80b7acca-7489-4955-aa0e-f94ac895db62_mobile.mp4","gain":1.24,"parts":[[0,9],[10,19]],"gist":[{"q":"Bài thi có dạng gì?","a":["Viết luận","Thi nói","Trắc nghiệm"],"ok":2,"why":"“The test is multiple choice, meaning that the student may choose among several possible answers to each question.”","s":10},{"q":"Học sinh thấy thế nào?","a":["Hào hứng","Thờ ơ","Căng thẳng"],"ok":2,"why":"“But South Korean students say they feel stressed from the pressure.”","s":3},{"q":"Tổng thống kêu gọi điều gì?","a":["Thi nhiều hơn","Bỏ đại học","Tăng tư duy sáng tạo"],"ok":2,"why":"“She urges the educational system to increase creative thinking and reduce student tension.”","s":18}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[6.63,8.94],[9.33,11.67]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Recently, more than [^half] a ^million|[^South] ^Korean ^students|in their ^final [^year] of ^high [^school]|^took the [^university] ^entrance ^examination.","t":[[13.03,15.76],[16.08,17.22],[17.89,20.45],[21.18,24.83]],"vi":"Gần đây, hơn nửa triệu học sinh Hàn Quốc năm cuối trung học dự kỳ thi đại học.","tag":"T kiểu Mỹ","why":"<b>university</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"Many [^people] ^consider|^success on this [^test]|the ^first ^step ^toward a [^good] ^life.","t":[[26.29,28.26],[28.62,30.55],[31.12,34.01]],"vi":"Nhiều người coi thi đậu kỳ này là bước đầu tiên tới cuộc sống tốt đẹp.","tag":"Nuốt âm","why":"<b>first step</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"But [^South] ^Korean ^students|say they [^feel] ^stressed from the ^pressure.","t":[[35.52,36.91],[37.45,40.31]],"vi":"Nhưng học sinh Hàn Quốc nói các em thấy căng thẳng vì áp lực.","tag":"Âm yếu","why":"<b>from the</b>: cả cụm không nhấn; <b>from</b> chỉ còn “frəm”."},{"x":"^Seventeen-year-old [^student] @Lee @Jee-woo|is not ^ready yet|to [^take] the ^test.","t":[[41.91,44.68],[45.25,46.6],[47.06,48.23]],"vi":"Học sinh 17 tuổi Lee Jee-woo chưa sẵn sàng dự thi.","tag":"Nuốt âm","why":"<b>old student</b>: d cuối của <b>old</b> rất nhẹ, có khi mất hẳn."},{"x":"But he has a [^strong] [^opinion] about it.","t":[[49.5,52.88]],"vi":"Nhưng em có ý kiến rất rõ về kỳ thi.","tag":"T kiểu Mỹ","why":"<b>about it</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"He says, “This ^test|can [^determine] the ^rest of your [^life.”]","t":[[54.17,55.97],[56.71,59.67]],"vi":"Em nói: “Kỳ thi này có thể quyết định phần đời còn lại của bạn.”","tag":"Can / cannot","why":"<b>can determine</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>determine</b>."},{"x":"^South ^Korean ^high [^school] [^students]|^spend ^years|^studying for the ^university ^entrance [^examination.]","t":[[61.54,63.22],[63.74,64.74],[65.27,69.17]],"vi":"Học sinh trung học Hàn Quốc mất nhiều năm ôn thi đại học.","tag":"Chữ câm","why":"<b>high</b>: chữ gh câm."},{"x":"^People say [^good]|^scores ^guarantee ^entrance|to a [^top]|[^university] and ^possibly a ^high-paying ^job.","t":[[70.55,72.47],[72.93,74.2],[74.72,76.31],[76.77,79.7]],"vi":"Người ta nói điểm cao bảo đảm vào trường hàng đầu và có thể cả việc làm lương cao.","tag":"Âm cuối","why":"<b>scores</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Some say ^good ^test [^results]|even ^improve ^chances for a ^good ^marriage in the [^future.]","t":[[81.15,83.22],[83.73,88.26]],"vi":"Có người nói điểm thi tốt còn tăng cơ hội có cuộc hôn nhân tốt sau này.","tag":"Nối âm","why":"<b>results even</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The [^test] is ^multiple [^choice,]|^meaning that the ^student may ^choose|among ^several|[^possible] ^answers to each [^question.]","t":[[89.97,92.35],[93.11,95.67],[96.06,97.24],[97.65,100.57]],"vi":"Đây là thi trắc nghiệm, nghĩa là học sinh chọn một trong nhiều đáp án cho mỗi câu.","tag":"Chữ câm","why":"<b>several</b>: thường rút còn “SEV-rəl”."},{"x":"Some [^observers] say this ^design|does not [^help] ^students ^learn|to ^think for [^themselves.]","t":[[102.23,104.46],[104.84,107.02],[107.38,108.9]],"vi":"Một số người quan sát nói cách thi này không giúp học sinh học cách tự suy nghĩ.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"^Jasper @Kim is a [^professor]|at @Seoul’s @Ewha|@Women’s [^University.]","t":[[110.56,112.73],[113.24,114.77],[115.08,116.59]],"vi":"Jasper Kim là giáo sư tại Đại học Nữ Ewha ở Seoul.","tag":"Trọng âm","why":"<b>professor</b>: prə-<b>FES</b>-ər."},{"x":"He says ^educators|[^teach] to the ^test|because the [^results] are so [^important] for ^students.","t":[[117.79,119.42],[119.77,121.01],[121.93,125.85]],"vi":"Ông nói giáo viên dạy để đi thi vì kết quả quá quan trọng với học sinh.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"He also says ^learning|by [^memorization]|[^produces] a ^lot of ^stressed [^students.]","t":[[127.49,129.53],[129.85,131.57],[132.22,135.19]],"vi":"Ông cũng nói học thuộc lòng tạo ra nhiều học sinh căng thẳng.","tag":"Âm yếu","why":"<b>lot of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"A ^recent [^government] ^study|[^found] that ^South [^Korean] ^children|are the least ^happy|[^compared] to ^children|in 29 other [^developed] ^countries.","t":[[137.28,139.17],[139.69,142.26],[142.77,144.58],[145.37,146.56],[146.96,150.29]],"vi":"Một nghiên cứu gần đây của chính phủ cho thấy trẻ em Hàn Quốc kém hạnh phúc nhất so với trẻ ở 29 nước phát triển khác.","tag":"Đuôi -ed","why":"<b>developed</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"Many [^South] @Koreans|^blame ^educational [^pressure]|for this ^unhappiness.","t":[[152.09,153.38],[153.79,155.98],[156.6,158.39]],"vi":"Nhiều người Hàn Quốc cho rằng áp lực học hành gây ra điều này.","tag":"Âm cuối","why":"<b>Koreans</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"[^South] ^Korean ^President @Park @Geun-hye|has [^promised] to ^reform her ^country’s|^educational [^system.]","t":[[160.33,163.2],[164.02,167.06],[167.45,168.79]],"vi":"Tổng thống Hàn Quốc Park Geun-hye hứa cải cách hệ thống giáo dục.","tag":"Cách đọc lạ","why":"<b>country</b>: ou đọc như u trong “cut”: “KUN-tri”."},{"x":"She [^urges] the ^educational ^system|to ^increase ^creative [^thinking]|and ^reduce [^student] ^tension.","t":[[170.23,173.03],[173.57,176.0],[176.7,179.14]],"vi":"Bà kêu gọi ngành giáo dục tăng tư duy sáng tạo và giảm căng thẳng cho học sinh.","tag":"Trọng âm","why":"<b>increase</b>: danh từ nhấn <b>IN</b>-crease, động từ nhấn in-<b>CREASE</b>."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[181.02,182.98],[183.77,185.1]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["entrance examination","/ˈentrəns ɪɡˌzæmɪˈneɪʃn/","kỳ thi đầu vào",1],["pressure","/ˈpreʃər/","áp lực",3],["determine","/dɪˈtɜːrmɪn/","quyết định",6],["guarantee","/ˌɡærənˈtiː/","bảo đảm",8],["marriage","/ˈmærɪdʒ/","hôn nhân",9],["multiple choice","/ˌmʌltɪpl ˈtʃɔɪs/","trắc nghiệm",10],["memorization","/ˌmeməraɪˈzeɪʃn/","học thuộc lòng",14],["reform","/rɪˈfɔːrm/","cải cách",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

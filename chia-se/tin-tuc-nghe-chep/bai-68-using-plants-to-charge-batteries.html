@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Using Plants to Charge Batteries · Nghe chép tin tức 68</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Using Plants to Charge Batteries. Cắm sạc điện thoại vào chậu cây.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 68 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Using Plants to Charge Batteries</h1>
+    <p class="sub">Cắm sạc điện thoại vào chậu cây.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The students got the idea when…</li><li>The device collects energy from…</li><li>My phone battery is often empty because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-67-new-water-purifier-could-help-millions.html">← Bài 67</a><a href="bai-69-will-ethiopias-teff-be-the-next-super-grain.html">Bài 69: <span lang="en">Will Ethiopia&#x27;s Teff Be the Next Super Grain?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=dW954JxlMn8" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3148566.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 1/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3148566","yt":"dW954JxlMn8","audio":"https://voa-video.voanews.eu/pangeavideo/2016/01/c/cf/cfd1b1c0-cbea-4ebc-8d28-5a455dc17484_mobile.mp4","gain":1.36,"parts":[[0,10],[11,21]],"gist":[{"q":"Các sinh viên có ý tưởng khi nào?","a":["Khi nghỉ giữa kỳ thi","Trong phòng thí nghiệm","Khi đang ngủ"],"ok":0,"why":"“The engineering students got the idea while relaxing outside, taking a break from their exams.”","s":4},{"q":"Sạc đầy điện thoại mất bao lâu?","a":["Chưa tới hai giờ","Mười phút","Cả ngày"],"ok":0,"why":"“The E-Kaia is able to fully recharge a mobile phone battery in less than two hours.”","s":18},{"q":"Thiết bị có hại cho cây không?","a":["Có, làm cây chết","Không","Làm cây chậm lớn"],"ok":1,"why":"“The E-Kaia device collects the extra energy from the plant without harming it.”","s":16}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Science] ^Report.","t":[[6.62,9.33],[9.66,11.93]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Three ^university [^students] in @Santiago, @Chile,|have ^come up with a ^“green” [^way]|to ^produce [^power.]","t":[[12.84,16.2],[16.8,19.22],[19.49,20.95]],"vi":"Ba sinh viên đại học ở Santiago, Chile nghĩ ra một cách “xanh” để tạo điện.","tag":"T kiểu Mỹ","why":"<b>university</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"They ^developed a [^device]|that ^uses [^soil]|to ^charge [^mobile] ^phone ^batteries.","t":[[21.88,23.28],[23.67,25.26],[25.61,28.44]],"vi":"Họ phát triển thiết bị dùng đất để sạc pin điện thoại.","tag":"Đuôi -ed","why":"<b>developed</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"The ^device can also [^power] other|[^small] ^electronics.","t":[[29.14,32.09],[32.37,34.11]],"vi":"Thiết bị cũng cấp điện được cho đồ điện tử nhỏ khác.","tag":"Can / cannot","why":"<b>can also</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>also</b>."},{"x":"The [^engineering] ^students ^got the ^idea while ^relaxing [^outside,]|[^taking] a ^break from their ^exams.","t":[[35.13,40.52],[41.27,44.14]],"vi":"Các sinh viên kỹ thuật có ý tưởng này khi thư giãn ngoài trời, nghỉ giữa kỳ thi.","tag":"Cách đọc lạ","why":"<b>idea</b>: nhấn âm cuối: ai-<b>DEE</b>-ə."},{"x":"The [^batteries] on their ^mobile ^phones were [^empty.]","t":[[45.21,48.82]],"vi":"Pin điện thoại của họ đã cạn.","tag":"Âm cuối","why":"<b>batteries</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"One of the ^student-inventors,|@Evelyn @Aravena,|[^noted] that ^plants are ^living [^things]|and ^able to [^produce] ^energy.","t":[[49.94,51.73],[52.25,53.55],[54.23,57.58],[58.17,60.81]],"vi":"Một trong những sinh viên phát minh, Evelyn Aravena, nhận ra cây là vật sống và tạo được năng lượng.","tag":"Số nhiều / số ít","why":"<b>One of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"Their [^invention]|is a ^small ^circuit ^board|they [^call] @E-Kaia.","t":[[62.09,63.46],[63.84,66.05],[66.37,68.46]],"vi":"Phát minh của họ là một bảng mạch nhỏ tên E-Kaia.","tag":"Nối âm","why":"<b>invention is</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"The @E-Kaia ^solved [^two] ^problems|for the [^engineering] ^students.","t":[[69.52,72.54],[72.93,74.58]],"vi":"E-Kaia giải quyết hai vấn đề cho các sinh viên.","tag":"Trọng âm","why":"<b>engineering</b>: en-jə-<b>NEER</b>-ing."},{"x":"They [^needed] to ^come up with a ^class [^project.]","t":[[75.85,79.07]],"vi":"Họ cần nghĩ ra một đồ án cho lớp.","tag":"Nuốt âm","why":"<b>needed to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"They also|[^needed] an ^outlet|to ^plug in their [^phones.]","t":[[80.08,81.31],[81.65,83.28],[83.79,85.92]],"vi":"Họ cũng cần ổ điện để cắm điện thoại.","tag":"Đuôi -ed","why":"<b>needed</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"The @E-Kaia [^captures] the ^energy ^plants [^produce]|during a ^process [^called]|^photosynthesis.","t":[[87.6,91.99],[92.47,94.37],[94.91,96.03]],"vi":"E-Kaia thu năng lượng cây tạo ra trong quá trình quang hợp.","tag":"Trọng âm","why":"<b>energy</b>: <b>EN</b>-ər-ji."},{"x":"That ^occurs when a [^green] [^plant]|^turns ^water and ^gas|into [^food] or ^energy|as the [^plant] is [^exposed] to ^light.","t":[[97.22,99.91],[100.41,102.5],[103.12,105.23],[105.71,108.93]],"vi":"Đó là khi cây xanh biến nước và khí thành thức ăn hay năng lượng lúc tiếp xúc ánh sáng.","tag":"Chữ câm","why":"<b>light</b>: chữ gh câm."},{"x":"A ^plant [^uses] only a [^small] ^part of that ^energy to [^grow.]","t":[[110.39,115.33]],"vi":"Cây chỉ dùng một phần nhỏ năng lượng đó để lớn.","tag":"Âm yếu","why":"<b>part of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"The ^rest ^stays in the [^soil.]","t":[[116.11,118.01]],"vi":"Phần còn lại ở trong đất.","tag":"Âm cuối","why":"<b>stays</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"One of the ^student [^inventors]|says the ^device|[^changes] the [^energy] ^released from the ^plant into ^low-level [^power]|to [^charge] ^phones.","t":[[119.43,121.25],[121.75,122.72],[123.56,129.22],[129.79,130.82]],"vi":"Một sinh viên nói thiết bị biến năng lượng cây thải ra thành điện yếu để sạc điện thoại.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"The @E-Kaia ^device|[^collects] the [^extra] ^energy from the ^plant|without [^harming] it.","t":[[132.09,133.45],[133.97,136.87],[137.35,138.66]],"vi":"E-Kaia thu năng lượng thừa từ cây mà không gây hại cho cây.","tag":"Âm yếu","why":"<b>from the</b>: cả cụm không nhấn; <b>from</b> chỉ còn “frəm”."},{"x":"It ^plugs into the [^soil] and then into a [^mobile] ^phone.","t":[[139.65,144.89]],"vi":"Nó cắm vào đất rồi cắm vào điện thoại.","tag":"Nối âm","why":"<b>plugs into</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The @E-Kaia is ^able to [^fully] ^recharge a ^mobile [^phone] ^battery|in less than [^two] ^hours.","t":[[145.88,151.37],[151.89,154.14]],"vi":"E-Kaia sạc đầy pin điện thoại trong chưa tới hai giờ.","tag":"T kiểu Mỹ","why":"<b>battery</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The ^inventors [^hope] that the ^technology|can one ^day be [^used]|for much ^bigger ^projects,|[^like] ^public [^parks.]","t":[[155.82,158.53],[158.98,160.55],[160.97,162.71],[163.58,165.25]],"vi":"Nhóm phát minh hy vọng công nghệ này một ngày sẽ dùng cho dự án lớn hơn, như công viên công cộng.","tag":"Can / cannot","why":"<b>can one</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>one</b>."},{"x":"They ^imagine the [^power]|for the ^park’s ^street ^lamps|[^coming] from its own [^trees] and ^plants.","t":[[166.32,168.72],[169.32,171.33],[171.98,175.04]],"vi":"Họ hình dung điện cho đèn đường trong công viên đến từ chính cây cối ở đó.","tag":"Nuốt âm","why":"<b>and plants</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[176.91,179.13],[179.76,181.14]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["come up with","/ˌkʌm ˈʌp wɪð/","nghĩ ra",1],["soil","/sɔɪl/","đất",2],["relaxing","/rɪˈlæksɪŋ/","thư giãn",4],["taking a break","/ˌteɪkɪŋ ə ˈbreɪk/","nghỉ giải lao",4],["outlet","/ˈaʊtlet/","ổ cắm điện",10],["plug in","/ˌplʌɡ ˈɪn/","cắm vào",10],["captures","/ˈkæptʃərz/","thu giữ",11],["extra","/ˈekstrə/","thừa, thêm",16]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

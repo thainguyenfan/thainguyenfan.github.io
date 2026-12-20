@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Some Like It Hot: Growing Chili Peppers · Nghe chép tin tức 30</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Some Like It Hot: Growing Chili Peppers. Cách trồng ớt tại nhà, từ hạt đến khi ra hoa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 30 · Đời sống · A2–B1 · 3 phút</p>
+    <h1 lang="en">Some Like It Hot: Growing Chili Peppers</h1>
+    <p class="sub">Cách trồng ớt tại nhà, từ hạt đến khi ra hoa.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>To grow chili peppers, first you…</li><li>When the plants are 20 centimeters high, …</li><li>I like / do not like spicy food because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-29-mobile-phone-app-can-feel-earthquakes.html">← Bài 29</a><a href="bai-31-ransomware-is-the-latest-threat-to-your-computer.html">Bài 31: <span lang="en">&#x27;Ransomware&#x27; Is the Latest Threat to Your Computer</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/1737262.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 8/2013). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-1737262","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2013/08/a/aa/aabc6a6b-29b4-4001-bc4e-b2ce251eb772_mobile.mp4","gain":1.53,"parts":[[0,13],[14,26]],"gist":[{"q":"Vì sao đáy chậu cần có lỗ?","a":["Để nước thoát ra","Để rễ thở","Để đổ phân vào"],"ok":0,"why":"“The pot should have holes on the bottom so water can run out.”","s":11},{"q":"Khi nào bỏ túi nhựa ra?","a":["Khi ớt bắt đầu mọc","Khi có quả","Sau một ngày"],"ok":0,"why":"“You should take off the bag when the chilies start growing.”","s":17},{"q":"Ngắt ngọn cây để làm gì?","a":["Cho cây ra nhánh mới","Cho cây thấp lại","Cho ớt cay hơn"],"ok":0,"why":"“That should get new branches to grow.”","s":22}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Agriculture] ^Report.","t":[[6.83,8.89],[9.18,11.63]],"vi":"Từ VOA Learning English, đây là Bản tin Nông nghiệp.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Some ^people say [^eating] ^hot ^chili [^peppers]|can ^help you ^breathe ^easier|if you have a [^cold.]","t":[[12.72,16.14],[16.59,18.74],[19.07,20.93]],"vi":"Có người nói ăn ớt cay giúp bạn dễ thở hơn khi bị cảm.","tag":"Can / cannot","why":"<b>can help</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>help</b>."},{"x":"^Others ^believe that [^chilies]|[^give] you more ^energy.","t":[[21.65,24.05],[24.4,26.26]],"vi":"Người khác tin ớt cho bạn thêm năng lượng.","tag":"Trọng âm","why":"<b>energy</b>: <b>EN</b>-ər-ji."},{"x":"All we [^know]|is that ^people have been [^growing] ^chilies for [^centuries.]","t":[[27.28,28.34],[28.69,33.21]],"vi":"Ta chỉ biết chắc là con người đã trồng ớt hàng thế kỷ.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"And there are [^plenty] of ^different [^kinds] of ^chili [^peppers]|to ^choose from.","t":[[33.71,38.7],[39.1,40.19]],"vi":"Và có rất nhiều loại ớt để chọn.","tag":"Chữ câm","why":"<b>different</b>: thường rút còn hai âm tiết: “DIF-rənt”."},{"x":"^Want to [^spice] up your ^meals|with ^homegrown [^chilies?]","t":[[41.13,43.08],[43.52,45.15]],"vi":"Muốn bữa ăn thêm cay với ớt nhà trồng?","tag":"Nuốt âm","why":"<b>Want to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"They ^need a [^warm] ^climate.","t":[[45.85,48.23]],"vi":"Ớt cần khí hậu ấm.","tag":"Nối âm","why":"<b>need a</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"If you [^plant] the ^seeds ^outside|when the [^weather] is ^cool,|^place a [^glass] over them.","t":[[49.17,51.73],[52.07,53.64],[54.21,56.3]],"vi":"Nếu gieo hạt ngoài trời khi tiết trời mát, hãy úp một chiếc ly lên trên.","tag":"Âm cuối","why":"<b>seeds</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"That will ^add [^warmth] from the ^sun|and [^protect] them from [^wind.]","t":[[57.13,59.76],[60.19,63.08]],"vi":"Làm vậy sẽ giữ hơi ấm mặt trời và che gió cho hạt.","tag":"Âm yếu","why":"<b>from the</b>: cả cụm không nhấn; <b>from</b> chỉ còn “frəm”."},{"x":"You can also [^start] the [^seeds]|in your [^home] or a ^greenhouse.","t":[[64.04,66.34],[66.78,69.66]],"vi":"Bạn cũng có thể ươm hạt trong nhà hoặc nhà kính.","tag":"Can / cannot","why":"<b>can also</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>also</b>."},{"x":"If you [^plant] ^chili ^peppers [^inside,]|^fill an ^eight-centimeter [^pot] with ^soil.","t":[[70.81,73.58],[74.12,77.52]],"vi":"Nếu trồng ớt trong nhà, hãy đổ đất đầy một chậu tám xentimét.","tag":"Chữ câm","why":"<b>eight</b>: gh câm /eɪt/."},{"x":"The [^pot] should have [^holes] on the ^bottom|so ^water can [^run] out.","t":[[78.42,81.41],[81.75,84.06]],"vi":"Đáy chậu nên có lỗ để nước thoát ra.","tag":"T kiểu Mỹ","why":"<b>water</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Drop [^seeds] over the ^surface of the ^container|and [^cover] with a ^thin ^layer of [^vermiculite.]","t":[[85.06,88.65],[89.14,93.34]],"vi":"Rải hạt lên mặt chậu rồi phủ một lớp mỏng vermiculite.","tag":"Nuốt âm","why":"<b>and cover</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Vermiculite is a [^material]|that can ^hold ^air, ^water and [^nutrients.]","t":[[94.08,96.0],[96.35,99.48]],"vi":"Vermiculite là vật liệu giữ được không khí, nước và chất dinh dưỡng.","tag":"Trọng âm","why":"<b>material</b>: mə-<b>TEER</b>-i-əl."},{"x":"Then ^cover the [^top] of the [^pot]|with a ^see-through ^plastic [^bag.]","t":[[100.44,102.86],[103.22,105.74]],"vi":"Rồi phủ miệng chậu bằng túi nhựa trong suốt.","tag":"Cách đọc lạ","why":"<b>see</b>: nghe y hệt <b>sea</b>."},{"x":"^Hold the [^bag] in ^place with a [^rubber] ^band.","t":[[106.59,109.59]],"vi":"Giữ túi bằng dây thun.","tag":"Nối âm","why":"<b>bag in</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Place the ^pot in a [^warm] ^area.","t":[[110.36,113.09]],"vi":"Đặt chậu ở nơi ấm.","tag":"Cách đọc lạ","why":"<b>area</b>: ba âm tiết: “AIR-i-ə”."},{"x":"You should ^take off the [^bag]|when the ^chilies [^start] ^growing.","t":[[113.96,115.4],[115.78,118.03]],"vi":"Nên bỏ túi ra khi ớt bắt đầu mọc.","tag":"Âm cuối","why":"<b>chilies</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"When the ^plants have [^reached] about ^two [^centimeters] ^high,|[^place] each one|in its own ^pot.","t":[[119.22,123.61],[124.22,125.65],[126.02,127.84]],"vi":"Khi cây cao khoảng hai xentimét, chuyển mỗi cây sang một chậu riêng.","tag":"Đuôi -ed","why":"<b>reached</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"When the [^roots] ^show through the ^holes on the [^bottom] of the [^pot,]|^transplant each [^seedling]|into a 12 [^centimeter] ^pot.","t":[[128.9,133.57],[134.17,136.53],[136.87,139.22]],"vi":"Khi rễ lòi ra ở lỗ đáy chậu, chuyển từng cây con sang chậu 12 xentimét.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"When the [^plants] are 20 ^centimeters ^high,|[^tie] the [^plants] to a ^stick ^placed in the ^pot to [^support] them.","t":[[140.18,143.4],[143.9,148.62]],"vi":"Khi cây cao 20 xentimét, buộc cây vào một que cắm trong chậu để đỡ.","tag":"Đuôi -ed","why":"<b>placed</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"When the [^chili] ^peppers are 30 ^centimeters ^high,|[^pull] off the [^tops] with your ^fingers.","t":[[149.72,152.95],[153.56,156.08]],"vi":"Khi cây ớt cao 30 xentimét, dùng ngón tay ngắt ngọn.","tag":"Chữ câm","why":"<b>high</b>: chữ gh câm."},{"x":"That should ^get [^new] ^branches to [^grow.]","t":[[156.73,160.08]],"vi":"Làm vậy cây sẽ ra nhánh mới.","tag":"Âm cuối","why":"<b>branches</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"When the ^first [^flowers] ^show,|^give the [^plants] some ^potash ^fertilizer.","t":[[161.25,163.47],[163.98,166.98]],"vi":"Khi ra những bông hoa đầu tiên, bón cho cây một ít phân kali.","tag":"Nuốt âm","why":"<b>first flowers</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"When the [^weather] is ^warm,|[^put] them into ^five-liter ^pots|and ^place them [^outside.]","t":[[168.24,169.52],[170.01,172.14],[172.73,174.67]],"vi":"Khi trời ấm, chuyển cây sang chậu năm lít và đặt ngoài trời.","tag":"Nuốt âm","why":"<b>and place</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Make [^sure] they ^get ^lots of [^light] and ^water.","t":[[175.59,179.71]],"vi":"Nhớ cho cây nhiều ánh sáng và nước.","tag":"Chữ câm","why":"<b>light</b>: chữ gh câm."},{"x":"For @VOA [^Learning] [^English,]|I’m @Alex @Villarreal.","t":[[180.72,182.45],[182.8,187.22]],"vi":"Tường thuật cho VOA Learning English, tôi là Alex Villarreal.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["breathe","/briːð/","thở",1],["plenty of","/ˈplenti əv/","rất nhiều",4],["spice up","/ˌspaɪs ˈʌp/","làm cay, thêm hương vị",5],["seeds","/siːdz/","hạt giống",7],["pot","/pɑːt/","chậu",10],["layer","/ˈleɪər/","lớp",12],["roots","/ruːts/","rễ",19],["branches","/ˈbræntʃɪz/","cành nhánh",22]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

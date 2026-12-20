@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Robots Can Do Dirty, Dangerous Jobs · Nghe chép tin tức 63</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Robots Can Do Dirty, Dangerous Jobs. Robot hình rắn chui vào nơi con người không thể tới.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 63 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Robots Can Do Dirty, Dangerous Jobs</h1>
+    <p class="sub">Robot hình rắn chui vào nơi con người không thể tới.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The snake robot can…</li><li>Robots are useful in dangerous places because…</li><li>I would like a robot that can…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-62-painful-tooth-repair-may-be-over.html">← Bài 62</a><a href="bai-64-smart-bandages-could-heal-wounds-better.html">Bài 64: <span lang="en">“Smart” Bandages Could Heal Wounds Better</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=1kQBori9lq8" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/1926213.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 6/2014). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-1926213","yt":"1kQBori9lq8","audio":"https://voa-video.voanews.eu/pangeavideo/2014/05/e/ef/ef02666a-91fa-422f-97f8-0d27851ee7ed_mobile.mp4","gain":1.24,"parts":[[0,10],[11,20]],"gist":[{"q":"Robot rắn tìm gì trong đường ống?","a":["Chuột","Chỗ rò rỉ","Người mắc kẹt"],"ok":1,"why":"“The robot looks for leaks and other damage.”","s":7},{"q":"Vì sao cho robot chơi trò xếp hình?","a":["Để dạy chúng việc phức tạp","Để quảng cáo","Để giải trí"],"ok":0,"why":"“These games are designed to teach robots complex tasks.”","s":18},{"q":"Vì sao cần robot ở Fukushima?","a":["Thiếu công nhân","Nơi đó phóng xạ cao","Nơi đó quá lạnh"],"ok":1,"why":"“Robots can work safely in high radiation areas.”","s":12}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Technology] ^Report.","t":[[6.57,11.97]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The [^robot] that can ^clean your ^house and [^cook] your [^food]|may still be a [^long] ^way off.","t":[[12.81,17.58],[18.0,20.87]],"vi":"Robot dọn nhà và nấu ăn cho bạn có thể còn lâu mới có.","tag":"Can / cannot","why":"<b>can clean</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>clean</b>."},{"x":"But [^robots] that can ^replace [^humans]|for ^work in ^dangerous [^environments]|are ^closer|to ^becoming a [^reality.]","t":[[21.49,25.46],[25.94,28.92],[29.42,30.52],[30.78,32.7]],"vi":"Nhưng robot thay người làm việc ở môi trường nguy hiểm thì sắp thành hiện thực.","tag":"Can / cannot","why":"<b>can replace</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>replace</b>."},{"x":"@Carnegie @Mellon [^University]|in @Pittsburgh, @Pennsylvania|is one of the ^leading|[^robotics] ^engineering [^schools.]","t":[[33.61,35.61],[35.98,38.41],[38.94,41.37],[41.67,44.3]],"vi":"Đại học Carnegie Mellon ở Pittsburgh, Pennsylvania là một trong những trường kỹ thuật robot hàng đầu.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"^Scientists there|are ^designing [^highly] [^developed] ^robots|to do ^uninteresting, ^dirty|and [^dangerous] ^jobs.","t":[[45.53,46.79],[47.21,50.72],[51.33,54.38],[54.64,57.0]],"vi":"Các nhà khoa học ở đó đang thiết kế robot tiên tiến để làm việc nhàm chán, bẩn và nguy hiểm.","tag":"Đuôi -ed","why":"<b>developed</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"One such ^robot [^looks] [^like] a ^snake.","t":[[58.01,61.28]],"vi":"Một robot như vậy trông giống con rắn.","tag":"Âm cuối","why":"<b>looks</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^snake] ^robot’s ^sixteen|^joints ^permit it to [^pass] through ^narrow [^spaces]|^like ^underground ^pipes|in ^nuclear [^centers.]","t":[[61.93,64.6],[65.16,68.12],[68.55,70.16],[70.7,72.23]],"vi":"Mười sáu khớp của robot rắn cho phép nó chui qua chỗ hẹp như đường ống ngầm trong cơ sở hạt nhân.","tag":"Cách đọc lạ","why":"<b>through</b>: th phải đặt lưỡi giữa răng: /θruː/; dễ nhầm với <b>true</b>."},{"x":"The [^robot] ^looks for ^leaks|and other [^damage.]","t":[[72.92,74.79],[75.09,76.87]],"vi":"Robot tìm chỗ rò rỉ và hư hỏng khác.","tag":"Nối âm","why":"<b>leaks and</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Howie @Choset|is the ^leader|of the [^snake] ^robot [^design] ^team at @Carnegie-Mellon.","t":[[77.78,78.83],[79.25,80.44],[80.77,85.48]],"vi":"Howie Choset là trưởng nhóm thiết kế robot rắn ở Carnegie Mellon.","tag":"Chữ câm","why":"<b>design</b>: chữ g câm: “di-ZAIN”."},{"x":"[^Professor] @Choset says there are a ^lot of [^places]|[^humans]|cannot ^reach.","t":[[86.37,89.56],[89.85,91.33],[91.8,92.83]],"vi":"Giáo sư Choset nói có nhiều nơi con người không tới được.","tag":"T kiểu Mỹ","why":"<b>lot of</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"He says being [^able] to do so|with a [^robot]|could have a ^powerful [^effect] on [^society.]","t":[[93.58,96.58],[96.87,98.03],[98.49,102.49]],"vi":"Ông nói nếu robot làm được điều đó thì có thể tác động mạnh mẽ đến xã hội.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"The ^2011 ^disaster at the @Fukushima [^nuclear] [^power] ^plant in ^Japan|[^made] ^clear the [^need] for ^robots.","t":[[103.59,109.09],[109.53,112.35]],"vi":"Thảm họa năm 2011 ở nhà máy điện hạt nhân Fukushima, Nhật Bản cho thấy rõ nhu cầu về robot.","tag":"Âm yếu","why":"<b>at the</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"^Robots can ^work [^safely] in ^high [^radiation] ^areas.","t":[[113.34,117.53]],"vi":"Robot có thể làm việc an toàn ở nơi phóng xạ cao.","tag":"Chữ câm","why":"<b>high</b>: chữ gh câm."},{"x":"Another ^robot, @Chimp,|can [^easily] [^move] through any ^disaster ^area.","t":[[118.53,120.02],[120.59,124.09]],"vi":"Một robot khác, Chimp, dễ dàng di chuyển qua mọi khu vực thảm họa.","tag":"Can / cannot","why":"<b>can easily</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>easily</b>."},{"x":"@Chimp’s ^powerful [^hands]|can ^turn on and off [^controls]|and ^carry out ^similar [^jobs.]","t":[[124.74,126.45],[126.85,129.42],[129.8,132.06]],"vi":"Đôi tay khỏe của Chimp có thể bật tắt công tắc và làm việc tương tự.","tag":"Nuốt âm","why":"<b>and carry</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"One ^group at @Carnegie @Mellon ^University|is [^developing] a ^robot|to ^perform ^common [^jobs.]","t":[[133.12,135.94],[136.32,138.19],[138.55,140.68]],"vi":"Một nhóm ở Đại học Carnegie Mellon đang phát triển robot làm việc thông thường.","tag":"Trọng âm","why":"<b>developing</b>: di-<b>VEL</b>-ə-ping."},{"x":"For ^example,|they [^hope] to ^create a [^new] ^robot|that can ^carry and [^deliver] ^things|in a [^hospital] or [^office] ^building.","t":[[141.62,142.7],[143.15,146.26],[146.69,149.51],[149.97,152.78]],"vi":"Chẳng hạn, họ hy vọng làm ra robot mang và giao đồ trong bệnh viện hay tòa nhà văn phòng.","tag":"T kiểu Mỹ","why":"<b>hospital</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Researchers ^often [^make] ^robots ^play [^building] ^games.","t":[[153.99,157.66]],"vi":"Các nhà nghiên cứu thường cho robot chơi trò xếp hình.","tag":"Âm cuối","why":"<b>Researchers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"These ^games are ^designed|to [^teach] ^robots|[^complex] ^tasks.","t":[[158.51,160.81],[161.12,162.6],[162.88,164.15]],"vi":"Những trò này được thiết kế để dạy robot làm việc phức tạp.","tag":"Đuôi -ed","why":"<b>designed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Scientists ^hope that, [^someday,]|^robots of [^equal] ^intelligence|will be ^programmed to ^work [^together.]","t":[[165.24,167.51],[167.9,170.25],[170.72,173.54]],"vi":"Họ hy vọng một ngày nào đó, các robot thông minh ngang nhau sẽ được lập trình để làm việc cùng nhau.","tag":"Âm yếu","why":"<b>will be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"For @VOA [^Learning] [^English,]|I’m @Alex @Villarreal.","t":[[174.44,176.62],[177.01,178.84]],"vi":"Tường thuật cho VOA Learning English, tôi là Alex Villarreal.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["replace","/rɪˈpleɪs/","thay thế",2],["environments","/ɪnˈvaɪrənmənts/","môi trường",2],["snake","/sneɪk/","con rắn",5],["joints","/dʒɔɪnts/","khớp",6],["underground","/ˌʌndərˈɡraʊnd/","dưới lòng đất",6],["leaks","/liːks/","chỗ rò rỉ",7],["powerful","/ˈpaʊərfl/","mạnh mẽ",10],["deliver","/dɪˈlɪvər/","giao",16]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Monkeys Raft to Panama · Nghe chép tin tức 06</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Monkeys Raft to Panama. Khỉ từng “đi bè” vượt 160 km biển sang Bắc Mỹ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 06 · Thiên nhiên · A2–B1 · 3 phút</p>
+    <h1 lang="en">Monkeys Raft to Panama</h1>
+    <p class="sub">Khỉ từng “đi bè” vượt 160 km biển sang Bắc Mỹ.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Scientists found… in Panama, and the rocks were…</li><li>The monkeys may have crossed the ocean on…</li><li>This news surprised me because…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-05-book-pages-could-provide-safe-drinking-water-for-millions.html">← Bài 05</a><a href="bai-07-listening-to-yourself-eat-could-make-you-eat-less.html">Bài 07: <span lang="en">Listening to Yourself Eat Could Make You Eat Less</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=nx6wkCxlrO8" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3316666.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3316666","yt":"nx6wkCxlrO8","audio":"https://voa-video.voanews.eu/pangeavideo/2016/05/5/5d/5ddd0bb9-fcab-4360-979d-82d15422d16f_mobile.mp4","gain":1.55,"parts":[[0,8],[9,17]],"gist":[{"q":"Các nhà khoa học tìm thấy gì ở Panama?","a":["Bảy chiếc răng nhỏ","Dấu chân khỉ","Một chiếc bè cổ"],"ok":0,"why":"“Researchers digging in Panama found seven small teeth in some rocks.”","s":4},{"q":"Lũ khỉ có thể đã vượt biển bằng cách nào?","a":["Đi qua cầu đất liền","Trôi trên đám cây cỏ lớn","Bơi theo đàn"],"ok":1,"why":"“He says without knowing it, the monkeys may have floated across on large vegetation.”","s":11},{"q":"Eo đất Panama hình thành khi nào?","a":["Khoảng 21 triệu năm trước","Khoảng 3,5 triệu năm trước","Khoảng 160 nghìn năm trước"],"ok":1,"why":"“The strip of land, known as Isthmus of Panama, was formed about 3.5 million years ago.”","s":13}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Science] ^Report.","t":[[6.63,9.29],[9.88,12.06]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Scientists [^now] ^believe|that [^small] ^monkeys ^crossed|^160 ^kilometers of [^ocean]|from ^South to [^North] ^America,|before the [^continents] ^joined ^together.","t":[[13.79,15.53],[15.94,18.38],[18.92,21.83],[22.53,24.62],[25.42,27.63]],"vi":"Giờ các nhà khoa học tin rằng những con khỉ nhỏ đã vượt 160 km biển từ Nam Mỹ sang Bắc Mỹ, trước khi hai lục địa nối liền.","tag":"Đuôi -ed","why":"<b>joined</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Monkeys are ^closely [^related] to [^apes] and ^humans.","t":[[28.98,32.87]],"vi":"Khỉ có họ hàng gần với vượn và người.","tag":"Âm cuối","why":"<b>Monkeys</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Scientists ^believe|they [^floated] ^across the [^ocean] on ^rafts.","t":[[34.43,35.79],[36.24,39.55]],"vi":"Các nhà khoa học tin chúng trôi qua biển trên những chiếc bè.","tag":"Cách đọc lạ","why":"<b>ocean</b>: đọc “OH-shən”."},{"x":"^Researchers [^digging] in @Panama|^found ^seven ^small [^teeth] in some ^rocks.","t":[[41.3,43.52],[44.31,47.65]],"vi":"Các nhà nghiên cứu đào bới ở Panama tìm thấy bảy chiếc răng nhỏ trong đá.","tag":"Nối âm","why":"<b>digging in</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."},{"x":"The [^rocks] were more than 21 ^million ^years [^old.]","t":[[49.18,53.12]],"vi":"Những tảng đá này hơn 21 triệu năm tuổi.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"^Scientists say|the ^teeth [^belonged] to [^monkeys]|that ^lived in ^South [^America.]","t":[[54.67,55.96],[56.54,58.78],[59.71,61.36]],"vi":"Các nhà khoa học nói những chiếc răng thuộc về loài khỉ từng sống ở Nam Mỹ.","tag":"Đuôi -ed","why":"<b>lived</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"At that ^time,|[^South] ^America was not in ^contact|with any other [^continents.]","t":[[62.75,63.85],[64.86,67.93],[68.64,70.33]],"vi":"Vào thời đó, Nam Mỹ không tiếp giáp với lục địa nào khác.","tag":"T kiểu Mỹ","why":"<b>not in</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"[^Jonathan] @Bloch|is with the @Florida @Museum|of @Natural @History.","t":[[72.0,73.04],[73.73,75.77],[76.31,77.5]],"vi":"Jonathan Bloch làm việc tại Bảo tàng Lịch sử Tự nhiên Florida.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"He says at that [^time,]|@Panama was ^farther [^south]|than any other ^place in [^North] ^America.","t":[[80.14,82.56],[83.41,85.42],[85.83,88.98]],"vi":"Ông nói vào thời đó, Panama nằm xa về phía nam hơn mọi nơi khác của Bắc Mỹ.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"He said the [^monkeys] might have ^ridden|on a ^raft or [^floating] ^device.","t":[[90.62,93.46],[93.7,95.95]],"vi":"Ông nói lũ khỉ có thể đã đi trên một chiếc bè hay vật nổi nào đó.","tag":"Cách đọc lạ","why":"<b>said</b>: đọc /sed/, e ngắn."},{"x":"He says without [^knowing] it,|the ^monkeys may have|[^floated] ^across on ^large [^vegetation.]","t":[[97.54,99.9],[101.0,102.14],[102.6,105.51]],"vi":"Ông nói có thể chúng đã trôi qua trên một đám cây cỏ lớn mà không hề hay biết.","tag":"Nối âm","why":"<b>knowing it</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Bloch ^thinks these [^monkeys]|were the only ^mammals|that were [^able] to ^cross the ^waters|from ^South [^America]|to [^reach] ^present-day @Panama.","t":[[107.26,109.3],[110.64,112.23],[112.48,115.0],[116.16,117.89],[118.92,122.27]],"vi":"Bloch cho rằng khỉ là loài thú duy nhất vượt được vùng nước từ Nam Mỹ tới Panama ngày nay.","tag":"Âm yếu","why":"<b>were the</b>: cả cụm không nhấn; <b>were</b> chỉ còn “wər”."},{"x":"The [^strip] of|^land, ^known as @Isthmus of @Panama,|was [^formed] about|^3.5 ^million ^years [^ago.]","t":[[124.5,125.79],[126.69,129.35],[130.44,132.29],[132.63,134.78]],"vi":"Dải đất gọi là eo đất Panama hình thành khoảng 3,5 triệu năm trước.","tag":"Chữ câm","why":"<b>known</b>: chữ k câm."},{"x":"That ^isthmus|or ^land [^bridge]|^allowed [^large] ^numbers of [^animals]|to ^begin ^walking between the ^continents|in one of the ^biggest [^mixing] of [^species] on ^record.","t":[[136.59,137.67],[137.97,139.08],[140.36,142.86],[143.68,147.29],[148.66,153.4]],"vi":"Eo đất, hay cầu đất liền đó, cho phép rất nhiều động vật bắt đầu đi lại giữa hai lục địa, tạo nên một trong những đợt hòa trộn loài lớn nhất từng ghi nhận.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"@Bloch said|^discovering that ^monkeys [^lived] in [^North] ^America|that ^long ^ago was [^surprising.]","t":[[155.9,156.9],[157.85,161.54],[161.84,164.38]],"vi":"Bloch nói việc phát hiện khỉ sống ở Bắc Mỹ từ xa xưa như vậy thật bất ngờ.","tag":"Nối âm","why":"<b>lived in</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Scientists had ^thought|that [^monkeys] [^simply] did not ^exist there at the [^time.]","t":[[166.94,168.65],[169.33,173.52]],"vi":"Trước đây các nhà khoa học cho rằng khỉ đơn giản là không có ở đó vào thời ấy.","tag":"Chữ câm","why":"<b>thought</b>: gh câm /θɔːt/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Dan @Friedell.","t":[[176.31,178.05],[178.89,179.94]],"vi":"Tường thuật cho VOA Learning English, tôi là Dan Friedell.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["crossed","/krɔːst/","vượt qua",1],["continents","/ˈkɑːntɪnənts/","lục địa",1],["related","/rɪˈleɪtɪd/","có quan hệ họ hàng",2],["floated","/ˈfloʊtɪd/","trôi nổi",3],["rafts","/ræfts/","bè",3],["digging","/ˈdɪɡɪŋ/","đào",4],["belonged","/bɪˈlɔːŋd/","thuộc về",6],["vegetation","/ˌvedʒəˈteɪʃn/","cây cối, thảm thực vật",11],["mammals","/ˈmæmlz/","động vật có vú",12],["strip of land","/ˌstrɪp əv ˈlænd/","dải đất",13]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

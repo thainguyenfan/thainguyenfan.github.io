@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Solar Powered Plane to Fly Around the World · Nghe chép tin tức 17</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Solar Powered Plane to Fly Around the World. Máy bay năng lượng mặt trời bay vòng quanh thế giới.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 17 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Solar Powered Plane to Fly Around the World</h1>
+    <p class="sub">Máy bay năng lượng mặt trời bay vòng quanh thế giới.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The plane uses…, and it can fly at night because…</li><li>Two pilots will…</li><li>If I could fly around the world, I would stop in…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-16-will-robots-run-as-fast-as-cheetahs.html">← Bài 16</a><a href="bai-18-mucus-is-your-friend-against-illnesses.html">Bài 18: <span lang="en">Mucus is Your Friend Against Illnesses</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2652659.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 2/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2652659","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/02/5/57/57e5c92d-418a-470a-a7af-70eae198d573_mobile.mp4","gain":1.68,"parts":[[0,10],[11,21]],"gist":[{"q":"Máy bay chở được mấy người?","a":["Một","Bốn","Hai"],"ok":0,"why":"“Only one person can sit in the SI-2.”","s":12},{"q":"Vì sao bay dọc xích đạo?","a":["Nắng ở đó mạnh nhất","Đường ngắn nhất","Ít gió bão"],"ok":0,"why":"“In March, the first pilot will take off from Abu Dhabi and fly along the equator, where the sun’s rays are strongest.”","s":13},{"q":"Mục tiêu của dự án là gì?","a":["Phá kỷ lục tốc độ","Chứng minh công nghệ sạch dùng được","Chở khách du lịch"],"ok":1,"why":"“Bertrand Piccard says the goal of the project is to show that renewable energy and clean technologies can be used for other projects.”","s":19}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.71,8.92],[9.21,10.94]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^makers and [^pilots] of a ^solar-powered [^plane]|will ^try to [^fly] it around the ^world|^beginning ^next [^month.]","t":[[12.26,16.0],[16.43,19.11],[19.55,20.93]],"vi":"Nhóm chế tạo và phi công của một máy bay chạy bằng năng lượng mặt trời sẽ thử bay vòng quanh thế giới từ tháng sau.","tag":"Nuốt âm","why":"<b>next month</b>: t trong <b>next</b> thường biến mất trước phụ âm."},{"x":"The [^plane] is [^called]|@“Solar @Impulse 2,”|or @SI-2.","t":[[22.27,23.65],[23.96,25.88],[26.58,28.16]],"vi":"Máy bay tên là “Solar Impulse 2”, hay SI-2.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"It [^arrived] in ^pieces [^recently] in @Abu @Dhabi|in the [^United] @Arab @Emirates.","t":[[29.42,33.0],[33.39,35.42]],"vi":"Gần đây nó được chở từng phần tới Abu Dhabi, Các Tiểu vương quốc Ả Rập Thống nhất.","tag":"Trọng âm","why":"<b>recently</b>: <b>REE</b>-sənt-li."},{"x":"The ^plane’s ^material|is [^mostly] ^plastic|^strengthened with [^lightweight] ^glass.","t":[[36.61,37.72],[38.05,39.37],[39.78,42.11]],"vi":"Vật liệu của máy bay chủ yếu là nhựa được gia cường bằng sợi thủy tinh nhẹ.","tag":"Trọng âm","why":"<b>material</b>: mə-<b>TEER</b>-i-əl."},{"x":"It is [^now] being [^assembled] and ^prepared for its ^journey|around the [^globe.]","t":[[43.16,47.43],[47.82,48.94]],"vi":"Hiện nó đang được lắp ráp và chuẩn bị cho chuyến đi vòng quanh địa cầu.","tag":"T kiểu Mỹ","why":"<b>It is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The @SI-2 [^team] ^plans to ^fly around the [^Earth]|in 25 ^flying [^days]|over a ^five ^month [^period.]","t":[[50.33,54.53],[55.04,57.38],[57.81,59.47]],"vi":"Nhóm SI-2 dự định bay vòng quanh Trái Đất trong 25 ngày bay, trải ra năm tháng.","tag":"Âm cuối","why":"<b>plans</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The ^idea was [^first] [^tested] by @Solar @Impulse|1 which ^made ^several [^flights.]","t":[[60.76,64.86],[65.35,67.21]],"vi":"Ý tưởng được thử lần đầu với Solar Impulse 1, chiếc đã bay vài chuyến.","tag":"Cách đọc lạ","why":"<b>idea</b>: nhấn âm cuối: ai-<b>DEE</b>-ə."},{"x":"One was from @Switzerland to @Morocco|and another [^flew] [^across] the @U.S.","t":[[68.33,71.02],[71.82,74.45]],"vi":"Một chuyến từ Thụy Sĩ đến Maroc và một chuyến khác băng qua nước Mỹ.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"The ^plane’s ^wings are 72 [^meters] ^across.","t":[[75.92,79.92]],"vi":"Sải cánh máy bay dài 72 mét.","tag":"T kiểu Mỹ","why":"<b>meters</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"They are [^covered] with more than ^17,000 ^solar [^cells.]","t":[[80.74,85.56]],"vi":"Cánh được phủ hơn 17.000 tấm pin mặt trời.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"These [^special] ^energy ^storage ^containers|[^provide] ^power to the [^batteries]|that [^permit] the ^plane’s ^four ^electric ^motors|to [^operate] at ^night.","t":[[86.52,89.69],[89.98,92.0],[92.44,96.0],[96.48,98.17]],"vi":"Những bộ tích trữ năng lượng đặc biệt này cấp điện cho pin, giúp bốn động cơ điện chạy được vào ban đêm.","tag":"Chữ câm","why":"<b>night</b>: chữ gh câm."},{"x":"Only one [^person] can [^sit] in the @SI-2.","t":[[99.89,103.81]],"vi":"Chỉ một người ngồi được trong SI-2.","tag":"Can / cannot","why":"<b>can sit</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>sit</b>."},{"x":"In [^March,] the ^first ^pilot will [^take] off from @Abu @Dhabi|and [^fly] [^along] the ^equator,|where the ^sun’s ^rays are [^strongest.]","t":[[105.23,109.33],[109.82,112.03],[112.57,115.09]],"vi":"Vào tháng 3, phi công đầu tiên sẽ cất cánh từ Abu Dhabi và bay dọc xích đạo, nơi tia nắng mạnh nhất.","tag":"Nuốt âm","why":"<b>first pilot</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"The ^plane will [^land] every few [^days]|so that the ^two [^pilots] can ^take [^turns] ^flying it.","t":[[116.33,118.99],[119.27,122.99]],"vi":"Máy bay sẽ hạ cánh vài ngày một lần để hai phi công thay phiên nhau lái.","tag":"Can / cannot","why":"<b>can take</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>take</b>."},{"x":"^Bertrand @Piccard is one of the [^pilots.]","t":[[124.25,126.98]],"vi":"Bertrand Piccard là một trong hai phi công.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"He also ^helped ^create the [^project.]","t":[[127.87,130.19]],"vi":"Ông cũng góp phần lập ra dự án.","tag":"Đuôi -ed","why":"<b>helped</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"He says the [^flight] around the ^world is very [^exciting,]|but it also ^takes a [^lot] of ^preparation.","t":[[131.53,136.07],[136.81,140.68]],"vi":"Ông nói chuyến bay vòng quanh thế giới rất thú vị nhưng cũng cần chuẩn bị rất nhiều.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"He said the [^team] ^needs to [^deal] with very [^long] ^flights,|and there will be a [^lot] of ^stress or ^pressure for [^everybody.]","t":[[142.05,145.86],[146.46,151.74]],"vi":"Ông nói cả nhóm phải xoay xở với những chặng bay rất dài, và ai cũng sẽ chịu nhiều căng thẳng.","tag":"Âm yếu","why":"<b>will be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"^Bertrand @Piccard says the [^goal] of the ^project|is to ^show that [^renewable] [^energy]|and ^clean [^technologies]|can be [^used] for other ^projects.","t":[[153.05,156.1],[156.52,159.3],[159.7,161.64],[162.24,165.23]],"vi":"Bertrand Piccard nói mục tiêu của dự án là chứng minh năng lượng tái tạo và công nghệ sạch dùng được cho các dự án khác.","tag":"Nối âm","why":"<b>goal of</b>: nối phụ âm cuối “l” sang nguyên âm sau, nghe liền như một từ."},{"x":"He said, “If an [^airplane] can ^fly with no [^fuel] around the ^world,|can you [^imagine] how this [^technology]|could be ^used [^everywhere?”]","t":[[166.51,171.8],[172.72,175.18],[175.52,177.01]],"vi":"Ông nói: “Nếu một máy bay có thể bay vòng quanh thế giới mà không cần nhiên liệu, bạn có hình dung được công nghệ này có thể dùng ở khắp nơi thế nào không?”","tag":"Chữ câm","why":"<b>could</b>: chữ l câm /kʊd/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[178.74,180.62],[181.27,182.47]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["arrived in pieces","/əˌraɪvd ɪn ˈpiːsɪz/","được chở tới từng phần",3],["assembled","/əˈsembld/","được lắp ráp",5],["journey","/ˈdʒɜːrni/","hành trình",5],["wings","/wɪŋz/","cánh",9],["take off","/ˌteɪk ˈɔːf/","cất cánh",13],["take turns","/ˌteɪk ˈtɜːrnz/","thay phiên nhau",14],["preparation","/ˌprepəˈreɪʃn/","sự chuẩn bị",17],["renewable energy","/rɪˌnuːəbl ˈenərdʒi/","năng lượng tái tạo",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

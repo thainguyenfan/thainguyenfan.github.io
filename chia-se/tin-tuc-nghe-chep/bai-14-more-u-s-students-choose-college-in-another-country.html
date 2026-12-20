@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>More U.S. Students Choose College in Another Country · Nghe chép tin tức 14</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: More U.S. Students Choose College in Another Country. Ngày càng nhiều sinh viên Mỹ ra nước ngoài học để khỏi trả học phí cao.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 14 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">More U.S. Students Choose College in Another Country</h1>
+    <p class="sub">Ngày càng nhiều sinh viên Mỹ ra nước ngoài học để khỏi trả học phí cao.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>American students study abroad because…</li><li>Many choose Germany because…</li><li>If I could study in another country, I would choose…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-13-greenery-linked-to-longer-lifespan-in-women.html">← Bài 13</a><a href="bai-15-motor-free-device-reduces-stress-from-walking.html">Bài 15: <span lang="en">Motor-Free Device Reduces Stress from Walking</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=ZaDMADziig4" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3295567.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 4/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3295567","yt":"ZaDMADziig4","audio":"https://voa-video.voanews.eu/pangeavideo/2016/04/6/63/6382dadc-705e-4783-a079-8f17e7bd1f86_mobile.mp4","gain":1.41,"parts":[[0,8],[9,17]],"gist":[{"q":"Hai nước nào đứng đầu?","a":["Pháp và Đức","Úc và Đức","Anh và Canada"],"ok":2,"why":"“The top countries were the U.K. and Canada.”","s":5},{"q":"Vì sao nhiều người chọn Đức?","a":["Dễ xin việc làm thêm","Đại học công miễn học phí","Gần nước Mỹ"],"ok":1,"why":"“Many American students choose Germany because classes at the public universities have no cost.”","s":12},{"q":"Vì sao nước Đức không bị lỗ?","a":["Sinh viên ở lại làm việc và đóng thuế","Sinh viên trả tiền nhà cao","Mỹ trả thay"],"ok":0,"why":"“He also says that if just 40 percent of the foreign students stay in Germany for five years and pay taxes, the costs of their classes at public universities are recovered.”","s":16}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[6.63,9.26],[9.73,11.97]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The [^number] of ^students ^leaving the ^United [^States]|for a ^college ^education is [^increasing.]","t":[[13.53,17.18],[17.52,20.57]],"vi":"Số sinh viên rời Mỹ để học đại học đang tăng.","tag":"Đuôi -ed","why":"<b>United</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"A [^report] from the @Institute of @International|^Education or @IIE|[^looked] at the [^school] [^year]|from ^2011 to ^2012.","t":[[22.21,26.29],[26.82,28.18],[28.77,30.37],[30.65,33.2]],"vi":"Một báo cáo của Viện Giáo dục Quốc tế, viết tắt IIE, xem xét năm học 2011 đến 2012.","tag":"Âm yếu","why":"<b>from the</b>: cả cụm không nhấn; <b>from</b> chỉ còn “frəm”."},{"x":"It says there were more than ^46,000 @U.S. ^students|[^studying] at ^universities in 14|^foreign [^countries.]","t":[[34.82,39.54],[39.99,43.04],[43.38,44.5]],"vi":"Báo cáo cho biết có hơn 46.000 sinh viên Mỹ học tại các đại học ở 14 nước khác.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"About 68 [^percent] of those ^students|were [^educated]|in @English-speaking ^countries.","t":[[45.81,48.43],[48.92,50.0],[50.27,52.62]],"vi":"Khoảng 68 phần trăm số đó học ở các nước nói tiếng Anh.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"The [^top] ^countries were the @U.K.|and [^Canada.]","t":[[54.07,56.53],[56.98,58.06]],"vi":"Đứng đầu là Anh và Canada.","tag":"Nuốt âm","why":"<b>and Canada</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"[^France] and ^Germany|were [^third] and ^fourth.","t":[[59.41,61.02],[61.37,62.94]],"vi":"Pháp và Đức đứng thứ ba và thứ tư.","tag":"Nuốt âm","why":"<b>and Germany</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The @IIE says that ^American [^students] ^choose to [^study] in another ^country|for ^two ^main [^reasons.]","t":[[64.69,71.0],[71.61,73.74]],"vi":"IIE nói sinh viên Mỹ chọn học ở nước khác vì hai lý do chính.","tag":"Cách đọc lạ","why":"<b>country</b>: ou đọc như u trong “cut”: “KUN-tri”."},{"x":"^First, ^international ^experience is [^becoming] more ^important|in the [^modern] ^job [^market.]","t":[[75.15,80.04],[80.5,82.25]],"vi":"Thứ nhất, kinh nghiệm quốc tế ngày càng quan trọng trong thị trường việc làm hiện đại.","tag":"Trọng âm","why":"<b>international</b>: in-tər-<b>NASH</b>-ə-nəl."},{"x":"^Second, the ^cost of a [^college] [^education]|has ^continued to ^rise in the ^United [^States.]","t":[[83.77,87.15],[87.6,91.4]],"vi":"Thứ hai, chi phí học đại học ở Mỹ vẫn tiếp tục tăng.","tag":"Trọng âm","why":"<b>education</b>: ej-ə-<b>KAY</b>-shən."},{"x":"This [^makes] other ^countries with ^lower [^educational] ^costs [^inviting]|to some ^Americans.","t":[[93.1,98.73],[99.04,100.72]],"vi":"Vì thế các nước có học phí thấp hơn trở nên hấp dẫn với một số người Mỹ.","tag":"Nối âm","why":"<b>makes other</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"From ^2010 to ^2012,|the [^number] of ^American ^students [^enrolled] in [^German] [^universities]|^increased by ^almost 10 [^percent,]|says the @IIE.","t":[[102.63,105.13],[105.82,110.28],[110.93,113.85],[114.63,116.33]],"vi":"Theo IIE, từ 2010 đến 2012, số sinh viên Mỹ ghi danh vào đại học Đức tăng gần 10 phần trăm.","tag":"Đuôi -ed","why":"<b>increased</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"Many [^American] ^students ^choose ^Germany|because [^classes] at the ^public [^universities]|have no ^cost.","t":[[118.2,121.29],[121.8,124.93],[125.37,126.86]],"vi":"Nhiều sinh viên Mỹ chọn Đức vì các lớp ở đại học công không mất tiền.","tag":"Âm yếu","why":"<b>at the</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"And many [^universities] in ^Germany|^offer [^courses] in ^English.","t":[[128.28,131.45],[131.92,134.31]],"vi":"Và nhiều đại học ở Đức có khóa học bằng tiếng Anh.","tag":"Âm cuối","why":"<b>universities</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Sebastian @Forbeck|is with the [^German] @Academic @Exchange @Council.","t":[[136.26,137.57],[137.99,141.4]],"vi":"Sebastian Forbeck làm việc tại Hội đồng Trao đổi Hàn lâm Đức.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"He says that about [^half] of the ^foreign [^students]|^stay in [^Germany]|after their ^education is [^complete.]","t":[[143.03,146.63],[147.04,148.39],[148.82,151.83]],"vi":"Ông nói khoảng một nửa sinh viên nước ngoài ở lại Đức sau khi học xong.","tag":"T kiểu Mỹ","why":"<b>that about</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"He also says|that if just 40 ^percent of the ^foreign [^students] ^stay in ^Germany|for [^five] ^years|and ^pay ^taxes,|the [^costs] of their ^classes at [^public] ^universities are ^recovered.","t":[[153.85,155.02],[155.67,161.23],[161.61,162.86],[163.26,164.83],[165.89,171.48]],"vi":"Ông cũng nói nếu chỉ 40 phần trăm sinh viên nước ngoài ở lại Đức năm năm và đóng thuế, thì chi phí các lớp học ở đại học công đã được bù lại.","tag":"Chữ câm","why":"<b>foreign</b>: chữ g câm: “FOR-in”."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[173.23,175.3],[175.9,177.16]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["increasing","/ɪnˈkriːsɪŋ/","đang tăng",1],["foreign","/ˈfɔːrən/","nước ngoài",3],["reasons","/ˈriːznz/","lý do",7],["job market","/ˈdʒɑːb ˌmɑːrkɪt/","thị trường việc làm",8],["continued to rise","/kənˌtɪnjuːd tə ˈraɪz/","tiếp tục tăng",9],["lower","/ˈloʊər/","thấp hơn",10],["enrolled","/ɪnˈroʊld/","ghi danh",11],["complete","/kəmˈpliːt/","hoàn tất",15],["taxes","/ˈtæksɪz/","thuế",16],["recovered","/rɪˈkʌvərd/","thu hồi lại",16]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

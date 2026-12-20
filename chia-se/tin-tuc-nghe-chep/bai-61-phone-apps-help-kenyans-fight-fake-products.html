@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Phone Apps Help Kenyans Fight Fake Products · Nghe chép tin tức 61</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Phone Apps Help Kenyans Fight Fake Products. Ứng dụng quét mã vạch chống hàng giả ở Kenya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 61 · Công nghệ · A2–B1 · 3 phút</p>
+    <h1 lang="en">Phone Apps Help Kenyans Fight Fake Products</h1>
+    <p class="sub">Ứng dụng quét mã vạch chống hàng giả ở Kenya.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Counterfeit goods are a problem because…</li><li>The app helps people to…</li><li>When I buy something, I check…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-60-is-sunscreen-killing-coral-reefs.html">← Bài 60</a><a href="bai-62-painful-tooth-repair-may-be-over.html">Bài 62: <span lang="en">Painful Tooth Repair May Be Over</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/3010758.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 10/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3010758","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/10/0/09/09323544-b584-4749-85d6-5dca8dac6bf5_mobile.mp4","gain":1.41,"parts":[[0,9],[10,18]],"gist":[{"q":"Chị Mwafigu bán gì?","a":["Nước hoa","Thuốc","Điện thoại"],"ok":0,"why":"“Jemima Mwafigu is a 34-year-old businesswoman who sells products like perfume and cologne.”","s":4},{"q":"Ứng dụng cho biết điều gì?","a":["Ngày sản xuất và hạn dùng","Giá ở tiệm khác","Tên khách hàng"],"ok":0,"why":"“Right away, she gets the manufacture and expiration dates, and she knows if it is a true product.”","s":9},{"q":"ACA được lập ra để làm gì?","a":["Bán hàng trực tuyến","Đào tạo người bán","Chống buôn bán hàng giả"],"ok":2,"why":"“In 2010, Kenya created the Anti-Counterfeit Agency, or ACA, to fight against illegal trade.”","s":11}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.6,9.05],[9.52,11.86]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Counterfeit ^goods, or [^false] [^versions] of ^products,|may [^cost] the ^government of @Kenya|up to $1 ^billion each [^year.]","t":[[13.21,17.72],[18.6,20.99],[21.74,25.54]],"vi":"Hàng giả có thể làm chính phủ Kenya mất tới 1 tỉ đô la mỗi năm.","tag":"Cách đọc lạ","why":"<b>billion</b>: đọc “BIL-yən”."},{"x":"The [^counterfeit] ^goods|also ^hurt [^business] ^owners|who ^find it ^hard to [^keep] ^customers.","t":[[27.04,28.53],[29.06,31.34],[32.11,34.65]],"vi":"Hàng giả cũng gây hại cho chủ doanh nghiệp, khiến họ khó giữ khách.","tag":"Chữ câm","why":"<b>business</b>: chỉ hai âm tiết: “BIZ-nis”."},{"x":"^Now, ^information [^technology]|is being ^used|to [^try] to ^stop the [^problem.]","t":[[35.5,38.22],[38.77,40.15],[40.58,42.28]],"vi":"Giờ, công nghệ thông tin đang được dùng để ngăn chặn vấn đề này.","tag":"Trọng âm","why":"<b>information</b>: in-fər-<b>MAY</b>-shən."},{"x":"^Jemima @Mwafigu|is a ^34-year-old ^businesswoman|who [^sells] ^products [^like]|[^perfume] and ^cologne.","t":[[43.88,45.86],[46.11,49.12],[49.78,51.18],[51.57,53.34]],"vi":"Jemima Mwafigu là nữ doanh nhân 34 tuổi bán các sản phẩm như nước hoa.","tag":"Nuốt âm","why":"<b>old businesswoman</b>: d cuối của <b>old</b> rất nhẹ, có khi mất hẳn."},{"x":"She ^found it ^hard to [^keep] ^customers|because of [^counterfeit] ^goods.","t":[[54.58,57.43],[58.11,60.44]],"vi":"Chị thấy khó giữ khách vì hàng giả.","tag":"Âm yếu","why":"<b>because of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"Ms. @Mwafigu says|her [^business] has ^improved|since she ^began [^using]|a ^smartphone [^application] ^called|@Barcode @Scanner.","t":[[61.56,63.39],[64.02,66.03],[66.93,68.72],[69.29,72.64],[73.44,75.42]],"vi":"Chị Mwafigu nói việc buôn bán khá lên từ khi chị dùng ứng dụng điện thoại Barcode Scanner.","tag":"Đuôi -ed","why":"<b>improved</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The [^app] ^checks to ^make ^sure the ^products are [^real.]","t":[[77.12,81.33]],"vi":"Ứng dụng kiểm tra để chắc chắn sản phẩm là thật.","tag":"Âm cuối","why":"<b>products</b>: cụm phụ âm cuối -cts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"With this ^app, she says|she can [^check] the [^bar] ^code|of each [^perfume.]","t":[[82.8,84.7],[85.52,87.61],[87.99,89.77]],"vi":"Chị nói với ứng dụng này, chị kiểm tra được mã vạch của từng chai nước hoa.","tag":"Can / cannot","why":"<b>can check</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>check</b>."},{"x":"^Right ^away, she [^gets] the [^manufacture]|and ^expiration ^dates,|and she [^knows] if it is a [^true] ^product.","t":[[91.11,94.36],[95.0,96.91],[97.58,102.08]],"vi":"Ngay lập tức chị có ngày sản xuất, hạn dùng và biết đó có phải hàng thật không.","tag":"T kiểu Mỹ","why":"<b>it is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"She says it ^gives her [^confidence]|in [^selling] to her ^customers.","t":[[103.54,106.35],[106.66,108.98]],"vi":"Chị nói nó giúp chị tự tin khi bán cho khách.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"In ^2010,|@Kenya [^created] the @Anti-Counterfeit @Agency, or @ACA,|to [^fight] against ^illegal [^trade.]","t":[[110.42,111.49],[111.99,117.02],[117.53,119.89]],"vi":"Năm 2010, Kenya lập Cơ quan Chống hàng giả, ACA, để chống buôn bán bất hợp pháp.","tag":"Đuôi -ed","why":"<b>created</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"The @ACA has|[^successfully] ^asked ^government [^officials]|for [^stronger] ^punishments for ^counterfeiters.","t":[[120.69,122.02],[122.43,125.38],[125.78,129.42]],"vi":"ACA đã đề nghị thành công chính phủ phạt nặng hơn với người làm hàng giả.","tag":"Trọng âm","why":"<b>government</b>: <b>GUV</b>-ərn-mənt, chữ n giữa thường mất."},{"x":"The @ACA says|it is ^trying to [^stay] ^ahead|of the ^people [^making] ^counterfeit ^goods.","t":[[130.43,131.96],[132.46,134.84],[135.34,138.63]],"vi":"ACA nói họ đang cố đi trước những người làm hàng giả.","tag":"Nối âm","why":"<b>says it</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^agency is [^testing] another ^program [^called]|@Allvirtuous.","t":[[139.88,144.34],[145.21,146.44]],"vi":"Cơ quan đang thử một chương trình khác tên Allvirtuous.","tag":"Âm cuối","why":"<b>Allvirtuous</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The ^application|is another [^way] to [^find] out if a [^product]|is ^real or not|by ^scanning its [^barcode.]","t":[[147.37,148.52],[148.91,152.37],[152.87,154.45],[155.24,156.91]],"vi":"Đây là một cách khác để biết sản phẩm thật hay giả bằng cách quét mã vạch.","tag":"T kiểu Mỹ","why":"<b>out if</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The @International @Chamber of @Commerce|is a [^global] ^business [^organization.]","t":[[158.4,160.92],[161.51,164.07]],"vi":"Phòng Thương mại Quốc tế là tổ chức doanh nghiệp toàn cầu.","tag":"Trọng âm","why":"<b>organization</b>: or-gə-nə-<b>ZAY</b>-shən."},{"x":"It says the ^value of [^counterfeit] ^goods [^produced]|around the ^world|is [^expected]|to be more than ^$1.7|[^trillion] this ^year.","t":[[165.26,170.01],[170.31,171.67],[172.45,173.43],[174.02,176.72],[177.17,179.68]],"vi":"Họ nói giá trị hàng giả sản xuất trên thế giới năm nay dự kiến hơn 1,7 nghìn tỉ đô la.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"For @VOA [^Learning]|[^English,] I’m @Anne @Ball.","t":[[181.13,183.36],[184.2,185.49]],"vi":"Tường thuật cho VOA Learning English, tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["counterfeit goods","/ˈkaʊntərfɪt ˌɡʊdz/","hàng giả",1],["customers","/ˈkʌstəmərz/","khách hàng",2],["perfume","/pərˈfjuːm/","nước hoa",4],["improved","/ɪmˈpruːvd/","khá lên",6],["bar code","/ˈbɑːr koʊd/","mã vạch",8],["expiration dates","/ˌekspəˈreɪʃn deɪts/","hạn sử dụng",9],["confidence","/ˈkɑːnfɪdəns/","sự tự tin",10],["punishments","/ˈpʌnɪʃmənts/","hình phạt",12]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

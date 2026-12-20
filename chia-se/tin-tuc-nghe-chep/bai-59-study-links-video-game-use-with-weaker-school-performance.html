@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Study Links Video Game Use With Weaker School Performance · Nghe chép tin tức 59</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Study Links Video Game Use With Weaker School Performance. Chơi game nhiều, điểm thi thấp hơn hẳn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 59 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Study Links Video Game Use With Weaker School Performance</h1>
+    <p class="sub">Chơi game nhiều, điểm thi thấp hơn hẳn.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Students who play a lot of games…</li><li>Children who stay awake late at night…</li><li>I think playing games is fine if…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-58-seventy-year-old-college-student-graduates.html">← Bài 58</a><a href="bai-60-is-sunscreen-killing-coral-reefs.html">Bài 60: <span lang="en">Is Sunscreen Killing Coral Reefs?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=Vljw1UukpoY" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3088096.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 12/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3088096","yt":"Vljw1UukpoY","audio":"https://voa-video.voanews.eu/pangeavideo/2015/12/a/a5/a5119245-a29b-4e1a-a3a7-a3dea14e2230_mobile.mp4","gain":2.11,"parts":[[0,9],[10,18]],"gist":[{"q":"Nhóm hiếm khi chơi game thi đạt bao nhiêu?","a":["41 phần trăm","14 phần trăm","77 phần trăm"],"ok":2,"why":"“That compared with 77 percent of those who rarely played the games.”","s":10},{"q":"Mạng xã hội có ảnh hưởng đến kết quả học không?","a":["Không","Có, rất xấu","Có, rất tốt"],"ok":0,"why":"“The study found that social media use did not affect school performance.”","s":11},{"q":"Vì sao chơi game có thể hại việc học?","a":["Trẻ quên làm bài","Trẻ bị đau mắt","Trẻ thức khuya và mệt"],"ok":2,"why":"“But it did suggest that computer games can cause children to stay awake late at night.”","s":15}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.5,9.21],[9.56,12.27]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"A ^recent [^study]|^warns that too much ^time ^spent [^playing] [^computer] ^games|could ^hurt ^performance|in [^school.]","t":[[13.69,15.17],[15.79,21.49],[22.02,23.74],[24.2,25.29]],"vi":"Một nghiên cứu gần đây cảnh báo chơi trò chơi máy tính quá nhiều có thể hại việc học.","tag":"T kiểu Mỹ","why":"<b>computer</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The @National @Children’s @Bureau|^reported the [^results] of the [^study.]","t":[[26.43,29.03],[29.48,32.51]],"vi":"Cục Trẻ em Quốc gia công bố kết quả nghiên cứu.","tag":"Đuôi -ed","why":"<b>reported</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"It says that too many [^hours]|of ^computer ^use|can ^decrease|[^student] ^success in [^school.]","t":[[33.87,37.25],[37.54,38.93],[39.54,40.5],[40.99,43.13]],"vi":"Họ nói dùng máy tính quá nhiều giờ có thể làm học sinh kém thành công ở trường.","tag":"Can / cannot","why":"<b>can decrease</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>decrease</b>."},{"x":"The @National @Children’s @Bureau|is a ^private [^organization]|that ^explores [^issues] ^affecting [^children]|and ^young ^people in [^Britain.]","t":[[44.45,46.36],[46.84,48.97],[49.5,52.67],[53.15,55.28]],"vi":"Cục Trẻ em Quốc gia là tổ chức tư nhân tìm hiểu các vấn đề ảnh hưởng đến trẻ em và thanh thiếu niên ở Anh.","tag":"Cách đọc lạ","why":"<b>young</b>: ou đọc như u trong “cut”: /jʌŋ/."},{"x":"^Recently, the [^Northern] @Ireland ^office|[^reported] the ^results|of a ^study [^called]|@ICT and Me.","t":[[56.72,59.95],[60.48,61.75],[62.05,63.21],[63.68,65.75]],"vi":"Gần đây, văn phòng Bắc Ireland công bố kết quả nghiên cứu tên ICT and Me.","tag":"Nuốt âm","why":"<b>and Me</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The ^study [^involved] more than ^600 [^teenagers]|between the [^ages] of 14|and 16.","t":[[66.94,70.53],[70.94,72.78],[73.17,74.15]],"vi":"Nghiên cứu có hơn 600 thiếu niên từ 14 đến 16 tuổi.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"It ^took [^place] over a ^period of ^two [^years,]|from ^2012|to ^2014.","t":[[75.09,78.57],[79.16,80.54],[81.03,82.5]],"vi":"Nó kéo dài hai năm, từ 2012 đến 2014.","tag":"Âm cuối","why":"<b>years</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"It ^found that [^teenagers] who ^played ^computer [^games] less than ^once a ^week|were more [^successful] in ^school|than those who ^played them|^twice a [^day] or more.","t":[[83.82,89.15],[89.86,92.21],[92.86,94.45],[94.97,97.16]],"vi":"Nó cho thấy thiếu niên chơi game dưới một lần mỗi tuần học tốt hơn các bạn chơi từ hai lần mỗi ngày trở lên.","tag":"Trọng âm","why":"<b>successful</b>: sək-<b>SES</b>-fəl."},{"x":"41 ^percent|of the [^students] who ^used ^gaming [^devices] [^two] or more ^times a [^day]|^received ^passing ^grades|in ^school [^exams.]","t":[[98.55,99.96],[100.61,106.5],[107.1,108.91],[109.5,110.82]],"vi":"41 phần trăm học sinh chơi từ hai lần mỗi ngày trở lên thi đạt.","tag":"Đuôi -ed","why":"<b>received</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"That [^compared] with 77 ^percent|of those who [^rarely]|^played the [^games.]","t":[[112.38,116.07],[116.56,118.61],[119.06,120.09]],"vi":"So với 77 phần trăm ở nhóm hiếm khi chơi.","tag":"Cách đọc lạ","why":"<b>percent</b>: nhấn âm sau: pər-<b>SENT</b>."},{"x":"The [^study] ^found that ^social ^media [^use]|did not ^affect|^school [^performance.]","t":[[121.58,125.49],[125.89,127.04],[127.32,128.5]],"vi":"Nghiên cứu thấy dùng mạng xã hội không ảnh hưởng đến kết quả học.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"Many [^parents] say their ^children|are ^becoming ^increasingly|[^dependent]|on [^computer] ^games.","t":[[130.25,132.72],[133.16,135.73],[136.1,137.05],[137.5,139.33]],"vi":"Nhiều phụ huynh nói con họ ngày càng lệ thuộc vào trò chơi máy tính.","tag":"Nối âm","why":"<b>children are</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"Some have ^compared [^excessive] ^gaming|to [^drug] ^addiction.","t":[[140.17,144.5],[144.92,146.35]],"vi":"Có người ví chơi game quá mức như nghiện ma túy.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"The ^study did not ^explore [^addiction.]","t":[[147.57,150.94]],"vi":"Nghiên cứu không tìm hiểu về chứng nghiện.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"But it did [^suggest]|that ^computer ^games can ^cause [^children]|to ^stay ^awake [^late] at ^night.","t":[[152.21,153.76],[154.16,157.33],[157.74,160.76]],"vi":"Nhưng nó gợi ý rằng trò chơi máy tính có thể khiến trẻ thức khuya.","tag":"Chữ câm","why":"<b>night</b>: chữ gh câm."},{"x":"A ^lack of ^sleep [^makes] ^children ^tired.","t":[[161.87,165.12]],"vi":"Thiếu ngủ làm trẻ mệt.","tag":"Âm cuối","why":"<b>makes</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Tired [^children] are more ^likely to have ^trouble|[^paying] [^attention] in ^school.","t":[[166.35,170.22],[170.65,172.6]],"vi":"Trẻ mệt dễ khó tập trung ở trường hơn.","tag":"Cách đọc lạ","why":"<b>trouble</b>: ou đọc như u trong “cut”: “TRUB-əl”."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[174.39,176.37],[176.76,178.17]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["warns","/wɔːrnz/","cảnh báo",1],["performance","/pərˈfɔːrməns/","kết quả, thành tích",1],["decrease","/dɪˈkriːs/","làm giảm",3],["teenagers","/ˈtiːneɪdʒərz/","thiếu niên",6],["passing grades","/ˈpæsɪŋ ɡreɪdz/","điểm đạt",9],["rarely","/ˈrerli/","hiếm khi",10],["addiction","/əˈdɪkʃn/","sự nghiện",13],["paying attention","/ˌpeɪɪŋ əˈtenʃn/","tập trung, chú ý",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

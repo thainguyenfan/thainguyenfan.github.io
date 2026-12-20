@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Solar-Powered Library Helps Students in Rural Areas · Nghe chép tin tức 83</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Solar-Powered Library Helps Students in Rural Areas. Thư viện chạy bằng nắng cho đảo xa không Internet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 83 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Solar-Powered Library Helps Students in Rural Areas</h1>
+    <p class="sub">Thư viện chạy bằng nắng cho đảo xa không Internet.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>In Naviso, some people have never…</li><li>The solar library helps students to…</li><li>Without the Internet, I could not…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-82-us-company-develops-space-based-plane-tracking.html">← Bài 82</a><a href="bai-84-will-we-taste-smell-and-touch-with-smartphones.html">Bài 84: <span lang="en">Will We Taste, Smell and Touch with Smartphones?</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/3262923.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 4/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3262923","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2016/03/0/02/021368fa-f9a1-465f-8126-046b8fedec6c_mobile.mp4","gain":1.29,"parts":[[0,9],[10,18]],"gist":[{"q":"SolarSPELL chạy bằng gì?","a":["Pin dùng một lần","Điện lưới","Năng lượng mặt trời"],"ok":2,"why":"“It is an educational library that is powered by the sun.”","s":7},{"q":"Thư viện này có dùng Internet không?","a":["Chỉ vào ban đêm","Có, tốc độ cao","Không, nhưng giống Internet"],"ok":2,"why":"“Hosman says the library is an offline website that behaves like the Internet.”","s":10},{"q":"Bao nhiêu học sinh ở Naviso đã dùng?","a":["Khoảng 200","Khoảng 50","Khoảng 2.000"],"ok":0,"why":"“In Naviso, about 200 students have used it.”","s":17}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[6.58,9.23],[9.61,12.08]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Alexis @Cullen [^works] as a [^volunteer]|on the @Pacific ^island [^nation] of @Vanuatu,|one of the @Peace @Corps’ most [^remote] ^places.","t":[[13.7,17.04],[17.48,21.16],[21.6,25.72]],"vi":"Alexis Cullen là tình nguyện viên ở đảo quốc Vanuatu trên Thái Bình Dương, một trong những nơi xa xôi nhất của tổ chức Peace Corps.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"In the ^village where she [^works,] ^called|@Naviso, some [^people] have [^never] ^heard of the ^Internet.","t":[[26.51,30.36],[30.87,34.8]],"vi":"Ở ngôi làng cô làm việc, tên là Naviso, có người chưa bao giờ nghe đến Internet.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"That is not [^uncommon] in the ^South @Pacific,|where some ^people have [^limited] ^learning [^resources.]","t":[[35.67,40.21],[40.91,45.36]],"vi":"Điều đó không hiếm ở Nam Thái Bình Dương, nơi một số người có ít tài liệu học tập.","tag":"T kiểu Mỹ","why":"<b>limited</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"But without the ^Internet, @Cullen says,|[^people] are [^falling] ^behind.","t":[[46.64,50.13],[50.71,53.17]],"vi":"Nhưng không có Internet, Cullen nói, người dân đang bị tụt lại.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"To ^help,|@Dr. @Laura @Hosman,|a [^professor] at [^California] @Polytechnic @State ^University,|and her [^students] ^developed a [^special] ^type|of [^library.]","t":[[54.36,55.64],[55.93,57.8],[58.23,63.05],[63.63,67.56],[67.9,68.92]],"vi":"Để giúp đỡ, Tiến sĩ Laura Hosman, giáo sư Đại học Bách khoa Bang California, cùng sinh viên phát triển một loại thư viện đặc biệt.","tag":"Trọng âm","why":"<b>professor</b>: prə-<b>FES</b>-ər."},{"x":"It is [^called] @SolarSPELL.","t":[[69.69,72.48]],"vi":"Nó tên là SolarSPELL.","tag":"T kiểu Mỹ","why":"<b>It is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"It is an [^educational] ^library that is ^powered by the [^sun.]","t":[[73.09,78.12]],"vi":"Đây là thư viện giáo dục chạy bằng năng lượng mặt trời.","tag":"Đuôi -ed","why":"<b>powered</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"@Dr. @Hosman says she ^wanted to [^create]|a ^digital-based [^library]|that would not be [^ruined] in [^extreme] ^weather.","t":[[80.34,83.69],[84.13,86.68],[87.05,90.34]],"vi":"Tiến sĩ Hosman nói bà muốn tạo thư viện số không bị hỏng khi thời tiết khắc nghiệt.","tag":"Chữ câm","why":"<b>would</b>: chữ l câm /wʊd/."},{"x":"Although it does not [^use] the ^Internet,|it [^creates] a [^similar] ^experience.","t":[[91.35,95.22],[95.83,99.01]],"vi":"Dù không dùng Internet, nó tạo trải nghiệm tương tự.","tag":"Âm cuối","why":"<b>creates</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"@Hosman says the [^library] is an ^offline ^website|that [^behaves] [^like] the ^Internet.","t":[[100.4,105.43],[105.85,108.29]],"vi":"Hosman nói thư viện là một trang web ngoại tuyến hoạt động như Internet.","tag":"Nối âm","why":"<b>is an</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"It [^permits] ^students to [^practice]|^using the ^Internet on a ^smaller [^scale,] @Hosman says.","t":[[110.09,113.01],[113.45,117.78]],"vi":"Nó cho học sinh tập dùng Internet ở quy mô nhỏ hơn, Hosman nói.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"Each @SolarSPELL [^unit] ^comes with a ^memory [^card]|or a [^small] ^plug-in ^device that|^holds the ^educational [^resources.]","t":[[119.04,124.19],[124.69,128.04],[128.35,131.3]],"vi":"Mỗi bộ SolarSPELL có thẻ nhớ hoặc thiết bị cắm nhỏ chứa tài liệu học.","tag":"Âm yếu","why":"<b>or a</b>: cả cụm không nhấn; <b>or</b> chỉ còn “ər”."},{"x":"It only [^uses] a ^small ^amount of ^space,|and does not [^need] ^power ^cables or [^electricity.]","t":[[132.42,136.42],[137.15,141.41]],"vi":"Nó chiếm ít chỗ và không cần dây điện hay điện lưới.","tag":"Trọng âm","why":"<b>electricity</b>: i-lek-<b>TRIS</b>-ə-ti."},{"x":"@Hosman and her ^students [^worked] ^hard|to [^find] ^resources to ^put in the [^library.]","t":[[143.19,146.36],[146.87,150.57]],"vi":"Hosman và sinh viên vất vả tìm tài liệu đưa vào thư viện.","tag":"Cách đọc lạ","why":"<b>find</b>: i đọc “ai”, và d cuối rất nhẹ."},{"x":"They ^chose [^materials] that ^appeal to [^people] who [^live] in ^rural|^areas in the [^South] @Pacific, such as @Vanuatu.","t":[[152.43,157.62],[157.91,161.76]],"vi":"Họ chọn tài liệu hấp dẫn với người sống ở vùng quê Nam Thái Bình Dương như Vanuatu.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"The @Peace @Corps has [^used] about 50 @SolarSPELL [^units.]","t":[[162.79,168.56]],"vi":"Peace Corps đã dùng khoảng 50 bộ SolarSPELL.","tag":"Nối âm","why":"<b>used about</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"In @Naviso,|about ^200 [^students] have [^used] it.","t":[[169.07,170.85],[171.22,174.23]],"vi":"Ở Naviso, khoảng 200 học sinh đã dùng nó.","tag":"Nối âm","why":"<b>used it</b>: nối phụ âm cuối “d” sang nguyên âm sau, nghe liền như một từ."},{"x":"For @VOA [^Learning] [^English,] I’m @Lucija|@Millonig.","t":[[175.92,179.83],[180.12,182.58]],"vi":"Tường thuật cho VOA Learning English, tôi là Lucija Millonig.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["remote","/rɪˈmoʊt/","xa xôi",1],["village","/ˈvɪlɪdʒ/","ngôi làng",2],["falling behind","/ˌfɔːlɪŋ bɪˈhaɪnd/","tụt lại",4],["library","/ˈlaɪbreri/","thư viện",5],["ruined","/ˈruːɪnd/","bị hỏng",8],["experience","/ɪkˈspɪriəns/","trải nghiệm",9],["offline","/ˌɔːfˈlaɪn/","ngoại tuyến",10],["rural areas","/ˈrʊrəl ˌeriəz/","vùng nông thôn",15]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

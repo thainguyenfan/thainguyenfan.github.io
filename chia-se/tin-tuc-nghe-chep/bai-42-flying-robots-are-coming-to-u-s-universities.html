@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Flying Robots Are Coming to U.S. Universities · Nghe chép tin tức 42</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Flying Robots Are Coming to U.S. Universities. Đại học Mỹ mở ngành học về drone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 42 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Flying Robots Are Coming to U.S. Universities</h1>
+    <p class="sub">Đại học Mỹ mở ngành học về drone.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Universities offer these classes because…</li><li>It is difficult to fly drones outside because…</li><li>If I had a drone, I would…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-41-mobile-app-preserves-african-folktales.html">← Bài 41</a><a href="bai-43-self-driving-cars-hitting-the-road.html">Bài 43: <span lang="en">Self-Driving Cars Hitting the Road</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=U7uFT2xd984" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3148569.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 1/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3148569","yt":"U7uFT2xd984","audio":"https://voa-video.voanews.eu/pangeavideo/2016/01/d/dd/dd5ee861-0cc9-40cb-b3ec-1777dab76055_mobile.mp4","gain":1.4,"parts":[[0,10],[11,20]],"gist":[{"q":"Không đăng ký drone thì sao?","a":["Không sao cả","Bị tịch thu ngay","Có thể bị phạt tới 20.000 đô la"],"ok":2,"why":"“People who do not register their drones could face fines of up to $20,000.”","s":11},{"q":"Vì sao sinh viên phải bay trong nhà?","a":["Khó xin phép bay ngoài trời","Vì trời hay mưa","Vì drone quá nhỏ"],"ok":0,"why":"“He says it takes a very long time to get official permission to fly outside.”","s":16},{"q":"Vì sao Lum sang Úc?","a":["Úc có ít quy định hơn","Anh là người Úc","Úc rẻ hơn"],"ok":0,"why":"“Australia has fewer rules governing unmanned aerial systems.”","s":19}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Education] ^Report.","t":[[6.57,9.27],[9.52,12.08]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Experts say one of the most ^important [^technologies] of the [^future]|is [^drones.]","t":[[13.12,17.97],[18.26,19.54]],"vi":"Các chuyên gia nói một trong những công nghệ quan trọng nhất của tương lai là drone.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"^Drones are [^flying] ^devices|with no [^pilot.]","t":[[20.37,22.79],[23.1,24.62]],"vi":"Drone là thiết bị bay không có phi công.","tag":"Âm cuối","why":"<b>Drones</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The ^number of [^jobs]|for [^people] who ^know how to ^design, [^build] and [^control] them is ^increasing.","t":[[25.74,27.14],[27.44,34.31]],"vi":"Số việc làm cho người biết thiết kế, chế tạo và điều khiển chúng đang tăng.","tag":"Nuốt âm","why":"<b>and control</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"Because of this, [^several] @U.S. ^universities and [^colleges]|are ^offering [^degrees]|in ^unmanned [^aerial] ^systems|or @UAS.","t":[[35.2,40.36],[40.79,42.3],[42.7,45.17],[45.58,47.7]],"vi":"Vì thế, nhiều đại học và cao đẳng Mỹ mở ngành hệ thống bay không người lái, viết tắt UAS.","tag":"Chữ câm","why":"<b>several</b>: thường rút còn “SEV-rəl”."},{"x":"One is the [^University] of @Washington in @Seattle.","t":[[49.08,53.18]],"vi":"Một trong số đó là Đại học Washington ở Seattle.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Christopher @Lum is a [^research] [^scientist]|with the @Flight @Systems @Laboratory there.","t":[[53.95,56.83],[57.1,60.22]],"vi":"Christopher Lum là nhà khoa học nghiên cứu tại Phòng thí nghiệm Hệ thống Bay ở đó.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"@Lum ^helps [^students] ^explore how [^drones]|can ^safely ^share the ^skies|with other [^aircraft.]","t":[[61.35,65.36],[65.74,67.87],[68.22,69.87]],"vi":"Lum giúp sinh viên tìm hiểu cách drone bay chung bầu trời an toàn với máy bay khác.","tag":"Can / cannot","why":"<b>can safely</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>safely</b>."},{"x":"^However, the @Federal @Aviation @Administration,|or @FAA,|is [^creating] ^new [^rules]|to [^control] the ^use of [^drones.]","t":[[70.65,74.51],[74.78,76.15],[76.8,78.82],[79.12,81.35]],"vi":"Tuy nhiên, Cục Hàng không Liên bang, FAA, đang đặt ra quy định mới để kiểm soát việc dùng drone.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"The @FAA is the [^part] of the @U.S. ^government|that ^controls [^air] ^travel|and [^air] ^traffic.","t":[[82.65,86.18],[86.58,88.53],[88.98,90.06]],"vi":"FAA là cơ quan của chính phủ Mỹ kiểm soát việc đi lại và giao thông trên không.","tag":"Trọng âm","why":"<b>government</b>: <b>GUV</b>-ərn-mənt, chữ n giữa thường mất."},{"x":"A [^new] ^federal ^rule|^requires that all [^drones] be [^registered]|by the ^middle of ^February.","t":[[91.36,93.48],[93.89,97.17],[97.52,99.41]],"vi":"Một quy định liên bang mới yêu cầu mọi drone phải đăng ký trước giữa tháng 2.","tag":"T kiểu Mỹ","why":"<b>that all</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"^People who do not [^register] their [^drones]|could ^face [^fines]|of up to ^$20,000.","t":[[100.91,103.92],[104.38,105.65],[106.01,108.51]],"vi":"Ai không đăng ký có thể bị phạt tới 20.000 đô la.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"^Changing [^rules] could also ^present ^problems for ^students|[^looking] for ^experience|as [^drone] ^pilots.","t":[[109.83,114.56],[115.0,116.84],[117.11,118.71]],"vi":"Quy định thay đổi cũng gây khó cho sinh viên muốn có kinh nghiệm lái drone.","tag":"Chữ câm","why":"<b>could</b>: chữ l câm /kʊd/."},{"x":"One ^problem for many ^schools|is [^finding] a [^legal] ^place|to ^fly the [^drones.]","t":[[120.39,122.95],[123.39,125.75],[126.07,127.95]],"vi":"Một vấn đề với nhiều trường là tìm nơi hợp pháp để bay drone.","tag":"Nối âm","why":"<b>schools is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Students at @Blue @Mountain @Community ^College|in @Pendleton, @Oregon,|[^fly] [^inside]|the [^college] ^building [^used] for ^sports.","t":[[129.17,132.71],[133.14,134.81],[135.56,137.13],[137.56,140.44]],"vi":"Sinh viên Cao đẳng Cộng đồng Blue Mountain ở Pendleton, Oregon, bay trong nhà thể thao của trường.","tag":"Âm cuối","why":"<b>Students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"@Lum says they also ^test [^drones]|^inside a ^building at the [^University]|of @Washington.","t":[[142.05,144.53],[144.96,147.46],[147.7,148.8]],"vi":"Lum nói họ cũng thử drone bên trong một tòa nhà của Đại học Washington.","tag":"Âm yếu","why":"<b>at the</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"He says it [^takes] a very ^long ^time|to ^get [^official] ^permission|to [^fly] ^outside.","t":[[150.34,153.5],[154.01,156.19],[156.59,158.14]],"vi":"Anh nói mất rất nhiều thời gian mới được phép chính thức bay ngoài trời.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"He says it can ^take [^months.]","t":[[159.5,161.46]],"vi":"Anh nói có thể mất nhiều tháng.","tag":"Can / cannot","why":"<b>can take</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>take</b>."},{"x":"@Lum and some of his [^students]|^recently [^moved] their ^research|to [^Australia.]","t":[[162.67,165.18],[165.56,167.6],[168.03,169.36]],"vi":"Gần đây Lum và vài sinh viên chuyển việc nghiên cứu sang Úc.","tag":"Đuôi -ed","why":"<b>moved</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Australia has|[^fewer] ^rules|[^governing] ^unmanned ^aerial ^systems.","t":[[170.48,171.89],[172.24,173.41],[173.99,177.12]],"vi":"Úc có ít quy định hơn về hệ thống bay không người lái.","tag":"Âm cuối","why":"<b>rules</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[178.93,181.07],[181.68,183.05]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["devices","/dɪˈvaɪsɪz/","thiết bị",2],["degrees","/dɪˈɡriːz/","bằng cấp",4],["explore","/ɪkˈsplɔːr/","tìm hiểu, khám phá",7],["aircraft","/ˈerkræft/","máy bay",7],["rules","/ruːlz/","quy định",8],["registered","/ˈredʒɪstərd/","được đăng ký",10],["fines","/faɪnz/","tiền phạt",11],["legal","/ˈliːɡl/","hợp pháp",13]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

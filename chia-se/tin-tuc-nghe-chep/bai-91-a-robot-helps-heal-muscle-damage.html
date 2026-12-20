@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>A Robot Helps Heal Muscle Damage · Nghe chép tin tức 91</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: A Robot Helps Heal Muscle Damage. Robot Luna giúp bệnh nhân tập lại cơ bắp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 91 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">A Robot Helps Heal Muscle Damage</h1>
+    <p class="sub">Robot Luna giúp bệnh nhân tập lại cơ bắp.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Luna helps patients to…</li><li>Children like Luna because…</li><li>When I do exercises, I get bored if…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-90-teen-ceo-says-everyone-should-code.html">← Bài 90</a><a href="bai-92-mans-life-saved-when-tapeworm-removed-from-brain.html">Bài 92: <span lang="en">Man&#x27;s Life Saved When Tapeworm Removed from Brain</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2733567.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 4/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2733567","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/04/2/2a/2a1daeb9-b292-433b-a93f-ee56c2b0106c_mobile.mp4","gain":1.24,"parts":[[0,10],[11,20]],"gist":[{"q":"Luna phát hiện được điều gì?","a":["Tín hiệu não gửi tới cơ","Nhịp tim","Cân nặng"],"ok":0,"why":"“Yet Luna is still able to detect it.”","s":13},{"q":"Vì sao Luna hợp với trẻ em?","a":["Biến bài tập thành trò chơi","Trông giống thú bông","Biết kể chuyện"],"ok":0,"why":"“It lets them play games without knowing that they are exercising their muscles.”","s":16},{"q":"Egzotech là công ty nước nào?","a":["Ba Lan","Mỹ","Nhật Bản"],"ok":0,"why":"“Now a Polish technology company, Egzotech, has developed a robot to make those exercises interactive.”","s":5}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Technology] ^Report.","t":[[6.58,12.13]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Recovering [^strength] and ^movement|after an ^injury|^often ^involves [^physical] ^therapy.","t":[[13.11,15.83],[16.18,17.59],[17.96,20.74]],"vi":"Phục hồi sức mạnh và cử động sau chấn thương thường cần vật lý trị liệu.","tag":"Nuốt âm","why":"<b>and movement</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Physical [^therapists]|^help ^patients|with [^brain] or ^bone ^injuries|^regain [^control] of their ^muscles.","t":[[21.82,22.93],[23.46,24.58],[24.98,27.64],[28.11,31.09]],"vi":"Chuyên viên vật lý trị liệu giúp người chấn thương não hoặc xương điều khiển lại cơ bắp.","tag":"Cách đọc lạ","why":"<b>patients</b>: đọc “PAY-shənts”."},{"x":"^Exercising [^muscles] is an ^important [^part] of the ^healing ^process.","t":[[32.43,37.4]],"vi":"Tập cơ là phần quan trọng của quá trình hồi phục.","tag":"Chữ câm","why":"<b>muscles</b>: chữ c câm: “MUH-səls”."},{"x":"^Therapists ^use [^balls] and ^boards to ^improve ^balance,|[^stretchy] ^bands to ^increase ^strength|and other [^exercises.]","t":[[38.42,42.44],[43.24,45.75],[46.3,48.25]],"vi":"Chuyên viên dùng bóng và ván để tập thăng bằng, dây co giãn để tăng sức mạnh cùng các bài tập khác.","tag":"Trọng âm","why":"<b>increase</b>: danh từ nhấn <b>IN</b>-crease, động từ nhấn in-<b>CREASE</b>."},{"x":"^Now a @Polish ^technology [^company,] @Egzotech,|has [^developed] a ^robot|to ^make those ^exercises [^interactive.]","t":[[49.55,54.02],[54.45,56.38],[56.88,60.09]],"vi":"Giờ công ty công nghệ Ba Lan Egzotech đã phát triển robot để các bài tập có tính tương tác.","tag":"Đuôi -ed","why":"<b>developed</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"The [^robot] is ^called @Luna.","t":[[61.26,63.59]],"vi":"Robot tên là Luna.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"It can [^help] ^therapists ^choose the ^best [^exercises] for their ^patients.","t":[[64.57,69.8]],"vi":"Nó giúp chuyên viên chọn bài tập tốt nhất cho bệnh nhân.","tag":"Can / cannot","why":"<b>can help</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>help</b>."},{"x":"@Luna also [^provides] ^therapists with ^information|about their [^patients’] ^progress.","t":[[71.09,74.9],[75.24,77.41]],"vi":"Luna còn cung cấp thông tin về tiến triển của bệnh nhân.","tag":"Âm cuối","why":"<b>therapists</b>: cụm phụ âm cuối -sts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"@Luna [^uses] ^electromyography, or @EMG,|to ^identify ^electrical [^currents]|as ^patients [^bend] their ^arms or ^legs.","t":[[79.17,84.23],[84.68,86.96],[87.49,90.74]],"vi":"Luna dùng điện cơ đồ, hay EMG, để nhận ra dòng điện khi bệnh nhân gập tay hoặc chân.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"^Michal @Mikulski is the [^chief] ^executive [^officer]|of @Egzotech.","t":[[92.17,96.06],[96.37,97.4]],"vi":"Michal Mikulski là giám đốc điều hành Egzotech.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"He says ^detecting ^muscle [^tension]|not ^immediately [^visible] to the ^human ^eye|can ^help [^therapists]|^design [^better] ^exercises.","t":[[98.28,101.03],[101.36,104.78],[105.24,106.45],[106.83,109.06]],"vi":"Ông nói phát hiện độ căng cơ mà mắt người không thấy ngay sẽ giúp chuyên viên thiết kế bài tập tốt hơn.","tag":"T kiểu Mỹ","why":"<b>better</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"We cannot [^see]|when the ^brain ^sends a [^signal] to the ^muscle to ^flex|or [^bend.]","t":[[110.78,112.04],[112.42,116.91],[117.33,118.39]],"vi":"Ta không thấy được khi não gửi tín hiệu bảo cơ co lại.","tag":"Can / cannot","why":"<b>cannot</b> được nhấn rõ; còn <b>can</b> khẳng định chỉ lướt “kən”. Dựa vào độ nhấn để phân biệt."},{"x":"Yet @Luna|is still [^able] to [^detect] it.","t":[[119.09,120.31],[120.65,122.73]],"vi":"Vậy mà Luna vẫn phát hiện được.","tag":"Nối âm","why":"<b>detect it</b>: nối phụ âm cuối “t” sang nguyên âm sau, nghe liền như một từ."},{"x":"Mr. @Mikulski says the [^robot] can [^recognize] these ^signals|and ^causes the [^movement] of the [^limb,]|as if it were ^performed [^naturally.]","t":[[123.82,128.4],[128.97,132.09],[132.5,135.44]],"vi":"Ông Mikulski nói robot nhận ra tín hiệu này và làm tay chân cử động như tự nhiên.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"@Luna can also ^make [^therapy] ^fun for [^children]|who ^often ^get ^bored with ^repeated [^movements.]","t":[[136.65,140.7],[141.16,144.77]],"vi":"Luna cũng làm việc trị liệu vui hơn cho trẻ em, vốn hay chán các động tác lặp lại.","tag":"Chữ câm","why":"<b>often</b>: chữ t thường câm: “OF-ən”."},{"x":"It ^lets them [^play] [^games]|without ^knowing that they are ^exercising their [^muscles.]","t":[[146.06,147.81],[148.22,152.3]],"vi":"Nó cho các em chơi trò chơi mà không biết mình đang tập cơ.","tag":"Âm cuối","why":"<b>games</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"For [^example,]|the ^patient can ^shoot a [^ball.]","t":[[153.55,154.78],[155.18,157.61]],"vi":"Ví dụ, bệnh nhân có thể sút hoặc ném bóng.","tag":"Can / cannot","why":"<b>can shoot</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>shoot</b>."},{"x":"The [^robot] is just a ^prototype --|the [^first] of its ^kind that has been [^made.]","t":[[158.82,161.52],[162.11,164.72]],"vi":"Robot này mới là nguyên mẫu, chiếc đầu tiên thuộc loại này.","tag":"Âm yếu","why":"<b>has been</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"But the @Polish [^company] ^expects|to have other ^robots|[^ready] for ^sale ^later this [^year.]","t":[[165.62,168.59],[169.08,170.75],[171.16,174.09]],"vi":"Nhưng công ty Ba Lan dự kiến có robot khác để bán vào cuối năm nay.","tag":"T kiểu Mỹ","why":"<b>later</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"For @VOA [^Learning] [^English,]|I’m @Alex @Villarreal.","t":[[175.06,177.51],[177.77,179.76]],"vi":"Tường thuật cho VOA Learning English, tôi là Alex Villarreal.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["strength","/streŋθ/","sức mạnh",1],["injury","/ˈɪndʒəri/","chấn thương",1],["balance","/ˈbæləns/","thăng bằng",4],["bend","/bend/","gập, uốn cong",9],["detecting","/dɪˈtektɪŋ/","phát hiện",11],["visible","/ˈvɪzəbl/","nhìn thấy được",11],["bored","/bɔːrd/","chán",15],["repeated","/rɪˈpiːtɪd/","lặp lại",15]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

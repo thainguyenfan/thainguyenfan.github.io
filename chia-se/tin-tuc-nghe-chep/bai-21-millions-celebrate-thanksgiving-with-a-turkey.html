@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Millions Celebrate Thanksgiving with a Turkey · Nghe chép tin tức 21</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Millions Celebrate Thanksgiving with a Turkey. Bữa tối gà tây của người Mỹ trong ngày Lễ Tạ ơn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 21 · Đời sống · A2–B1 · 3 phút</p>
+    <h1 lang="en">Millions Celebrate Thanksgiving with a Turkey</h1>
+    <p class="sub">Bữa tối gà tây của người Mỹ trong ngày Lễ Tạ ơn.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>On Thanksgiving Day, Americans…</li><li>Some people buy a turkey from a farm because…</li><li>The most important meal of the year in my family is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-20-amazon-river-hides-life-filled-reef.html">← Bài 20</a><a href="bai-22-new-drones-could-improve-weather-predictions.html">Bài 22: <span lang="en">New Drones Could Improve Weather Predictions</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/1805568.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 12/2013). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-1805568","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2013/12/5/5c/5c8204ac-0d94-4ece-9a0d-377c5567809b_mobile.mp4","gain":1.6,"parts":[[0,11],[12,22]],"gist":[{"q":"Bữa tối cho 10 người năm 2013 tốn bao nhiêu?","a":["Khoảng 44 đô la","Khoảng 49 đô la","Khoảng 100 đô la"],"ok":1,"why":"“The group said that the average cost of a turkey dinner for 10 people in 2013 was 49 dollars and 4 cents.”","s":10},{"q":"Vì sao Nicole chịu trả thêm tiền?","a":["Lễ này mỗi năm chỉ một lần","Gà ở trang trại to hơn","Cửa hàng hết gà"],"ok":0,"why":"“She says it was worth the extra money because Thanksgiving comes just once a year.”","s":15},{"q":"Ở Singapore, gà tây nấu sẵn giá thế nào?","a":["Không có bán","Có thể tới 100 đô la","Rẻ hơn ở Mỹ"],"ok":1,"why":"“A pre-cooked, ready-to-serve turkey can cost as much as $100 in places like Singapore.”","s":21}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Agriculture] ^Report.","t":[[7.16,11.86]],"vi":"Từ VOA Learning English, đây là Bản tin Nông nghiệp.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"On [^Thanksgiving] ^Day,|most [^Americans] ^gather around a ^dinner ^table|with [^family] and [^friends]|to ^give [^thanks] at a ^traditional ^meal.","t":[[12.71,14.31],[14.66,18.25],[18.62,20.5],[20.97,24.34]],"vi":"Vào Lễ Tạ ơn, phần lớn người Mỹ quây quần bên bàn ăn với gia đình, bạn bè để tạ ơn trong một bữa ăn truyền thống.","tag":"Nuốt âm","why":"<b>and friends</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Historically, a ^big [^brown] [^turkey] ^rests|in the [^center] of the ^table.","t":[[25.12,28.93],[29.26,31.36]],"vi":"Theo truyền thống, một con gà tây nâu to nằm giữa bàn.","tag":"Âm yếu","why":"<b>of the</b>: cả cụm không nhấn; <b>of</b> chỉ còn “əv”."},{"x":"^Turkeys are [^grown] in many ^areas|[^across] the ^United ^States.","t":[[32.25,35.05],[35.44,37.44]],"vi":"Gà tây được nuôi ở nhiều vùng khắp nước Mỹ.","tag":"Đuôi -ed","why":"<b>United</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"In ^2012,|^nearly 70 [^percent] of the [^birds]|^came from one of [^seven] ^states.","t":[[38.37,39.68],[40.11,42.87],[43.39,46.41]],"vi":"Năm 2012, gần 70 phần trăm gà tây đến từ bảy bang.","tag":"Số nhiều / số ít","why":"<b>one of</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"An [^estimated] 46 ^million ^turkeys|were [^raised] in @Minnesota.","t":[[47.48,50.98],[51.4,53.57]],"vi":"Ước tính 46 triệu con được nuôi ở Minnesota.","tag":"Cách đọc lạ","why":"<b>million</b>: đọc “MIL-yən”."},{"x":"The other [^states] were [^North] @Carolina, @Arkansas,|@Virginia, @Missouri, @Indiana and [^California.]","t":[[54.35,58.29],[58.69,63.09]],"vi":"Các bang còn lại là Bắc Carolina, Arkansas, Virginia, Missouri, Indiana và California.","tag":"Âm cuối","why":"<b>states</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^United] ^States @Department of [^Agriculture]|says ^253 ^million [^turkeys]|were ^raised from [^January] ^2013|through ^September.","t":[[64.07,67.39],[67.86,71.67],[72.08,75.19],[75.62,76.86]],"vi":"Bộ Nông nghiệp Mỹ cho biết 253 triệu con gà tây được nuôi từ tháng 1 đến tháng 9 năm 2013.","tag":"Đuôi -ed","why":"<b>raised</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"In [^November,]|there was a ^pleasant ^surprise about the [^cost] of [^serving]|a ^turkey ^dinner.","t":[[77.73,79.06],[79.42,84.17],[84.51,85.52]],"vi":"Vào tháng 11, có một bất ngờ dễ chịu về chi phí bữa tối gà tây.","tag":"Nối âm","why":"<b>was a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Each [^year,] the ^American @Farm @Bureau @Federation|^prepares a [^study]|on the ^cost of [^foods] ^served|on ^Thanksgiving [^Day.]","t":[[86.59,90.71],[91.18,92.7],[93.1,95.92],[96.3,98.18]],"vi":"Mỗi năm, Liên đoàn Cục Nông trại Mỹ khảo sát giá các món ăn trong Lễ Tạ ơn.","tag":"Cách đọc lạ","why":"<b>foods</b>: oo dài, kết thúc bằng âm z."},{"x":"The [^group] said that the ^average [^cost] of a ^turkey [^dinner]|for 10 [^people]|in ^2013|was 49 ^dollars and 4 [^cents.]","t":[[99.09,103.73],[104.18,105.62],[105.99,107.42],[107.87,110.9]],"vi":"Nhóm cho biết chi phí trung bình bữa tối gà tây cho 10 người năm 2013 là 49 đô la 4 xu.","tag":"Chữ câm","why":"<b>average</b>: thường rút còn “AV-rij”."},{"x":"That was 44 [^cents] less than ^last [^year.]","t":[[111.78,116.23]],"vi":"Ít hơn năm trước 44 xu.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>less … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"Some ^Americans ^like to [^buy] their ^turkey|[^directly] from a ^farm.","t":[[117.26,120.13],[120.51,122.3]],"vi":"Một số người Mỹ thích mua gà tây trực tiếp từ trang trại.","tag":"Âm cuối","why":"<b>Americans</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"This can [^cost] more than [^buying] one at a ^store.","t":[[122.86,126.75]],"vi":"Mua vậy có thể đắt hơn mua ở cửa hàng.","tag":"Can / cannot","why":"<b>can cost</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>cost</b>."},{"x":"^Nicole @LaRosa|[^bought] a ^bird [^grown] at a ^farm in @Virginia.","t":[[127.66,128.87],[129.23,132.42]],"vi":"Nicole LaRosa mua một con nuôi ở trang trại tại Virginia.","tag":"T kiểu Mỹ","why":"<b>at a</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"She says it was ^worth the [^extra] [^money]|because ^Thanksgiving ^comes|just ^once a [^year.]","t":[[133.2,136.39],[136.75,138.75],[139.21,140.8]],"vi":"Chị nói đáng bỏ thêm tiền, vì Lễ Tạ ơn mỗi năm chỉ có một lần.","tag":"Âm th","why":"<b>worth the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"She is [^pleased]|that the ^bird was ^raised|without [^medicines] that ^remain in the [^meat.]","t":[[141.77,142.78],[143.19,144.62],[145.0,148.36]],"vi":"Chị hài lòng vì gà được nuôi không dùng thuốc còn tồn dư trong thịt.","tag":"Cách đọc lạ","why":"<b>meat</b>: nghe y hệt <b>meet</b>."},{"x":"Many ^countries|have ^fewer [^turkeys] than the [^United] ^States.","t":[[149.41,150.5],[150.87,154.28]],"vi":"Nhiều nước có ít gà tây hơn Mỹ.","tag":"Âm cuối","why":"<b>countries</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Or [^perhaps] they have [^none] of the ^birds.","t":[[154.95,158.75]],"vi":"Hoặc có lẽ không có con nào.","tag":"Nối âm","why":"<b>none of</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>of</b>."},{"x":"^Turkeys do not [^grow] in some ^parts of [^Africa,] for ^example.","t":[[159.86,164.9]],"vi":"Chẳng hạn, gà tây không sống ở một số vùng châu Phi.","tag":"Nối âm","why":"<b>parts of</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"And in some [^countries,]|the [^birds] can be ^pricey.","t":[[165.61,167.31],[167.7,169.91]],"vi":"Và ở vài nước, loại gia cầm này có thể khá đắt.","tag":"Âm yếu","why":"<b>can be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"A ^pre-cooked, ^ready-to-serve [^turkey]|can ^cost as much as ^$100|in [^places] ^like @Singapore.","t":[[170.7,173.55],[174.0,177.42],[177.86,180.37]],"vi":"Một con gà tây nấu sẵn có thể tới 100 đô la ở những nơi như Singapore.","tag":"Đuôi -ed","why":"<b>cooked</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"For @VOA ^Learning [^English.]","t":[[181.38,183.58]],"vi":"Tường thuật cho VOA Learning English.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."}],"vocab":[["gather","/ˈɡæðər/","quây quần",1],["raised","/reɪzd/","được nuôi",5],["pleasant","/ˈpleznt/","dễ chịu",8],["prepares","/prɪˈperz/","chuẩn bị, thực hiện",9],["directly","/dəˈrektli/","trực tiếp",12],["worth","/wɜːrθ/","đáng giá",15],["pleased","/pliːzd/","hài lòng",16],["pricey","/ˈpraɪsi/","đắt đỏ",20]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

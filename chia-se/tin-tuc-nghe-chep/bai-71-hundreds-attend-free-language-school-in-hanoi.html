@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Hundreds Attend Free Language School in Hanoi · Nghe chép tin tức 71</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Hundreds Attend Free Language School in Hanoi. Hai anh em bán hàng rong mở lớp ngoại ngữ miễn phí ở Hà Nội.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 71 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Hundreds Attend Free Language School in Hanoi</h1>
+    <p class="sub">Hai anh em bán hàng rong mở lớp ngoại ngữ miễn phí ở Hà Nội.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Mr. Dap opened the school because…</li><li>He earns only…, but he still…</li><li>I want to learn a foreign language so that…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-70-in-bangladesh-floating-farms-answer-rainy-season-flooding.html">← Bài 70</a><a href="bai-72-new-u-s-food-advice-on-healthy-eating.html">Bài 72: <span lang="en">New U.S. Food Advice on healthy eating</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2446392.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 9/2014). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2446392","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2014/09/1/12/12c61ff4-18a5-43c0-b168-8803e4c1343b_mobile.mp4","gain":1.46,"parts":[[0,13],[14,26]],"gist":[{"q":"Anh Đáp kiếm sống bằng nghề gì?","a":["Bán hàng rong","Lái xe","Dạy học"],"ok":0,"why":"“He earns about five dollars a day as a street vendor.”","s":17},{"q":"Tiền thuê lớp mỗi tháng khoảng bao nhiêu?","a":["500 đô la","50 đô la","1.000 đô la"],"ok":0,"why":"“Mr. Dap pays about $500 a month for classroom space and other costs.”","s":11},{"q":"Vì sao anh cần quyên tiền?","a":["Để có chỗ lớn hơn","Để đi Nhật","Để mua sách"],"ok":0,"why":"“Mr. Dap says he is hoping to raise money to pay for a bigger place.”","s":24}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Education] ^Report.","t":[[6.89,11.69]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"In ^Vietnam,|[^two] ^members of a ^family of [^street] ^vendors,|^people who ^sell [^goods] on ^streets,|are ^finding a [^way]|to ^help the ^poorest [^students] in @Hanoi.","t":[[12.86,13.95],[14.26,17.86],[18.47,20.81],[21.49,22.95],[23.3,26.91]],"vi":"Ở Việt Nam, hai thành viên một gia đình bán hàng rong đang tìm cách giúp những học sinh nghèo nhất Hà Nội.","tag":"Cách đọc lạ","why":"<b>people</b>: chữ o câm: “PEE-pəl”."},{"x":"@Pham @Minh @Dap and his ^brother|are [^providing] the [^students]|with ^mostly ^free [^English] and ^Japanese ^lessons|at a [^learning] ^center they [^created.]","t":[[28.11,30.09],[30.57,32.14],[32.59,37.33],[37.95,40.45]],"vi":"Phạm Minh Đáp và anh em của mình mở các lớp tiếng Anh, tiếng Nhật phần lớn miễn phí tại trung tâm do họ lập ra.","tag":"T kiểu Mỹ","why":"<b>at a</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The [^men] ^want to ^help [^people]|who would not [^usually] have a ^chance|to ^learn a [^foreign] ^language.","t":[[41.8,44.3],[44.91,47.62],[47.96,50.54]],"vi":"Họ muốn giúp những người thường không có cơ hội học ngoại ngữ.","tag":"Nuốt âm","why":"<b>want to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"Some ^education [^experts] in ^Vietnam|say a ^second ^language [^skill] may ^help|^college ^graduates ^get [^jobs.]","t":[[52.07,55.23],[55.65,59.23],[59.72,62.32]],"vi":"Một số chuyên gia giáo dục ở Việt Nam nói biết ngoại ngữ có thể giúp cử nhân tìm việc.","tag":"Trọng âm","why":"<b>education</b>: ej-ə-<b>KAY</b>-shən."},{"x":"The ^country’s [^economy] has ^improved.","t":[[63.68,66.36]],"vi":"Kinh tế đất nước đã khá lên.","tag":"Đuôi -ed","why":"<b>improved</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"But many ^graduates|[^continue] to have a ^hard ^time|^finding [^employment.]","t":[[67.07,68.65],[69.09,71.78],[72.29,73.92]],"vi":"Nhưng nhiều người tốt nghiệp vẫn khó tìm việc làm.","tag":"Âm cuối","why":"<b>graduates</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Local ^media [^report] 10 [^percent]|of ^university ^graduates|do not have a [^job.]","t":[[75.55,78.47],[78.81,80.48],[80.91,82.23]],"vi":"Truyền thông trong nước đưa tin 10 phần trăm cử nhân không có việc.","tag":"Âm yếu","why":"<b>percent of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"^Earlier this ^year,|^24-year-old|@Pham @Minh @Dap and his [^brother]|[^opened] a [^school] they ^call @Stand By You.","t":[[83.65,84.71],[85.2,86.42],[86.98,89.21],[89.65,93.17]],"vi":"Đầu năm nay, Phạm Minh Đáp, 24 tuổi, cùng anh em mở ngôi trường tên Stand By You.","tag":"Nuốt âm","why":"<b>old Pham</b>: d cuối của <b>old</b> rất nhẹ, có khi mất hẳn."},{"x":"^Volunteers ^teach ^poor [^students]|[^English] and ^Japanese.","t":[[94.4,96.52],[96.88,98.73]],"vi":"Tình nguyện viên dạy tiếng Anh và tiếng Nhật cho học sinh nghèo.","tag":"Âm cuối","why":"<b>students</b>: cụm phụ âm cuối -nts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"Many ^classes are [^free.]","t":[[99.96,101.58]],"vi":"Nhiều lớp miễn phí.","tag":"Nối âm","why":"<b>classes are</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Mr. @Dap [^pays] about ^$500 a [^month]|for ^classroom ^space|and other [^costs.]","t":[[102.46,105.53],[105.97,107.14],[107.49,108.58]],"vi":"Đáp trả khoảng 500 đô la mỗi tháng tiền thuê lớp và chi phí khác.","tag":"Nối âm","why":"<b>pays about</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"He [^provides] about ^$150 from his [^earnings.]","t":[[109.66,113.71]],"vi":"Anh góp khoảng 150 đô la từ tiền mình kiếm được.","tag":"Âm yếu","why":"<b>from his</b>: cả cụm không nhấn; <b>from</b> chỉ còn “frəm”."},{"x":"His [^brother] ^gives the same ^amount.","t":[[114.46,116.92]],"vi":"Người anh em của anh góp số tiền bằng vậy.","tag":"Âm cuối","why":"<b>gives</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Friends [^provide] the ^rest.","t":[[117.91,119.55]],"vi":"Bạn bè góp phần còn lại.","tag":"Âm cuối","why":"<b>Friends</b>: cụm phụ âm cuối -nds, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"Mr. @Dap says his [^students] are [^poor.]","t":[[121.1,124.16]],"vi":"Đáp nói học sinh của anh nghèo.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"[But] so is he.","t":[[125.36,126.15]],"vi":"Nhưng anh cũng vậy.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"He ^earns about [^five] ^dollars a [^day] as a ^street ^vendor.","t":[[127.29,131.12]],"vi":"Anh kiếm khoảng năm đô la một ngày nhờ bán hàng rong.","tag":"Âm yếu","why":"<b>as a</b>: cả cụm không nhấn; <b>as</b> chỉ còn “əz”."},{"x":"@Pham @Thi @Trang is one of ^600 [^students] at the [^language] [^school.]","t":[[132.35,136.98]],"vi":"Phạm Thị Trang là một trong 600 học viên của trường.","tag":"Số nhiều / số ít","why":"<b>one of</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"The ^24-year-old|is ^finishing her [^university] ^studies.","t":[[138.13,139.48],[139.92,143.21]],"vi":"Cô gái 24 tuổi sắp học xong đại học.","tag":"T kiểu Mỹ","why":"<b>university</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"She says she [^earns] about ^$50 a ^month|and her [^parents] [^give] her ^$75.","t":[[144.37,147.68],[148.37,151.69]],"vi":"Cô nói mỗi tháng cô kiếm khoảng 50 đô la và cha mẹ cho 75 đô la.","tag":"Nối âm","why":"<b>earns about</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"She has said she has to be very [^careful] with [^money.]","t":[[152.81,156.42]],"vi":"Cô nói phải rất cẩn thận với tiền bạc.","tag":"Nuốt âm","why":"<b>has to</b>: thường nghe như “HAS-tə”."},{"x":"^Demand for the [^school] is ^growing.","t":[[157.79,159.8]],"vi":"Nhu cầu vào học đang tăng.","tag":"Âm yếu","why":"<b>for the</b>: cả cụm không nhấn; <b>for</b> chỉ còn “fər”."},{"x":"About ^1,000 ^people|are on a [^waiting] ^list to [^enter.]","t":[[160.47,162.24],[162.55,165.24]],"vi":"Khoảng 1.000 người đang trong danh sách chờ.","tag":"T kiểu Mỹ","why":"<b>waiting</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"Mr. @Dap says|he is [^hoping] to ^raise ^money|to [^pay] for a [^bigger] ^place.","t":[[166.47,167.9],[168.3,169.99],[170.38,172.38]],"vi":"Đáp nói anh hy vọng quyên tiền để thuê chỗ lớn hơn.","tag":"Âm yếu","why":"<b>for a</b>: cả cụm không nhấn; <b>for</b> chỉ còn “fər”."},{"x":"He ^wants to [^open] more ^classes.","t":[[173.5,175.47]],"vi":"Anh muốn mở thêm lớp.","tag":"Nuốt âm","why":"<b>wants to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[177.43,179.28],[179.7,181.2]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["street vendors","/ˈstriːt ˌvendərz/","người bán hàng rong",1],["foreign language","/ˌfɔːrən ˈlæŋɡwɪdʒ/","ngoại ngữ",3],["graduates","/ˈɡrædʒuəts/","người tốt nghiệp",4],["employment","/ɪmˈplɔɪmənt/","việc làm",6],["earnings","/ˈɜːrnɪŋz/","tiền kiếm được",12],["careful","/ˈkerfl/","cẩn thận",21],["waiting list","/ˈweɪtɪŋ lɪst/","danh sách chờ",23],["raise money","/ˌreɪz ˈmʌni/","quyên tiền",24]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Amazon River Hides Life-Filled Reef · Nghe chép tin tức 20</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Amazon River Hides Life-Filled Reef. Rạn san hô khổng lồ ẩn dưới dòng nước đục của sông Amazon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 20 · Thiên nhiên · A2–B1 · 3 phút</p>
+    <h1 lang="en">Amazon River Hides Life-Filled Reef</h1>
+    <p class="sub">Rạn san hô khổng lồ ẩn dưới dòng nước đục của sông Amazon.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Under the Amazon River water, scientists found…</li><li>People did not know about the reefs because…</li><li>I would like to see… in the ocean.</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-19-program-gives-low-cost-glasses-to-rwandans.html">← Bài 19</a><a href="bai-21-millions-celebrate-thanksgiving-with-a-turkey.html">Bài 21: <span lang="en">Millions Celebrate Thanksgiving with a Turkey</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=HDV5EZ_-T_E" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3338892.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3338892","yt":"HDV5EZ_-T_E","audio":"https://voa-video.voanews.eu/pangeavideo/2016/05/6/69/6998d669-3c05-407b-93d2-3debed25b654_mobile.mp4","gain":1.33,"parts":[[0,11],[12,22]],"gist":[{"q":"Vì sao trước đây không ai biết các rạn này?","a":["Chúng ở quá xa bờ","Chúng mới hình thành","Nước sông tối che khuất"],"ok":2,"why":"“It hides the reefs in the salty ocean water below.”","s":12},{"q":"Ông Moura biết về rạn từ đâu?","a":["Ảnh vệ tinh","Ngư dân kể lại","Một bài báo khoa học năm 1977"],"ok":2,"why":"“He had read about the possible reefs in a 1977 scientific paper.”","s":6},{"q":"Các rạn nằm sâu bao nhiêu?","a":["Khoảng 50 mét","Hơn 500 mét","Khoảng 5 mét"],"ok":0,"why":"“She said the reefs were hidden about 50 meters down.”","s":10}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Science] ^Report.","t":[[6.72,9.09],[9.41,11.63]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Scientists ^studying the [^area] where the @Amazon @River|[^meets] the @Atlantic @Ocean|have [^announced] a ^surprising [^find.]","t":[[12.8,17.21],[17.64,19.54],[20.03,23.05]],"vi":"Các nhà khoa học nghiên cứu nơi sông Amazon gặp Đại Tây Dương vừa công bố một phát hiện bất ngờ.","tag":"Đuôi -ed","why":"<b>announced</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"Under the ^muddy,|[^dark] @Amazon @River ^water|is a [^large] ^number of [^reefs.]","t":[[24.19,25.23],[25.61,28.06],[28.63,31.75]],"vi":"Dưới làn nước Amazon tối và đục là rất nhiều rạn san hô.","tag":"T kiểu Mỹ","why":"<b>water</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Colorful ^sea [^fans,] ^coral,|^plants, [^fish]|and very ^big ^sponges [^live] there.","t":[[32.74,35.13],[35.52,36.59],[37.1,40.35]],"vi":"Quạt biển sặc sỡ, san hô, cây, cá và những con bọt biển rất to sống ở đó.","tag":"Cách đọc lạ","why":"<b>sea</b>: nghe y hệt <b>see</b>."},{"x":"The [^find] is one of the ^biggest ^surprises|in [^modern] [^ocean] ^science.","t":[[41.47,44.6],[44.86,46.91]],"vi":"Đây là một trong những bất ngờ lớn nhất của khoa học đại dương hiện đại.","tag":"Số nhiều / số ít","why":"<b>one of the</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"^Brazilian ^scientist @Rodrigo @Moura|of the @Federal [^University] of @Rio de @Janeiro|[^brought] a ^hand-made [^map]|to [^guide] the ^boat [^search.]","t":[[48.02,50.86],[51.43,55.54],[56.21,58.41],[59.04,60.96]],"vi":"Nhà khoa học Brazil Rodrigo Moura, Đại học Liên bang Rio de Janeiro, mang theo tấm bản đồ vẽ tay để dẫn đường cho thuyền.","tag":"Chữ câm","why":"<b>scientist</b>: chữ c câm: “SAI-ən-tist”."},{"x":"He had ^read about the [^possible] ^reefs|in a ^1977 ^scientific [^paper.]","t":[[62.12,65.31],[65.88,69.64]],"vi":"Ông đã đọc về khả năng có rạn san hô trong một bài báo khoa học năm 1977.","tag":"Âm cuối","why":"<b>reefs</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^researchers] ^looked|over the ^edge of their [^boat]|as a ^piece of ^equipment [^brought] [^material] up|from the ^bottom [^below] the ^water.","t":[[70.83,72.26],[72.72,74.64],[75.33,79.11],[79.92,82.13]],"vi":"Các nhà nghiên cứu nhìn qua mạn thuyền khi một thiết bị kéo mẫu vật từ đáy nước lên.","tag":"Trọng âm","why":"<b>researchers</b>: thường là <b>REE</b>-sər-chərz hoặc ri-<b>SUR</b>-chərz."},{"x":"Up [^came] ^ocean ^life.","t":[[83.36,85.56]],"vi":"Sinh vật biển hiện ra.","tag":"Cách đọc lạ","why":"<b>ocean</b>: đọc “OH-shən”."},{"x":"[^University] of @Georgia ^scientist @Patricia @Yager|was on the [^team.]","t":[[87.0,90.77],[91.35,92.42]],"vi":"Nhà khoa học Patricia Yager của Đại học Georgia có mặt trong nhóm.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"She said the [^reefs] were ^hidden|about 50 [^meters] down.","t":[[93.52,96.22],[96.59,98.57]],"vi":"Cô nói các rạn nằm ẩn ở độ sâu khoảng 50 mét.","tag":"Nối âm","why":"<b>hidden about</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^dark [^river] [^water]|^flows over the ^ocean’s ^surface.","t":[[99.65,101.5],[102.03,104.81]],"vi":"Nước sông tối màu chảy trên mặt đại dương.","tag":"Âm cuối","why":"<b>flows</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"It ^hides the [^reefs]|in the ^salty [^ocean] ^water ^below.","t":[[106.03,107.62],[107.95,110.84]],"vi":"Nó che khuất các rạn trong lớp nước biển mặn bên dưới.","tag":"Nối âm","why":"<b>reefs in</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"That is why [^people] did not [^know] they were there.","t":[[112.33,115.98]],"vi":"Vì thế người ta không biết chúng ở đó.","tag":"Chữ câm","why":"<b>know</b>: chữ k câm."},{"x":"The ^reefs are very [^large,]|[^covering] a ^distance of about|^9,500 ^square [^kilometers.]","t":[[117.38,119.7],[120.06,123.24],[123.8,126.58]],"vi":"Các rạn rất lớn, trải trên khoảng 9.500 kilômét vuông.","tag":"Âm cuối","why":"<b>kilometers</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Some of them [^stand] as [^tall] as 30 ^meters.","t":[[127.43,131.09]],"vi":"Một số cao tới 30 mét.","tag":"Âm yếu","why":"<b>Some of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"But the ^reef’s [^sea] ^life is not as [^diverse]|as other ^areas,|[^like] ^Australia’s @Great @Barrier @Reef.","t":[[131.84,135.54],[136.08,137.33],[137.68,140.36]],"vi":"Nhưng sinh vật ở đây không đa dạng bằng nơi khác, như Rạn san hô Great Barrier của Úc.","tag":"Âm yếu","why":"<b>as diverse as</b>: hai chữ <b>as</b> đều yếu “əz”, từ ở giữa được nhấn."},{"x":"For @VOA ^Learning [^English,]|this is the ^last [^Science] ^Report|from ^Learning [^English] TV.","t":[[142.0,144.33],[144.88,148.0],[148.6,150.58]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học cuối cùng của Learning English TV.","tag":"Nuốt âm","why":"<b>last Science</b>: t trong <b>last</b> thường biến mất trước phụ âm."},{"x":"But, we are not [^going] ^away.","t":[[151.71,153.76]],"vi":"Nhưng chúng tôi không đi đâu cả.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"We will [^continue] to ^bring you ^videos|to [^help] you ^learn|^American [^English.]","t":[[154.32,157.28],[157.76,159.02],[159.42,160.85]],"vi":"Chúng tôi sẽ tiếp tục mang đến các video giúp bạn học tiếng Anh Mỹ.","tag":"Âm cuối","why":"<b>videos</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"Go to @LearningEnglish.voanews.com|to ^find [^new] ^materials and to ^look for ^past [^Learning] ^English TV ^reports.","t":[[162.15,167.55],[168.11,175.82]],"vi":"Hãy vào LearningEnglish.voanews.com để tìm tài liệu mới và xem lại các bản tin cũ của Learning English TV.","tag":"Nuốt âm","why":"<b>find new</b>: d cuối của <b>find</b> rất nhẹ, có khi mất hẳn."},{"x":"[I’m] @Anne @Ball.","t":[[176.95,178.27]],"vi":"Tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."},{"x":"^Thank you for [^watching] and ^learning|with @VOA|[^Learning] ^English.","t":[[179.05,182.05],[182.49,184.3],[184.64,185.92]],"vi":"Cảm ơn bạn đã xem và học cùng VOA Learning English.","tag":"Nuốt âm","why":"<b>and learning</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."}],"vocab":[["announced","/əˈnaʊnst/","công bố",1],["muddy","/ˈmʌdi/","đục bùn",2],["reefs","/riːfs/","rạn san hô",2],["hand-made","/ˌhænd ˈmeɪd/","làm bằng tay",5],["edge","/edʒ/","mép, rìa",7],["equipment","/ɪˈkwɪpmənt/","thiết bị",7],["salty","/ˈsɔːlti/","mặn",12],["diverse","/daɪˈvɜːrs/","đa dạng",16]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

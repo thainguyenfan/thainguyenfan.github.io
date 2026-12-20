@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Growing Minds Need Greener Spaces · Nghe chép tin tức 44</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Growing Minds Need Greener Spaces. Trường nhiều cây xanh, trẻ nhớ tốt và tập trung hơn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 44 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Growing Minds Need Greener Spaces</h1>
+    <p class="sub">Trường nhiều cây xanh, trẻ nhớ tốt và tập trung hơn.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Children near green spaces have…</li><li>Trees are good for us because…</li><li>Near my home, there is / is not…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-43-self-driving-cars-hitting-the-road.html">← Bài 43</a><a href="bai-45-work-schedule-changes-could-cure-social-jet-lag.html">Bài 45: <span lang="en">Work Schedule Changes Could Cure &#x27;Social Jet lag&#x27;</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=TCUKo4OEiZg" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/2875981.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 7/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2875981","yt":"TCUKo4OEiZg","audio":"https://voa-video.voanews.eu/pangeavideo/2015/07/4/4b/4bdb5158-9018-4b44-b790-245461db16e4_mobile.mp4","gain":1.24,"parts":[[0,9],[10,18]],"gist":[{"q":"Trẻ ở gần nhiều cây xanh thế nào?","a":["Cao hơn","Ngủ nhiều hơn","Nhớ tốt và chú ý hơn"],"ok":2,"why":"“They found that the children who were close to more green space had a better ability to memorize and were more attentive.”","s":10},{"q":"Theo nhóm nghiên cứu, lý do chính là gì?","a":["Giáo viên giỏi hơn","Yên tĩnh hơn","Chất lượng không khí"],"ok":2,"why":"“The team says air quality is the main reason for the results.”","s":11},{"q":"Họ đo không gian xanh bằng gì?","a":["Thông tin vệ tinh","Hỏi học sinh","Đếm từng cây"],"ok":0,"why":"“The researchers used information from satellites to learn how much green space surrounded each school.”","s":7}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.43,8.99],[9.41,11.08]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Green ^spaces are [^ones] ^filled with ^plants, ^trees,|and [^flowers.]","t":[[12.64,17.45],[17.83,18.87]],"vi":"Không gian xanh là nơi đầy cây cối và hoa.","tag":"Nuốt âm","why":"<b>and flowers</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"But these ^days,|[^outdoor] ^time ^competes for a ^child’s [^attention]|with ^indoor ^activities ^like [^computers,]|[^television] and ^electronic ^games.","t":[[19.97,21.26],[21.6,25.26],[25.72,29.05],[29.58,32.67]],"vi":"Nhưng ngày nay, thời gian ngoài trời phải giành sự chú ý của trẻ với các thú vui trong nhà như máy tính, tivi và trò chơi điện tử.","tag":"T kiểu Mỹ","why":"<b>computers</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"^Spanish and @U.S. [^researchers]|^studied ^whether a [^lack] of ^outside ^activity in ^green [^spaces]|[^affects] ^school ^work.","t":[[33.9,36.72],[37.12,42.11],[42.56,44.08]],"vi":"Các nhà nghiên cứu Tây Ban Nha và Mỹ tìm hiểu xem thiếu hoạt động ngoài trời ở nơi xanh mát có ảnh hưởng đến việc học không.","tag":"Đuôi -ed","why":"<b>studied</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"[^Doctor] @Payam @Dadvand [^works] at the @Centre for @Research|and @Environmental @Epidemiology|in @Barcelona, [^Spain.]","t":[[45.74,49.94],[50.27,52.99],[53.43,55.0]],"vi":"Bác sĩ Payam Dadvand làm việc tại Trung tâm Nghiên cứu Dịch tễ học Môi trường ở Barcelona, Tây Ban Nha.","tag":"Âm yếu","why":"<b>at the</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"He and his [^team]|^studied more than|^2,600 [^children]|from 36 ^schools in the [^city.]","t":[[56.7,58.22],[58.52,60.8],[61.15,62.6],[63.1,65.81]],"vi":"Ông và cả nhóm nghiên cứu hơn 2.600 trẻ ở 36 trường trong thành phố.","tag":"Âm cuối","why":"<b>schools</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^kids] were ^seven to 10 [^years] ^old.","t":[[67.34,70.28]],"vi":"Các em từ bảy đến 10 tuổi.","tag":"Âm cuối","why":"<b>years</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The ^researchers [^used] ^information from ^satellites|to [^learn] how much ^green ^space|[^surrounded] each ^school.","t":[[71.67,75.58],[75.99,78.52],[78.81,80.89]],"vi":"Nhóm dùng thông tin vệ tinh để biết quanh mỗi trường có bao nhiêu không gian xanh.","tag":"Trọng âm","why":"<b>researchers</b>: thường là <b>REE</b>-sər-chərz hoặc ri-<b>SUR</b>-chərz."},{"x":"Over one|[^year,] the ^children ^took ^computerized ^tests [^four] ^times|to ^measure ^memory|and ^attention [^span.]","t":[[82.52,83.9],[84.5,88.73],[89.21,90.39],[90.85,92.31]],"vi":"Trong một năm, các em làm bài kiểm tra trên máy bốn lần để đo trí nhớ và độ tập trung.","tag":"Âm cuối","why":"<b>tests</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^researchers] then ^compared the ^amount of ^green [^space]|^near each [^school]|with the ^test ^scores.","t":[[93.95,98.01],[98.38,99.72],[100.21,101.84]],"vi":"Sau đó nhóm so sánh lượng không gian xanh gần trường với điểm kiểm tra.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"They [^found] that the ^children who were [^close] to more ^green [^space]|had a ^better [^ability]|to ^memorize|and were more [^attentive.]","t":[[103.55,108.4],[108.95,110.89],[111.25,112.24],[112.98,114.82]],"vi":"Họ thấy trẻ ở gần nhiều cây xanh hơn có khả năng ghi nhớ tốt hơn và chú ý hơn.","tag":"Nuốt âm","why":"<b>and were</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The [^team] says ^air ^quality|is the [^main] ^reason for the [^results.]","t":[[116.67,118.92],[119.28,122.16]],"vi":"Nhóm nói chất lượng không khí là lý do chính của kết quả này.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"^Trees [^help] ^reduce ^air ^pollution.","t":[[123.76,126.79]],"vi":"Cây giúp giảm ô nhiễm không khí.","tag":"Âm cuối","why":"<b>Trees</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^However, some ^experts ^question [^using] ^satellite [^images]|to ^determine the ^amount of ^green [^space.]","t":[[128.32,133.44],[133.9,136.92]],"vi":"Tuy nhiên, một số chuyên gia nghi ngờ việc dùng ảnh vệ tinh để xác định lượng không gian xanh.","tag":"Cách đọc lạ","why":"<b>images</b>: nhấn âm đầu: <b>IM</b>-i-jiz."},{"x":"^Others say this ^study does not [^consider] other ^factors in the [^schools.]","t":[[138.47,144.32]],"vi":"Người khác nói nghiên cứu chưa xét các yếu tố khác trong trường.","tag":"Nối âm","why":"<b>factors in</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"But the [^findings] of that ^study|[^seem] to [^support]|a ^six-year ^study on [^elementary] ^schools|in the @U.S. [^state] of @Massachusetts.","t":[[145.77,148.07],[148.36,149.56],[149.9,153.02],[153.5,156.34]],"vi":"Nhưng kết quả có vẻ ủng hộ một nghiên cứu sáu năm ở các trường tiểu học bang Massachusetts, Mỹ.","tag":"Nối âm","why":"<b>findings of</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Researchers there|[^studied] [^students] at ^905 ^schools|from ^2006 to ^2012.","t":[[157.85,159.09],[159.43,163.15],[163.66,166.72]],"vi":"Các nhà nghiên cứu ở đó theo dõi học sinh 905 trường từ năm 2006 đến 2012.","tag":"Nối âm","why":"<b>students at</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"They ^found that [^children] in ^schools with more [^green] ^spaces|^scored ^higher|on ^standardized [^tests.]","t":[[168.39,172.96],[173.36,174.47],[174.92,176.64]],"vi":"Họ thấy trẻ ở trường có nhiều không gian xanh hơn đạt điểm cao hơn trong các bài thi chuẩn hóa.","tag":"Nối âm","why":"<b>children in</b>: nối phụ âm cuối “n” sang nguyên âm sau, nghe liền như một từ."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[178.1,180.28],[180.83,184.6]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["competes","/kəmˈpiːts/","cạnh tranh",2],["attention","/əˈtenʃn/","sự chú ý",2],["indoor","/ˈɪndɔːr/","trong nhà",2],["surrounded","/səˈraʊndɪd/","bao quanh",7],["memorize","/ˈmeməraɪz/","ghi nhớ",10],["air quality","/ˈer ˌkwɑːləti/","chất lượng không khí",11],["factors","/ˈfæktərz/","yếu tố",14],["scored","/skɔːrd/","đạt điểm",17]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

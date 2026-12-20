@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Is Sunscreen Killing Coral Reefs? · Nghe chép tin tức 60</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Is Sunscreen Killing Coral Reefs?. Kem chống nắng đang giết chết san hô?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 60 · Thiên nhiên · A2–B1 · 3 phút</p>
+    <h1 lang="en">Is Sunscreen Killing Coral Reefs?</h1>
+    <p class="sub">Kem chống nắng đang giết chết san hô?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Some sunscreen is bad for coral because…</li><li>To protect the ocean, swimmers can…</li><li>When I go to the beach, I…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-59-study-links-video-game-use-with-weaker-school-performance.html">← Bài 59</a><a href="bai-61-phone-apps-help-kenyans-fight-fake-products.html">Bài 61: <span lang="en">Phone Apps Help Kenyans Fight Fake Products</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/3056830.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 11/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3056830","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/11/3/3c/3c963cd1-8d3e-4b17-8342-0c33f54a7f9a_mobile.mp4","gain":1.86,"parts":[[0,10],[11,21]],"gist":[{"q":"Chất nào trong kem chống nắng gây hại?","a":["Oxybenzone","Muối","Vitamin C"],"ok":0,"why":"“Fauth says the chemical in sunscreen called oxybenzone is harmful to corals.”","s":10},{"q":"San hô bị đổi sang màu gì?","a":["Đỏ","Đen","Trắng"],"ok":2,"why":"“He says they showed that the chemical causes the exoskeleton to turn white.”","s":13},{"q":"Ông Fauth khuyên làm gì?","a":["Chỉ bơi ban đêm","Mặc đồ lặn hoặc dùng kem khác","Không tắm biển nữa"],"ok":1,"why":"“He says people can also protect their skin by wearing wetsuits or other clothing in the water.”","s":19}],"s":[{"x":"From @VOA|[^Learning] ^English, this is the [^Science] ^Report.","t":[[6.58,7.75],[8.12,11.77]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"A ^newly [^published] ^report|says ^sunscreen|^harms [^coral] ^reefs.","t":[[13.26,15.36],[15.79,17.31],[17.68,19.37]],"vi":"Một báo cáo mới công bố nói kem chống nắng gây hại cho rạn san hô.","tag":"Đuôi -ed","why":"<b>published</b>: -ed ở đây chỉ là âm t, không thành âm tiết riêng."},{"x":"^Corals are ^animals that [^live] in the ^oceans and [^seas.]","t":[[20.61,25.33]],"vi":"San hô là động vật sống ở đại dương và biển.","tag":"Nuốt âm","why":"<b>and seas</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Sometimes they are [^called]|the [^rainforests] of the ^sea.","t":[[26.44,28.17],[28.49,30.36]],"vi":"Đôi khi chúng được gọi là rừng mưa của biển.","tag":"Cách đọc lạ","why":"<b>sea</b>: nghe y hệt <b>see</b>."},{"x":"They [^create] some of the most ^diverse [^ecosystems] on the ^planet.","t":[[31.81,36.92]],"vi":"Chúng tạo ra một số hệ sinh thái đa dạng nhất hành tinh.","tag":"Âm yếu","why":"<b>some of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"Their [^great] ^spread of ^colorful ^rock-like [^structures]|^form [^exoskeletons] in the ^water.","t":[[38.44,42.44],[43.01,45.61]],"vi":"Những cấu trúc như đá, trải rộng và sặc sỡ của chúng tạo thành bộ xương ngoài dưới nước.","tag":"T kiểu Mỹ","why":"<b>water</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The ^exoskeletons ^become [^homes]|to other very [^tiny] ^ocean ^animals.","t":[[47.13,49.67],[49.98,53.38]],"vi":"Bộ xương ngoài đó thành nhà của những sinh vật biển tí hon khác.","tag":"Trọng âm","why":"<b>animals</b>: <b>AN</b>-ə-məls."},{"x":"But, [^pollution,]|^warming ^seas,|^overfishing and ^sunscreen are ^destroying [^corals.]","t":[[54.59,55.91],[56.42,57.54],[58.03,62.72]],"vi":"Nhưng ô nhiễm, biển ấm lên, đánh bắt quá mức và kem chống nắng đang phá hủy san hô.","tag":"Âm cuối","why":"<b>corals</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^John @Fauth is a [^biology] [^professor]|at the [^University] of @Central @Florida.","t":[[64.14,66.69],[67.11,69.51]],"vi":"John Fauth là giáo sư sinh học tại Đại học Central Florida.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"He is also a ^scuba [^diver.]","t":[[70.89,73.43]],"vi":"Ông cũng là thợ lặn có bình khí.","tag":"Nối âm","why":"<b>is also</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"@Fauth says the [^chemical] in ^sunscreen|[^called] ^oxybenzone|is ^harmful to [^corals.]","t":[[75.05,78.04],[78.4,79.88],[80.39,82.44]],"vi":"Fauth nói hóa chất oxybenzone trong kem chống nắng có hại cho san hô.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"The ^chemical [^blocks] the ^sun’s ^ultraviolet|^light-the [^substance] that ^causes ^sunburn.","t":[[83.81,87.39],[88.26,91.08]],"vi":"Hóa chất này chặn tia cực tím của mặt trời, thứ gây cháy nắng.","tag":"Chữ câm","why":"<b>light</b>: chữ gh câm."},{"x":"@Fauth and his ^team did [^toxicology] [^studies]|on ^oxybenzone.","t":[[92.71,96.42],[96.77,98.04]],"vi":"Fauth và nhóm nghiên cứu độc tính của oxybenzone.","tag":"Âm yếu","why":"<b>and his</b>: cả cụm không nhấn; <b>and</b> chỉ còn “ən”."},{"x":"He says they ^showed that the [^chemical] ^causes the [^exoskeleton] to ^turn [^white.]","t":[[99.5,105.95]],"vi":"Ông nói kết quả cho thấy nó làm bộ xương ngoài chuyển trắng.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"He says it also [^damages] the [^adult] ^coral’s @DNA.","t":[[107.57,112.63]],"vi":"Ông nói nó còn làm hỏng ADN của san hô trưởng thành.","tag":"Âm cuối","why":"<b>damages</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"And, he says that ^genetic [^damage]|[^hurts] the ^development|of very [^young] ^coral.","t":[[113.78,117.01],[117.45,118.71],[119.15,121.13]],"vi":"Và ông nói tổn hại gen đó cản trở sự phát triển của san hô non.","tag":"Cách đọc lạ","why":"<b>young</b>: ou đọc như u trong “cut”: /jʌŋ/."},{"x":"^John @Fauth says|^oxybenzone [^affects] more than the ^coral [^alone.]","t":[[122.89,124.13],[124.43,128.49]],"vi":"John Fauth nói oxybenzone không chỉ ảnh hưởng đến san hô.","tag":"Âm yếu","why":"Cấu trúc so sánh: <b>more … than</b>. <b>than</b> chỉ lướt “thən”, dễ nhầm với <b>then</b>."},{"x":"He says it also [^hurts] all the ^creatures|that [^depend] on the [^reef]|for ^homes and [^food.]","t":[[129.29,133.42],[133.8,135.2],[135.7,137.67]],"vi":"Ông nói nó còn hại mọi sinh vật dựa vào rạn để làm nhà và kiếm ăn.","tag":"Nuốt âm","why":"<b>and food</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The ^scientist ^suggests that|[^people] ^use [^sunscreen]|without ^oxybenzone.","t":[[139.16,141.15],[141.49,143.19],[143.54,145.38]],"vi":"Nhà khoa học khuyên mọi người dùng kem chống nắng không có oxybenzone.","tag":"Chữ câm","why":"<b>scientist</b>: chữ c câm: “SAI-ən-tist”."},{"x":"He says ^people can also [^protect] their ^skin|by [^wearing] ^wetsuits|or other [^clothing] in the ^water.","t":[[146.67,150.21],[150.62,152.07],[152.51,154.93]],"vi":"Ông nói cũng có thể bảo vệ da bằng cách mặc đồ lặn hoặc quần áo khác dưới nước.","tag":"Can / cannot","why":"<b>can also</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>also</b>."},{"x":"The ^scientist says that would [^help] ^protect [^individual] [^corals,]|the ^reefs they ^form,|and the [^animals]|that ^make their [^homes] there.","t":[[156.62,161.63],[162.16,163.56],[164.24,165.9],[166.3,167.77]],"vi":"Ông nói làm vậy giúp bảo vệ từng cá thể san hô, rạn do chúng tạo ra và các loài sống ở đó.","tag":"Chữ câm","why":"<b>would</b>: chữ l câm /wʊd/."},{"x":"For @VOA [^Learning] [^English,]|I’m @Jonathan @Evans.","t":[[169.57,171.6],[172.15,176.13]],"vi":"Tường thuật cho VOA Learning English, tôi là Jonathan Evans.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["sunscreen","/ˈsʌnskriːn/","kem chống nắng",1],["harms","/hɑːrmz/","gây hại",1],["rainforests","/ˈreɪnfɔːrɪsts/","rừng mưa",3],["tiny","/ˈtaɪni/","tí hon",6],["chemical","/ˈkemɪkl/","hóa chất",10],["sunburn","/ˈsʌnbɜːrn/","cháy nắng",11],["creatures","/ˈkriːtʃərz/","sinh vật",17],["suggests","/səˈdʒests/","đề nghị, khuyên",18]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

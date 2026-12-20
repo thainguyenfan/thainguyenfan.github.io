@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>An Important Part of Public Speaking: Body Language · Nghe chép tin tức 11</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: An Important Part of Public Speaking: Body Language. Dáng đứng, ánh mắt, cử chỉ: bí quyết thuyết trình bằng tiếng Anh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 11 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">An Important Part of Public Speaking: Body Language</h1>
+    <p class="sub">Dáng đứng, ánh mắt, cử chỉ: bí quyết thuyết trình bằng tiếng Anh.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Body language includes…</li><li>When you speak in public, you should…</li><li>When I am nervous, I usually…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-10-farmed-christmas-trees-aid-the-environment.html">← Bài 10</a><a href="bai-12-roman-toilets-offered-no-clear-health-benefits.html">Bài 12: <span lang="en">Roman Toilets Offered No Clear Health Benefits</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=wp-Ce6Wta1U" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3229210.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 3/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3229210","yt":"wp-Ce6Wta1U","audio":"https://voa-video.voanews.eu/pangeavideo/2016/03/a/a1/a1435782-8826-4172-8a8a-9734eda16551_mobile.mp4","gain":1.16,"parts":[[0,11],[12,23]],"gist":[{"q":"Dấu hiệu hồi hộp nào được nhắc tới?","a":["Đổ mồ hôi","Lắc lư qua lại","Nói quá nhỏ"],"ok":1,"why":"“One effect of being nervous is moving from side to side.”","s":7},{"q":"Nên ghi chú thế nào?","a":["Không dùng ghi chú","Viết cả câu","Dùng hình ảnh và vài từ"],"ok":2,"why":"“He says the best way to avoid this problem is to use images and few words for notes instead of whole sentences.”","s":14},{"q":"Cách hay để sửa ngôn ngữ cơ thể?","a":["Tự quay video mình","Nhờ bạn nhắc","Tập trước gương"],"ok":0,"why":"“LeBeau says a good way to change your body language is to make a video of yourself.”","s":21}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Education] ^Report.","t":[[6.54,11.58]],"vi":"Từ VOA Learning English, đây là Bản tin Giáo dục.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Making ^presentations to ^others is [^often] a ^big [^part] of ^formal [^learning.]","t":[[13.16,19.29]],"vi":"Thuyết trình trước người khác thường là một phần lớn của việc học ở trường.","tag":"Chữ câm","why":"<b>often</b>: chữ t thường câm: “OF-ən”."},{"x":"But [^things] other than the [^words] we say|can [^affect] our ^message.","t":[[20.32,23.16],[23.71,25.58]],"vi":"Nhưng ngoài lời nói, những thứ khác cũng ảnh hưởng đến thông điệp của ta.","tag":"Can / cannot","why":"<b>can affect</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>affect</b>."},{"x":"Some [^call] this ^physical [^message:]|^body ^language.","t":[[26.5,28.97],[29.56,30.51]],"vi":"Có người gọi thông điệp bằng cơ thể này là ngôn ngữ cơ thể.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"^Charles @LeBeau is a [^professor] of ^public [^speaking.]","t":[[31.48,35.12]],"vi":"Charles LeBeau là giáo sư dạy nói trước công chúng.","tag":"Trọng âm","why":"<b>professor</b>: prə-<b>FES</b>-ər."},{"x":"@LeBeau [^tells] @VOA that|^body ^language ^includes ^posture,|[^eye] ^contact and ^gestures -|how you ^move your ^hands or [^arms.]","t":[[36.2,38.58],[39.04,41.79],[42.57,44.93],[45.31,48.1]],"vi":"LeBeau nói với VOA rằng ngôn ngữ cơ thể gồm tư thế, giao tiếp bằng mắt và cử chỉ, tức cách bạn đưa tay.","tag":"Nuốt âm","why":"<b>and gestures</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"He says ^presentations are ^especially [^difficult]|for ^people [^learning] ^English as|they must ^deal with [^grammar]|and [^natural] ^nervousness.","t":[[49.17,53.17],[53.8,56.41],[56.92,59.06],[59.79,62.44]],"vi":"Ông nói thuyết trình đặc biệt khó với người học tiếng Anh vì họ phải xoay xở với ngữ pháp và sự hồi hộp tự nhiên.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"One [^effect] of being ^nervous is ^moving from [^side] to ^side.","t":[[63.88,69.26]],"vi":"Một biểu hiện của hồi hộp là lắc lư qua lại.","tag":"Âm cuối","why":"<b>nervous</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"A [^presenter] does not ^need to [^stand] ^perfectly still.","t":[[70.03,74.7]],"vi":"Người thuyết trình không cần đứng yên hoàn toàn.","tag":"Nuốt âm","why":"<b>need to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"But, how a ^speaker [^moves] is ^important.","t":[[75.6,79.54]],"vi":"Nhưng cách di chuyển của người nói rất quan trọng.","tag":"Trọng âm","why":"<b>important</b>: im-<b>POR</b>-tənt."},{"x":"^Whole-body ^movement|should be [^slow] and ^planned.","t":[[80.88,82.35],[82.85,85.59]],"vi":"Chuyển động toàn thân nên chậm và có chủ ý.","tag":"Âm yếu","why":"<b>should be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"^Public [^speakers] should ^look at the [^audience] as they ^talk.","t":[[86.74,90.5]],"vi":"Người nói nên nhìn khán giả khi nói.","tag":"Chữ câm","why":"<b>should</b>: chữ l câm /ʃʊd/."},{"x":"But they [^often] [^look] at their ^notes or at the ^screen|if they have an [^electronic] [^presentation.]","t":[[91.85,95.68],[96.22,99.46]],"vi":"Nhưng họ thường nhìn vào ghi chú, hoặc nhìn màn hình nếu dùng trình chiếu.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"@LeBeau says [^making] ^eye [^contact]|can be very ^difficult.","t":[[100.72,103.61],[104.27,105.72]],"vi":"LeBeau nói giao tiếp bằng mắt có thể rất khó.","tag":"Âm yếu","why":"<b>can be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"He says the ^best [^way]|to [^avoid] this ^problem|is to ^use ^images and few [^words] for [^notes]|^instead of ^whole [^sentences.]","t":[[106.92,108.9],[109.19,110.97],[111.58,116.21],[116.61,118.97]],"vi":"Ông nói cách tốt nhất để tránh vấn đề này là dùng hình ảnh và vài từ làm ghi chú thay vì cả câu.","tag":"Nối âm","why":"<b>problem is</b>: nối phụ âm cuối “m” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^image should ^help [^communicate] the ^point|you [^want] to ^make.","t":[[119.95,123.37],[123.8,124.98]],"vi":"Hình ảnh nên giúp truyền đạt ý bạn muốn nói.","tag":"Nuốt âm","why":"<b>want to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"^Writing a few [^words] with the ^image|on your ^slide|[^helps] you ^remember that [^point.]","t":[[126.17,129.26],[129.96,131.2],[132.27,135.48]],"vi":"Viết vài từ kèm hình trên trang chiếu giúp bạn nhớ ý đó.","tag":"Âm th","why":"<b>with the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"Then you can [^look] at the [^audience.]","t":[[136.79,139.77]],"vi":"Rồi bạn có thể nhìn khán giả.","tag":"Can / cannot","why":"<b>can look</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>look</b>."},{"x":"Other [^experts] ^advise|^moving your [^body] to a ^different [^place]|for each ^idea.","t":[[141.28,143.17],[143.72,146.19],[146.47,148.7]],"vi":"Các chuyên gia khác khuyên nên đổi chỗ đứng cho mỗi ý.","tag":"Âm cuối","why":"<b>experts</b>: cụm phụ âm cuối -rts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"^Stay in ^place|until you [^finish] ^making that [^point.]","t":[[149.99,151.23],[151.72,155.09]],"vi":"Đứng yên tại chỗ cho tới khi nói xong ý đó.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"Then [^move] to the ^next [^place] on the ^stage.","t":[[156.01,159.56]],"vi":"Rồi bước sang chỗ tiếp theo trên sân khấu.","tag":"Nối âm","why":"<b>place on</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>on</b>."},{"x":"@LeBeau says a [^good] ^way to [^change] your ^body ^language|is to [^make] a [^video] of ^yourself.","t":[[160.72,164.75],[165.31,167.9]],"vi":"LeBeau nói một cách hay để sửa ngôn ngữ cơ thể là tự quay video mình.","tag":"Nối âm","why":"<b>says a</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"This [^helps] you|to ^become [^aware]|of what you ^need to [^change.]","t":[[169.31,170.69],[170.96,172.45],[172.86,175.11]],"vi":"Việc này giúp bạn nhận ra điều cần thay đổi.","tag":"Âm cuối","why":"<b>helps</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"For @VOA [^Learning] [^English,]|I’m @Anne @Ball.","t":[[176.74,178.97],[179.58,180.82]],"vi":"Tường thuật cho VOA Learning English, tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["presentations","/ˌpriːznˈteɪʃnz/","bài thuyết trình",1],["message","/ˈmesɪdʒ/","thông điệp",2],["eye contact","/ˈaɪ ˌkɑːntækt/","giao tiếp bằng mắt",5],["gestures","/ˈdʒestʃərz/","cử chỉ",5],["deal with","/ˈdiːl wɪð/","xử lý, xoay xở với",6],["nervous","/ˈnɜːrvəs/","hồi hộp",6],["audience","/ˈɔːdiəns/","khán giả",11],["avoid","/əˈvɔɪd/","tránh",14],["instead of","/ɪnˈsted əv/","thay vì",14],["aware","/əˈwer/","nhận biết",22]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>New U.S. Food Advice on healthy eating · Nghe chép tin tức 72</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: New U.S. Food Advice on healthy eating. Mỗi ngày ăn một quả trứng có sao không?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 72 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">New U.S. Food Advice on healthy eating</h1>
+    <p class="sub">Mỗi ngày ăn một quả trứng có sao không?</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>The new food advice says…</li><li>People should limit…</li><li>For breakfast, I usually eat…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-71-hundreds-attend-free-language-school-in-hanoi.html">← Bài 71</a><a href="bai-73-how-to-deal-with-email-stress.html">Bài 73: <span lang="en">How to Deal with Email Stress</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=Po1_aJpNvJQ" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3157905.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 1/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3157905","yt":"Po1_aJpNvJQ","audio":"https://voa-video.voanews.eu/pangeavideo/2016/01/9/9b/9b815774-7647-4d37-ac8a-705da85d8562_mobile.mp4","gain":1.35,"parts":[[0,10],[11,20]],"gist":[{"q":"Người khỏe mạnh có thể ăn bao nhiêu trứng một tuần?","a":["Hai quả","Tới bảy quả","Không giới hạn"],"ok":1,"why":"“The new guidelines say a healthy person can eat up to seven eggs a week.”","s":5},{"q":"Đường trong trái cây có bị tính là đường thêm vào không?","a":["Chỉ khi xay","Có","Không"],"ok":2,"why":"“Natural sugars, such as those in fruit or milk, are not considered added sugars.”","s":12},{"q":"Nên ăn nhiều gì hơn?","a":["Thịt đỏ","Trái cây, rau và hạt","Phô mai"],"ok":1,"why":"“The guidelines suggest a diet containing more fruits, vegetables and nuts.”","s":17}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Health] ^Report.","t":[[6.74,10.98]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Americans can [^eat] an ^egg a ^day|without ^feeling [^guilty.]","t":[[12.34,15.69],[16.09,17.8]],"vi":"Người Mỹ có thể ăn mỗi ngày một quả trứng mà không thấy áy náy.","tag":"Can / cannot","why":"<b>can eat</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>eat</b>."},{"x":"The @U.S. @Department of [^Agriculture]|and the @Department of ^Health|and @Human @Services|[^recently] ^released [^new] ^dietary [^guidelines.]","t":[[18.69,21.39],[21.91,23.54],[23.89,25.42],[25.97,29.81]],"vi":"Bộ Nông nghiệp và Bộ Y tế Mỹ vừa công bố hướng dẫn ăn uống mới.","tag":"Đuôi -ed","why":"<b>released</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"They are ^updated|every [^five] ^years.","t":[[30.93,31.95],[32.45,34.19]],"vi":"Hướng dẫn được cập nhật năm năm một lần.","tag":"Chữ câm","why":"<b>every</b>: chỉ hai âm tiết: “EV-ri”."},{"x":"The [^guidelines] are ^designed|to ^help ^set|[^nutritional] ^standards for [^school] ^lunch ^programs and ^federal [^food] ^aid.","t":[[35.32,37.4],[37.93,38.95],[39.44,45.92]],"vi":"Nó giúp đặt ra tiêu chuẩn dinh dưỡng cho bữa trưa ở trường và viện trợ thực phẩm liên bang.","tag":"Nuốt âm","why":"<b>and federal</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The ^new [^guidelines]|say a ^healthy [^person]|can ^eat up to ^seven ^eggs a [^week.]","t":[[47.47,49.38],[49.85,51.24],[51.81,55.67]],"vi":"Hướng dẫn mới nói người khỏe mạnh có thể ăn tới bảy quả trứng một tuần.","tag":"T kiểu Mỹ","why":"<b>eat up</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The @U.S. @Department of ^Agriculture says|one [^large] [^chicken] ^egg|has about|^186 ^milligrams of [^cholesterol.]","t":[[57.11,60.05],[60.62,62.95],[63.53,65.04],[65.37,69.26]],"vi":"Bộ Nông nghiệp Mỹ nói một quả trứng gà lớn có khoảng 186 miligam cholesterol.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"Most of that is in the ^yolk,|the [^yellow] ^center of the [^egg.]","t":[[70.59,72.64],[73.36,75.29]],"vi":"Phần lớn nằm ở lòng đỏ, phần giữa màu vàng của trứng.","tag":"Âm yếu","why":"<b>Most of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"The [^report] says|the ^human ^body ^makes [^cholesterol] on its own.","t":[[76.56,77.79],[78.17,82.27]],"vi":"Báo cáo nói cơ thể người tự tạo ra cholesterol.","tag":"Âm cuối","why":"<b>makes</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"So, ^people do not [^need] to ^eat [^eggs] or other ^food|to [^get] ^cholesterol.","t":[[82.83,88.37],[88.76,90.53]],"vi":"Vì vậy không cần ăn trứng hay thức ăn khác để có cholesterol.","tag":"Nuốt âm","why":"<b>need to</b>: đọc liền một mạch, <b>to</b> chỉ còn “tə”."},{"x":"The [^report] ^provides other ^advice|about ^staying [^healthy] through ^diet.","t":[[91.85,94.57],[95.01,98.12]],"vi":"Báo cáo còn đưa ra lời khuyên khác về giữ sức khỏe qua ăn uống.","tag":"Cách đọc lạ","why":"<b>through</b>: th phải đặt lưỡi giữa răng: /θruː/; dễ nhầm với <b>true</b>."},{"x":"It [^calls] for ^limiting ^added [^sugars] to just|10 ^percent|of ^calories ^per [^day.]","t":[[99.59,103.93],[104.57,105.69],[106.33,108.51]],"vi":"Nó kêu gọi giới hạn đường thêm vào chỉ 10 phần trăm lượng calo mỗi ngày.","tag":"Đuôi -ed","why":"<b>added</b>: gốc kết thúc bằng t hoặc d nên -ed thành một âm tiết riêng /ɪd/."},{"x":"^Natural [^sugars,] such as those in ^fruit or ^milk,|are not [^considered]|[^added] ^sugars.","t":[[109.68,113.46],[114.23,115.74],[116.28,117.37]],"vi":"Đường tự nhiên, như trong trái cây hay sữa, không bị tính là đường thêm vào.","tag":"Nối âm","why":"<b>those in</b>: chữ e cuối không đọc, nên phụ âm đứng trước nó nối thẳng sang <b>in</b>."},{"x":"The ^report also [^talks] about|^saturated [^fat] ^calories.","t":[[118.52,120.93],[121.37,124.01]],"vi":"Báo cáo cũng nói về calo từ chất béo bão hòa.","tag":"Âm cuối","why":"<b>talks</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"These can be ^found in [^red] ^meat, ^butter,|[^cheese,] ^whole ^milk,|and [^ice] ^cream.","t":[[124.9,128.49],[129.22,131.1],[131.72,132.79]],"vi":"Chất này có trong thịt đỏ, bơ, phô mai, sữa nguyên kem và kem.","tag":"Chữ câm","why":"<b>whole</b>: chữ w câm, đọc y hệt “hole”."},{"x":"^Calories from [^saturated] [^fats]|should also be ^limited|to less than 10 ^percent|of [^total] [^calories] each ^day.","t":[[133.91,136.34],[136.94,139.16],[139.67,141.9],[142.15,144.51]],"vi":"Calo từ chất béo bão hòa cũng nên dưới 10 phần trăm tổng lượng calo mỗi ngày.","tag":"T kiểu Mỹ","why":"<b>limited</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"The ^guidelines also [^suggest] ^Americans|[^move] ^away from a ^diet ^full of [^animal] ^protein and ^sodium, or [^salt.]","t":[[145.52,149.07],[149.62,155.68]],"vi":"Hướng dẫn cũng khuyên người Mỹ bớt ăn nhiều đạm động vật và natri, tức muối.","tag":"Âm yếu","why":"<b>from a</b>: cả cụm không nhấn; <b>from</b> chỉ còn “frəm”."},{"x":"The ^guidelines [^suggest] a ^diet ^containing|more [^fruits,]|^vegetables and ^nuts.","t":[[156.66,160.15],[160.64,162.26],[162.69,164.87]],"vi":"Hướng dẫn khuyên ăn nhiều trái cây, rau và các loại hạt hơn.","tag":"Nuốt âm","why":"<b>and nuts</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"The [^report] also ^mentions the ^importance|of [^physical] ^activity|in ^improving [^health.]","t":[[165.84,169.29],[169.75,171.71],[172.2,173.84]],"vi":"Báo cáo cũng nhắc tầm quan trọng của vận động với sức khỏe.","tag":"T kiểu Mỹ","why":"<b>activity</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"It says that ^physical [^activity]|can ^reduce your [^risk] of ^disease.","t":[[174.56,177.41],[178.06,182.23]],"vi":"Nó nói vận động có thể giảm nguy cơ mắc bệnh.","tag":"Trọng âm","why":"<b>disease</b>: di-<b>ZEEZ</b>."},{"x":"For @VOA [^Learning] [^English,]|I’m @Anne @Ball.","t":[[183.52,185.67],[186.06,187.27]],"vi":"Tường thuật cho VOA Learning English, tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["guilty","/ˈɡɪlti/","có lỗi, áy náy",1],["guidelines","/ˈɡaɪdlaɪnz/","hướng dẫn",2],["updated","/ˌʌpˈdeɪtɪd/","được cập nhật",3],["yolk","/joʊk/","lòng đỏ trứng",7],["limiting","/ˈlɪmɪtɪŋ/","hạn chế",11],["butter","/ˈbʌtər/","bơ",14],["nuts","/nʌts/","các loại hạt",17],["risk","/rɪsk/","nguy cơ",19]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

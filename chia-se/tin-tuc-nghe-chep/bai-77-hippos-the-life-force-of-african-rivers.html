@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Hippos: The Life Force of African Rivers · Nghe chép tin tức 77</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Hippos: The Life Force of African Rivers. Phân hà mã nuôi sống cả dòng sông châu Phi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 77 · Thiên nhiên · A2–B1 · 3 phút</p>
+    <h1 lang="en">Hippos: The Life Force of African Rivers</h1>
+    <p class="sub">Phân hà mã nuôi sống cả dòng sông châu Phi.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Hippos spend most of the day…</li><li>Hippos are important for rivers because…</li><li>A wild animal I want to see is…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-76-european-space-agency-moving-forward-with-moon-village.html">← Bài 76</a><a href="bai-78-advanced-technology-turns-air-guitar-into-real-instrument.html">Bài 78: <span lang="en">Advanced Technology Turns &#x27;Air Guitar&#x27; Into Real Instrument</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/2767535.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 5/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-2767535","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/05/2/2f/2f5bff4b-8fe5-4f1e-840f-c0e4659ba535_mobile.mp4","gain":1.11,"parts":[[0,10],[11,21]],"gist":[{"q":"Hà mã kiếm ăn khi nào?","a":["Sáng sớm","Ban đêm, trên bờ","Buổi trưa, dưới nước"],"ok":1,"why":"“They go on land at night to feed.”","s":7},{"q":"Vì sao phân hà mã quan trọng?","a":["Giữ ấm cho cá","Cho cá và sông dinh dưỡng","Làm sạch nước"],"ok":1,"why":"“The study showed that some species of river fish need the dung in their diets.”","s":16},{"q":"Ai gây ra phần lớn sự sụt giảm?","a":["Bệnh tật","Sư tử","Con người"],"ok":2,"why":"“He says humans are responsible for most of the drop in the hippo population.”","s":20}],"s":[{"x":"From @VOA [^Learning] ^English, this is the [^Science] ^Report.","t":[[6.38,11.01]],"vi":"Từ VOA Learning English, đây là Bản tin Khoa học.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^hippopotamus is an [^animal] very [^important]|to the ^health of ^Africa’s [^rivers] and ^lakes.","t":[[11.93,15.59],[15.92,19.36]],"vi":"Hà mã là loài vật rất quan trọng với sức khỏe sông hồ châu Phi.","tag":"Nuốt âm","why":"<b>and lakes</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"Its ^dung, or ^solid|[^waste,] ^helps ^Africa’s ^water [^ecosystem.]","t":[[20.24,22.55],[22.9,25.82]],"vi":"Phân của nó, chất thải rắn, giúp ích cho hệ sinh thái nước ở châu Phi.","tag":"T kiểu Mỹ","why":"<b>water</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"But ^researchers [^warn] that ^hippopotamus [^populations]|are ^decreasing.","t":[[26.79,30.68],[31.15,32.44]],"vi":"Nhưng các nhà nghiên cứu cảnh báo số hà mã đang giảm.","tag":"Trọng âm","why":"<b>researchers</b>: thường là <b>REE</b>-sər-chərz hoặc ri-<b>SUR</b>-chərz."},{"x":"They say that could [^damage] ^ecosystems,|^everything that [^lives] in an ^environment.","t":[[33.45,36.48],[37.15,40.32]],"vi":"Họ nói điều đó có thể hại hệ sinh thái, tức mọi thứ sống trong một môi trường.","tag":"Chữ câm","why":"<b>could</b>: chữ l câm /kʊd/."},{"x":"Also ^called [^hippos,]|they are the ^third [^largest] ^land ^mammal|after the ^elephant and [^rhinoceros.]","t":[[41.34,43.09],[43.36,46.87],[47.22,50.38]],"vi":"Hà mã là thú trên cạn lớn thứ ba sau voi và tê giác.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Hippos ^spend as much as 16 [^hours] a ^day in the [^water.]","t":[[51.12,56.6]],"vi":"Hà mã ở dưới nước tới 16 giờ một ngày.","tag":"Âm yếu","why":"<b>as much as</b>: hai chữ <b>as</b> đều yếu “əz”, từ ở giữa được nhấn."},{"x":"They go on [^land] at ^night to [^feed.]","t":[[57.4,60.15]],"vi":"Ban đêm chúng lên bờ kiếm ăn.","tag":"Chữ câm","why":"<b>night</b>: chữ gh câm."},{"x":"They [^eat] more than 40 ^kilograms of ^grasses|at each [^feeding.]","t":[[61.15,64.8],[65.21,66.57]],"vi":"Mỗi lần ăn, chúng ăn hơn 40 kilôgam cỏ.","tag":"Âm cuối","why":"<b>kilograms</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"They [^return] to the ^water|where they ^release their [^waste.]","t":[[67.66,69.49],[69.83,72.14]],"vi":"Chúng trở lại nước và thải phân ở đó.","tag":"Cách đọc lạ","why":"<b>their</b>: nghe y hệt <b>there</b>, phải dựa vào danh từ theo sau."},{"x":"^Douglas @McCauley is an ^assistant|[^science] ^professor|at the [^University] of ^California, @Santa @Barbara.","t":[[73.16,75.96],[76.28,77.62],[78.02,82.15]],"vi":"Douglas McCauley là phó giáo sư khoa học tại Đại học California, Santa Barbara.","tag":"T kiểu Mỹ","why":"<b>University</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"He and his ^team|[^studied] the [^waste] of ^hippos.","t":[[83.32,84.59],[84.95,86.96]],"vi":"Ông và nhóm nghiên cứu phân hà mã.","tag":"Đuôi -ed","why":"<b>studied</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"He says there are a [^lot] of ^nutrients,|^substances [^needed] for ^life,|that ^move [^throughout] the ^environment through [^hippos’] [^food]|and their ^waste.","t":[[88.01,91.04],[91.79,93.56],[94.1,98.55],[98.97,100.76]],"vi":"Ông nói rất nhiều chất dinh dưỡng cần cho sự sống di chuyển khắp môi trường qua thức ăn và chất thải của hà mã.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"He says ^scientists are [^interested]|in how these [^nutrients] ^move ^across [^systems.]","t":[[101.72,104.65],[105.02,109.14]],"vi":"Ông nói giới khoa học quan tâm cách chất dinh dưỡng đi qua các hệ sinh thái.","tag":"Nối âm","why":"<b>scientists are</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"Mr. @McCauley says ^living on both the [^land]|and in ^water|[^means] ^hippos|are [^important] [^providers] of ^nutrients.","t":[[110.46,114.05],[114.4,115.86],[116.27,117.36],[117.84,121.14]],"vi":"Ông McCauley nói vì sống cả trên cạn lẫn dưới nước, hà mã là nguồn cung cấp dinh dưỡng quan trọng.","tag":"Âm th","why":"<b>both the</b>: hai âm th đứng cạnh nhau, thường chỉ giữ một âm kéo dài."},{"x":"Every ^year, ^hippos|[^provide] over ^60,000 [^kilograms] of ^dung|to ^African ^lakes|and [^rivers.]","t":[[122.44,124.22],[124.69,129.34],[129.74,130.86],[131.22,132.23]],"vi":"Mỗi năm, hà mã đưa hơn 60.000 kilôgam phân xuống sông hồ châu Phi.","tag":"Âm cuối","why":"<b>hippos</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"The [^study] ^showed that|some ^species of ^river [^fish]|^need the [^dung] in their ^diets.","t":[[133.24,134.78],[135.09,137.49],[137.87,140.28]],"vi":"Nghiên cứu cho thấy một số loài cá sông cần phân này trong khẩu phần ăn.","tag":"Đuôi -ed","why":"<b>showed</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"Mr. @McCauley says|some of the ^nutrients in the [^dung]|are the [^building] ^materials of [^life.]","t":[[141.49,143.0],[143.29,145.52],[145.87,148.42]],"vi":"Ông McCauley nói một số chất trong phân là vật liệu xây nên sự sống.","tag":"Trọng âm","why":"<b>materials</b>: mə-<b>TEER</b>-i-əls."},{"x":"But as [^researchers] [^learn] more about the ^importance of ^hippos,|there are [^fewer] of them.","t":[[149.7,154.68],[155.29,157.1]],"vi":"Nhưng khi các nhà nghiên cứu hiểu thêm về tầm quan trọng của hà mã thì chúng lại ít đi.","tag":"T kiểu Mỹ","why":"<b>But as</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"Mr. @McCauley says ^across|^sub-Saharan [^Africa]|there has been a 10 to 20 ^percent [^drop]|in the ^past ^ten [^years.]","t":[[158.28,160.58],[160.86,162.42],[162.89,166.94],[167.46,169.39]],"vi":"Ông McCauley nói ở vùng châu Phi hạ Sahara, số hà mã giảm 10 đến 20 phần trăm trong mười năm qua.","tag":"Âm yếu","why":"<b>has been</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"He says [^humans] are ^responsible|for most of the ^drop|in the [^hippo] ^population.","t":[[170.27,172.98],[173.45,175.0],[175.49,177.18]],"vi":"Ông nói con người chịu trách nhiệm cho phần lớn sự sụt giảm.","tag":"Âm yếu","why":"<b>most of</b>: <b>of</b> chỉ còn “əv”, đôi khi chỉ còn “ə”."},{"x":"For @VOA [^Learning] [^English,] I’m @Alex @Villarreal.","t":[[178.38,182.66]],"vi":"Tường thuật cho VOA Learning English, tôi là Alex Villarreal.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["waste","/weɪst/","chất thải",2],["populations","/ˌpɑːpjuˈleɪʃnz/","số lượng, quần thể",3],["mammal","/ˈmæml/","động vật có vú",5],["elephant","/ˈelɪfənt/","voi",5],["feed","/fiːd/","ăn, kiếm ăn",7],["release","/rɪˈliːs/","thải ra",9],["throughout","/θruːˈaʊt/","khắp",12],["fewer","/ˈfjuːər/","ít hơn",18]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

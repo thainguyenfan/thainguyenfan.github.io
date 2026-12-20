@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>“Smart” Bandages Could Heal Wounds Better · Nghe chép tin tức 64</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: “Smart” Bandages Could Heal Wounds Better. Băng thông minh: tự báo và tự đưa thuốc vào vết thương.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 64 · Sức khỏe · A2–B1 · 3 phút</p>
+    <h1 lang="en">“Smart” Bandages Could Heal Wounds Better</h1>
+    <p class="sub">Băng thông minh: tự báo và tự đưa thuốc vào vết thương.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Normal bandages only…, but smart bandages can…</li><li>If the temperature increases, …</li><li>When I cut my finger, I…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-63-robots-can-do-dirty-dangerous-jobs.html">← Bài 63</a><a href="bai-65-spanish-smart-city-project-saves-time-money.html">Bài 65: <span lang="en">Spanish ‘Smart’ City Project Saves Time, Money</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://www.youtube.com/watch?v=85cY7OqVBw4" target="_blank" rel="noopener">video trên kênh YouTube VOA Learning English</a> và <a href="https://learningenglish.voanews.com/a/3210178.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 3/2016). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3210178","yt":"85cY7OqVBw4","audio":"https://voa-video.voanews.eu/pangeavideo/2016/02/7/7f/7f406909-f6a5-4a2c-9240-582e682df4d0_mobile.mp4","gain":1.51,"parts":[[0,10],[11,21]],"gist":[{"q":"Băng mới phản ứng với gì?","a":["Ánh nắng","Giọng nói","Thay đổi của da xung quanh"],"ok":2,"why":"“It can react to changes in the skin around it.”","s":14},{"q":"Đèn LED dùng để làm gì?","a":["Trang trí","Báo thay đổi của vết thương","Sưởi ấm da"],"ok":1,"why":"“LED lights in the bandage could warn patients and doctors about changes in the wound.”","s":17},{"q":"Khi nào có thể mua loại băng này?","a":["Còn khá lâu","Ngay bây giờ","Tuần sau"],"ok":0,"why":"“But it will be some time before these “smart bandages” reach the hospital or drug stores.”","s":20}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Health] ^Report.","t":[[6.39,8.88],[9.12,11.15]],"vi":"Từ VOA Learning English, đây là Bản tin Sức khỏe.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"^Simple [^bandages] are ^easy to ^use.","t":[[12.48,15.44]],"vi":"Băng cá nhân đơn giản rất dễ dùng.","tag":"Âm cuối","why":"<b>bandages</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"They ^cover and ^protect [^wounds,]|^giving them ^time to [^heal.]","t":[[16.02,18.23],[18.64,20.57]],"vi":"Chúng che và bảo vệ vết thương, cho vết thương thời gian lành.","tag":"Nuốt âm","why":"<b>and protect</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Now, [^scientists] say they are ^developing [^new] ^kinds of ^bandages.","t":[[21.73,26.84]],"vi":"Giờ các nhà khoa học nói đang phát triển loại băng mới.","tag":"Cách đọc lạ","why":"<b>new</b>: nghe y hệt <b>knew</b>."},{"x":"They have ^begun [^adding]|^small ^sensors to [^bandages,]|^making them more ^sensitive.","t":[[27.93,29.4],[29.72,32.1],[32.75,34.5]],"vi":"Họ bắt đầu thêm cảm biến nhỏ vào băng để nó nhạy hơn.","tag":"Âm cuối","why":"<b>sensors</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"This is the [^technology] ^used in ^popular|^wearable [^devices,]|such as ^smart [^watches]|and ^fitness ^trackers.","t":[[35.93,39.34],[39.63,40.78],[41.46,43.38],[43.91,45.28]],"vi":"Đây là công nghệ dùng trong thiết bị đeo phổ biến như đồng hồ thông minh và vòng theo dõi sức khỏe.","tag":"Trọng âm","why":"<b>popular</b>: <b>POP</b>-yə-lər."},{"x":"^Scientists are also ^making [^new] ^materials,|[^called] ^hydrogels.","t":[[46.93,50.71],[51.1,52.82]],"vi":"Các nhà khoa học cũng làm ra vật liệu mới gọi là hydrogel.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"^Hydrogels are [^similar] to ^human ^skin.","t":[[54.03,57.05]],"vi":"Hydrogel giống da người.","tag":"Trọng âm","why":"<b>similar</b>: <b>SIM</b>-ə-lər."},{"x":"^Researchers at the @Massachusetts @Institute of [^Technology]|have ^found a ^way|to [^combine]|these ^two [^technologies.]","t":[[58.61,63.25],[64.12,65.58],[65.97,66.94],[67.24,69.32]],"vi":"Các nhà nghiên cứu ở Viện Công nghệ Massachusetts đã tìm ra cách kết hợp hai công nghệ này.","tag":"Âm yếu","why":"<b>at the</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"They ^created a ^stretchy [^material]|that is ^similar|to [^human] ^tissue.","t":[[70.9,74.04],[74.7,76.1],[76.45,77.89]],"vi":"Họ tạo ra vật liệu co giãn giống mô người.","tag":"T kiểu Mỹ","why":"<b>that is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"The [^new] ^product has [^wires]|that ^lie in a @“Z” ^shaped [^design.]","t":[[79.42,81.59],[82.07,85.32]],"vi":"Sản phẩm mới có dây xếp theo hình chữ “Z”.","tag":"Chữ câm","why":"<b>design</b>: chữ g câm: “di-ZAIN”."},{"x":"The ^wires ^connect to the [^electronic] ^sensors|and [^stretch] ^easily|without ^breaking [^contact]|to the ^sensors.","t":[[86.56,90.39],[91.05,92.52],[92.85,94.49],[94.89,95.86]],"vi":"Dây nối với cảm biến điện tử và co giãn dễ dàng mà không mất kết nối.","tag":"Nuốt âm","why":"<b>and stretch</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"^Xuanhe @Zhao [^teaches] [^mechanical] ^engineering|at @MIT.","t":[[97.47,101.16],[101.46,102.58]],"vi":"Xuanhe Zhao dạy kỹ thuật cơ khí tại MIT.","tag":"Nối âm","why":"<b>engineering at</b>: nối phụ âm cuối “g” sang nguyên âm sau, nghe liền như một từ."},{"x":"He says the [^resulting] ^product|^becomes a ^type of ^“smart-wound [^dressing.”]","t":[[103.74,105.84],[106.27,109.48]],"vi":"Ông nói sản phẩm tạo ra trở thành một loại “băng vết thương thông minh”.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"It can [^react] to ^changes in the [^skin] around it.","t":[[110.61,114.68]],"vi":"Nó có thể phản ứng với thay đổi ở vùng da xung quanh.","tag":"Can / cannot","why":"<b>can react</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>react</b>."},{"x":"For [^example,] @Zhao says,|if there is a ^sudden [^increase]|in [^temperature,] a ^command will be [^sent.]","t":[[115.9,117.73],[118.4,121.01],[121.35,124.52]],"vi":"Ví dụ, Zhao nói, nếu nhiệt độ tăng đột ngột, một lệnh sẽ được gửi đi.","tag":"Chữ câm","why":"<b>temperature</b>: thường rút còn “TEM-prə-chər”."},{"x":"That ^command|can [^control] the [^delivery] of a ^drug|to a ^special [^location.]","t":[[125.81,126.83],[127.4,130.36],[130.95,132.82]],"vi":"Lệnh đó có thể điều khiển việc đưa thuốc tới đúng vị trí.","tag":"Can / cannot","why":"<b>can control</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>control</b>."},{"x":"^LED ^lights|in the [^bandage] could [^warn] ^patients|and ^doctors about ^changes in the [^wound.]","t":[[134.71,135.71],[136.18,138.82],[139.35,143.2]],"vi":"Đèn LED trong băng có thể báo cho bệnh nhân và bác sĩ về thay đổi ở vết thương.","tag":"Cách đọc lạ","why":"<b>patients</b>: đọc “PAY-shənts”."},{"x":"^Medication can ^quickly [^spread] ^across the ^bandage,|through [^tiny] ^passages.","t":[[144.36,148.61],[149.47,151.32]],"vi":"Thuốc có thể lan nhanh khắp băng qua những rãnh tí hon.","tag":"Can / cannot","why":"<b>can quickly</b>: <b>can</b> không nhấn, chỉ còn “kən”; trọng âm rơi vào <b>quickly</b>."},{"x":"^Researchers say the [^new] ^material|can be [^used] both on the ^skin,|and [^inside] the ^body.","t":[[153.07,155.61],[156.15,158.37],[158.91,161.37]],"vi":"Các nhà nghiên cứu nói vật liệu mới dùng được cả trên da và trong cơ thể.","tag":"Âm yếu","why":"<b>can be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"But it will be some [^time]|before these ^“smart ^bandages”|^reach the [^hospital] or [^drug] ^stores.","t":[[163.06,165.06],[165.66,167.93],[168.36,171.05]],"vi":"Nhưng còn khá lâu “băng thông minh” mới đến bệnh viện hay nhà thuốc.","tag":"T kiểu Mỹ","why":"<b>hospital</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"For @VOA [^Learning] [^English,]|I’m @Carolyn @Presutti.","t":[[172.8,175.12],[175.68,177.12]],"vi":"Tường thuật cho VOA Learning English, tôi là Carolyn Presutti.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["bandages","/ˈbændɪdʒɪz/","băng",1],["wounds","/wuːndz/","vết thương",2],["heal","/hiːl/","lành lại",0],["sensitive","/ˈsensətɪv/","nhạy",4],["stretchy","/ˈstretʃi/","co giãn",9],["connect","/kəˈnekt/","kết nối",11],["sudden","/ˈsʌdn/","đột ngột",15],["temperature","/ˈtemprətʃər/","nhiệt độ",15]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>

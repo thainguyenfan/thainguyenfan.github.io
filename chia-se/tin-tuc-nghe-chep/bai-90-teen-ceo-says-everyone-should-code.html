@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Teen CEO Says Everyone Should Code · Nghe chép tin tức 90</title>
+<meta name="description" content="Chép chính tả và shadowing bản tin VOA A2–B1: Teen CEO Says Everyone Should Code. Nữ giám đốc 15 tuổi: ai cũng nên học lập trình.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<script>try{if(localStorage.getItem('ddn:theme')==='"dark"')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="nghe-tin.css?v=15">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Điều hướng">
+    <a href="index.html">← Danh sách bài</a>
+    <button id="theme" class="theme-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Sáng / tối">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <header class="head">
+    <p class="meta">Bài 90 · Giáo dục · A2–B1 · 3 phút</p>
+    <h1 lang="en">Teen CEO Says Everyone Should Code</h1>
+    <p class="sub">Nữ giám đốc 15 tuổi: ai cũng nên học lập trình.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Các bước học">
+    <button role="tab" id="tab-xem" aria-controls="p-xem"><b>1</b> Xem lấy ý</button>
+    <button role="tab" id="tab-chep" aria-controls="p-chep"><b>2</b> Chép chính tả</button>
+    <button role="tab" id="tab-noi" aria-controls="p-noi"><b>3</b> Shadowing</button>
+    <button role="tab" id="tab-bai" aria-controls="p-bai"><b>4</b> Ôn cả bài</button>
+  </div>
+
+  <div class="opts" id="volbar" hidden>
+    <span class="hintline">Độ to</span>
+    <div class="seg" id="vol" role="group" aria-label="Độ to">
+      <button type="button" data-v="1">Gốc</button>
+      <button type="button" data-v="4">Lớn</button>
+      <button type="button" data-v="8">Rất lớn</button>
+    </div>
+  </div>
+  <p class="msg" id="msg" role="status" hidden></p>
+
+  <div id="yt-home">
+    <div class="video" id="video"><video id="voa" crossorigin="anonymous" preload="auto" playsinline controls></video><div id="ytbox" hidden><div id="yt"></div></div><div class="cover" id="cover" hidden></div></div>
+    <div class="row vctl" id="vctl" hidden>
+      <button class="btn main" id="v-play" type="button">▶ Phát</button>
+      <button class="btn" id="v-back" type="button">Lùi 5 giây</button>
+      <input type="range" id="v-seek" min="0" max="100" step="0.1" value="0" aria-label="Vị trí trong video">
+      <span class="hintline" id="v-time"></span>
+    </div>
+  </div>
+
+  <main>
+    <section id="p-xem" role="tabpanel" aria-labelledby="tab-xem">
+      <div class="opts"><div class="seg" id="xsrc" role="group" aria-label="Nguồn video">
+        <button type="button" data-v="vd">Video VOA (to)</button>
+        <button type="button" data-v="yt">YouTube</button>
+      </div>
+      <div class="seg" id="che" role="group" aria-label="Che video">
+        <button type="button" data-v="no">Không che</button>
+        <button type="button" data-v="sub">Che phụ đề</button>
+        <button type="button" data-v="all">Che cả video</button>
+      </div></div>
+      <p class="guide">Xem hết một lượt, chưa cần hiểu từng từ. Nếu phụ đề chạy làm bạn mất tập trung, hãy chọn “Che phụ đề” hoặc “Che cả video” để chỉ nghe.</p>
+      <div id="gist"></div>
+      <button class="btn main" id="to-chep" type="button">Sang chép chính tả</button>
+    </section>
+
+    <section id="p-chep" role="tabpanel" aria-labelledby="tab-chep" hidden>
+      <div class="opts">
+        <div class="seg" id="level" role="group" aria-label="Mức độ">
+          <button type="button" data-v="a2">A2 · điền từ</button>
+          <button type="button" data-v="b1">B1 · chép cả câu</button>
+        </div>
+        <span class="hintline">Chỉ có tiếng, vì phụ đề trong video sẽ lộ đáp án.</span>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="card">
+        <div class="cardhead"><h2 id="qno"></h2><span id="plays"></span></div>
+        <div class="row">
+          <button class="btn main" id="say" type="button">▶ Nghe câu</button>
+          <button class="btn" id="slow" type="button">Nghe chậm</button>
+          <span id="chunks" class="row"></span>
+        </div>
+        <p class="names" id="names"></p>
+        <form id="form" autocomplete="off">
+          <div id="answer"></div>
+          <p class="warn" id="ime" hidden>Hình như bộ gõ tiếng Việt đang bật. Hãy chuyển sang tiếng Anh.</p>
+          <div class="row">
+            <button class="btn main" id="check" type="submit">Kiểm tra</button>
+            <button class="btn" id="hint" type="button">Xem nghĩa</button>
+            <button class="btn" id="reveal" type="button">Xem đáp án</button>
+          </div>
+          <p class="keys"><kbd>Enter</kbd> kiểm tra, rồi sang câu tiếp · phím <kbd>`</kbd> nghe lại</p>
+        </form>
+        <p class="vi" id="hint-vi" hidden></p>
+        <div id="result" aria-live="polite" hidden>
+          <p class="score" id="score"></p>
+          <p class="diff" id="diff" lang="en"></p>
+          <p class="vi" id="vi"></p>
+          <p class="why" id="why"></p>
+          <div class="row">
+            <button class="btn main" id="next" type="button">Câu tiếp</button>
+            <button class="btn" id="shadow-this" type="button">Nói theo câu này</button>
+          </div>
+        </div>
+      </div>
+      <div class="card done" id="part-done" hidden></div>
+    </section>
+
+    <section id="p-noi" role="tabpanel" aria-labelledby="tab-noi" hidden>
+      <div class="opts">
+        <div class="seg" id="src" role="group" aria-label="Nguồn mẫu">
+          <button type="button" data-v="vd">Video VOA (to)</button>
+          <button type="button" data-v="au">Chỉ tiếng (to)</button>
+          <button type="button" data-v="yt">YouTube</button>
+        </div>
+        <div class="seg" id="rate" role="group" aria-label="Tốc độ">
+          <button type="button" data-v="0.75">0.75×</button>
+          <button type="button" data-v="1">1×</button>
+          <button type="button" data-v="1.25">1.25×</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="cardhead">
+          <h2 id="s-no"></h2>
+          <span class="row"><button class="btn" id="s-prev" type="button" aria-label="Câu trước">←</button><button class="btn" id="s-next" type="button" aria-label="Câu sau">→</button></span>
+        </div>
+        <p class="line" id="s-line" lang="en"></p>
+        <p class="vi" id="s-vi"></p>
+        <div class="row">
+          <button class="btn main" id="s-play" type="button">▶ Nghe mẫu</button>
+          <button class="btn" id="s-loop" type="button">Nghe và nhại 3 lần</button>
+          <button class="btn rec" id="s-rec" type="button">● Thu âm</button>
+          <button class="btn" id="s-mine" type="button" disabled>Nghe giọng mình</button>
+          <button class="btn" id="s-ab" type="button" disabled>So mẫu với mình</button>
+        </div>
+        <p class="keys">Chữ đậm cần nhấn giọng, dấu / là chỗ ngắt hơi. Bấm vào một cụm để nghe riêng cụm đó. Bản thu chỉ nằm trên máy bạn và mất khi đóng trang.</p>
+        <label class="ok"><input type="checkbox" id="s-ok"> Câu này tôi nói trôi rồi</label>
+      </div>
+      <p class="guide" id="s-count"></p>
+    </section>
+
+    <section id="p-bai" role="tabpanel" aria-labelledby="tab-bai" hidden>
+      <div class="row bar"><button class="btn main" id="all" type="button">▶ Nghe cả bài</button><button class="btn" id="all-vi" type="button" aria-pressed="false">Hiện nghĩa tiếng Việt</button></div>
+      <ol class="full" id="full"></ol>
+      <h2>Từ đáng nhớ</h2>
+      <ul class="vocab" id="vocab"></ul>
+      <h2>Kể lại trong 30 giây</h2>
+      <p>Che bài lại và tự nói, dùng ba gợi ý này. Nói được là bạn đã thật sự nghe hiểu.</p>
+      <ul class="retell" lang="en"><li>Swetha is different from other teenagers because…</li><li>Coding means…</li><li>In my free time, I like to…</li></ul>
+      <div class="row"><button class="btn rec" id="r-rec" type="button">● Thu âm</button><button class="btn" id="r-mine" type="button" disabled>Nghe lại</button></div>
+    </section>
+  </main>
+
+  <nav class="pn" aria-label="Bài khác"><a href="bai-89-new-yorks-emergency-crews-learn-mandarin.html">← Bài 89</a><a href="bai-91-a-robot-helps-heal-muscle-damage.html">Bài 91: <span lang="en">A Robot Helps Heal Muscle Damage</span> →</a></nav>
+
+  <footer>
+    Nguồn: <a href="https://learningenglish.voanews.com/a/3044289.html" target="_blank" rel="noopener">bài gốc trên VOA Learning English</a> (tháng 11/2015). Nghĩa tiếng Việt, ghi chú và bài tập do trang này soạn.
+  </footer>
+</div>
+<script>window.BAI={"id":"tin-3044289","yt":null,"audio":"https://voa-video.voanews.eu/pangeavideo/2015/11/8/8e/8e048500-cf08-49f2-8daf-7340f0388d10_mobile.mp4","gain":1.12,"parts":[[0,10],[11,21]],"gist":[{"q":"Lập trình là gì theo Swetha?","a":["Sửa máy tính hỏng","Bảo máy tính làm điều gì đó","Chơi trò chơi"],"ok":1,"why":"“Swetha says it is “telling a computer to do something, “ in a language the computer will recognize.”","s":7},{"q":"Tổ chức của em hoạt động ở bao nhiêu bang?","a":["12","11","15"],"ok":0,"why":"“Everybody Code Now operates in 12 U.S. states.”","s":13},{"q":"Em được vinh danh ở đâu?","a":["Nhà Trắng","Trường em","Ấn Độ"],"ok":0,"why":"“In September of this year, Swetha was honored at the White House as one of 11 young women named “champions of change.””","s":16}],"s":[{"x":"From @VOA [^Learning] ^English,|this is the [^Technology] ^Report.","t":[[6.63,8.86],[9.33,11.93]],"vi":"Từ VOA Learning English, đây là Bản tin Công nghệ.","tag":"Nối âm","why":"<b>this is</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"What does the [^average] ^15-year-old|do with her ^free [^time?]","t":[[13.36,16.42],[17.02,18.75]],"vi":"Một cô bé 15 tuổi bình thường làm gì khi rảnh?","tag":"Chữ câm","why":"<b>average</b>: thường rút còn “AV-rij”."},{"x":"Most [^teenagers]|are ^hanging out with [^friends,]|^talking on their ^smart [^phones]|or ^playing ^games on their [^computer.]","t":[[19.9,21.05],[21.53,23.72],[24.49,26.51],[27.13,29.69]],"vi":"Phần lớn thiếu niên đi chơi với bạn, nói chuyện điện thoại hoặc chơi game trên máy tính.","tag":"T kiểu Mỹ","why":"<b>computer</b>: t nằm giữa hai nguyên âm nên người Mỹ đọc như d lướt."},{"x":"But @Swetha @Prabakaran is [^different.]","t":[[30.88,34.38]],"vi":"Nhưng Swetha Prabakaran thì khác.","tag":"Chữ câm","why":"<b>different</b>: thường rút còn hai âm tiết: “DIF-rənt”."},{"x":"She [^enjoys] ^spending her [^time]|^making the ^use of [^technology]|^easier for all.","t":[[35.48,38.26],[38.79,41.48],[41.85,43.23]],"vi":"Em thích dành thời gian làm cho công nghệ dễ dùng hơn với mọi người.","tag":"Cách đọc lạ","why":"<b>technology</b>: ch đọc là k, nhấn âm hai: tek-<b>NOL</b>-ə-ji."},{"x":"It is [^called] ^coding.","t":[[44.32,46.07]],"vi":"Việc đó gọi là lập trình.","tag":"Đuôi -ed","why":"<b>called</b>: -ed chỉ là âm d nhẹ ở cuối, không thêm âm tiết."},{"x":"So [^exactly] what is that?","t":[[46.92,49.67]],"vi":"Vậy chính xác nó là gì?","tag":"T kiểu Mỹ","why":"<b>what is</b>: t đứng giữa hai nguyên âm, đọc thành d lướt và nối liền."},{"x":"@Swetha says it is ^“telling a [^computer] to do ^something, “|in a [^language] the [^computer] will [^recognize.]","t":[[50.56,55.44],[56.2,60.0]],"vi":"Swetha nói đó là “bảo máy tính làm điều gì đó” bằng ngôn ngữ máy tính nhận ra.","tag":"Cách đọc lạ","why":"<b>says</b>: đọc /sez/, không phải “xây”."},{"x":"The ^15-year-old [^loves] to ^code.","t":[[60.92,63.81]],"vi":"Cô bé 15 tuổi rất mê lập trình.","tag":"Nuốt âm","why":"<b>old loves</b>: d cuối của <b>old</b> rất nhẹ, có khi mất hẳn."},{"x":"@Swetha is a ^student|at a ^top-rated|[^public] [^science] and [^technology] ^school in @Virginia.","t":[[64.89,66.67],[66.93,68.31],[68.97,73.03]],"vi":"Swetha học ở một trường công hàng đầu về khoa học và công nghệ ở Virginia.","tag":"Âm yếu","why":"<b>at a</b>: cả cụm không nhấn; <b>at</b> chỉ còn “ət”."},{"x":"She ^learned to [^love] the ^computer ^field|during her ^first [^computer] ^science ^course there.","t":[[74.28,77.06],[77.64,81.0]],"vi":"Em yêu ngành máy tính từ khóa khoa học máy tính đầu tiên ở đó.","tag":"Nuốt âm","why":"<b>first computer</b>: t trong <b>first</b> thường biến mất trước phụ âm."},{"x":"She is also the [^founder] of @Everybody @Code @Now!","t":[[82.42,87.42]],"vi":"Em cũng là người sáng lập Everybody Code Now!","tag":"Nối âm","why":"<b>is also</b>: nối phụ âm cuối “s” sang nguyên âm sau, nghe liền như một từ."},{"x":"The ^non-profit [^works] to ^empower the ^next [^generation] of ^youth|to ^become ^engineers,|[^scientists]|and ^entrepreneurs.","t":[[88.36,93.69],[94.64,96.86],[97.34,98.49],[98.76,100.25]],"vi":"Tổ chức phi lợi nhuận này giúp thế hệ trẻ tiếp theo trở thành kỹ sư, nhà khoa học và doanh nhân.","tag":"Trọng âm","why":"<b>engineers</b>: nhấn âm cuối: en-jə-<b>NEERZ</b>."},{"x":"@Everybody @Code @Now|[^operates] in 12 @U.S. [^states.]","t":[[101.54,103.28],[103.76,106.97]],"vi":"Everybody Code Now hoạt động ở 12 bang của Mỹ.","tag":"Âm cuối","why":"<b>operates</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"^Soon, it will be [^partnering] with ^schools in [^India] and @Ghana.","t":[[107.93,113.11]],"vi":"Sắp tới, nó sẽ hợp tác với các trường ở Ấn Độ và Ghana.","tag":"Âm yếu","why":"<b>will be</b>: cả cụm chỉ làm nền nên đọc rất nhẹ và nhanh. Trọng tâm nằm ở từ ngay sau."},{"x":"The ^group ^works with [^students] to [^bring]|^starter ^computer ^science ^lessons|and other [^technology] [^information]|to ^students through their ^schools.","t":[[114.29,116.75],[117.26,119.78],[120.29,123.38],[123.97,126.26]],"vi":"Nhóm đem bài học máy tính cơ bản và thông tin công nghệ khác đến học sinh qua trường học.","tag":"Trọng âm","why":"<b>information</b>: in-fər-<b>MAY</b>-shən."},{"x":"In [^September] of this [^year,]|@Swetha was ^honored at the @White @House|as one of 11 ^young [^women] [^named]|^“champions of [^change.”]","t":[[127.23,129.11],[129.78,132.72],[133.36,136.65],[137.34,139.36]],"vi":"Tháng 9 năm nay, Swetha được vinh danh ở Nhà Trắng, là một trong 11 thiếu nữ được gọi là “nhà vô địch của sự thay đổi”.","tag":"Số nhiều / số ít","why":"<b>one of</b> đọc liền “wʌ-nəv”; danh từ theo sau luôn ở số nhiều, nhớ nghe đuôi -s."},{"x":"She was one of [^two] ^15-year-olds to ^receive the [^award.]","t":[[140.11,145.39]],"vi":"Em là một trong hai bạn 15 tuổi nhận giải.","tag":"Nghe theo cụm","why":"Câu này không có bẫy phát âm lớn. Hãy nghe từ được nhấn mạnh trước, rồi lấp các từ nhỏ vào sau."},{"x":"@Swetha is ^now [^working] on an ^app|which will [^help] other ^non-profit ^organizations|in [^outreach] ^efforts.","t":[[146.62,149.7],[150.37,154.01],[154.46,156.08]],"vi":"Swetha đang làm một ứng dụng giúp các tổ chức phi lợi nhuận khác tiếp cận cộng đồng.","tag":"Âm cuối","why":"<b>efforts</b>: cụm phụ âm cuối -rts, đừng bỏ âm s vì nó báo số nhiều hoặc ngôi thứ ba."},{"x":"@Swetha says|she ^finds [^teaching] ^others to ^code|[^satisfying.]","t":[[157.22,158.34],[158.77,161.48],[161.81,162.91]],"vi":"Swetha nói em thấy dạy người khác lập trình rất thỏa mãn.","tag":"Âm cuối","why":"<b>finds</b>: nhớ nghe và đọc cả âm -s cuối, người Việt rất hay bỏ."},{"x":"She says she will [^continue] to ^encourage other ^girls to ^give|[^coding] a ^try|and [^see] the [^power] ^coding ^gives you|[^right] at your ^fingertips.","t":[[163.84,168.77],[169.06,170.2],[170.95,173.75],[174.35,176.38]],"vi":"Em nói sẽ tiếp tục khuyến khích các bạn nữ thử lập trình và thấy sức mạnh nó đặt ngay trong tầm tay.","tag":"Nuốt âm","why":"<b>and see</b>: d cuối của <b>and</b> rất nhẹ, có khi mất hẳn."},{"x":"For @VOA [^Learning]|[^English,] I’m @Anne @Ball.","t":[[177.38,179.78],[180.43,181.73]],"vi":"Tường thuật cho VOA Learning English, tôi là Anne Ball.","tag":"Dạng rút gọn","why":"<b>I’m</b> đọc gọn thành một âm tiết, nghe lướt rất nhanh."}],"vocab":[["free time","/ˌfriː ˈtaɪm/","thời gian rảnh",1],["hanging out","/ˌhæŋɪŋ ˈaʊt/","đi chơi",2],["coding","/ˈkoʊdɪŋ/","lập trình",5],["entrepreneurs","/ˌɑːntrəprəˈnɜːrz/","doanh nhân",12],["honored","/ˈɑːnərd/","được vinh danh",16],["satisfying","/ˈsætɪsfaɪɪŋ/","thỏa mãn",19],["encourage","/ɪnˈkɜːrɪdʒ/","khuyến khích",20],["give coding a try","/ˌɡɪv ˈkoʊdɪŋ ə ˌtraɪ/","thử lập trình",20]]};</script>
+<script src="nghe-tin.js?v=15"></script>
+</body>
+</html>
